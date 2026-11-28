@@ -1,4 +1,4 @@
-/* Gen V: Campus Godolkin — Motor Jogável V0.17.1
+/* Gen V: Campus Godolkin — Motor Jogável V0.18.1
  * Inclui:
  * - Ranking Oficial Completo (#1 ao #100) com Elenco Principal, 92 NPCs da Universidade e o Protagonista
  * - Aba "RANKING" no Menu Principal e no Drawer com filtros (Top 10, Perto de Você, Calouros, Todos #1–#100)
@@ -383,6 +383,7 @@
 
   function store() {
     if (!save) return;
+    save.version = DATA.meta.version;
     save.updated = Date.now();
     try {
       localStorage.setItem(SAVE_KEY + slot, JSON.stringify(save));
@@ -424,7 +425,7 @@
     return `<header class="app-header">
       <button class="brand" data-action="menu" aria-label="Menu principal">${wordmark()}</button>
       <div class="header-right">
-        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : 'PRÓLOGO · V0.17.1'}</span>
+        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : 'PRÓLOGO · V0.18.1'}</span>
         <button class="menu-btn" data-action="drawer" aria-expanded="${drawerOpen}">
           <span class="menu-btn-bars">${drawerOpen ? '✕' : '☰'}</span>
           <span>${drawerOpen ? 'FECHAR' : 'MENU'}</span>
@@ -437,6 +438,8 @@
       ${save ? '<button data-action="map">Mapa de Godolkin</button>' : ''}
       <button data-action="ranking">Ranking Oficial (#1–#100)</button>
       ${save ? '<button data-action="journal">Diário de Escolhas</button>' : ''}
+      ${save ? '<button data-action="dialogues">Histórico de diálogos</button><button data-action="investigation">Arquivo F-01</button><button data-action="convictions">Convicções</button><button data-action="acts">Atos e pontos de salvamento</button>' : ''}
+      <button data-action="gallery">Galeria de finais</button><button data-action="reading">Configurações de leitura</button>
       <button data-action="chain">Reação em Cadeia</button>
       <button data-action="cast">Alunos de Godolkin</button>
       <button data-action="slots">Partidas e Slots</button>
@@ -447,7 +450,7 @@
   }
 
   function toastsHtml() {
-    if (screen !== 'game') return '';
+    if (screen !== 'game' || !readingPrefs.notices) return '';
     let html = '';
     if (rankFlash) {
       const up = rankFlash.diff > 0;
@@ -491,8 +494,19 @@
     }
   }
 
+  const PREF_KEY='genv_reading_prefs_v18', GALLERY_KEY='genv_endings_v18';
+  function localRead(key,fallback){try{return JSON.parse(localStorage.getItem(key))??fallback;}catch{return fallback;}}
+  function localWrite(key,value){try{localStorage.setItem(key,JSON.stringify(value));}catch{}}
+  let readingPrefs={size:'normal',immersive:false,notices:true,...localRead(PREF_KEY,{})};
+  const ACTS={origem_roteador:'O despertar',recrutamento_vought:'O recrutamento',chegada_campus:'Chegada a Godolkin',arena_1:'Avaliação na arena',aula_1:'A aula inaugural',festa_1:'A noite na Torre Norte'};
+  const AXES=[['coletividade','Individualismo','Coletividade'],['integridade','Ambição','Integridade'],['idealismo','Pragmatismo','Idealismo'],['questionamento','Conformidade','Questionamento'],['espontaneidade','Cautela','Espontaneidade']];
+  const PARTY_VISITS=['festa_2','festa_zoe','festa_amigos','festa_lounge','festa_salao','festa_pista'];
+  function partyCount(){return PARTY_VISITS.filter(id=>save.visited.includes(id)).length;}
+  function snapshotAct(){if(!save||!ACTS[save.node])return;save.checkpoints||={};if(save.checkpoints[save.node])return;const {checkpoints, ...state}=save;save.checkpoints[save.node]=JSON.parse(JSON.stringify(state));}
+  function restoreAct(id){if(!save?.checkpoints?.[id])return;const target=[1,2,3].find(n=>!readSlot(n));if(!target){alert('Libere um slot antes de revisitar um ato. A partida atual foi preservada.');return;}const source=save;save=JSON.parse(JSON.stringify(source.checkpoints[id]));save.checkpoints={[id]:JSON.parse(JSON.stringify(save))};save.slot=target;save.version='0.18.1';slot=target;store();game();}
+  function recordEnding(){if(!save||save.node!=='end')return null;const result=save.prologueEnding ||= endingResult();const gallery=localRead(GALLERY_KEY,{});gallery[result[0]]=true;localWrite(GALLERY_KEY,gallery);return result;}
   function layout(body) {
-    root.innerHTML = `<div class="layout${screen === 'menu' ? ' layout--home' : ''}">
+    root.innerHTML = `<div class="layout${screen === 'menu' ? ' layout--home' : ''} reading-${['small','normal','large'].includes(readingPrefs.size)?readingPrefs.size:'normal'} ${readingPrefs.immersive&&screen==='game'?'immersive-play':''}">
       ${header()}
       ${body}
       ${toastsHtml()}
@@ -687,7 +701,7 @@
   function finishCreation() {
     save = {
       game: 'genv-campus-godolkin',
-      version: '0.17.1',
+      version: '0.18.1',
       slot,
       node: DATA.meta.start,
       perfil: {
@@ -717,6 +731,7 @@
       visited: [DATA.meta.start],
       updated: Date.now()
     };
+    snapshotAct();
     store();
     screen = 'game';
     render();
@@ -752,7 +767,7 @@
   function romanceAvailable(id){const npc=CAST.find(x=>x.id===id);return !!(npc?.romanceable && /^Solteir[oa]/i.test(npc.relationshipStatus||''));}
   function knownStudent(id){
     const v=save?.visited||[], f=save?.flags||{};
-    return v.includes('almoco_amigos')&&['clara','luka','maya','otavio'].includes(id) || v.includes('almoco_elite')&&['matteo','zoe'].includes(id) || ({clara:f.dorm_f||v.includes('calouros_1')||v.includes('favor_clara'),luka:f.dorm_m||v.includes('calouros_1'),maya:f.dorm_f||v.includes('arcadas_1')||v.includes('maya_tarde'),otavio:f.dorm_m||v.includes('arcadas_1'),matteo:v.includes('elite_1'),zoe:v.includes('elite_1')})[id] || v.includes('pessoal_'+id)||v.includes('cotidiano_'+id);
+    return v.includes('arena_demonstracao') || v.includes('aula_1') || v.includes('festa_7')&&['clara','maya','luka','otavio'].includes(id) || v.includes('festa_2')&&id==='matteo' || v.includes('festa_zoe')&&id==='zoe' || v.includes('almoco_amigos')&&['clara','luka','maya','otavio'].includes(id) || v.includes('almoco_elite')&&['matteo','zoe'].includes(id) || ({clara:f.dorm_f||v.includes('calouros_1')||v.includes('favor_clara'),luka:f.dorm_m||v.includes('calouros_1'),maya:f.dorm_f||v.includes('arcadas_1')||v.includes('maya_tarde'),otavio:f.dorm_m||v.includes('arcadas_1'),matteo:v.includes('elite_1'),zoe:v.includes('elite_1')})[id] || v.includes('pessoal_'+id)||v.includes('cotidiano_'+id);
   }
   function bondRequirement(r){
     if(!save||!knownStudent(r.id))return 'Conheça o estudante primeiro';
@@ -770,6 +785,7 @@
   function evaluateChoice(c) {
     if (c.once && save.visited.includes(c.once)) return {visible:false};
     if (SCENES[save.node]?.hub === 'afternoon' && c.once && afternoonCount() >= (save.flags.favor_aceito ? 2 : 3)) return {visible:false};
+    if(SCENES[save.node]?.hub==='party' && c.once && partyCount()>=3)return {visible:false};
     if(c.requireKnown&&!knownStudent(c.requireKnown))return {visible:true,enabled:false,lockText:'Conheça o estudante primeiro'};
     if(c.requireBond){const reason=bondRequirement(c.requireBond);if(reason)return {visible:true,enabled:false,lockText:reason};}
     if(c.romanceTarget && (!romanceAvailable(c.romanceTarget) || (save.romance?.[c.romanceTarget]||0)>0)) return {visible:false};
@@ -813,14 +829,20 @@
   }
 
   function move(to, choice) {
-    if(to==='tarde_6' && (save.flags.tablet_concluido || save.flags.t6_plano_zoe || save.flags.t6_plano_grupo)) to='tarde_7';
+    if(to==='tarde_6' && save.flags.tablet_concluido) to='tarde_7';
     if (!SCENES[to]) return;
     for(const c of CAST) socialFor(c.id);
     const repeated=!!choice && (save.history||[]).some(h=>h.from===save.node && h.label===choice.label);
-    if(repeated) choice={...choice,social:{},peerChanges:[],memory:[],effects:{...choice.effects,bonds:{},romance:{}}};
+    if(repeated) choice={...choice,social:{},peerChanges:[],memory:[],silentMemory:[],convictions:{},effects:{...choice.effects,bonds:{},romance:{}}};
     if(choice?.memory && Array.isArray(SCENES[save.node]?.people)) {
       const present=SCENES[save.node].people;
       choice={...choice,memory:choice.memory.filter(id=>present.includes(id))};
+    }
+    if(choice){
+      const n=SCENES[save.node];save.dialogueLog||=[];
+      const parts=narrativeParts(n);save.dialogueLog.push({node:n.id,title:n.title,time:n.time,player:save.lastUtterance?.to===n.id?save.lastUtterance:null,parts:[parts.base,...parts.extra,parts.after].filter(Boolean),choice:choice.speech||choice.thought||choice.label,kind:choice.speech?'speech':choice.kind||'action'});
+      save.convictions||={};for(const [axis,delta] of Object.entries(choice.convictions||{}))if(AXES.some(a=>a[0]===axis))save.convictions[axis]=Math.max(-20,Math.min(20,(save.convictions[axis]||0)+delta));
+      const silent=(choice.silentMemory||[]).filter(id=>n.people?.includes(id));if(silent.length){save.memories||=[];save.memories.push({people:silent,scene:n.id,label:choice.label,silent:true});}
     }
     advancePeers(to,choice);
     for(const [id,stats] of Object.entries(choice?.social||{})){const a=socialFor(id);for(const [key,delta] of Object.entries(stats))if(key in a)a[key]=clampSocial(a[key]+delta);}
@@ -888,7 +910,7 @@
         }
       }
 
-      save.lastUtterance={to,kind:choice.speech?'speech':choice.kind||'action',text:choice.speech||choice.label};
+      save.lastUtterance={to,kind:choice.speech?'speech':choice.kind||'action',text:choice.speech||choice.thought||choice.label};
       save.history.push({
         from: save.node,
         to,
@@ -908,6 +930,8 @@
 
     save.node = to;
     if (!save.visited.includes(to)) save.visited.push(to);
+    snapshotAct();
+    if(to==='end')recordEnding();
     store();
     screen = 'game';
     drawerOpen = false;
@@ -932,7 +956,7 @@
     if(n.id==='almoco_luka'&&v.includes('dorm_m'))return 'Luka: — Quando voltarmos ao quarto, preciso organizar minhas coisas. '+n.text.replace('Luka: — ','');
     if(n.id==='almoco_maya'&&v.includes('arcadas_1'))return 'Maya: — Lembra da conversa nas arcadas? '+n.text.replace('Maya: — ','');
     if(n.id==='almoco_otavio'&&v.includes('dorm_m'))return 'Otávio: — Espero que tenha gostado do quarto. '+n.text.replace('Otávio: — ','');
-    if(n.id==='almoco_elite_fim')return ['Matteo: — Gosto de ouvir música quando ninguém está pedindo fotos.\n\nZoe: — E eu gosto de ter uma tarde livre.','Zoe: — É uma apresentação tanto quanto uma avaliação. Nem todo mundo gosta disso.','Matteo: — Pelo menos a comida não exige entrevista.'][save.flags.almoco_elite_resposta]||n.text;
+    if(n.id==='almoco_elite_fim')return ['Matteo: — Gosto de cozinhar quando ninguém está pedindo fotos.\n\nZoe: — E eu gosto de ter uma tarde livre.','Zoe: — É uma apresentação tanto quanto uma avaliação. Nem todo mundo gosta disso.','Matteo: — Pelo menos a comida não exige entrevista.'][save.flags.almoco_elite_resposta]||n.text;
     if(n.id.startsWith('almoco_resposta_')){const id=n.id.replace('almoco_resposta_','');return LUNCH_REPLIES[id]?.[save.flags['almoco_'+id+'_resposta']]||n.text;}
     if(n.id==='almoco_saida')return (save.flags.almoco_mesa_amigos?'Otávio: — A gente se vê mais tarde.\n\n':save.flags.almoco_mesa_elite?'Zoe: — Até mais. Aproveite o intervalo.\n\n':'')+n.text;
     const known=id=>v.includes('dorm_m')&&['luka','otavio'].includes(id)||v.includes('dorm_f')&&['clara','maya'].includes(id);
@@ -940,11 +964,15 @@
     if(n.id==='arcadas_1'&&(known('maya')||known('otavio'))){return known('otavio')?`Otávio reconhece você do quarto e oferece uma garrafa de água.\n\nOtávio: — E aí, colega! Essa é a Maya. Ela está contando as câmeras.\n\nMaya: — Sete. Três são da segurança interna, não da Vought+. Prazer, {NOME}.`:`Maya reconhece você do dormitório e faz um aceno. Otávio oferece uma garrafa de água.\n\nMaya: — {NOME}, esse é o Otávio. Estamos observando o movimento.\n\nOtávio: — Prazer! Quer água?\n\nMaya: — Sete câmeras. Três são da segurança interna, não da Vought+.`;}
     return n.text;
   }
+  function narrativeParts(n){
+    return {base:n.text?encounterText(n):'',extra:(n.dynamic||[]).filter(d=>(!d.notFlag||!save.flags[d.notFlag])&&((d.equals&&save.flags[d.equals.key]===d.equals.value)||(d.flag&&save.flags[d.flag])||(d.origin&&d.origin===save.perfil.origem)||(d.motive&&d.motive===save.perfil.motivacao)||(d.arq&&d.arq===(save.perfil.personalidade||save.perfil.arquetipo)))).map(d=>d.text),after:n.textAfterDynamic||''};
+  }
   function game() {
     if (!save) { menu(); return; }
     screen = 'game';
     const n = SCENES[save.node];
     if (!n) { menu(); return; }
+    if(ACTS[save.node]&&!save.checkpoints?.[save.node]){snapshotAct();store();}
 
     const firstName = getFirstName(save.perfil.nome);
     const podObj = PODERES.find(p => p.id === save.perfil.poder_id);
@@ -954,12 +982,11 @@
 
     const utterance=save.lastUtterance?.to===n.id ? save.lastUtterance : null;
     const playerLine=utterance&&utterance.kind==='speech'?`<div class="line spoken protagonist-line"><strong>${safe(firstName.toUpperCase())} · VOCÊ</strong><span>— ${safe(utterance.text)}</span></div>`:utterance&&utterance.kind==='thought'?`<div class="player-thought"><b>Pensamento</b><p>${safe(utterance.text)}</p></div>`:'';
-    const baseTextHtml = n.text ? formatNarrative(encounterText(n)) : '';
-    const extraTextHtml = (n.dynamic || [])
-      .filter(d => (d.equals && save.flags[d.equals.key] === d.equals.value) || (d.flag && save.flags[d.flag]) || (d.origin && d.origin===save.perfil.origem) || (d.motive && d.motive===save.perfil.motivacao) || (d.arq && d.arq===(save.perfil.personalidade||save.perfil.arquetipo)))
-      .map(d => formatNarrative(d.text))
-      .join('');
-    const afterDynamicHtml = n.textAfterDynamic ? formatNarrative(n.textAfterDynamic) : '';
+    const parts=narrativeParts(n);
+    const baseTextHtml=formatNarrative(parts.base);
+    const extraTextHtml=parts.extra.map(formatNarrative).join('');
+    const afterDynamicHtml=formatNarrative(parts.after)+(n.id==='end'?epilogueHtml(recordEnding()):'');
+    if(n.id==='end')store();
 
     const choicesHtml = visibleChoices.length
       ? `<div class="choices">${visibleChoices.map(({ c, idx, evalRes }, i) => {
@@ -996,8 +1023,8 @@
         }).join('')}</div>`
       : `<div class="button-row"><button class="primary" data-action="end">VER RESULTADO DO PRÓLOGO <span>›</span></button></div>`;
 
-    const hub = n.id==='almoco_escolher' ? `<div class="explore-status">Conversas disponíveis: ${Math.max(0,2-['clara','luka','maya','otavio'].filter(id=>save.visited.includes('almoco_'+id)).length)}</div>` : n.hub ? `<div class="explore-status">${n.hub==='morning'?`Encontros disponíveis: ${Math.max(0,2-morningCount())}`:`Atividades disponíveis: ${Math.max(0,(save.flags.favor_aceito?2:3)-afternoonCount())}`} · <button data-action="map">Abrir mapa ↗</button></div>` : "";
-    const pct = save.node === 'end' ? 100 : Math.min(97, Math.max(5, Math.round((save.visited.length / 26) * 100)));
+    const hub = n.id==='almoco_escolher' ? `<div class="explore-status">Conversas disponíveis: ${Math.max(0,2-['clara','luka','maya','otavio'].filter(id=>save.visited.includes('almoco_'+id)).length)}</div>` : n.hub==='party'?`<div class="explore-status">Encontros disponíveis: ${Math.max(0,3-partyCount())} / 3 · A reunião será às 23:50.</div>`: n.hub ? `<div class="explore-status">${n.hub==='morning'?`Encontros disponíveis: ${Math.max(0,2-morningCount())}`:`Atividades disponíveis: ${Math.max(0,(save.flags.favor_aceito?2:3)-afternoonCount())}`} · <button data-action="map">Abrir mapa ↗</button></div>` : "";
+    const pct = save.node === 'end' ? 100 : save.visited.includes('festa_1')?85:save.visited.includes('tarde_6')?75:save.visited.includes('aula_1')?60:save.visited.includes('tarde_5')?48:save.visited.includes('arena_1')?35:save.visited.includes('chegada_campus')?22:10;
 
     layout(`<main class="play-view">
       <div class="play-content">
@@ -1026,6 +1053,7 @@
           <div class="story-scroll">${playerLine}${baseTextHtml}${extraTextHtml}${afterDynamicHtml}</div>
           ${hub}${choicesHtml}
           <div class="story-bottom">
+            <button data-action="dialogues">HISTÓRICO ↗</button><button data-action="reading">LEITURA ↗</button>
             <span>◉ Slot ${slot} · <button data-action="ranking">RANKING #1–#100</button></span>
             <button data-action="journal">DIÁRIO &amp; VÍNCULOS ↗</button>
           </div>
@@ -1044,7 +1072,7 @@
   const morningCount=()=>['calouros_1','elite_1','arcadas_1','favor_clara','biblioteca_m'].filter(k=>save.visited.includes(k)).length;
   const afternoonCount=()=>['clara_retorno','maya_tarde','dorm_tarde','grupo_conversa',...CAST.flatMap(c=>['pessoal_'+c.id,'cotidiano_'+c.id])].filter(k=>save.visited.includes(k)).length;
   const MAP_PLACES=[['gate','Portões / recepção',50,91],['male','Dormitório masculino',16,70],['female','Dormitório feminino',83,70],['single','Alojamento individual',50,76],['patio','Pátio central',50,51],['stairs','Escadarias',17,48],['library','Biblioteca',16,25],['arcade','Arcadas',83,47],['vip','Área VIP',83,25],['arena','Pavilhão B / arena',50,27],['office','Reitoria',50,9],['food','Refeitório',16,9],['tower','Torre Norte',83,9]];
-  const scenePlace=k=>SCENES[k]?.place|| (k==='chegada_campus'||k==='dorm_escolha'?'gate':k==='dorm_m'?'male':k==='dorm_f'?'female':k==='dorm_ind'?'single':k==='dorm_tarde'||k==='tarde_7'?(save.flags.dorm_m?'male':save.flags.dorm_f?'female':'single'):k.startsWith('calouros')||k==='favor_clara'?'stairs':k.startsWith('elite')?'vip':k.startsWith('arcadas')?'arcade':k.startsWith('arena')?'arena':k==='biblioteca_m'||k==='maya_tarde'?'library':/^tarde_[234]$/.test(k)?'office':/^tarde_[56]$/.test(k)?'food':k.startsWith('festa')||k==='end'?'tower':k.startsWith('explorar')||k==='clara_retorno'||k==='tarde_1'?'patio':null);
+  const scenePlace=k=>SCENES[k]?.place|| (/^dorm_(pre|pos)/.test(k)?(save.flags.dorm_m?'male':save.flags.dorm_f?'female':'single'):k==='end'?(save.flags.dorm_m?'male':save.flags.dorm_f?'female':'single'):k==='chegada_campus'||k==='dorm_escolha'?'gate':k==='dorm_m'?'male':k==='dorm_f'?'female':k==='dorm_ind'?'single':k==='dorm_tarde'||k==='tarde_7'?(save.flags.dorm_m?'male':save.flags.dorm_f?'female':'single'):k.startsWith('calouros')||k==='favor_clara'?'stairs':k.startsWith('elite')?'vip':k.startsWith('arcadas')?'arcade':k.startsWith('arena')?'arena':k==='biblioteca_m'||k==='maya_tarde'?'library':/^tarde_[234]$/.test(k)?'office':/^tarde_[56]$/.test(k)?'food':k.startsWith('festa')||k==='end'?'tower':k.startsWith('explorar')||k==='clara_retorno'||k==='tarde_1'?'patio':null);
   function campusPositions(){
     const k=save.node, here=scenePlace(k); if(!here)return {};
     let pos={clara:'stairs',luka:'stairs',maya:'arcade',otavio:'arcade',matteo:'vip',zoe:'vip'};
@@ -1053,7 +1081,7 @@
     if(k.startsWith('arena'))Object.keys(pos).forEach(id=>pos[id]='arena');
     if(k.startsWith('tarde')||k==='explorar_tarde'||k==='maya_tarde'||k==='clara_retorno'||k==='dorm_tarde')pos={clara:'patio',maya:'library',luka:'male',otavio:'male',matteo:'vip',zoe:'vip'};
     if(k==='tarde_5'||k.startsWith('almoco_'))Object.keys(pos).forEach(id=>pos[id]='food');
-    if(k==='dorm_tarde'||k==='tarde_7')Object.assign(pos,{clara:'female',maya:'female',luka:'male',otavio:'male'});
+    if(k==='dorm_tarde'||k==='tarde_7'||/^dorm_(pre|pos)/.test(k)||k==='end')Object.assign(pos,{clara:'female',maya:'female',luka:'male',otavio:'male'});
     if(here==='tower')Object.keys(pos).forEach(id=>pos[id]='tower');
     if(k==='explorar_tarde')for(const c of CAST)pos[c.id]=c.depth.routine.afternoon;
     if(k==='explorar_manha')for(const c of CAST)pos[c.id]=c.depth.routine.morning;
@@ -1453,9 +1481,9 @@
     else if(phoneApp==='messages'){if(!phoneContact){const latest=[...new Map(msgs.map(m=>[m.who,m])).values()].reverse();content=`<div class="phone-app-title"><h2>Conversas</h2><small>${unreadPhone()} não lidas</small></div>`+latest.map(m=>`<button class="phone-thread" data-phone-contact="${m.who}"><span class="phone-avatar">${safe(phoneName(m.who).slice(0,1))}</span><span class="thread-body"><b>${safe(phoneName(m.who))}</b><span>${safe(m.text)}</span></span>${msgs.some(x=>x.who===m.who&&!p.read.includes(x.id))?'<small>●</small>':''}</button>`).join('');}else content=`<div class="chat-head"><span class="phone-avatar">${safe(phoneName(phoneContact).slice(0,1))}</span><div><h3>${safe(phoneName(phoneContact))}</h3><small>Godolkin Mobile</small></div></div><div class="chat-date">Primeiro dia · Godolkin</div>`+msgs.filter(m=>m.who===phoneContact).map(m=>{const r=p.replies.find(x=>x.id===m.id);return `<div class="phone-message">${safe(m.text)}<small>Recebida</small></div>${r?`<div class="phone-message outgoing">${safe(r.text)}<small>Enviada ✓</small></div>`:`<div class="phone-actions"><small>ESCOLHA UMA RESPOSTA</small>${replyOptions(m).map((t,i)=>btn(t,`data-phone-reply="${m.id}:${i}"`)).join('')}</div>`}`;}).join('')+btn('‹ Conversas','data-phone-app="messages"');}
     else if(phoneApp==='feed')content=`<div class="phone-app-title feed-brand"><h2>VOUGHT<span>+</span></h2><small>Campus • Feed</small></div><div class="phone-compose"><textarea id="phone-post" maxlength="240" placeholder="Compartilhe algo sobre seu dia"></textarea>${btn('Publicar','data-phone-publish="1"')}</div>`+feedPosts().map(x=>`<article class="phone-post"><div class="post-author"><span class="phone-avatar">${safe(x.name.slice(0,1))}</span><div><b>${safe(x.name)}</b><small>Campus · Primeiro dia</small></div></div><p>${safe(x.text)}</p>${btn(`${p.likes.includes(x.id)?'♥':'♡'} ${x.likes+(p.likes.includes(x.id)?1:0)}`,`data-phone-like="${x.id}"`)}<div>${(p.comments[x.id]||[]).map(t=>`<p class="fine">${safe(save.perfil.nome)}: ${safe(t)}</p>`).join('')}</div><input id="comment-${x.id}" maxlength="120" placeholder="Comentar">${btn('Enviar',`data-phone-comment="${x.id}"`)}</article>`).join('');
     else if(phoneApp==='contacts')content=CAST.filter(c=>msgs.some(m=>m.who===c.id)).map(c=>`<article class="phone-post"><b>${safe(c.name)}</b>${btn(p.following.includes(c.id)?'Seguindo':'Seguir',`data-phone-follow="${c.id}"`)}${btn('Mensagem',`data-phone-contact="${c.id}"`)}</article>`).join('')||'<p>Conheça alunos para desbloquear contatos.</p>';
-    else if(phoneApp==='agenda')content=['08:00 — Recepção','09:00 — Dormitórios e exploração','10:00 — Avaliação','12:00 — Almoço','20:00 — Torre Norte'].map(t=>`<p>${safe(t)}</p>`).join('');
+    else if(phoneApp==='agenda')content=['08:15 — Recepção','08:30 — Dormitórios e exploração','10:00 — Avaliação','12:00 — Almoço','14:10 — Aula inaugural','16:30 — Intervalo','22:30 — Torre Norte'].map(t=>`<p>${safe(t)}</p>`).join('');
     else if(phoneApp==='news')content=feedPosts().filter(x=>x.name==='Godolkin Oficial').map(x=>`<article class="phone-post">${safe(x.text)}</article>`).join('');
-    else if(phoneApp==='files')content=`<p>F-01 · ${save.visited.includes('festa_7')?'Código registrado':'Acesso restrito'}</p>${btn('Abrir diário','data-action="journal"')}`;
+    else if(phoneApp==='files')content=`<p>F-01 · ${save.visited.includes('festa_7')?'Código registrado':'Acesso restrito'}</p>${btn('Abrir arquivo F-01','data-action="investigation"')}`;
     else if(phoneApp==='profile')content=`<h3>${safe(save.perfil.nome)}</h3><p>${Math.max(0,Math.round(rep.popularidade*25))} seguidores · ${p.following.length} seguindo · #${save.perfil.ranking_campus}</p>${Object.entries(rep).map(([k,v])=>`<p>${safe(k)}: ${v}/100</p><progress max="100" value="${v}"></progress>`).join('')}`;
     layout(`<main class="play-view"><section class="virtual-phone"><header><span>${safe(SCENES[save.node]?.time||"Godolkin")}</span><strong>GODOLKIN</strong><span>◉ ▰</span></header>${phoneApp!=='home'?btn('‹ Início','data-phone-app="home"'):''}<div class="phone-content">${content}</div>${btn('Fechar celular','data-action="resume"')}</section></main>`);
   }
@@ -1465,7 +1493,7 @@
     if (!save) { menu(); return; }
     screen = 'ending';
     if(save.node!=='end'){game();return;}
-    const result=save.prologueEnding ||= endingResult(); store();
+    const result=recordEnding(); store();
     const f = save.flags || {};
     const firstName = getFirstName(save.perfil.nome);
     const pactText = f.pacto_investigacao
@@ -1477,7 +1505,7 @@
     layout(`<main class="end-view">
       <section class="end-card">
         <div class="kicker">FIM DO PRÓLOGO</div>
-        <h1>${safe(result[0])}</h1><p>${safe(result[2])}</p>
+        <h1>${safe(result[0])}</h1><p>${safe(result[2])}</p>${epilogueHtml(result)}
         <p>Da infância até o primeiro toque de recolher como calouro, a jornada de <strong>${safe(firstName)}</strong> (${safe(save.perfil.nome)}) está apenas começando.</p>
         <div class="end-summary">
           <h2>RESUMO DO SEU DOSSIÊ</h2><p>Seguidores: ${Math.round(reputation().popularidade*25)} · Memórias: ${(save.memories||[]).length} · Histórias pessoais: ${CAST.filter(c=>save.visited.includes("pessoal_"+c.id)).length}/6 · Pistas: ${result[3]}/5</p><p>Personalidade: ${safe(labelOf(ARQUETIPOS,save.perfil.personalidade||save.perfil.arquetipo))}</p><p>Decisões recentes:</p>${save.history.slice(-4).map(h=>`<p>• ${safe(h.label)}</p>`).join("")}
@@ -1490,7 +1518,7 @@
         <div class="torn-quote-box"><p>“Eles nos criaram para serem heróis na TV. Ninguém perguntou o que acontece quando desligam as câmeras.”</p><span class="torn-quote-watermark">V7</span></div>
         <div class="button-row">
           <button class="primary" data-action="ranking">VER RANKING OFICIAL (#1–#100)</button>
-          <button class="secondary" data-action="export">EXPORTAR SAVE DO PRÓLOGO</button>
+          <button class="secondary" data-action="export">EXPORTAR SAVE DO PRÓLOGO</button><button class="secondary" data-action="gallery">GALERIA DE FINAIS</button><button class="secondary" data-action="acts">REVISITAR ATOS</button>
           <button class="secondary" data-action="cast">VER RELAÇÕES COM ALUNOS</button>
           <button class="secondary" data-action="menu">MENU PRINCIPAL</button>
         </div>
@@ -1498,6 +1526,22 @@
     </main>`);
   }
 
+  const END_EPILOGUES={
+    'A Estrela da Vought':'Seu celular vibra. A assessoria enviou um convite para uma apresentação de talentos. No fim da mensagem, há um formulário para confirmar presença. Você deixa a decisão para amanhã. Pela primeira vez, o futuro parece ter uma agenda própria.',
+    'O Inconformado':'Uma notificação da reitoria anuncia uma conversa individual sobre as primeiras impressões dos calouros. Você lembra as perguntas que fez durante o dia. Não pretende abandoná-las só porque a universidade prefere respostas simples.',
+    'O Estrategista':'Dois convites aparecem no celular: um para conhecer os projetos estudantis, outro para encontrar os colegas. Nenhum exige uma resposta imediata. Você percebe que terá de conciliar expectativas diferentes sem deixar de tomar as próprias decisões.',
+    'O Fantasma':'O grupo de avisos recebe uma correção discreta no comunicado sobre o ranking. Você guarda a informação para conversar com Maya amanhã. Não sabe o que significa, mas o detalhe ficou na memória.',
+    'O Pacto':'Uma mensagem de Maya chega ao grupo: “Amanhã conversamos. Sem pressa.” Luka reage com um lembrete da aula, Clara reclama do horário e Otávio deseja boa noite. Você deixa o telefone de lado. A história do sexto colocado não terminou, mas ninguém precisa resolvê-la sozinho.',
+    'A Anomalia':'O portal acadêmico envia um aviso de revisão cadastral. Há uma referência ao código F-01 junto à sua matrícula. A tela não explica por quê. Você registra a dúvida e decide pedir esclarecimentos quando o dia amanhecer.'
+  };
+  function epilogueHtml(result){return `<section class="extra-panel epilogue"><div class="kicker">EPÍLOGO · ${safe(result[0])}</div><p>${safe(END_EPILOGUES[result[0]]||result[2])}</p><p class="fine">O Capítulo I ainda não está disponível.</p></section>`;}
+  function newPanel(which,title,body){screen=which;drawerOpen=false;layout(`<main class="panel-view"><div class="panel"><div class="kicker">GODOLKIN // ${safe(title.toUpperCase())}</div><h1>${safe(title)}</h1>${body}<div class="button-row"><button class="primary" data-action="${save?'resume':'menu'}">${save?'VOLTAR À HISTÓRIA':'MENU PRINCIPAL'}</button></div></div></main>`);}
+  function dialogues(){if(!save){menu();return;}const log=save.dialogueLog||[], n=SCENES[save.node], recorded=log.map(x=>`<details class="extra-panel"><summary>${safe(x.title)} · ${safe(x.time)}</summary>${x.player?.kind==='speech'?`<div class="line spoken protagonist-line"><strong>${safe(getFirstName(save.perfil.nome))} · VOCÊ</strong><span>— ${safe(x.player.text)}</span></div>`:''}${x.parts.map(formatNarrative).join('')}<p class="fine">${x.kind==='speech'?'Sua fala':'Sua escolha'}: ${safe(x.choice)}</p></details>`).reverse().join('');const older=(save.history||[]).slice(0,Math.max(0,(save.history||[]).length-log.length));newPanel('dialogues','Histórico de diálogos',`<p class="fine">Texto das cenas registrado no momento da escolha. Partidas anteriores à 0.18.0 mantêm apenas as escolhas antigas.</p>${recorded||'<p>Nenhuma conversa registrada nesta versão ainda.</p>'}${older.length?`<details class="extra-panel"><summary>Escolhas anteriores à atualização (${older.length})</summary>${older.map(h=>`<p>${safe(h.time)} · ${safe(h.label)}</p>`).join('')}</details>`:''}`);}
+  function investigation(){if(!save){menu();return;}const f=save.flags||{},v=save.visited||[], facts=[],questions=[];if(v.includes('tarde_6')||v.includes('festa_7')){facts.push('O sexto colocado deixou de constar como ativo no ranking. A universidade anunciou uma transferência. Maya identificou inconsistências nos registros.');questions.push('Qual é a situação real do estudante?');}if(v.includes('festa_7')){facts.push('Maya encontrou uma referência ao código F-01. Seu significado não está confirmado.');questions.push('O que significa F-01 e por que aparece nos registros?');}if(f.t3_dir_perguntou_transf)questions.push('O que a reitoria pode esclarecer sobre as transferências?');if(f.detectou_espiao)questions.push('A impressão de estar sendo observado tem alguma relação com o caso?');newPanel('investigation','Arquivo F-01',`<p class="fine">Somente informações conhecidas nesta partida. Hipóteses não são provas.</p><section class="extra-panel"><h2>Fatos registrados</h2>${facts.map(x=>`<p>• ${safe(x)}</p>`).join('')||'<p>Nenhum registro disponível neste ponto da história.</p>'}</section><section class="extra-panel"><h2>Perguntas em aberto</h2>${questions.map(x=>`<p>• ${safe(x)}</p>`).join('')||'<p>Ainda não há perguntas registradas.</p>'}</section>`);}
+  function convictions(){if(!save){menu();return;}newPanel('convictions','Convicções do protagonista',`<p class="fine">Tendências narrativas, não notas de caráter. As decisões da história modificam os eixos.</p>${AXES.map(([id,a,b])=>{const val=save.convictions?.[id]||0;return `<div class="extra-panel"><div class="axis-label"><span>${safe(a)}</span><span>${safe(b)}</span></div><div class="axis-track"><i style="left:${50+val*2.5}%"></i></div><p class="fine">${val===0?'Em aberto':safe(val>0?b:a)}</p></div>`}).join('')}`);}
+  function galleryView(){if(save?.node==='end'){recordEnding();store();}const unlocked=localRead(GALLERY_KEY,{});newPanel('gallery','Galeria de finais',`<p class="fine">${Object.keys(END_EPILOGUES).filter(k=>unlocked[k]).length}/6 finais descobertos neste navegador.</p>${Object.keys(END_EPILOGUES).map(k=>`<section class="extra-panel"><h2>${unlocked[k]?safe(k):'🔒 Final ainda não descoberto'}</h2>${unlocked[k]?`<p>${safe(END_EPILOGUES[k])}</p>`:''}</section>`).join('')}`);}
+  function actsView(){if(!save){menu();return;}newPanel('acts','Atos e pontos de salvamento',`<p class="fine">Revisite um ponto registrado em outro slot vazio. O progresso da partida original não será sobrescrito. Atos de saves antigos não têm cópias retroativas.</p>${Object.entries(ACTS).map(([id,title])=>`<div class="extra-panel"><h2>${safe(title)}</h2><p class="fine">${save.checkpoints?.[id]?'Ponto salvo':'Ainda não registrado nesta versão'}</p>${save.checkpoints?.[id]?`<button class="secondary" data-replay-act="${id}">Revisitar em novo slot</button>`:''}</div>`).join('')}`);}
+  function readingView(){newPanel('reading','Configurações de leitura',`<section class="extra-panel"><h2>Tamanho do texto</h2><div class="button-row">${[['small','Menor'],['normal','Padrão'],['large','Maior']].map(([id,label])=>`<button class="${readingPrefs.size===id?'primary':'secondary'}" data-reading-size="${id}">${label}</button>`).join('')}</div></section><section class="extra-panel"><h2>Modo imersivo</h2><p class="fine">Oculta os indicadores de vitalidade, estresse e progresso; preserva o menu, mapa e celular.</p><button class="secondary" data-reading-toggle="immersive">${readingPrefs.immersive?'Desativar':'Ativar'}</button></section><section class="extra-panel"><h2>Notificações</h2><p class="fine">As memórias continuam sendo registradas mesmo com avisos desativados.</p><button class="secondary" data-reading-toggle="notices">${readingPrefs.notices?'Ocultar avisos':'Mostrar avisos'}</button></section>`);}
   function exportSave() {
     if (!save) enter();
     if (!save) { alert('Nenhuma partida ativa para exportar.'); return; }
@@ -1549,6 +1593,12 @@
     else if (screen === 'cast') castView();
     else if (screen === 'slots') slotsView();
     else if (screen === 'ending') ending();
+    else if (screen === 'dialogues') dialogues();
+    else if (screen === 'investigation') investigation();
+    else if (screen === 'convictions') convictions();
+    else if (screen === 'gallery') galleryView();
+    else if (screen === 'acts') actsView();
+    else if (screen === 'reading') readingView();
     else menu();
   }
 
@@ -1594,6 +1644,9 @@
     }
     const btn = e.target.closest('button');
     if (!btn) return;
+    if(btn.dataset.readingSize){readingPrefs.size=btn.dataset.readingSize;localWrite(PREF_KEY,readingPrefs);readingView();return;}
+    if(btn.dataset.readingToggle){const k=btn.dataset.readingToggle;if(['immersive','notices'].includes(k))readingPrefs[k]=!readingPrefs[k];localWrite(PREF_KEY,readingPrefs);readingView();return;}
+    if(btn.dataset.replayAct){restoreAct(btn.dataset.replayAct);return;}
 
     if(phoneReady() && Object.keys(btn.dataset).some(k=>k.startsWith('phone'))){const d=btn.dataset,p=phoneData();if(d.phoneApp){phoneContact='';if(d.phoneApp==='map'){mapSelected=null;mapView();return;}if(d.phoneApp==='ranking'){rankingView();return;}phoneApp=d.phoneApp;}if(d.phoneContact){phoneContact=d.phoneContact;phoneApp='messages';for(const m of phoneMessages().filter(m=>m.who===phoneContact))if(!p.read.includes(m.id))p.read.push(m.id);}if(d.phoneReply){const [id,k]=d.phoneReply.split(':'),m=phoneMessages().find(x=>x.id===id);if(m&&!p.replies.some(x=>x.id===id)){const kind=Number(k),text=replyOptions(m)[kind];if(typeof text!=='string')return;p.replies.push({id,kind,text});if(m.who!=='group'){const a=socialFor(m.who);a.trust=clampSocial(a.trust+(kind===0?1:0));}}}if(d.phoneLike){p.likes=p.likes.includes(d.phoneLike)?p.likes.filter(x=>x!==d.phoneLike):[...p.likes,d.phoneLike];}if(d.phoneFollow){p.following=p.following.includes(d.phoneFollow)?p.following.filter(x=>x!==d.phoneFollow):[...p.following,d.phoneFollow];}if(d.phonePublish){const t=document.getElementById('phone-post')?.value.trim();if(t&&p.posts.length<20)p.posts.push({text:t.slice(0,240),kind:0});}if(d.phoneComment){const t=document.getElementById('comment-'+d.phoneComment)?.value.trim();const list=p.comments[d.phoneComment]||=[];if(t&&list.length<10)list.push(t.slice(0,120));}store();phoneView();return;}
     if (btn.hasAttribute('data-rank-filter')) {
@@ -1678,6 +1731,12 @@
       case 'ranking': rankingView(); break;
       case 'dossier': dossier(); break;
       case 'journal': journal(); break;
+      case 'dialogues': dialogues(); break;
+      case 'investigation': investigation(); break;
+      case 'convictions': convictions(); break;
+      case 'gallery': galleryView(); break;
+      case 'acts': actsView(); break;
+      case 'reading': readingView(); break;
       case 'chain': chainView(); break;
       case 'cast': castView(); break;
       case 'slots': slotsView(); break;

@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "0.17.1",
+    "version": "0.18.1",
     "chapter": "Prólogo — Despertar, Anos Ocultos, Reitoria e a Noite na Torre Norte",
     "start": "origem_roteador"
   },
@@ -1241,7 +1241,10 @@
           },
           "personality": "prodigio",
           "speech": "Quero chegar longe e ajudar minha família.",
-          "kind": "speech"
+          "kind": "speech",
+          "convictions": {
+            "integridade": -1
+          }
         },
         {
           "label": "Aceitar apenas para descobrir quem autorizou o Composto V na sua infância",
@@ -1253,7 +1256,10 @@
           },
           "personality": "cetico",
           "speech": "Quero entender o que aconteceu na minha infância.",
-          "kind": "speech"
+          "kind": "speech",
+          "convictions": {
+            "questionamento": 2
+          }
         },
         {
           "label": "Entrar para aprender a controlar seus poderes antes que algo pior aconteça",
@@ -1265,7 +1271,10 @@
           },
           "personality": "idealista",
           "speech": "Quero aprender a controlar meu poder.",
-          "kind": "speech"
+          "kind": "speech",
+          "convictions": {
+            "espontaneidade": -1
+          }
         },
         {
           "label": "Negociar cláusulas extras de privacidade antes de assinar o termo",
@@ -1759,7 +1768,10 @@
             "luka"
           ],
           "speech": "Podem contar comigo lá dentro.",
-          "kind": "speech"
+          "kind": "speech",
+          "convictions": {
+            "coletividade": 1
+          }
         },
         {
           "label": "Aceitar caminhar junto, mas avisar que prefere ir com calma antes de confiar totalmente",
@@ -1825,7 +1837,10 @@
             "luka"
           ],
           "speech": "Clara, não precisa enfrentar a avaliação sozinha.",
-          "kind": "speech"
+          "kind": "speech",
+          "convictions": {
+            "coletividade": 1
+          }
         }
       ]
     },
@@ -2781,319 +2796,79 @@
     },
     "arena_1": {
       "id": "arena_1",
-      "title": "O Teste de Campo",
+      "title": "O Teste de Campo · A chamada",
       "time": "10:00",
       "stage": "ARENA DE SIMULAÇÃO · PAVILHÃO B",
-      "text": "O ginásio blindado cheira a ozônio e concreto novo. O Professor Brinker posiciona os alunos diante de drones táticos de contenção programados para simular uma emboscada urbana.\n\nBrinker: — A Vought não quer apenas poder bruto. Queremos precisão, controle e sangue-frio. Mostrem do que são feitos!\n\nA sirene dispara. Um drone blindado sai da rota programada em alta velocidade na direção de Clara Vance, que ainda estava encolhida desviando de um obstáculo enquanto Matteo preparava uma rajada de fogo sem se importar com quem estava na linha de tiro.",
+      "text": "O Pavilhão B se abre em uma arena circular. Acima das arquibancadas, o telão alterna os nomes dos estudantes e as imagens da transmissão. No chão, círculos luminosos delimitam as estações do exercício. Pequenos drones de simulação aguardam a demonstração.\n\nBrinker: — Os veteranos vão acompanhar os calouros. Hoje quero ver controle, adaptação e cooperação. Nenhuma pontuação vale mais que a segurança da turma.\n\nEle chama os seis estudantes pelo nome e inclui {NOME_COMPLETO} na equipe de demonstração.\n\nLuka: — Ah, ótimo. Minha primeira aula e já tenho plateia.\n\nClara: — Se fizerem close no meu rosto, pelo menos que usem meu lado bom.\n\nOtávio: — Vocês dois sabem que o microfone está ligado, né?\n\nMaya: — Agora sabem.\n\nMatteo ajeita a manga do uniforme enquanto Zoe observa o painel.\n\nMatteo: — Vamos mostrar para eles o que Godolkin faz de melhor.\n\nZoe: — De preferência sem transformar isso numa competição particular.\n\nBrinker: — {NOME}, antes de começarmos, qual é sua prioridade?",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
       "choices": [
         {
-          "label": "Solidificar seu sangue em uma barreira e interceptar o drone antes de atingir Clara",
-          "requirePower": "hemocinese",
-          "cost": {
-            "vitalidade": -15,
-            "estresse": 20
-          },
-          "to": "arena_2",
+          "label": "Priorizar a equipe",
+          "to": "arena_demonstracao",
+          "kind": "speech",
+          "speech": "Quero que todo mundo termine bem a avaliação.",
           "effects": {
             "flags": {
-              "salvou_clara": true,
-              "usou_poder_arena": true
-            },
-            "bonds": {
-              "clara": 4,
-              "luka": 3,
-              "otavio": 2,
-              "matteo": -1
-            },
-            "rank": -7
-          },
-          "memory": [
-            "clara",
-            "luka",
-            "otavio"
-          ],
-          "kind": "action"
-        },
-        {
-          "label": "Avançar como um projétil e estilhaçar o drone no impacto frontal",
-          "requirePower": "superforca",
-          "cost": {
-            "estresse": 15
-          },
-          "to": "arena_2",
-          "effects": {
-            "flags": {
-              "salvou_clara": true,
-              "usou_poder_arena": true
-            },
-            "bonds": {
-              "clara": 4,
-              "otavio": 3,
-              "luka": 2
-            },
-            "rank": -6
-          },
-          "memory": [
-            "clara",
-            "otavio",
-            "luka"
-          ],
-          "kind": "action"
-        },
-        {
-          "label": "Invadir o sinal do drone pelo ar e desligar seus rotores a centímetros de Clara",
-          "requirePower": "tecnopatia",
-          "cost": {
-            "estresse": 20
-          },
-          "to": "arena_2",
-          "effects": {
-            "flags": {
-              "salvou_clara": true,
-              "usou_poder_arena": true
-            },
-            "bonds": {
-              "clara": 4,
-              "maya": 3,
-              "zoe": 2
-            },
-            "rank": -7
-          },
-          "memory": [
-            "clara",
-            "maya",
-            "zoe"
-          ],
-          "kind": "action"
-        },
-        {
-          "label": "Arremessar o drone contra a parede blindada com um gesto seco",
-          "requirePower": "telecinese",
-          "cost": {
-            "estresse": 20
-          },
-          "to": "arena_2",
-          "effects": {
-            "flags": {
-              "salvou_clara": true,
-              "usou_poder_arena": true
-            },
-            "bonds": {
-              "clara": 4,
-              "luka": 2,
-              "matteo": 1
-            },
-            "rank": -7
-          },
-          "memory": [
-            "clara",
-            "luka"
-          ],
-          "kind": "action"
-        },
-        {
-          "label": "Assumir sua forma blindada e absorver o impacto no lugar de Clara",
-          "requirePower": "troca_corpo",
-          "cost": {
-            "estresse": 20
-          },
-          "to": "arena_2",
-          "effects": {
-            "flags": {
-              "salvou_clara": true,
-              "usou_poder_arena": true
-            },
-            "bonds": {
-              "clara": 4,
-              "otavio": 2,
-              "zoe": 1
-            },
-            "rank": -7
-          },
-          "memory": [
-            "clara",
-            "otavio"
-          ],
-          "kind": "action"
-        },
-        {
-          "label": "Empurrar Clara para fora da trajetória usando apenas velocidade física sem expor seu poder",
-          "to": "arena_2",
-          "effects": {
-            "flags": {
-              "salvou_clara": true,
-              "escondeu_poder": true
-            },
-            "bonds": {
-              "clara": 3,
-              "luka": 2,
-              "maya": 2
-            },
-            "rank": -3
-          },
-          "memory": [
-            "clara",
-            "luka",
-            "maya"
-          ],
-          "kind": "action"
-        },
-        {
-          "label": "Recuar para a zona segura e deixar os veteranos resolverem o problema",
-          "to": "arena_2",
-          "effects": {
-            "flags": {
-              "hesitou_arena": true
-            },
-            "bonds": {
-              "clara": -2,
-              "luka": -2,
-              "matteo": 1
-            },
-            "rank": 5
-          },
-          "memory": [
-            "clara",
-            "luka"
-          ],
-          "kind": "action"
-        },
-        {
-          "label": "Derrubar o drone no corpo a corpo com precisão sem revelar o alcance do seu poder",
-          "requireAttr": {
-            "attr": "potencia",
-            "min": 3
-          },
-          "to": "arena_2",
-          "effects": {
-            "flags": {
-              "salvou_clara": true,
-              "escondeu_poder": true
-            },
-            "bonds": {
-              "clara": 3,
-              "maya": 3,
-              "otavio": 2
-            },
-            "rank": -5
-          },
-          "memory": [
-            "clara",
-            "maya",
-            "otavio"
-          ],
-          "kind": "action"
-        },
-        {
-          "label": "Acender os indicadores do simulador e pedir que a equipe interrompa a avaliação",
-          "requirePower": "eletrocinese",
-          "to": "arena_2",
-          "effects": {
-            "flags": {
-              "avaliacao_eletrocinese": true
-            },
-            "bonds": {
-              "clara": 1
+              "arena_equipe": true
             }
           },
-          "personality": "protetor",
-          "kind": "action"
+          "convictions": {
+            "coletividade": 1
+          }
         },
         {
-          "label": "Projetar um sinal de sombra no painel e pedir que a equipe interrompa a avaliação",
-          "requirePower": "umbracinese",
-          "to": "arena_2",
+          "label": "Mostrar seu potencial",
+          "to": "arena_demonstracao",
+          "kind": "speech",
+          "speech": "Quero mostrar do que sou capaz.",
           "effects": {
             "flags": {
-              "avaliacao_umbracinese": true
-            },
-            "bonds": {
-              "clara": 1
+              "arena_destaque": true
             }
           },
-          "personality": "protetor",
-          "kind": "action"
+          "convictions": {
+            "espontaneidade": 1
+          }
         },
         {
-          "label": "Criar um marcador de gelo no alvo de teste e pedir que a equipe interrompa a avaliação",
-          "requirePower": "criocinese",
-          "to": "arena_2",
+          "label": "Priorizar o controle",
+          "to": "arena_demonstracao",
+          "kind": "speech",
+          "speech": "Prefiro ter controle do que impressionar as câmeras.",
           "effects": {
             "flags": {
-              "avaliacao_criocinese": true
-            },
-            "bonds": {
-              "clara": 1
+              "arena_controle": true
             }
           },
-          "personality": "protetor",
-          "kind": "action"
-        },
-        {
-          "label": "Criar uma barreira de proteção no simulador e pedir que a equipe interrompa a avaliação",
-          "requirePower": "campos_forca",
-          "to": "arena_2",
-          "effects": {
-            "flags": {
-              "avaliacao_campos_forca": true
-            },
-            "bonds": {
-              "clara": 1
-            }
-          },
-          "personality": "protetor",
-          "kind": "action"
-        },
-        {
-          "label": "Usar uma cópia para sinalizar à equipe e pedir que a equipe interrompa a avaliação",
-          "requirePower": "duplicacao",
-          "to": "arena_2",
-          "effects": {
-            "flags": {
-              "avaliacao_duplicacao": true
-            },
-            "bonds": {
-              "clara": 1
-            }
-          },
-          "personality": "protetor",
-          "kind": "action"
-        },
-        {
-          "label": "Projetar um aviso visual para a equipe e pedir que a equipe interrompa a avaliação",
-          "requirePower": "ilusionismo",
-          "to": "arena_2",
-          "effects": {
-            "flags": {
-              "avaliacao_ilusionismo": true
-            },
-            "bonds": {
-              "clara": 1
-            }
-          },
-          "personality": "protetor",
-          "kind": "action"
+          "convictions": {
+            "integridade": 1
+          }
         }
-      ],
-      "dynamic": []
+      ]
     },
     "arena_2": {
       "id": "arena_2",
-      "title": "O Teste de Campo",
-      "time": "10:12",
+      "title": "O Teste de Campo · Fora das câmeras",
+      "time": "10:25",
       "stage": "SAÍDA DA ARENA · CORREDOR PRINCIPAL",
-      "text": "O apito final encerra o exercício. No telão do ginásio, os pontos são recalculados diante de toda a turma enquanto a fumaça dos drones se dissipa.\n\nMatteo passa enxugando o suor do pescoço e lança um olhar competitivo para você antes de seguir para o vestiário, enquanto Zoe Lee para ao seu lado ajeitando os cabelos onde faíscas azuis ainda estalam suavemente.\n\nZoe: — Interessante ver como cada um reage quando o roteiro sai do controle, {NOME}. Hoje à noite vai rolar uma festa fechada na cobertura da Torre Norte. Apareça às dez se quiser conhecer quem realmente dita as regras aqui.",
+      "text": "No corredor de saída, Zoe espera que o movimento da turma diminua. Matteo já seguiu para o vestiário.\n\nZoe: — Foi um primeiro dia movimentado. Você não precisa decidir agora o que acha de todo mundo.\n\nEla confere uma notificação no celular e volta a olhar para você.\n\nZoe: — Hoje à noite vai ter a festa de abertura na Torre Norte. Começa às dez e meia. Se aparecer, posso apresentar você a algumas pessoas.",
       "choices": [
         {
           "label": "Responder a Zoe que estará lá para ver de perto como funciona a Torre Norte",
-          "to": "tarde_1",
+          "to": "arena_convite_reacao",
           "effects": {
             "flags": {
               "ar2_confirmou_zoe": true
             },
             "bonds": {
-              "zoe": 1,
-              "matteo": 1
+              "zoe": 1
             }
           },
           "speech": "Estarei lá. Quero conhecer a Torre Norte.",
@@ -3101,69 +2876,34 @@
         },
         {
           "label": "Dar uma resposta vaga sem prometer nada diretamente a Zoe",
-          "to": "tarde_1",
+          "to": "arena_convite_reacao",
           "effects": {
             "flags": {
               "ar2_vago_zoe": true
             },
-            "bonds": {
-              "zoe": 1,
-              "maya": 1
-            }
+            "bonds": {}
           },
           "speech": "Vou ver como fica meu horário.",
           "kind": "speech"
         },
         {
-          "label": "Perguntar por que Matteo quase acertou uma colega durante a simulação",
-          "to": "tarde_1",
+          "label": "Perguntar a Zoe sobre a postura de Matteo na avaliação",
+          "to": "arena_convite_reacao",
           "effects": {
             "flags": {
               "ar2_criticou_matteo": true
             },
             "bonds": {
-              "zoe": -1,
-              "matteo": -1,
-              "clara": 1
+              "zoe": -1
             }
           },
-          "speech": "Por que Matteo quase acertou uma colega durante a avaliação?",
+          "speech": "Você acha que Matteo levou a competição longe demais?",
           "kind": "speech"
         }
       ],
-      "dynamic": [
-        {
-          "flag": "salvou_clara",
-          "text": "Assim que Zoe se afasta, Clara encosta o ombro no seu com um sorriso sincero.\n\nClara: — Você salvou minha pele lá dentro, {NOME}. A partir de hoje você tá fechado com a gente."
-        },
-        {
-          "flag": "hesitou_arena",
-          "text": "Otávio precisou absorver o impacto do drone no último segundo para proteger Clara. Ele acena para você de longe, sem julgamentos, mas Clara evita olhar na sua direção."
-        },
-        {
-          "flag": "avaliacao_eletrocinese",
-          "text": "Clara agradece por você ter sinalizado à equipe. A avaliação foi interrompida e os instrutores registraram sua iniciativa."
-        },
-        {
-          "flag": "avaliacao_umbracinese",
-          "text": "Clara agradece por você ter sinalizado à equipe. A avaliação foi interrompida e os instrutores registraram sua iniciativa."
-        },
-        {
-          "flag": "avaliacao_criocinese",
-          "text": "Clara agradece por você ter sinalizado à equipe. A avaliação foi interrompida e os instrutores registraram sua iniciativa."
-        },
-        {
-          "flag": "avaliacao_campos_forca",
-          "text": "Clara agradece por você ter sinalizado à equipe. A avaliação foi interrompida e os instrutores registraram sua iniciativa."
-        },
-        {
-          "flag": "avaliacao_duplicacao",
-          "text": "Clara agradece por você ter sinalizado à equipe. A avaliação foi interrompida e os instrutores registraram sua iniciativa."
-        },
-        {
-          "flag": "avaliacao_ilusionismo",
-          "text": "Clara agradece por você ter sinalizado à equipe. A avaliação foi interrompida e os instrutores registraram sua iniciativa."
-        }
+      "dynamic": [],
+      "people": [
+        "zoe"
       ]
     },
     "tarde_1": {
@@ -3175,15 +2915,18 @@
       "dynamic": [
         {
           "flag": "ar2_confirmou_zoe",
-          "text": "Zoe sorri satisfeita antes de seguir pelo corredor dos vestiários.\n\nZoe: — Ótimo. Não se atrase, {NOME} — a vista lá de cima muda a perspectiva de qualquer calouro."
+          "text": "Zoe sorri satisfeita antes de seguir pelo corredor dos vestiários.\n\nZoe: — Ótimo. Não se atrase, {NOME} — a vista lá de cima muda a perspectiva de qualquer calouro.",
+          "notFlag": "arena_convite_reagiu"
         },
         {
           "flag": "ar2_vago_zoe",
-          "text": "Zoe solta uma risada baixa, sem parecer ofendida.\n\nZoe: — Misterioso. Vamos ver se a curiosidade fala mais alto até as dez, {NOME}."
+          "text": "Zoe solta uma risada baixa, sem parecer ofendida.\n\nZoe: — Misterioso. Vamos ver se a curiosidade fala mais alto até as dez e meia, {NOME}.",
+          "notFlag": "arena_convite_reagiu"
         },
         {
           "flag": "ar2_criticou_matteo",
-          "text": "O sorriso de Zoe esfria por um segundo antes de ela dar de ombros.\n\nZoe: — Em campo real existe dano colateral, {NOME}. É bom você se acostumar rápido."
+          "text": "O sorriso de Zoe esfria por um segundo antes de ela dar de ombros.\n\nZoe: — Em campo real existe dano colateral, {NOME}. É bom você se acostumar rápido.",
+          "notFlag": "arena_convite_reagiu"
         }
       ],
       "textAfterDynamic": "Antes mesmo de você chegar aos armários para trocar de roupa, uma assistente de blazer cinza e tablet na mão intercepta seu caminho no corredor principal.\n\nAssistente da Reitoria: — {NOME_COMPLETO}? O Diretor Victor Caldwell acabou de assistir à transmissão da Arena e pediu para falar com você pessoalmente no gabinete dele antes do horário de almoço. Me acompanhe, por favor.\n\nDois veteranos que passavam pelo corredor param para olhar — ser chamado pelo Diretor logo na manhã do primeiro dia é algo que quase nunca acontece com um calouro.",
@@ -3281,7 +3024,10 @@
             }
           },
           "speech": "Por que o equipamento saiu da rota durante a avaliação?",
-          "kind": "speech"
+          "kind": "speech",
+          "convictions": {
+            "questionamento": 2
+          }
         },
         {
           "label": "Manter o discurso diplomático perfeito para causar ótima impressão institucional",
@@ -3297,7 +3043,10 @@
             "rank": -3
           },
           "speech": "Agradeço a oportunidade. Quero aprender e contribuir com a universidade.",
-          "kind": "speech"
+          "kind": "speech",
+          "convictions": {
+            "idealismo": -1
+          }
         }
       ]
     },
@@ -3400,7 +3149,10 @@
             "otavio"
           ],
           "speech": "Caldwell falou de transferências. Achei o aviso estranho.",
-          "kind": "speech"
+          "kind": "speech",
+          "convictions": {
+            "integridade": 1
+          }
         },
         {
           "label": "Dizer apenas que foi uma conversa padrão sobre comportamento e o Ranking",
@@ -3508,7 +3260,7 @@
       "stage": "PÁTIO CENTRAL",
       "text": "Maya pede que vocês se reúnam perto de um banco do pátio. Luka chega com o caderno debaixo do braço; Clara senta no encosto do banco, e Otávio se aproxima, ainda terminando de guardar suas coisas. Maya espera que todos estejam presentes antes de abrir o tablet.",
       "dynamic": [],
-      "textAfterDynamic": "Maya: — Encontrei uma inconsistência nos registros do sexto colocado. O comunicado fala em transferência, mas as informações não combinam. Ainda não sei o que isso significa.\n\nClara: — Ontem ele estava no ranking. Hoje ninguém consegue me dizer onde foi parar. Não é só uma posição vazia, Maya. É uma pessoa.\n\nLuka abre o caderno, mas hesita antes de escrever.\n\nLuka: — Eu tenho umas teorias. Nenhuma delas é prova. O que a gente sabe de verdade?\n\nMaya: — Pouco. Prefiro mostrar os detalhes a vocês quando estivermos todos com tempo para conversar. Na festa de abertura, podemos nos reunir às dez e meia.\n\nOtávio: — Desde que todo mundo esteja de acordo. Não quero que ninguém sinta que precisa participar só porque somos amigos.\n\nClara: — Tá, justo. Mas eu quero entender essa história.\n\nLuka: — Eu também. E você, {NOME}? O que acha de tudo isso?",
+      "textAfterDynamic": "Maya: — Encontrei uma inconsistência nos registros do sexto colocado. O comunicado fala em transferência, mas as informações não combinam. Ainda não sei o que isso significa.\n\nClara: — Ontem ele estava no ranking. Hoje ninguém consegue me dizer onde foi parar. Não é só uma posição vazia, Maya. É uma pessoa.\n\nLuka abre o caderno, mas hesita antes de escrever.\n\nLuka: — Eu tenho umas teorias. Nenhuma delas é prova. O que a gente sabe de verdade?\n\nMaya: — Pouco. Prefiro mostrar os detalhes a vocês quando estivermos todos com tempo para conversar. Na festa de abertura, podemos nos reunir às 23h50.\n\nOtávio: — Desde que todo mundo esteja de acordo. Não quero que ninguém sinta que precisa participar só porque somos amigos.\n\nClara: — Tá, justo. Mas eu quero entender essa história.\n\nLuka: — Eu também. E você, {NOME}? O que acha de tudo isso?",
       "choices": [
         {
           "label": "Confirmar presença e dizer que também pretende conversar com Matteo e Zoe.",
@@ -3552,6 +3304,9 @@
             "bonds": {
               "luka": 1
             }
+          },
+          "convictions": {
+            "espontaneidade": -1
           }
         }
       ],
@@ -3604,88 +3359,34 @@
       "title": "Noite na Torre Norte",
       "time": "22:30",
       "stage": "COBERTURA DA TORRE NORTE · SALÃO PRINCIPAL",
-      "text": "",
-      "dynamic": [
-        {
-          "flag": "subiu_grupo",
-          "text": "As portas do elevador panorâmico se abrem revelando um mar de luzes neon roxas e douradas, fumaça de gelo seco e dezenas de jovens supers dançando com copos luminosos nas mãos."
-        },
-        {
-          "flag": "subiu_antes",
-          "text": "Você chega alguns minutos antes da multidão lotar o elevador, observando os garçons servindo drinks e os veteranos ocupando os sofás centrais da cobertura."
-        }
-      ],
-      "textAfterDynamic": "A festa na Torre Norte é o retrato puro de Godolkin fora do horário de aula: um aluno flutua a dois metros do chão virando uma garrafa sob aplausos; outro faz faíscas coloridas dançarem no teto no ritmo da música eletrônica.\n\nNo lounge central, Matteo já está sem o uniforme do campus, usando uma jaqueta escura aberta sobre camiseta preta, cercado por veteranos — e assim que vê você entrar, ele aponta o copo na sua direção.",
+      "text": "A cobertura está iluminada em tons de roxo e dourado. Há estudantes conversando nos sofás, dançando e admirando a vista da cidade.",
+      "dynamic": [],
+      "textAfterDynamic": "Você tem um tempo livre antes da reunião na varanda. Pode circular por conta própria.",
       "choices": [
         {
-          "label": "Ir até o bar pegar uma bebida e observar quem está circulando pelo salão",
-          "to": "festa_2",
+          "label": "Explorar a festa",
+          "to": "festa_hub",
+          "kind": "action",
           "effects": {
-            "flags": {
-              "f1_foi_bar": true
-            },
-            "bonds": {
-              "otavio": 1
-            }
-          },
-          "kind": "action"
-        },
-        {
-          "label": "Caminhar direto até o centro do salão mostrando presença diante dos veteranos",
-          "to": "festa_2",
-          "effects": {
-            "flags": {
-              "f1_centro_salao": true
-            },
-            "bonds": {
-              "matteo": 1,
-              "zoe": 1
-            },
-            "rank": -2
-          },
-          "kind": "action"
-        },
-        {
-          "label": "Ficar perto da pista com Clara e Luka entrando no clima da música",
-          "to": "festa_2",
-          "effects": {
-            "flags": {
-              "f1_pista_calouros": true
-            },
-            "bonds": {
-              "clara": 1,
-              "luka": 1
-            }
-          },
-          "kind": "action"
+            "flags": {},
+            "bonds": {}
+          }
         }
       ]
     },
     "festa_2": {
       "id": "festa_2",
       "title": "O Interesse de Matteo",
-      "time": "22:45",
+      "time": "INTERVALO DA FESTA",
       "stage": "BAR DA COBERTURA · TORRE NORTE",
-      "text": "",
+      "text": "Você encontra Matteo no balcão, com um copo de água. Ele faz um sinal de cumprimento.",
       "dynamic": [
-        {
-          "flag": "f1_foi_bar",
-          "text": "Você encosta no balcão iluminado pedindo um energético enquanto observa o movimento. Segundos depois, Matteo se aproxima afastando dois curiosos com um aceno."
-        },
-        {
-          "flag": "f1_centro_salao",
-          "text": "Sua entrada confiante chama atenção imediata, e Matteo vem ao seu encontro trazendo dois copos nas mãos."
-        },
-        {
-          "flag": "f1_pista_calouros",
-          "text": "Depois de alguns minutos rindo na pista com Clara e Luka, você vai buscar água no bar — e dá de cara com Matteo encostado no balcão esperando exatamente por você."
-        },
         {
           "flag": "revelado_matteo",
           "text": "Matteo: — Pensei no que a gente conversou à tarde. Pelo menos aqui ninguém está pedindo para eu repetir uma entrevista."
         }
       ],
-      "textAfterDynamic": "Sem as câmeras oficiais da Vought+ apontadas na cara dele, Matteo parece mais humano — mas ainda intensamente competitivo. Ele estende um copo gelado para você e apoia o antebraço no balcão.\n\nMatteo: — Achei que você não fosse aparecer, {NOME}. Todo mundo no campus ainda tá falando da sua entrada na Arena e daquela convocação no gabinete do Caldwell hoje cedo. Fala sério: de onde você surgiu? Você nunca apareceu nos torneios juvenis da Vought antes de entrar aqui.",
+      "textAfterDynamic": "Matteo olha para o salão e depois para você.\n\nMatteo: — O pessoal comentou sobre a avaliação e a reunião com Caldwell. Fiquei curioso, {NOME}. O que te trouxe para Godolkin?",
       "choices": [
         {
           "label": "Contar que cresceu longe dos holofotes e aprendeu a se virar sozinho",
@@ -3735,12 +3436,15 @@
           "speech": "Por que o segundo colocado está tão interessado num calouro?",
           "kind": "speech"
         }
+      ],
+      "people": [
+        "matteo"
       ]
     },
     "festa_3": {
       "id": "festa_3",
       "title": "Por Trás do Top 2",
-      "time": "23:00",
+      "time": "INTERVALO DA FESTA",
       "stage": "BAR DA COBERTURA · TORRE NORTE",
       "text": "",
       "dynamic": [
@@ -3804,41 +3508,28 @@
           "speech": "Hoje só quero aproveitar a festa sem pensar no placar.",
           "kind": "speech"
         }
+      ],
+      "people": [
+        "matteo"
       ]
     },
     "festa_4": {
       "id": "festa_4",
       "title": "O Jogo da Zoe",
-      "time": "23:12",
+      "time": "INTERVALO DA FESTA",
       "stage": "LOUNGE VIP · TORRE NORTE",
       "text": "",
       "dynamic": [
-        {
-          "flag": "matteo_bar_livre",
-          "text": "Matteo: — Música. Talvez uma tarde inteira ouvindo discos sem ninguém me dizendo qual música combina com minha marca.\n\nEle ri do próprio comentário."
-        },
-        {
-          "flag": "matteo_bar_passado",
-          "text": "Matteo: — Tem gente de quem me afastei. Clara é uma delas. Não acho que seja uma conversa que eu consiga resolver hoje, mas eu não esqueci."
-        },
-        {
-          "flag": "matteo_bar_identidade",
-          "text": "Matteo: — Você está dizendo que eu tenho permissão pra ser ruim em alguma coisa? Interessante.\n\nEle sorri, menos ensaiado desta vez."
-        },
-        {
-          "flag": "matteo_bar_leve",
-          "text": "Matteo: — Finalmente. Uma conversa sem a palavra ranking. Essa música até que não é ruim."
-        },
         {
           "flag": "revelado_zoe",
           "text": "Zoe: — Pelo menos consegui alguns minutos sem reunião depois da nossa conversa de hoje."
         }
       ],
-      "textAfterDynamic": "Antes que Matteo diga mais alguma coisa, Zoe Lee desliza até o lado dele, apoiando a mão no ombro do namorado enquanto uma microfaísca azul salta entre seus dedos e a taça.\n\nZoe: — Ora, ora... finalmente consegui roubar a atenção do calouro mais comentado do dia, {NOME}. O Matteo já tentou te recrutar para a equipe dele ou ainda está só testando terreno? Diga-me: o que você achou do nosso querido Diretor Caldwell hoje cedo?",
+      "textAfterDynamic": "Zoe se aproxima da varanda interna, segurando o celular com algumas fotografias da festa.\n\nZoe: — Ainda estou decidindo quais fotos valem guardar. E você, {NOME}? O que achou da conversa com Caldwell hoje?",
       "choices": [
         {
           "label": "Responder a Zoe que Caldwell sabe exatamente como jogar com a ambição dos alunos",
-          "to": "festa_5",
+          "to": "festa_zoe_fim",
           "effects": {
             "flags": {
               "f4_zoe_perspicaz": true
@@ -3855,7 +3546,7 @@
         },
         {
           "label": "Fingir inocência e dizer que ele apenas desejou boas-vindas ao campus",
-          "to": "festa_5",
+          "to": "festa_zoe_fim",
           "effects": {
             "flags": {
               "f4_zoe_inocente": true
@@ -3870,14 +3561,13 @@
         {
           "label": "Perguntar a Zoe como ela já sabe da reunião se ela não estava no corredor",
           "requireTrait": "observador",
-          "to": "festa_5",
+          "to": "festa_zoe_fim",
           "effects": {
             "flags": {
               "f4_zoe_confronto": true
             },
             "bonds": {
-              "zoe": 2,
-              "maya": 1
+              "zoe": 2
             }
           },
           "memory": [
@@ -3886,6 +3576,9 @@
           "speech": "Como você soube da reunião, Zoe?",
           "kind": "speech"
         }
+      ],
+      "people": [
+        "zoe"
       ]
     },
     "festa_5": {
@@ -3893,25 +3586,12 @@
       "title": "Caos no Centro da Pista",
       "time": "23:25",
       "stage": "PISTA CENTRAL · TORRE NORTE",
-      "text": "",
-      "dynamic": [
-        {
-          "flag": "f4_zoe_perspicaz",
-          "text": "Zoe sorri encantada, trocando um olhar cúmplice com Matteo.\n\nMatteo: — Você aprende rápido, {NOME}. Definitivamente não é um calouro comum."
-        },
-        {
-          "flag": "f4_zoe_inocente",
-          "text": "Zoe inclina levemente a cabeça, estudando seu rosto com olhos divertidos.\n\nZoe: — Ah, claro... o Diretor Caldwell adora dar boas-vindas individuais. Que fofo você achar que eu acredito nisso, {NOME}."
-        },
-        {
-          "flag": "f4_zoe_confronto",
-          "text": "Zoe dá uma risada deliciosa, sem negar nada.\n\nZoe: — Em Godolkin, paredes têm ouvidos e celulares têm câmeras, {NOME}. Adoro gente que faz as perguntas certas."
-        }
-      ],
-      "textAfterDynamic": "De repente, a música sobe ainda mais e uma roda barulhenta se forma no meio da pista: veteranos começam um desafio de exibição de poderes ao vivo para stories privados, e um calouro claramente tonto pelos drinks perde o equilíbrio prestes a derrubar uma mesa inteira de vidro.",
+      "text": "Ao voltar ao salão, você percebe que uma mesa de copos está instável depois de uma aglomeração.",
+      "dynamic": [],
+      "textAfterDynamic": "A equipe da universidade se aproxima para organizar o espaço. Você decide como reagir.",
       "choices": [
         {
-          "label": "Usar sua Hemocinese discretamente para estancar o corte de um aluno no vidro quebrado",
+          "label": "Usar sua habilidade fictícia para criar um sinal de atenção e chamar a equipe",
           "requirePower": "hemocinese",
           "to": "festa_6",
           "effects": {
@@ -3951,7 +3631,7 @@
           "kind": "action"
         },
         {
-          "label": "Hackear o sistema de som da pista para baixar o volume e dispersar o tumulto",
+          "label": "Pedir ajuda à equipe e indicar a mesa instável",
           "requirePower": "tecnopatia",
           "to": "festa_6",
           "effects": {
@@ -4010,7 +3690,7 @@
           "kind": "action"
         },
         {
-          "label": "Aproveitar a distração da pista para deslizar silenciosamente rumo à porta da varanda",
+          "label": "Dar espaço à equipe e seguir para o encontro combinado",
           "to": "festa_6",
           "effects": {
             "flags": {
@@ -4120,7 +3800,26 @@
           },
           "personality": "protetor",
           "kind": "action"
+        },
+        {
+          "label": "Avisar a equipe e aguardar que resolva a situação",
+          "to": "festa_6",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "f5_discreto": true
+            },
+            "bonds": {}
+          }
         }
+      ],
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
       ]
     },
     "festa_6": {
@@ -4132,11 +3831,11 @@
       "dynamic": [
         {
           "flag": "f5_usou_poder",
-          "text": "Sua intervenção rápida arranca assobios e aplausos da pista, fazendo sua posição subir mais alguns degraus no painel antes mesmo de você deixar o salão."
+          "text": "A equipe termina de organizar o espaço. Alguns estudantes agradecem a ajuda antes de você seguir para o corredor."
         },
         {
           "flag": "f5_discreto",
-          "text": "Enquanto todos olham para o tumulto na pista, você atravessa o salão sem despertar a menor suspeita de Matteo ou Zoe."
+          "text": "Quando a equipe assume a situação, você segue para o encontro combinado."
         }
       ],
       "textAfterDynamic": "Perto da porta de vidro, Clara, Luka e Otávio esperam enquanto Maya confere as anotações do lado de fora. Ainda há alguns minutos antes da reunião.",
@@ -4249,7 +3948,7 @@
               "luka": 1
             }
           },
-          "speech": "Focar direto na missão e perguntar a Maya o que ela descobriu sobre o aluno desaparecido",
+          "speech": "Maya, o que você descobriu sobre o aluno desaparecido?",
           "kind": "speech"
         },
         {
@@ -4344,6 +4043,12 @@
           ],
           "kind": "action"
         }
+      ],
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio"
       ]
     },
     "festa_7": {
@@ -4355,7 +4060,7 @@
       "dynamic": [
         {
           "flag": "f6_foco_missao",
-          "text": "Maya assente aprovando sua objetividade e fecha o trinco da porta de vidro para abafar o som da pista."
+          "text": "Maya concorda com sua pergunta e reúne os quatro amigos."
         },
         {
           "flag": "amizade_festa_6_clara",
@@ -4374,7 +4079,7 @@
           "text": "Luka: — Tenho mais perguntas do que respostas. Amanhã a gente continua."
         }
       ],
-      "textAfterDynamic": "O vento frio da madrugada sopra na varanda externa da Torre Norte, bem longe dos microfones do salão. Maya abre o tablet criptografado e mostra uma planilha parcialmente bloqueada.\n\nMaya: — Prestem atenção. O aluno #6 do Ranking não foi transferido para agência nenhuma. Eu e o Luka cruzamos os logs de energia e acesso médico: às duas da manhã de ontem, o cartão executivo do Diretor Caldwell autorizou uma descida pelo elevador de serviço para um subnível sem planta oficial no sistema — marcado apenas pelo código 'F-01'.\n\nOtávio franze a testa olhando para a torre administrativa iluminada ao longe:\n\nOtávio: — Se a reitoria está escondendo alunos lá embaixo, qualquer passo errado coloca todos nós na mesma lista.",
+      "textAfterDynamic": "Maya abre o tablet e mostra uma tela com registros incompletos.\n\nMaya: — O comunicado fala em transferência, mas a documentação não explica o desaparecimento do sexto colocado. Existe uma referência ao código F-01. Não sei o que ele significa.\n\nLuka: — Isso é uma pista, não uma conclusão. Vamos registrar o que sabemos e o que ainda é hipótese.\n\nClara: — E se ninguém quiser responder? Não quero que ele vire só uma linha vazia no ranking.\n\nOtávio: — Então precisamos procurar respostas com cuidado. A prioridade é o bem-estar dele, e o nosso também.\n\nMaya: — Concordo. {NOME}, o que você pensa?",
       "choices": [
         {
           "label": "Perguntar o que significa esse código 'F-01' e como vocês podem acessar os arquivos completos",
@@ -4392,7 +4097,7 @@
           "kind": "speech"
         },
         {
-          "label": "Alertar o grupo de que Matteo e Zoe estão de olho nos calouros esta noite",
+          "label": "Comentar sobre a pressão da imagem pública",
           "to": "festa_8",
           "effects": {
             "flags": {
@@ -4403,7 +4108,7 @@
               "otavio": 1
             }
           },
-          "speech": "Acho que Matteo e Zoe estão prestando atenção nos calouros.",
+          "speech": "Acho que a imagem pública do campus pode influenciar o que as pessoas dizem.",
           "kind": "speech"
         },
         {
@@ -4441,15 +4146,15 @@
       "dynamic": [
         {
           "flag": "f7_perguntou_codigo",
-          "text": "Maya bloqueia a tela do tablet.\n\nMaya: — Ainda não temos a chave de descriptografia completa, {NOME}. Esse vai ser o nosso primeiro objetivo assim que as aulas avançarem amanhã."
+          "text": "Maya: — Ainda não sabemos o significado. Não vou fingir que sei."
         },
         {
           "flag": "f7_alertou_vip",
-          "text": "Clara cerra os punhos irritada.\n\nClara: — Sabia que a Zoe não tinha te chamado pra essa festa por bondade, {NOME}. Bom saber que você não caiu na conversa dela."
+          "text": "Clara: — Pode ser que eles estejam curiosos. Não quero confundir isso com prova de nada."
         },
         {
           "flag": "f7_sugeriu_fachada",
-          "text": "Otávio concorda devagar.\n\nOtávio: — Faz sentido, {NOME}. Enquanto eles acharem que você só quer subir no Ranking, ninguém vai desconfiar do que fazemos nos bastidores."
+          "text": "Otávio: — Você pode conversar com quem quiser, mas não precisamos fazer promessas que não podemos cumprir."
         }
       ],
       "textAfterDynamic": "Luka olha para o relógio no pulso quando as luzes do salão começam a piscar anunciando o encerramento da festa antes do toque de recolher.\n\nLuka: — A sirene vai tocar em dez minutos, {NOME}. A partir de amanhã, o semestre começa pra valer. Qual vai ser a nossa jogada?",
@@ -4474,7 +4179,10 @@
             "clara"
           ],
           "speech": "Podem contar comigo. Vamos procurar respostas juntos.",
-          "kind": "speech"
+          "kind": "speech",
+          "convictions": {
+            "coletividade": 2
+          }
         },
         {
           "label": "Propor um jogo duplo: manter proximidade com Matteo e Zoe enquanto coletam provas por dentro",
@@ -4495,7 +4203,10 @@
             "otavio"
           ],
           "speech": "Quero manter o contato com Matteo e Zoe, sem abandonar o grupo.",
-          "kind": "speech"
+          "kind": "speech",
+          "convictions": {
+            "idealismo": -2
+          }
         },
         {
           "label": "Pedir cautela e focar primeiro em subir no Ranking antes de enfrentar o Diretor Caldwell",
@@ -4515,7 +4226,10 @@
             "clara"
           ],
           "speech": "Prefiro ir com calma e focar nas aulas por enquanto.",
-          "kind": "speech"
+          "kind": "speech",
+          "convictions": {
+            "espontaneidade": -2
+          }
         },
         {
           "label": "Perceber uma sombra observando atrás da cortina do salão e avisar o grupo em silêncio",
@@ -4537,7 +4251,10 @@
             "luka",
             "otavio"
           ],
-          "kind": "action"
+          "kind": "action",
+          "convictions": {
+            "coletividade": 2
+          }
         }
       ],
       "people": [
@@ -4668,7 +4385,7 @@
     "explorar_manha": {
       "id": "explorar_manha",
       "title": "Explore Godolkin",
-      "time": "08:30–09:00",
+      "time": "08:30–10:00",
       "stage": "PÁTIO CENTRAL",
       "text": "Você está no pátio central. Pode escolher outro encontro disponível ou seguir para a avaliação quando decidir. Cada visita ocupa parte do intervalo.",
       "choices": [
@@ -7177,7 +6894,7 @@
         "maya",
         "otavio"
       ],
-      "text": "Clara afasta uma cadeira com o pé. Luka encara a sobremesa como se fosse um desafio.\n\nClara: — Finalmente, comida que não vem com uma palestra.\n\nLuka: — Ainda. Aposto que o pudim tem patrocinador.\n\nMaya: — Se vocês terminarem de discutir o pudim, eu gostaria de comer em paz.\n\nOtávio: — Cinco minutos sem ranking. Será que conseguimos?",
+      "text": "Clara afasta uma cadeira com o pé. Luka encara a sobremesa como se fosse um desafio.\n\nClara: — Finalmente, comida que não vem com uma palestra.\n\nLuka: — Ainda. Aposto que o pudim tem patrocinador.\n\nMaya: — Se vocês terminarem de discutir o pudim, eu gostaria de comer em paz.\n\nOtávio: — Cinco minutos sem ranking. Será que conseguimos?\n\nOtávio: — Já que não vamos falar de ranking, alguém quer escolher o filme do próximo encontro?\n\nLuka: — Tenho uma lista.\n\nClara: — Não vale aquele filme em que a gente passou duas horas olhando uma porta.\n\nMaya: — A porta era uma metáfora.\n\nClara: — Eu dormi na metáfora.\n\nOtávio ri e Luka finge riscar um título do caderno.",
       "choices": [
         {
           "label": "Perguntar como funcionam os patrocínios",
@@ -7948,11 +7665,11 @@
       "stage": "REFEITÓRIO CENTRAL · CAMPUS GODOLKIN",
       "place": "food",
       "people": [],
-      "text": "Você devolve a bandeja. O intervalo da tarde ainda oferece algumas possibilidades antes dos preparativos para a festa.",
+      "text": "Você devolve a bandeja. A próxima atividade é uma aula inaugural conjunta dos três anos, no Pavilhão B. O intervalo livre começa depois dela.",
       "choices": [
         {
-          "label": "Voltar ao pátio e explorar",
-          "to": "explorar_tarde",
+          "label": "Seguir para a aula inaugural",
+          "to": "aula_1",
           "effects": {
             "flags": {
               "almoco_concluido": true
@@ -8510,7 +8227,7 @@
     "festa_matteo_bar": {
       "id": "festa_matteo_bar",
       "title": "Uma pausa no bar",
-      "time": "23:12",
+      "time": "INTERVALO DA FESTA",
       "stage": "LOUNGE VIP · TORRE NORTE",
       "text": "",
       "dynamic": [
@@ -8531,7 +8248,7 @@
       "choices": [
         {
           "label": "O que você faria em uma tarde sem entrevistas?",
-          "to": "festa_4",
+          "to": "festa_bar_fim",
           "effects": {
             "flags": {
               "matteo_bar_livre": true
@@ -8545,7 +8262,7 @@
         },
         {
           "label": "Você sente falta de alguém daquela época?",
-          "to": "festa_4",
+          "to": "festa_bar_fim",
           "effects": {
             "flags": {
               "matteo_bar_passado": true
@@ -8559,7 +8276,7 @@
         },
         {
           "label": "Competir não precisa ser a única coisa que define você.",
-          "to": "festa_4",
+          "to": "festa_bar_fim",
           "effects": {
             "flags": {
               "matteo_bar_identidade": true
@@ -8573,7 +8290,7 @@
         },
         {
           "label": "Deixar o assunto de lado e comentar a música.",
-          "to": "festa_4",
+          "to": "festa_bar_fim",
           "effects": {
             "flags": {
               "matteo_bar_leve": true
@@ -9011,13 +8728,17 @@
         {
           "flag": "pacto_silencio",
           "text": "Otávio: — Entendo. Não precisamos decidir tudo nesta noite.\n\nMaya: — Ainda quero esclarecer o que aconteceu. Mas podemos conversar com calma amanhã."
+        },
+        {
+          "flag": "aula_metodo",
+          "text": "Luka: — A aula de hoje acabou fazendo sentido. Vamos lembrar que ainda não temos todas as respostas."
         }
       ],
       "textAfterDynamic": "Otávio: — Bora descansar? Amanhã ainda tem aula.\n\nOs quatro se despedem no corredor e você segue para o alojamento escolhido.",
       "choices": [
         {
-          "label": "Voltar ao alojamento e encerrar o primeiro dia",
-          "to": "end",
+          "label": "Voltar ao alojamento",
+          "to": "dorm_pos",
           "effects": {
             "flags": {},
             "bonds": {}
@@ -10096,18 +9817,1877 @@
           "text": "Maya: — Tudo bem. Ouvir não é o mesmo que prometer.\n\nClara: — Só não some sem avisar, tá?\n\nOtávio: — E se mudar de ideia, pode falar com a gente."
         }
       ],
-      "textAfterDynamic": "Luka guarda o caderno na mochila e confere o horário.\n\nLuka: — Bom, reunião encerrada? Tenho que achar uma roupa que a Clara não critique.\n\nClara: — Boa sorte com essa missão impossível.\n\nOtávio: — Vejo vocês mais tarde. Aproveitem a festa também, pelo amor de Deus.\n\nMaya: — Até as dez e meia, então.\n\nO grupo se despede. Vocês seguem para os respectivos alojamentos, com algumas horas livres antes da festa.",
+      "textAfterDynamic": "Luka guarda o caderno na mochila e confere o horário.\n\nLuka: — Bom, reunião encerrada? Tenho que achar uma roupa que a Clara não critique.\n\nClara: — Boa sorte com essa missão impossível.\n\nOtávio: — Vejo vocês mais tarde. Aproveitem a festa também, pelo amor de Deus.\n\nMaya: — Até as onze e cinquenta, então.\n\nO grupo se despede. Vocês seguem para os respectivos alojamentos, com algumas horas livres antes da festa.",
       "choices": [
         {
           "label": "Voltar ao alojamento para se preparar",
           "kind": "action",
-          "to": "tarde_7",
+          "to": "dorm_pre",
           "effects": {
             "flags": {},
             "bonds": {}
           }
         }
       ]
+    },
+    "aula_1": {
+      "id": "aula_1",
+      "title": "Uma aula para todos",
+      "time": "14:10",
+      "stage": "PAVILHÃO B · SALA DE AULA",
+      "text": "A aula inaugural reúne estudantes de diferentes anos. O professor Brinker pede que a turma deixe os celulares virados para baixo e apresenta uma pergunta, não uma prova.\n\nProfessor Brinker: — Uma pessoa fez uma boa ação, mas a imprensa divulgou uma versão distorcida. O que pesa mais para avaliar sua conduta: intenção, resultado ou confiança pública?\n\nClara: — Se o jornal mentiu, por que a culpa seria da pessoa?\n\nMatteo: — Porque a confiança também importa. Não dá para simplesmente ignorar o público.\n\nMaya: — Importar não significa servir de medida para tudo.\n\nZoe: — Vocês estão separando coisas que podem acontecer ao mesmo tempo.\n\nLuka: — Professor, existe uma resposta que vale mais pontos?\n\nOtávio: — E a pessoa que recebeu ajuda? Ninguém perguntou o que ela achou.\n\nBrinker olha para a turma e convida você a participar.",
+      "choices": [
+        {
+          "label": "Defender a integridade",
+          "to": "aula_2",
+          "kind": "speech",
+          "effects": {
+            "flags": {
+              "aula_opiniao": 1
+            },
+            "bonds": {
+              "clara": 1
+            }
+          },
+          "speech": "A reputação pode mudar. Prefiro avaliar a conduta por princípios e pelos fatos.",
+          "convictions": {
+            "integridade": 2,
+            "questionamento": 1
+          },
+          "silentMemory": [
+            "clara"
+          ]
+        },
+        {
+          "label": "Dar importância aos resultados",
+          "to": "aula_2",
+          "kind": "speech",
+          "effects": {
+            "flags": {
+              "aula_opiniao": 2
+            },
+            "bonds": {
+              "otavio": 1
+            }
+          },
+          "speech": "Boa intenção não basta. Precisamos saber se a atitude realmente ajudou.",
+          "convictions": {
+            "idealismo": -2,
+            "coletividade": 1
+          }
+        },
+        {
+          "label": "Considerar a confiança pública",
+          "to": "aula_2",
+          "kind": "speech",
+          "effects": {
+            "flags": {
+              "aula_opiniao": 3
+            },
+            "bonds": {
+              "matteo": 1,
+              "zoe": 1
+            }
+          },
+          "speech": "A confiança pública importa, desde que seja construída com transparência.",
+          "convictions": {
+            "integridade": 1,
+            "questionamento": -1
+          }
+        },
+        {
+          "label": "Questionar a própria pergunta",
+          "to": "aula_2",
+          "kind": "speech",
+          "effects": {
+            "flags": {
+              "aula_opiniao": 4
+            },
+            "bonds": {
+              "maya": 1,
+              "luka": 1
+            }
+          },
+          "speech": "Não acho que um único critério consiga explicar todas as situações.",
+          "convictions": {
+            "questionamento": 2,
+            "espontaneidade": -1
+          }
+        }
+      ],
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "dynamic": [],
+      "place": "arena"
+    },
+    "aula_2": {
+      "id": "aula_2",
+      "title": "O que a nota não mede",
+      "time": "14:35",
+      "stage": "PAVILHÃO B · SALA DE AULA",
+      "text": "",
+      "choices": [
+        {
+          "label": "Propor ouvir todas as versões",
+          "to": "aula_3",
+          "kind": "speech",
+          "effects": {
+            "flags": {
+              "aula_metodo": 1
+            },
+            "bonds": {
+              "maya": 1
+            }
+          },
+          "speech": "Antes de decidir, eu ouviria as pessoas envolvidas.",
+          "convictions": {
+            "coletividade": 2,
+            "espontaneidade": -1
+          }
+        },
+        {
+          "label": "Defender uma correção pública",
+          "to": "aula_3",
+          "kind": "speech",
+          "effects": {
+            "flags": {
+              "aula_metodo": 2
+            },
+            "bonds": {
+              "zoe": 1
+            }
+          },
+          "speech": "Se a informação foi divulgada de forma errada, a correção também deveria ser pública.",
+          "convictions": {
+            "integridade": 1,
+            "questionamento": 1
+          }
+        },
+        {
+          "label": "Admitir que faltam informações",
+          "to": "aula_3",
+          "kind": "speech",
+          "effects": {
+            "flags": {
+              "aula_metodo": 3
+            },
+            "bonds": {
+              "luka": 1
+            }
+          },
+          "speech": "Ainda não sei o suficiente para decidir. Não quero fingir certeza.",
+          "convictions": {
+            "espontaneidade": -2
+          }
+        }
+      ],
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "dynamic": [
+        {
+          "equals": {
+            "key": "aula_opiniao",
+            "value": 1
+          },
+          "text": "Clara: — Finalmente alguém falou de princípios sem olhar para o painel.\n\nMatteo: — Certo. Mas como você explica seus princípios para quem não estava lá?"
+        },
+        {
+          "equals": {
+            "key": "aula_opiniao",
+            "value": 2
+          },
+          "text": "Otávio: — Sim. A pessoa que recebeu ajuda deveria ter voz nessa avaliação.\n\nMaya: — E o resultado não apaga a forma como foi alcançado."
+        },
+        {
+          "equals": {
+            "key": "aula_opiniao",
+            "value": 3
+          },
+          "text": "Matteo: — Transparência. Gostei da palavra.\n\nClara: — Então espero que você também a cobre dos patrocinadores."
+        },
+        {
+          "equals": {
+            "key": "aula_opiniao",
+            "value": 4
+          },
+          "text": "Luka: — Uma resposta que gera mais perguntas. Minha especialidade.\n\nMaya: — Admitir que faltam informações também é uma resposta."
+        }
+      ],
+      "textAfterDynamic": "Professor Brinker: — Agora imaginem que a versão incorreta foi publicada pelo próprio patrocinador. Como vocês responderiam?\n\nZoe: — Eu gostaria de saber o que pode ser corrigido, e por quem.\n\nOtávio: — Eu começaria por ouvir quem foi afetado.\n\nClara: — Pelo menos concordamos que fingir normalidade não resolve.\n\nMatteo: — Concordo com isso. Só não acho simples.\n\nO professor anota as palavras responsabilidade e transparência no quadro.",
+      "place": "arena"
+    },
+    "aula_3": {
+      "id": "aula_3",
+      "title": "Depois do sinal",
+      "time": "16:25",
+      "stage": "PAVILHÃO B · SALA DE AULA",
+      "text": "O professor encerra a aula sem anunciar uma resposta vencedora. O corredor começa a encher.",
+      "choices": [
+        {
+          "label": "Aproveitar o intervalo da tarde",
+          "to": "explorar_tarde",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "aula_concluida": true
+            },
+            "bonds": {}
+          }
+        }
+      ],
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "dynamic": [
+        {
+          "equals": {
+            "key": "aula_metodo",
+            "value": 1
+          },
+          "text": "Maya: — Ouvir primeiro evita transformar a pessoa em exemplo de uma tese."
+        },
+        {
+          "equals": {
+            "key": "aula_metodo",
+            "value": 2
+          },
+          "text": "Zoe: — Uma correção visível é uma ideia melhor do que uma desculpa escondida."
+        },
+        {
+          "equals": {
+            "key": "aula_metodo",
+            "value": 3
+          },
+          "text": "Luka: — Vou anotar essa. Não saber ainda é diferente de não querer saber."
+        }
+      ],
+      "textAfterDynamic": "Luka: — Então foi uma aula inteira sem uma resposta definitiva. Gostei mais do que esperava.\n\nClara: — Não se acostuma.\n\nOtávio: — A gente tem um intervalo agora. Até mais, pessoal.\n\nMaya guarda o material; Zoe e Matteo seguem para outro compromisso. Você sai com tempo para escolher sua próxima atividade.",
+      "place": "arena"
+    },
+    "dorm_pre": {
+      "id": "dorm_pre",
+      "title": "Um tempo para respirar",
+      "time": "21:55",
+      "stage": "DORMITÓRIOS",
+      "text": "O dia finalmente desacelera. Você volta ao quarto para se arrumar antes de sair.",
+      "choices": [
+        {
+          "label": "Conversar com os colegas de quarto",
+          "to": "dorm_pre_reacao",
+          "kind": "speech",
+          "effects": {
+            "flags": {
+              "pre_dorm": 1
+            },
+            "bonds": {}
+          },
+          "speech": "Que dia, hein? O que vocês acharam da aula?",
+          "requireFlag": "dorm_m"
+        },
+        {
+          "label": "Conversar com as colegas de quarto",
+          "to": "dorm_pre_reacao",
+          "kind": "speech",
+          "effects": {
+            "flags": {
+              "pre_dorm": 1
+            },
+            "bonds": {}
+          },
+          "speech": "Que dia, hein? O que vocês acharam da aula?",
+          "requireFlag": "dorm_f"
+        },
+        {
+          "label": "Organizar suas coisas e descansar",
+          "to": "dorm_pre_reacao",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "pre_dorm": 2
+            },
+            "bonds": {}
+          }
+        }
+      ],
+      "people": [],
+      "dynamic": [
+        {
+          "flag": "dorm_m",
+          "text": "Luka está decidindo entre duas camisetas. Otávio procura uma música no celular.\n\nLuka: — Qual delas parece menos roupa de quem está indo fazer prova?\n\nOtávio: — A que você não levar quarenta minutos para escolher."
+        },
+        {
+          "flag": "dorm_f",
+          "text": "Clara deixa uma playlist tocando baixinho. Maya fecha o romance que estava lendo.\n\nClara: — Se essa música não salvar nossa noite, não sei o que salva.\n\nMaya: — Meu livro estava ótimo, para constar."
+        }
+      ],
+      "textAfterDynamic": "Ainda há tempo antes de encontrar os outros."
+    },
+    "dorm_pre_reacao": {
+      "id": "dorm_pre_reacao",
+      "title": "Hora de sair",
+      "time": "22:10",
+      "stage": "DORMITÓRIOS",
+      "text": "Você termina de se arrumar e confere o horário.",
+      "choices": [
+        {
+          "label": "Ir ao pátio dos dormitórios",
+          "to": "tarde_7",
+          "kind": "action",
+          "effects": {
+            "flags": {},
+            "bonds": {}
+          }
+        }
+      ],
+      "people": [],
+      "dynamic": [
+        {
+          "equals": {
+            "key": "pre_dorm",
+            "value": 1
+          },
+          "text": "Seus colegas comentam que gostaram de poder discutir opiniões diferentes durante a aula. Você termina de se arrumar."
+        }
+      ],
+      "textAfterDynamic": "O corredor já está movimentado. A festa está prestes a começar."
+    },
+    "festa_hub": {
+      "id": "festa_hub",
+      "title": "A cobertura de Godolkin",
+      "time": "22:35–23:25",
+      "stage": "TORRE NORTE",
+      "text": "O salão tem vários ambientes. Você pode aproveitar até três encontros antes de seguir para a reunião.",
+      "choices": [
+        {
+          "label": "Conversar com Matteo no balcão",
+          "to": "festa_2",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "f1_foi_bar": true
+            },
+            "bonds": {}
+          },
+          "once": "festa_2"
+        },
+        {
+          "label": "Conversar com Zoe no terraço",
+          "to": "festa_zoe",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "festa_zoe_visit": true
+            },
+            "bonds": {}
+          },
+          "once": "festa_zoe"
+        },
+        {
+          "label": "Encontrar Clara e Luka",
+          "to": "festa_amigos",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "f1_pista_calouros": true
+            },
+            "bonds": {}
+          },
+          "once": "festa_amigos"
+        },
+        {
+          "label": "Conversar com Maya e Otávio",
+          "to": "festa_lounge",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "festa_lounge_visit": true
+            },
+            "bonds": {}
+          },
+          "once": "festa_lounge"
+        },
+        {
+          "label": "Circular pelo salão principal",
+          "to": "festa_salao",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "f1_centro_salao": true
+            },
+            "bonds": {}
+          },
+          "once": "festa_salao"
+        },
+        {
+          "label": "Aproveitar a pista de dança",
+          "to": "festa_pista",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "festa_pista_visit": true
+            },
+            "bonds": {}
+          },
+          "once": "festa_pista"
+        },
+        {
+          "label": "Encerrar a exploração e procurar o grupo",
+          "to": "festa_5",
+          "kind": "action",
+          "effects": {
+            "flags": {},
+            "bonds": {}
+          }
+        }
+      ],
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "dynamic": [],
+      "hub": "party",
+      "place": "tower"
+    },
+    "festa_bar_fim": {
+      "id": "festa_bar_fim",
+      "title": "Longe do palco",
+      "time": "INTERVALO DA FESTA",
+      "stage": "TORRE NORTE",
+      "text": "",
+      "choices": [
+        {
+          "label": "Me despedir e voltar ao salão",
+          "to": "festa_hub",
+          "kind": "speech",
+          "effects": {
+            "flags": {},
+            "bonds": {}
+          },
+          "speech": "Valeu pela conversa, Matteo. A gente se vê por aí."
+        }
+      ],
+      "people": [
+        "matteo"
+      ],
+      "dynamic": [
+        {
+          "flag": "matteo_bar_livre",
+          "text": "Matteo: — Cozinhar. Tenho uma receita de massa que nunca fica igual duas vezes. É bom fazer algo sem nota."
+        },
+        {
+          "flag": "matteo_bar_passado",
+          "text": "Matteo: — Clara, principalmente. A gente ria de coisas idiotas. Não acho justo pedir que ela esqueça o que aconteceu."
+        },
+        {
+          "flag": "matteo_bar_identidade",
+          "text": "Matteo: — Você está dizendo que posso ser péssimo no vôlei e continuar sendo eu? Interessante."
+        },
+        {
+          "flag": "matteo_bar_leve",
+          "text": "Matteo: — Finalmente, uma conversa sem a palavra ranking."
+        }
+      ],
+      "textAfterDynamic": "Matteo: — Foi bom conversar sem precisar ensaiar nada. Até depois, calouro.\n\nEle retorna ao salão; você fica livre para continuar a noite.",
+      "place": "tower"
+    },
+    "festa_zoe": {
+      "id": "festa_zoe",
+      "title": "Um olhar diferente",
+      "time": "INTERVALO DA FESTA",
+      "stage": "TORRE NORTE",
+      "text": "Zoe fotografa o desenho das luzes sobre os prédios. Ela mostra uma imagem e apaga outra.\n\nZoe: — Gosto de fotografar coisas que não foram preparadas para a câmera. É estranho trabalhar num lugar que prepara tudo.",
+      "choices": [
+        {
+          "label": "Perguntar sobre o projeto dela",
+          "to": "festa_4",
+          "kind": "speech",
+          "effects": {
+            "flags": {
+              "zoe_foto": true
+            },
+            "bonds": {
+              "zoe": 1
+            }
+          },
+          "speech": "Você pensa em fazer uma exposição dessas fotos?"
+        },
+        {
+          "label": "Comentar a imagem",
+          "to": "festa_4",
+          "kind": "speech",
+          "effects": {
+            "flags": {
+              "zoe_foto": true
+            },
+            "bonds": {
+              "zoe": 1
+            }
+          },
+          "speech": "Acho bonita essa luz. Você conseguiu mostrar um lado diferente do campus."
+        }
+      ],
+      "people": [
+        "zoe"
+      ],
+      "dynamic": [],
+      "place": "tower"
+    },
+    "festa_zoe_fim": {
+      "id": "festa_zoe_fim",
+      "title": "Uma fotografia para depois",
+      "time": "INTERVALO DA FESTA",
+      "stage": "TORRE NORTE",
+      "text": "",
+      "choices": [
+        {
+          "label": "Voltar à exploração",
+          "to": "festa_hub",
+          "kind": "action",
+          "effects": {
+            "flags": {},
+            "bonds": {}
+          }
+        }
+      ],
+      "people": [
+        "zoe"
+      ],
+      "dynamic": [
+        {
+          "flag": "f4_zoe_perspicaz",
+          "text": "Zoe: — Expectativas são mesmo parte do trabalho. Eu tento não deixar que sejam a única coisa."
+        },
+        {
+          "flag": "f4_zoe_inocente",
+          "text": "Zoe: — Tomara que tenha sido uma conversa tranquila."
+        },
+        {
+          "flag": "f4_zoe_confronto",
+          "text": "Zoe: — As convocações circulam como notícia entre os alunos. Não sei o que vocês conversaram lá dentro."
+        }
+      ],
+      "textAfterDynamic": "Zoe: — Preciso terminar de organizar as fotos. Foi bom conversar, {NOME}.\n\nVocê retorna ao salão.",
+      "place": "tower"
+    },
+    "festa_amigos": {
+      "id": "festa_amigos",
+      "title": "Uma pausa na pista",
+      "time": "INTERVALO DA FESTA",
+      "stage": "TORRE NORTE",
+      "text": "Clara observa Luka tentando acompanhar o ritmo.\n\nClara: — Você consegue atravessar o campus em segundos e não consegue acertar quatro tempos.\n\nLuka: — São dois talentos completamente diferentes. Você vai defender meu caso, {NOME}?",
+      "choices": [
+        {
+          "label": "Entrar na brincadeira",
+          "to": "festa_amigos_fim",
+          "kind": "speech",
+          "effects": {
+            "flags": {
+              "res_festa_amigos": 1
+            },
+            "bonds": {}
+          },
+          "speech": "O importante é a confiança. O ritmo vem depois."
+        },
+        {
+          "label": "Sugerir um filme",
+          "to": "festa_amigos_fim",
+          "kind": "speech",
+          "effects": {
+            "flags": {
+              "res_festa_amigos": 2
+            },
+            "bonds": {}
+          },
+          "speech": "Podemos escolher um filme amanhã. Sem portas metafóricas."
+        }
+      ],
+      "people": [
+        "clara",
+        "luka"
+      ],
+      "dynamic": [
+        {
+          "flag": "aula_concluida",
+          "text": "Luka: — Pelo menos ninguém trouxe a apostila da aula para cá."
+        },
+        {
+          "equals": {
+            "key": "aula_opiniao",
+            "value": 1
+          },
+          "text": "Clara: — Aliás, lembrei do que você falou sobre princípios na aula. Quero ver se o professor lembra amanhã também."
+        },
+        {
+          "flag": "c3_fechou_alianca",
+          "text": "Clara: — E sobre aquele combinado das escadarias... gostei de você ter levado a sério a ideia de apoiar os colegas.\n\nLuka: — Amanhã a gente conversa com mais calma sobre as aulas."
+        }
+      ],
+      "place": "tower"
+    },
+    "festa_amigos_fim": {
+      "id": "festa_amigos_fim",
+      "title": "Até daqui a pouco",
+      "time": "INTERVALO DA FESTA",
+      "stage": "TORRE NORTE",
+      "text": "",
+      "choices": [
+        {
+          "label": "Retornar ao salão e escolher outra atividade",
+          "to": "festa_hub",
+          "kind": "action",
+          "effects": {
+            "flags": {},
+            "bonds": {}
+          }
+        }
+      ],
+      "people": [
+        "clara",
+        "luka"
+      ],
+      "dynamic": [
+        {
+          "equals": {
+            "key": "res_festa_amigos",
+            "value": 1
+          },
+          "text": "Luka: — Finalmente, alguém que respeita o processo.\n\nClara: — Processo de quê? De passar vergonha?"
+        },
+        {
+          "equals": {
+            "key": "res_festa_amigos",
+            "value": 2
+          },
+          "text": "Clara: — Essa é uma regra que eu apoio.\n\nLuka: — Vocês não entendem o cinema de terror."
+        }
+      ],
+      "textAfterDynamic": "Você volta à área central da cobertura.",
+      "place": "tower"
+    },
+    "festa_lounge": {
+      "id": "festa_lounge",
+      "title": "Uma conversa sem pressa",
+      "time": "INTERVALO DA FESTA",
+      "stage": "TORRE NORTE",
+      "text": "Maya está num sofá perto da janela; Otávio observa a iluminação da cobertura.\n\nOtávio: — Se eu fosse filmar essa noite, começaria daqui.\n\nMaya: — E terminaria com alguém lendo um livro em paz.\n\nOtávio: — Filme de três horas. Sem cortes.",
+      "choices": [
+        {
+          "label": "Perguntar sobre cinema",
+          "to": "festa_lounge_fim",
+          "kind": "speech",
+          "effects": {
+            "flags": {
+              "res_festa_lounge": 1
+            },
+            "bonds": {}
+          },
+          "speech": "Que tipo de filme você gostaria de dirigir, Otávio?"
+        },
+        {
+          "label": "Perguntar sobre livros",
+          "to": "festa_lounge_fim",
+          "kind": "speech",
+          "effects": {
+            "flags": {
+              "res_festa_lounge": 2
+            },
+            "bonds": {}
+          },
+          "speech": "Maya, você prefere romances com final feliz ou aberto?"
+        }
+      ],
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "dynamic": [],
+      "place": "tower"
+    },
+    "festa_lounge_fim": {
+      "id": "festa_lounge_fim",
+      "title": "Até daqui a pouco",
+      "time": "INTERVALO DA FESTA",
+      "stage": "TORRE NORTE",
+      "text": "",
+      "choices": [
+        {
+          "label": "Retornar ao salão e escolher outra atividade",
+          "to": "festa_hub",
+          "kind": "action",
+          "effects": {
+            "flags": {},
+            "bonds": {}
+          }
+        }
+      ],
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "dynamic": [
+        {
+          "equals": {
+            "key": "res_festa_lounge",
+            "value": 1
+          },
+          "text": "Otávio: — Algo pequeno. Gente comum, coisas que passam despercebidas.\n\nMaya: — Eu assistiria."
+        },
+        {
+          "equals": {
+            "key": "res_festa_lounge",
+            "value": 2
+          },
+          "text": "Maya: — Feliz, quando faz sentido. Não gosto quando o autor decide por todo mundo na última página.\n\nOtávio: — Anotado para meu roteiro."
+        }
+      ],
+      "textAfterDynamic": "Você volta à área central da cobertura.",
+      "place": "tower"
+    },
+    "festa_salao": {
+      "id": "festa_salao",
+      "title": "O salão principal",
+      "time": "INTERVALO DA FESTA",
+      "stage": "TORRE NORTE",
+      "text": "Você observa os estudantes circulando. Alguns se conhecem há anos; outros tentam encontrar um lugar na conversa. Uma mesa de jogos improvisada chama sua atenção.",
+      "choices": [
+        {
+          "label": "Participar de uma partida curta",
+          "to": "festa_salao_fim",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "res_festa_salao": 1
+            },
+            "bonds": {}
+          }
+        },
+        {
+          "label": "Apreciar a vista",
+          "to": "festa_salao_fim",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "res_festa_salao": 2
+            },
+            "bonds": {}
+          }
+        }
+      ],
+      "people": [],
+      "dynamic": [],
+      "place": "tower"
+    },
+    "festa_salao_fim": {
+      "id": "festa_salao_fim",
+      "title": "Até daqui a pouco",
+      "time": "INTERVALO DA FESTA",
+      "stage": "TORRE NORTE",
+      "text": "",
+      "choices": [
+        {
+          "label": "Retornar ao salão e escolher outra atividade",
+          "to": "festa_hub",
+          "kind": "action",
+          "effects": {
+            "flags": {},
+            "bonds": {}
+          }
+        }
+      ],
+      "people": [],
+      "dynamic": [
+        {
+          "equals": {
+            "key": "res_festa_salao",
+            "value": 1
+          },
+          "text": "A partida termina empatada. Dois estudantes riem ao perceber que nenhum deles entendeu a última regra."
+        },
+        {
+          "equals": {
+            "key": "res_festa_salao",
+            "value": 2
+          },
+          "text": "Você observa a cidade por alguns minutos. O campus parece diferente visto de cima."
+        }
+      ],
+      "textAfterDynamic": "Você volta à área central da cobertura.",
+      "place": "tower"
+    },
+    "festa_pista": {
+      "id": "festa_pista",
+      "title": "O ritmo da cobertura",
+      "time": "INTERVALO DA FESTA",
+      "stage": "TORRE NORTE",
+      "text": "A pista está cheia, mas há espaço para aproveitar a festa sem se preocupar com a avaliação da manhã.",
+      "choices": [
+        {
+          "label": "Dançar um pouco",
+          "to": "festa_pista_fim",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "res_festa_pista": 1
+            },
+            "bonds": {}
+          }
+        },
+        {
+          "label": "Ficar perto da pista e observar",
+          "to": "festa_pista_fim",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "res_festa_pista": 2
+            },
+            "bonds": {}
+          }
+        }
+      ],
+      "people": [],
+      "dynamic": [],
+      "place": "tower"
+    },
+    "festa_pista_fim": {
+      "id": "festa_pista_fim",
+      "title": "Até daqui a pouco",
+      "time": "INTERVALO DA FESTA",
+      "stage": "TORRE NORTE",
+      "text": "",
+      "choices": [
+        {
+          "label": "Retornar ao salão e escolher outra atividade",
+          "to": "festa_hub",
+          "kind": "action",
+          "effects": {
+            "flags": {},
+            "bonds": {}
+          }
+        }
+      ],
+      "people": [],
+      "dynamic": [
+        {
+          "equals": {
+            "key": "res_festa_pista",
+            "value": 1
+          },
+          "text": "Você aproveita algumas músicas sem pensar no ranking."
+        },
+        {
+          "equals": {
+            "key": "res_festa_pista",
+            "value": 2
+          },
+          "text": "Você reconhece alguns rostos da recepção e se diverte com as tentativas de coreografia."
+        }
+      ],
+      "textAfterDynamic": "Você volta à área central da cobertura.",
+      "place": "tower"
+    },
+    "dorm_pos": {
+      "id": "dorm_pos",
+      "title": "O fim de um dia longo",
+      "time": "00:15",
+      "stage": "DORMITÓRIOS",
+      "text": "De volta ao alojamento, você guarda suas coisas e deixa o celular sobre a mesa. O silêncio contrasta com a festa.",
+      "choices": [
+        {
+          "label": "Comentar o que aprendeu hoje",
+          "to": "dorm_pos_fim",
+          "kind": "speech",
+          "effects": {
+            "flags": {
+              "pos_dorm": 1
+            },
+            "bonds": {}
+          },
+          "speech": "Acho que hoje aprendi mais sobre as pessoas do que sobre o ranking.",
+          "requireFlag": "dorm_m"
+        },
+        {
+          "label": "Comentar o que aprendeu hoje",
+          "to": "dorm_pos_fim",
+          "kind": "speech",
+          "effects": {
+            "flags": {
+              "pos_dorm": 1
+            },
+            "bonds": {}
+          },
+          "speech": "Acho que hoje aprendi mais sobre as pessoas do que sobre o ranking.",
+          "requireFlag": "dorm_f"
+        },
+        {
+          "label": "Refletir sobre o primeiro dia",
+          "to": "dorm_pos_fim",
+          "kind": "thought",
+          "effects": {
+            "flags": {
+              "pos_dorm": 2
+            },
+            "bonds": {}
+          },
+          "thought": "Amanhã quero entender melhor o que realmente importa."
+        }
+      ],
+      "people": [],
+      "dynamic": [
+        {
+          "flag": "dorm_m",
+          "text": "Luka: — Minha lista de perguntas dobrou.\n\nOtávio: — E amanhã a gente responde algumas. Hoje eu só quero dormir."
+        },
+        {
+          "flag": "dorm_f",
+          "text": "Clara: — Eu não vou nem tentar organizar essa noite na cabeça.\n\nMaya: — Amanhã. Uma coisa de cada vez."
+        }
+      ]
+    },
+    "dorm_pos_fim": {
+      "id": "dorm_pos_fim",
+      "title": "Luzes apagadas",
+      "time": "00:20",
+      "stage": "DORMITÓRIOS",
+      "text": "O campus fica silencioso. Você observa a janela e pensa no que fará quando o dia amanhecer.",
+      "choices": [
+        {
+          "label": "Encerrar o primeiro dia",
+          "to": "end",
+          "kind": "action",
+          "effects": {
+            "flags": {},
+            "bonds": {}
+          }
+        }
+      ],
+      "people": [],
+      "dynamic": [
+        {
+          "equals": {
+            "key": "pos_dorm",
+            "value": 1
+          },
+          "text": "Seus colegas concordam que o primeiro dia foi mais sobre conhecer pessoas do que disputar posições."
+        },
+        {
+          "flag": "dorm_m",
+          "text": "Otávio: — Boa noite, pessoal.\n\nLuka: — Boa. Se alguém falar de aula agora, eu vou fingir que não ouvi."
+        },
+        {
+          "flag": "dorm_f",
+          "text": "Maya: — Boa noite.\n\nClara: — Amanhã eu escolho a playlist. Sem discussão."
+        }
+      ]
+    },
+    "arena_demonstracao": {
+      "id": "arena_demonstracao",
+      "title": "O Teste de Campo · Seis talentos",
+      "time": "10:05",
+      "stage": "ARENA DE SIMULAÇÃO · PAVILHÃO B",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Demonstrar a formação de uma barreira rubra",
+          "to": "arena_equipe",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "arena_demo_hemocinese": true
+            },
+            "rank": -1
+          },
+          "requirePower": "hemocinese"
+        },
+        {
+          "label": "Demonstrar a força sobre-humana",
+          "to": "arena_equipe",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "arena_demo_superforca": true
+            },
+            "rank": -1
+          },
+          "requirePower": "superforca"
+        },
+        {
+          "label": "Interagir com a projeção por meio da tecnopatia",
+          "to": "arena_equipe",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "arena_demo_tecnopatia": true
+            },
+            "rank": -1
+          },
+          "requirePower": "tecnopatia"
+        },
+        {
+          "label": "Sustentar objetos cenográficos no ar",
+          "to": "arena_equipe",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "arena_demo_telecinese": true
+            },
+            "rank": -1
+          },
+          "requirePower": "telecinese"
+        },
+        {
+          "label": "Alternar entre as duas formas",
+          "to": "arena_equipe",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "arena_demo_troca_corpo": true
+            },
+            "rank": -1
+          },
+          "requirePower": "troca_corpo"
+        },
+        {
+          "label": "Manifestar luzes elétricas no cenário de teste",
+          "to": "arena_equipe",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "arena_demo_eletrocinese": true
+            },
+            "rank": -1
+          },
+          "requirePower": "eletrocinese"
+        },
+        {
+          "label": "Manifestar formas de sombra",
+          "to": "arena_equipe",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "arena_demo_umbracinese": true
+            },
+            "rank": -1
+          },
+          "requirePower": "umbracinese"
+        },
+        {
+          "label": "Criar cristais de gelo no cenário de teste",
+          "to": "arena_equipe",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "arena_demo_criocinese": true
+            },
+            "rank": -1
+          },
+          "requirePower": "criocinese"
+        },
+        {
+          "label": "Manifestar um campo de força",
+          "to": "arena_equipe",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "arena_demo_campos_forca": true
+            },
+            "rank": -1
+          },
+          "requirePower": "campos_forca"
+        },
+        {
+          "label": "Demonstrar suas cópias temporárias",
+          "to": "arena_equipe",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "arena_demo_duplicacao": true
+            },
+            "rank": -1
+          },
+          "requirePower": "duplicacao"
+        },
+        {
+          "label": "Criar uma ilusão na estação de teste",
+          "to": "arena_equipe",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "arena_demo_ilusionismo": true
+            },
+            "rank": -1
+          },
+          "requirePower": "ilusionismo"
+        },
+        {
+          "label": "Explicar que prefere uma avaliação em equipe",
+          "to": "arena_equipe",
+          "kind": "speech",
+          "speech": "Prefiro mostrar como minha habilidade combina com a dos outros.",
+          "effects": {
+            "flags": {
+              "arena_mostra_equipe": true
+            },
+            "bonds": {
+              "otavio": 1
+            }
+          }
+        },
+        {
+          "label": "Observar e participar sem exibir todo o potencial",
+          "to": "arena_equipe",
+          "kind": "speech",
+          "speech": "Vou participar, mas não quero fazer espetáculo.",
+          "effects": {
+            "flags": {
+              "arena_discreto": true
+            }
+          }
+        }
+      ],
+      "dynamic": [
+        {
+          "flag": "arena_equipe",
+          "text": "Otávio: — Boa. Assim a avaliação faz mais sentido."
+        },
+        {
+          "flag": "arena_destaque",
+          "text": "Matteo: — Gosto da confiança. Agora falta ver a prática."
+        },
+        {
+          "flag": "arena_controle",
+          "text": "Maya: — Uma prioridade sensata."
+        }
+      ],
+      "textAfterDynamic": "Brinker inicia a rodada de demonstração. Um conjunto de alvos luminosos surge pelo ginásio. Os estudantes aguardam sua vez.\n\nClara diminui até quase desaparecer ao lado de um obstáculo cenográfico. Quando retorna à altura normal, o painel reconhece sua passagem e a arquibancada reage.\n\nClara: — Pronto. A primeira vantagem de ser pequena é não ter que ouvir discurso de veterano.\n\nLuka atravessa a estação em um borrão. Quando para, o caderno que deixou sobre a mesa ainda está aberto na mesma página.\n\nLuka: — Não acredito que colocaram cronômetro. A ansiedade já não era suficiente?\n\nOtávio: — Foi bem. Só não esquece que a gente está em equipe.\n\nNa estação seguinte, uma esfera de simulação muda de cor quando Otávio absorve sua energia da projeção. Maya tira uma luva para uma breve demonstração de persuasão tátil com uma voluntária adulta que concordou previamente com o exercício. O painel registra o fenômeno, e Maya recoloca a luva imediatamente. A voluntária confirma que está bem.\n\nMaya: — O combinado era só isso. Minha nota não depende de prolongar o exercício.\n\nZoe ilumina o painel com faíscas azuis, e Matteo faz surgir um arco de luz quente no cenário de projeção. As arquibancadas se enchem de aplausos.\n\nMatteo: — Acho que agora eles acordaram.\n\nZoe: — Ou estavam esperando a parte que fica bonita no vídeo.\n\nBrinker: — {NOME}, sua vez. Mostre como prefere trabalhar.",
+      "text": ""
+    },
+    "arena_equipe": {
+      "id": "arena_equipe",
+      "title": "O Teste de Campo · Em movimento",
+      "time": "10:10",
+      "stage": "ARENA DE SIMULAÇÃO · PAVILHÃO B",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Pedir que todos diminuam o ritmo",
+          "to": "arena_crise",
+          "kind": "speech",
+          "speech": "Tem alguma coisa errada. Vamos com calma.",
+          "effects": {
+            "flags": {
+              "arena_alertou": true
+            },
+            "bonds": {
+              "maya": 1
+            }
+          },
+          "convictions": {
+            "coletividade": 1
+          }
+        },
+        {
+          "label": "Manter a concentração na atividade",
+          "to": "arena_crise",
+          "kind": "speech",
+          "speech": "Vou manter o foco no exercício.",
+          "effects": {
+            "flags": {
+              "arena_manteve": true
+            }
+          }
+        },
+        {
+          "label": "Perguntar se a alteração faz parte da prova",
+          "to": "arena_crise",
+          "kind": "speech",
+          "speech": "Essa mudança estava prevista?",
+          "effects": {
+            "flags": {
+              "arena_questionou": true
+            }
+          },
+          "convictions": {
+            "questionamento": 1
+          }
+        }
+      ],
+      "dynamic": [
+        {
+          "flag": "arena_mostra_equipe",
+          "text": "Otávio: — Agora sim. Vamos fazer isso juntos."
+        },
+        {
+          "flag": "arena_discreto",
+          "text": "Você conclui sua parte sem transformar o exercício em espetáculo."
+        },
+        {
+          "flag": "arena_demo_hemocinese",
+          "text": "Uma forma rubra se ergue diante do alvo luminoso e permanece estável. Clara ergue as sobrancelhas.\n\nClara: — Tá, isso eu não esperava."
+        },
+        {
+          "flag": "arena_demo_superforca",
+          "text": "O indicador da plataforma de teste sobe quando você demonstra sua força. Otávio acompanha a leitura.\n\nOtávio: — Boa. O painel ainda está inteiro, melhor ainda."
+        },
+        {
+          "flag": "arena_demo_tecnopatia",
+          "text": "O cenário virtual muda de cor em resposta à sua mutação. Luka encara o painel.\n\nLuka: — Preciso entender como isso funciona."
+        },
+        {
+          "flag": "arena_demo_telecinese",
+          "text": "As esferas do exercício flutuam juntas, e o telão registra a demonstração.\n\nMaya: — Controle preciso. Interessante."
+        },
+        {
+          "flag": "arena_demo_troca_corpo",
+          "text": "O painel reconhece a transição entre suas formas, e Brinker registra a estabilidade.\n\nZoe: — Duas apresentações pelo preço de uma."
+        },
+        {
+          "flag": "arena_demo_eletrocinese",
+          "text": "Faíscas luminosas se desenham na projeção. Zoe observa com uma curiosidade nova.\n\nZoe: — Finalmente alguém com quem posso conversar sobre isso."
+        },
+        {
+          "flag": "arena_demo_umbracinese",
+          "text": "As formas de sombra se alongam no cenário, e Clara acompanha o movimento.\n\nClara: — Isso daria uma capa de álbum ótima."
+        },
+        {
+          "flag": "arena_demo_criocinese",
+          "text": "Cristais surgem sobre a superfície cenográfica, brilhando sob as luzes.\n\nLuka: — Isso parece efeito especial, só que sem orçamento de cinema."
+        },
+        {
+          "flag": "arena_demo_campos_forca",
+          "text": "Uma cúpula luminosa surge sobre a estação e o telão reconhece sua estabilidade.\n\nOtávio: — Gostei. Dá para fazer muita coisa com isso."
+        },
+        {
+          "flag": "arena_demo_duplicacao",
+          "text": "Suas cópias aparecem por alguns instantes. Clara olha de uma para a outra.\n\nClara: — Espera. Qual de vocês vai pagar o almoço?"
+        },
+        {
+          "flag": "arena_demo_ilusionismo",
+          "text": "A projeção se transforma por um instante com sua ilusão. Matteo observa o resultado.\n\nMatteo: — Admito, isso ficaria incrível numa apresentação."
+        }
+      ],
+      "textAfterDynamic": "A iluminação muda. Os alvos holográficos começam a se mover pelo cenário e os drones de simulação iluminam o circuito. O telão registra a participação da equipe.\n\nClara atravessa a área de obstáculos e retorna à sua altura normal. Luka cruza o cenário com tanta rapidez que as imagens do telão parecem atrasadas. Uma parede cenográfica se ergue e Clara cresce de novo, arrancando um coro das arquibancadas. Os alvos mudam de cor quando Zoe manifesta faíscas azuis e Matteo faz surgir um arco incandescente. Otávio absorve a energia de uma projeção; o brilho desaparece e volta como uma onda de luz. Maya acompanha a pontuação e lembra o grupo de que o objetivo é coletivo.\n\nLuka: — Três minutos de prova e já parece final de campeonato.\n\nClara: — Então para de narrar e joga, Luka!\n\nZoe: — O painel está registrando todo mundo. Não precisam provar nada duas vezes.\n\nMatteo: — Fala por você. Estou gostando dessa parte.\n\nMaya: — A gente deveria estar trabalhando junto, lembra?\n\nPor um instante, o ginásio inteiro parece uma coreografia: luzes, silhuetas e mudanças de cenário. Então a pontuação oscila. Um dos drones deixa de acompanhar a projeção e a avaliação começa a sair do roteiro.\n\nBrinker: — Atenção, equipe. A rodada não terminou.",
+      "text": ""
+    },
+    "arena_crise": {
+      "id": "arena_crise",
+      "title": "O Teste de Campo · Fora do roteiro",
+      "time": "10:14",
+      "stage": "ARENA DE SIMULAÇÃO · PAVILHÃO B",
+      "text": "O telão pisca. O som da arena muda de repente, e um drone de simulação invade o espaço de Clara. Ela retorna à altura normal e olha para o equipamento, surpresa. Matteo interrompe sua demonstração; Zoe olha para o professor. Luka dá um passo à frente, e Otávio chama a equipe.\n\nClara: — Ei! Isso não estava no combinado!\n\nMaya: — Professor, a rodada precisa parar.\n\nBrinker: — Interrompam a rodada!\n\nA plateia se cala por um instante. Você tem de decidir como seu personagem reage ao imprevisto.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Manifestar uma barreira rubra para proteger Clara",
+          "requirePower": "hemocinese",
+          "cost": {
+            "estresse": 8
+          },
+          "to": "arena_reacao",
+          "effects": {
+            "flags": {
+              "salvou_clara": true,
+              "usou_poder_arena": true,
+              "arena_ajuda_hemocinese": true
+            },
+            "bonds": {
+              "clara": 2
+            },
+            "rank": -3
+          },
+          "memory": [
+            "clara"
+          ],
+          "kind": "action",
+          "convictions": {
+            "coletividade": 1
+          }
+        },
+        {
+          "label": "Usar sua resistência sobre-humana para proteger Clara",
+          "requirePower": "superforca",
+          "cost": {
+            "estresse": 8
+          },
+          "to": "arena_reacao",
+          "effects": {
+            "flags": {
+              "salvou_clara": true,
+              "usou_poder_arena": true,
+              "arena_ajuda_superforca": true
+            },
+            "bonds": {
+              "clara": 2
+            },
+            "rank": -3
+          },
+          "memory": [
+            "clara"
+          ],
+          "kind": "action",
+          "convictions": {
+            "coletividade": 1
+          }
+        },
+        {
+          "label": "Usar a tecnopatia para interromper a simulação",
+          "requirePower": "tecnopatia",
+          "cost": {
+            "estresse": 8
+          },
+          "to": "arena_reacao",
+          "effects": {
+            "flags": {
+              "salvou_clara": true,
+              "usou_poder_arena": true,
+              "arena_ajuda_tecnopatia": true
+            },
+            "bonds": {
+              "clara": 2
+            },
+            "rank": -3
+          },
+          "memory": [
+            "clara"
+          ],
+          "kind": "action",
+          "convictions": {
+            "coletividade": 1
+          }
+        },
+        {
+          "label": "Usar a telecinese para afastar o obstáculo de Clara",
+          "requirePower": "telecinese",
+          "cost": {
+            "estresse": 8
+          },
+          "to": "arena_reacao",
+          "effects": {
+            "flags": {
+              "salvou_clara": true,
+              "usou_poder_arena": true,
+              "arena_ajuda_telecinese": true
+            },
+            "bonds": {
+              "clara": 2
+            },
+            "rank": -3
+          },
+          "memory": [
+            "clara"
+          ],
+          "kind": "action",
+          "convictions": {
+            "coletividade": 1
+          }
+        },
+        {
+          "label": "Assumir a forma resistente e proteger Clara",
+          "requirePower": "troca_corpo",
+          "cost": {
+            "estresse": 8
+          },
+          "to": "arena_reacao",
+          "effects": {
+            "flags": {
+              "salvou_clara": true,
+              "usou_poder_arena": true,
+              "arena_ajuda_troca_corpo": true
+            },
+            "bonds": {
+              "clara": 2
+            },
+            "rank": -3
+          },
+          "memory": [
+            "clara"
+          ],
+          "kind": "action",
+          "convictions": {
+            "coletividade": 1
+          }
+        },
+        {
+          "label": "Avisar Clara e pedir que a equipe pause o exercício",
+          "to": "arena_reacao",
+          "kind": "speech",
+          "speech": "Clara, o exercício saiu do controle! Professor, precisamos de uma pausa!",
+          "effects": {
+            "flags": {
+              "salvou_clara": true,
+              "escondeu_poder": true,
+              "arena_ajuda_aviso": true
+            },
+            "bonds": {
+              "clara": 1
+            },
+            "rank": -1
+          },
+          "memory": [
+            "clara"
+          ],
+          "convictions": {
+            "coletividade": 1
+          }
+        },
+        {
+          "label": "Recuar para a área segura e confiar na equipe de instrutores",
+          "to": "arena_reacao",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "hesitou_arena": true,
+              "arena_ajuda_instrutores": true
+            },
+            "rank": 0
+          }
+        },
+        {
+          "label": "Manter a calma e ajudar Clara a chegar à área segura",
+          "to": "arena_reacao",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "salvou_clara": true,
+              "escondeu_poder": true,
+              "arena_ajuda_calma": true
+            },
+            "bonds": {
+              "clara": 2
+            },
+            "rank": -2
+          },
+          "requireAttr": {
+            "attr": "controle",
+            "min": 3
+          },
+          "memory": [
+            "clara"
+          ],
+          "convictions": {
+            "coletividade": 1
+          }
+        },
+        {
+          "label": "Usar um sinal luminoso do seu poder para pedir a pausa",
+          "requirePower": "eletrocinese",
+          "to": "arena_reacao",
+          "effects": {
+            "flags": {
+              "avaliacao_eletrocinese": true,
+              "salvou_clara": true,
+              "usou_poder_arena": true,
+              "arena_ajuda_eletrocinese": true
+            },
+            "bonds": {
+              "clara": 2
+            },
+            "rank": -3
+          },
+          "personality": "protetor",
+          "kind": "action",
+          "memory": [
+            "clara"
+          ],
+          "convictions": {
+            "coletividade": 1
+          },
+          "cost": {
+            "estresse": 8
+          }
+        },
+        {
+          "label": "Projetar uma sombra protetora enquanto a equipe pausa a simulação",
+          "requirePower": "umbracinese",
+          "to": "arena_reacao",
+          "effects": {
+            "flags": {
+              "avaliacao_umbracinese": true,
+              "salvou_clara": true,
+              "usou_poder_arena": true,
+              "arena_ajuda_umbracinese": true
+            },
+            "bonds": {
+              "clara": 2
+            },
+            "rank": -3
+          },
+          "personality": "protetor",
+          "kind": "action",
+          "memory": [
+            "clara"
+          ],
+          "convictions": {
+            "coletividade": 1
+          },
+          "cost": {
+            "estresse": 8
+          }
+        },
+        {
+          "label": "Criar uma barreira de gelo para proteger Clara",
+          "requirePower": "criocinese",
+          "to": "arena_reacao",
+          "effects": {
+            "flags": {
+              "avaliacao_criocinese": true,
+              "salvou_clara": true,
+              "usou_poder_arena": true,
+              "arena_ajuda_criocinese": true
+            },
+            "bonds": {
+              "clara": 2
+            },
+            "rank": -3
+          },
+          "personality": "protetor",
+          "kind": "action",
+          "memory": [
+            "clara"
+          ],
+          "convictions": {
+            "coletividade": 1
+          },
+          "cost": {
+            "estresse": 8
+          }
+        },
+        {
+          "label": "Criar um campo de força para proteger Clara",
+          "requirePower": "campos_forca",
+          "to": "arena_reacao",
+          "effects": {
+            "flags": {
+              "avaliacao_campos_forca": true,
+              "salvou_clara": true,
+              "usou_poder_arena": true,
+              "arena_ajuda_campos_forca": true
+            },
+            "bonds": {
+              "clara": 2
+            },
+            "rank": -3
+          },
+          "personality": "protetor",
+          "kind": "action",
+          "memory": [
+            "clara"
+          ],
+          "convictions": {
+            "coletividade": 1
+          },
+          "cost": {
+            "estresse": 8
+          }
+        },
+        {
+          "label": "Usar suas cópias para chamar a atenção dos colegas",
+          "requirePower": "duplicacao",
+          "to": "arena_reacao",
+          "effects": {
+            "flags": {
+              "avaliacao_duplicacao": true,
+              "salvou_clara": true,
+              "usou_poder_arena": true,
+              "arena_ajuda_duplicacao": true
+            },
+            "bonds": {
+              "clara": 2
+            },
+            "rank": -3
+          },
+          "personality": "protetor",
+          "kind": "action",
+          "memory": [
+            "clara"
+          ],
+          "convictions": {
+            "coletividade": 1
+          },
+          "cost": {
+            "estresse": 8
+          }
+        },
+        {
+          "label": "Projetar um aviso ilusório para chamar a atenção da equipe",
+          "requirePower": "ilusionismo",
+          "to": "arena_reacao",
+          "effects": {
+            "flags": {
+              "avaliacao_ilusionismo": true,
+              "salvou_clara": true,
+              "usou_poder_arena": true,
+              "arena_ajuda_ilusionismo": true
+            },
+            "bonds": {
+              "clara": 2
+            },
+            "rank": -3
+          },
+          "personality": "protetor",
+          "kind": "action",
+          "memory": [
+            "clara"
+          ],
+          "convictions": {
+            "coletividade": 1
+          },
+          "cost": {
+            "estresse": 8
+          }
+        }
+      ],
+      "dynamic": [
+        {
+          "flag": "arena_alertou",
+          "text": "Maya percebe que a sua preocupação anterior fazia sentido."
+        },
+        {
+          "flag": "arena_questionou",
+          "text": "Zoe: — Não. Não parece parte da apresentação."
+        }
+      ]
+    },
+    "arena_reacao": {
+      "id": "arena_reacao",
+      "title": "O Teste de Campo · Depois do sinal",
+      "time": "10:17",
+      "stage": "ARENA DE SIMULAÇÃO · PAVILHÃO B",
+      "text": "",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Perguntar a Clara se ela está bem",
+          "to": "arena_feedback",
+          "kind": "speech",
+          "speech": "Clara, você está bem?",
+          "effects": {
+            "flags": {
+              "arena_pos_clara": true
+            },
+            "bonds": {
+              "clara": 1
+            }
+          }
+        },
+        {
+          "label": "Questionar a responsabilidade pela falha",
+          "to": "arena_feedback",
+          "kind": "speech",
+          "speech": "Como uma avaliação supervisionada deixou isso acontecer?",
+          "effects": {
+            "flags": {
+              "arena_pos_falha": true
+            }
+          },
+          "convictions": {
+            "questionamento": 1
+          }
+        },
+        {
+          "label": "Agradecer à equipe e aguardar as orientações",
+          "to": "arena_feedback",
+          "kind": "speech",
+          "speech": "Obrigado, pessoal. Vamos ouvir o professor.",
+          "effects": {
+            "flags": {
+              "arena_pos_equipe": true
+            },
+            "bonds": {
+              "otavio": 1
+            }
+          }
+        }
+      ],
+      "dynamic": [
+        {
+          "flag": "arena_ajuda_hemocinese",
+          "text": "Uma barreira rubra se forma no cenário. Clara tem tempo para sair da área de simulação."
+        },
+        {
+          "flag": "arena_ajuda_superforca",
+          "text": "Sua força sobre-humana muda o rumo do exercício. Clara alcança a área segura."
+        },
+        {
+          "flag": "arena_ajuda_tecnopatia",
+          "text": "O painel responde à sua habilidade. A simulação desacelera e Clara sai da área de exercício."
+        },
+        {
+          "flag": "arena_ajuda_telecinese",
+          "text": "O obstáculo flutua para longe de Clara, que se afasta da área de exercício."
+        },
+        {
+          "flag": "arena_ajuda_troca_corpo",
+          "text": "Sua forma resistente se manifesta. Clara se afasta da área do exercício enquanto a equipe encerra a rodada."
+        },
+        {
+          "flag": "arena_ajuda_aviso",
+          "text": "Clara escuta seu aviso e se afasta. Brinker interrompe o exercício."
+        },
+        {
+          "flag": "arena_ajuda_instrutores",
+          "text": "Otávio acompanha Clara até a área segura enquanto Brinker encerra a simulação. Você respeita a orientação dos instrutores."
+        },
+        {
+          "flag": "arena_ajuda_calma",
+          "text": "Clara percebe sua ajuda e consegue sair do cenário com calma."
+        },
+        {
+          "flag": "arena_ajuda_eletrocinese",
+          "text": "O sinal luminoso chama a atenção da equipe. Clara consegue deixar a área de exercício."
+        },
+        {
+          "flag": "arena_ajuda_umbracinese",
+          "text": "Uma sombra fantástica se projeta sobre o cenário. A equipe pausa o exercício e Clara se afasta."
+        },
+        {
+          "flag": "arena_ajuda_criocinese",
+          "text": "Uma barreira de gelo surge no cenário e dá a Clara espaço para deixar o exercício."
+        },
+        {
+          "flag": "arena_ajuda_campos_forca",
+          "text": "Uma barreira luminosa aparece ao redor da área de Clara até a simulação ser encerrada."
+        },
+        {
+          "flag": "arena_ajuda_duplicacao",
+          "text": "Suas cópias chamam a atenção do grupo. Otávio acompanha Clara até a área segura."
+        },
+        {
+          "flag": "arena_ajuda_ilusionismo",
+          "text": "O aviso ilusório se destaca na projeção. Os instrutores pausam o teste e Clara se afasta."
+        },
+        {
+          "flag": "salvou_clara",
+          "text": "Clara: — Valeu pela ajuda. Não estava esperando isso no primeiro dia."
+        },
+        {
+          "flag": "hesitou_arena",
+          "text": "Clara: — Que susto. Pelo menos acabou."
+        }
+      ],
+      "textAfterDynamic": "Os indicadores do ginásio se apagam. Todos os estudantes estão em segurança.\n\nLuka: — Eu preferia que a parte surpresa fosse a nota, não isso.\n\nOtávio: — O importante é que todo mundo esteja bem.\n\nMatteo: — Eu devia ter parado a demonstração antes. Não percebi que o exercício tinha mudado.\n\nClara: — Então percebe da próxima vez, tá?\n\nZoe: — Não vamos fingir que o problema era só de quem estava competindo.\n\nMaya: — Concordo. O equipamento também precisa ser avaliado."
+    },
+    "arena_feedback": {
+      "id": "arena_feedback",
+      "title": "O Teste de Campo · A nota e o resto",
+      "time": "10:20",
+      "stage": "ARENA DE SIMULAÇÃO · PAVILHÃO B",
+      "text": "",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Encerrar a avaliação e seguir para a saída",
+          "to": "arena_2",
+          "kind": "action"
+        }
+      ],
+      "dynamic": [
+        {
+          "flag": "arena_pos_clara",
+          "text": "Clara: — Estou bem. Mais irritada que qualquer outra coisa. Obrigada por perguntar.\n\nLuka: — Quer uma água?\n\nClara: — Quero que parem de me filmar. Mas aceito a água."
+        },
+        {
+          "flag": "arena_pos_falha",
+          "text": "Brinker: — Sua pergunta é válida. Vou solicitar uma revisão do exercício.\n\nMaya: — Espero que isso fique registrado, professor."
+        },
+        {
+          "flag": "arena_pos_equipe",
+          "text": "Otávio: — Boa. A gente pode conversar com calma depois.\n\nLuka: — E longe desse telão, de preferência."
+        }
+      ],
+      "textAfterDynamic": "O professor chama a turma de volta. A pontuação da rodada aparece no painel, mas Brinker mantém a avaliação suspensa até a revisão do equipamento.\n\nBrinker: — A classificação de vocês considera o exercício, não o incidente isolado. Agora podem deixar a arena.\n\nMatteo encara o telão por alguns segundos e depois se afasta.\n\nZoe: — {NOME}, tem um minuto antes de você ir?"
+    },
+    "arena_convite_reacao": {
+      "id": "arena_convite_reacao",
+      "title": "O Teste de Campo · Até mais",
+      "time": "10:27",
+      "stage": "SAÍDA DA ARENA · CORREDOR PRINCIPAL",
+      "text": "",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Despedir-se e seguir pelo corredor",
+          "to": "tarde_1",
+          "kind": "action",
+          "effects": {
+            "flags": {
+              "arena_convite_reagiu": true
+            }
+          }
+        }
+      ],
+      "dynamic": [
+        {
+          "flag": "ar2_confirmou_zoe",
+          "text": "Zoe: — Ótimo. A gente se vê lá."
+        },
+        {
+          "flag": "ar2_vago_zoe",
+          "text": "Zoe: — Tudo bem. O convite continua de pé."
+        },
+        {
+          "flag": "ar2_criticou_matteo",
+          "text": "Zoe: — Acho que ele às vezes esquece que o ranking não é a única coisa em jogo. Mas prefiro que você converse com ele antes de tirar conclusões."
+        }
+      ],
+      "textAfterDynamic": "Zoe guarda o celular e se despede. Você aproveita o intervalo para se organizar antes da próxima atividade."
     }
   }
 }

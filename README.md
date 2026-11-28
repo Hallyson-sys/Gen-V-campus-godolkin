@@ -73,3 +73,16 @@ Sintaxe JS, destinos de cenas e teste de lógica em Node com DOM simulado. Naveg
 - Retirados os acontecimentos de outras conversas e a alteração automática de vínculo entre Luka e Otávio na preparação para a festa.
 - Separação temporal entre reunião, preparação e chegada à Torre Norte. Mapa, CSS e demais sistemas mantidos. Saves preservados; cenas concluídas não reiniciam.
 - Atualizar index.html, game.js, story.js, story.json e README.md.
+
+## 0.18.0 — O Primeiro Dia
+- Aula inaugural conjunta, com discussão ética, duas decisões e reações do elenco.
+- Festa com seis atividades opcionais, até três visitas por partida, preservando o encontro final e a conversa de Matteo.
+- Convivência no alojamento antes e depois da festa, com cenas por tipo de quarto.
+- Convicções, arquivo F-01 sem revelações antecipadas, registro de diálogos e seis epílogos narrativos.
+- Menu: tamanho do texto, modo imersivo, notificações, galeria de finais e cinco pontos de salvamento por ato. Revisitar copia o estado registrado para um slot vazio; não altera a partida de origem.
+- A galeria e as preferências são locais ao navegador; os pontos e diálogos são salvos por partida. Saves anteriores não recuperam retroativamente os diálogos nem checkpoints que ainda não existiam. O Capítulo I não está incluído.
+- Sem trilha sonora. Mapa e assets da 0.17.1 preservados. Atualize os seis arquivos index.html, game.js, story.js, story.json, style.css e README.md na raiz.
+
+## 0.18.1 — Avaliação na arena
+- Oito etapas: chamada, demonstração, exercício em equipe, incidente, reação, avaliação, convite e despedida. Todos os seis estudantes participam. Onze caminhos de poder e alternativas sem uso de poderes. Memórias e consequências limitadas aos participantes. Mantém o caminho para a reitoria e flags anteriores. Novo ponto de salvamento na arena. Nenhuma trilha sonora.
+- Os saves que já passaram pela arena não retornam automaticamente.
