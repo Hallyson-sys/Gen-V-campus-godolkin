@@ -1,4 +1,4 @@
-/* Gen V: Campus Godolkin — Motor Jogável V0.17.0
+/* Gen V: Campus Godolkin — Motor Jogável V0.17.1
  * Inclui:
  * - Ranking Oficial Completo (#1 ao #100) com Elenco Principal, 92 NPCs da Universidade e o Protagonista
  * - Aba "RANKING" no Menu Principal e no Drawer com filtros (Top 10, Perto de Você, Calouros, Todos #1–#100)
@@ -424,7 +424,7 @@
     return `<header class="app-header">
       <button class="brand" data-action="menu" aria-label="Menu principal">${wordmark()}</button>
       <div class="header-right">
-        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : 'PRÓLOGO · V0.17.0'}</span>
+        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : 'PRÓLOGO · V0.17.1'}</span>
         <button class="menu-btn" data-action="drawer" aria-expanded="${drawerOpen}">
           <span class="menu-btn-bars">${drawerOpen ? '✕' : '☰'}</span>
           <span>${drawerOpen ? 'FECHAR' : 'MENU'}</span>
@@ -687,7 +687,7 @@
   function finishCreation() {
     save = {
       game: 'genv-campus-godolkin',
-      version: '0.17.0',
+      version: '0.17.1',
       slot,
       node: DATA.meta.start,
       perfil: {
@@ -747,7 +747,6 @@
   function advancePeers(to,choice){
     save.peerChanges ||= {}; save.peerEvents ||= [];
     const changes=[...(choice?.peerChanges||[])];
-    if(to==='tarde_7'&&!save.peerEvents.includes('luka_otavio')){changes.push(['luka','otavio',4],['otavio','luka',4]);save.peerEvents.push('luka_otavio');}
     for(const [a,b,d] of changes){const k=a+':'+b;save.peerChanges[k]=(save.peerChanges[k]||0)+d;}
   }
   function romanceAvailable(id){const npc=CAST.find(x=>x.id===id);return !!(npc?.romanceable && /^Solteir[oa]/i.test(npc.relationshipStatus||''));}

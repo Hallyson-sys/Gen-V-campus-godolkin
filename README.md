@@ -67,3 +67,9 @@ Sintaxe JS, destinos de cenas e teste de lógica em Node com DOM simulado. Naveg
 - Mapa vetorial original inspirado na referência de cartografia universitária, mantendo os 13 locais e o deslocamento existente. Marcadores individuais coloridos, zoom por botões, rolagem ao ampliar, variação visual de horário. Sem arquivos novos de imagem.
 - Mantém saves anteriores, mas para testar as novas cenas recomenda-se novo slot. Atualize index.html, game.js, story.js, story.json, style.css e README.md. O identificador dos scripts foi atualizado para 0.17.0.
 - Capítulo I e confidências profundas não implementados nesta versão. O mapa continua narrativo, não simulação em tempo real.
+
+## 0.17.1 — O plano de Maya
+- Reunião no pátio em três cenas, com falas dos quatro amigos, respostas condicionais e duas decisões do protagonista.
+- Retirados os acontecimentos de outras conversas e a alteração automática de vínculo entre Luka e Otávio na preparação para a festa.
+- Separação temporal entre reunião, preparação e chegada à Torre Norte. Mapa, CSS e demais sistemas mantidos. Saves preservados; cenas concluídas não reiniciam.
+- Atualizar index.html, game.js, story.js, story.json e README.md.

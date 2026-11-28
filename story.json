@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "0.17.0",
+    "version": "0.17.1",
     "chapter": "Prólogo — Despertar, Anos Ocultos, Reitoria e a Noite na Torre Norte",
     "start": "origem_roteador"
   },
@@ -3503,44 +3503,56 @@
     },
     "tarde_6": {
       "id": "tarde_6",
-      "title": "O aviso de Maya",
+      "title": "O plano de Maya",
       "time": "18:40",
       "stage": "PÁTIO CENTRAL",
-      "text": "Maya reúne o grupo no pátio, com o tablet nas mãos.",
+      "text": "Maya pede que vocês se reúnam perto de um banco do pátio. Luka chega com o caderno debaixo do braço; Clara senta no encosto do banco, e Otávio se aproxima, ainda terminando de guardar suas coisas. Maya espera que todos estejam presentes antes de abrir o tablet.",
       "dynamic": [],
-      "textAfterDynamic": "Maya: — Hoje à noite vai acontecer a festa de abertura na Torre Norte. Quero conversar com vocês lá às dez e meia. Encontrei uma inconsistência nos arquivos do sexto colocado que sumiu ontem.\n\nOtávio: — Certo. Vamos combinar como chegar.",
+      "textAfterDynamic": "Maya: — Encontrei uma inconsistência nos registros do sexto colocado. O comunicado fala em transferência, mas as informações não combinam. Ainda não sei o que isso significa.\n\nClara: — Ontem ele estava no ranking. Hoje ninguém consegue me dizer onde foi parar. Não é só uma posição vazia, Maya. É uma pessoa.\n\nLuka abre o caderno, mas hesita antes de escrever.\n\nLuka: — Eu tenho umas teorias. Nenhuma delas é prova. O que a gente sabe de verdade?\n\nMaya: — Pouco. Prefiro mostrar os detalhes a vocês quando estivermos todos com tempo para conversar. Na festa de abertura, podemos nos reunir às dez e meia.\n\nOtávio: — Desde que todo mundo esteja de acordo. Não quero que ninguém sinta que precisa participar só porque somos amigos.\n\nClara: — Tá, justo. Mas eu quero entender essa história.\n\nLuka: — Eu também. E você, {NOME}? O que acha de tudo isso?",
       "choices": [
         {
-          "label": "Confirmar presença e dizer que vai usar o convite da Zoe para circular pela festa",
-          "to": "tarde_7",
+          "label": "Confirmar presença e dizer que também pretende conversar com Matteo e Zoe.",
+          "speech": "Eu vou. Também quero conversar com Matteo e Zoe durante a festa.",
+          "kind": "speech",
+          "to": "tarde_plano",
           "effects": {
             "flags": {
-              "t6_plano_zoe": true,
-              "tablet_concluido": true
+              "t6_plano_zoe": true
             },
             "bonds": {
               "maya": 1,
               "luka": 1
             }
-          },
-          "speech": "Vou à festa. Posso usar o convite da Zoe para circular.",
-          "kind": "speech"
+          }
         },
         {
-          "label": "Confirmar presença e combinar de chegar junto com o grupo",
-          "to": "tarde_7",
+          "label": "Confirmar presença e combinar de chegar junto com o grupo.",
+          "speech": "Eu vou com vocês. Acho melhor a gente chegar junto.",
+          "kind": "speech",
+          "to": "tarde_plano",
           "effects": {
             "flags": {
-              "t6_plano_grupo": true,
-              "tablet_concluido": true
+              "t6_plano_grupo": true
             },
             "bonds": {
               "clara": 1,
               "otavio": 1
             }
-          },
-          "speech": "Combinado. Vamos chegar juntos.",
-          "kind": "speech"
+          }
+        },
+        {
+          "label": "Demonstrar preocupação e pedir calma antes de tirar conclusões.",
+          "speech": "Quero ouvir o que vocês descobriram, mas acho cedo para tirar conclusões.",
+          "kind": "speech",
+          "to": "tarde_plano",
+          "effects": {
+            "flags": {
+              "t6_plano_cautela": true
+            },
+            "bonds": {
+              "luka": 1
+            }
+          }
         }
       ],
       "place": "patio",
@@ -3554,36 +3566,16 @@
     "tarde_7": {
       "id": "tarde_7",
       "title": "Preparação para a Noite",
-      "time": "18:45",
+      "time": "22:15",
       "stage": "PÁTIO DOS DORMITÓRIOS",
-      "text": "\n\nNo corredor, Luka e Otávio discutem sobre as próximas aulas. Otávio aceita que Luka organize seus próprios horários; os dois acabam rindo da confusão.",
-      "dynamic": [
-        {
-          "flag": "t6_plano_zoe",
-          "text": "Maya assente aprovando sua ideia.\n\nMaya: — Perfeito, {NOME}. Se você já tem passe livre pela Zoe, ninguém vai estranhar sua presença na cobertura."
-        },
-        {
-          "flag": "t6_plano_grupo",
-          "text": "Clara bate os punhos no ar animada.\n\nClara: — É isso! Chegamos juntos, fazemos presença e ninguém fica sozinho lá em cima."
-        },
-        {
-          "flag": "grupo_escuta",
-          "text": "No corredor, Clara e Matteo retomam a conversa. Desta vez, os dois deixam o outro terminar."
-        },
-        {
-          "flag": "grupo_lado",
-          "text": "Clara parece satisfeita com seu apoio, mas Matteo encerra a discussão e vai embora."
-        },
-        {
-          "flag": "quarto_acordo",
-          "text": "Seus colegas lembram do acordo do quarto e deixam espaço para você se preparar com calma."
-        }
-      ],
-      "textAfterDynamic": "Depois de uma tarde intensa de seminários de gestão de crise e treino técnico, o sol se põe atrás das estátuas douradas de Godolkin. Nos dormitórios dos calouros, você termina de se arrumar enquanto as primeiras batidas graves de música já ecoam do topo da Torre Norte.\n\nLuka encontra você no corredor, enquanto Clara ajusta a jaqueta:\n\nLuka: — Tudo pronto, {NOME}? Lembra do combinado: curte a festa, conversa com quem precisar para não levantar suspeitas e, quando a Maya der o sinal perto do bar, a gente sai para a varanda externa.",
+      "text": "Depois de voltar ao alojamento, você tem tempo para descansar e se arrumar. Mais tarde, já perto do início da festa, você sai para o pátio dos dormitórios.",
+      "dynamic": [],
+      "textAfterDynamic": "Clara e Luka estão perto da saída, esperando os demais estudantes. Clara ajusta a jaqueta enquanto Luka confere o horário.\n\nClara: — Pronto. Ele conseguiu escolher uma roupa antes da meia-noite.\n\nLuka: — E você conseguiu passar cinco minutos sem reclamar do ranking. Estamos evoluindo.\n\nClara: — Vem com a gente, {NOME}? Ou prefere nos encontrar lá?",
       "choices": [
         {
           "label": "Subir para a cobertura da Torre Norte junto com Clara e Luka",
           "to": "festa_1",
+          "kind": "action",
           "effects": {
             "flags": {
               "subiu_grupo": true
@@ -3592,22 +3584,18 @@
               "clara": 1,
               "luka": 1
             }
-          },
-          "kind": "action"
+          }
         },
         {
-          "label": "Subir alguns minutos antes para sentir o clima da festa e observar o salão",
+          "label": "Subir por conta própria e encontrar o grupo na festa",
+          "kind": "action",
           "to": "festa_1",
           "effects": {
             "flags": {
               "subiu_antes": true
             },
-            "bonds": {
-              "maya": 1,
-              "zoe": 1
-            }
-          },
-          "kind": "action"
+            "bonds": {}
+          }
         }
       ]
     },
@@ -4948,7 +4936,7 @@
     "explorar_tarde": {
       "id": "explorar_tarde",
       "title": "Intervalo da tarde",
-      "time": "16:30–18:45",
+      "time": "16:30–18:40",
       "stage": "PÁTIO CENTRAL",
       "text": "As atividades obrigatórias terminaram. Você pode rever seus colegas ou descansar antes da festa.",
       "choices": [
@@ -9995,6 +9983,129 @@
           "label": "Voltar à exploração da tarde",
           "to": "explorar_tarde",
           "kind": "action"
+        }
+      ]
+    },
+    "tarde_plano": {
+      "id": "tarde_plano",
+      "title": "Antes de qualquer conclusão",
+      "time": "18:43",
+      "stage": "PÁTIO CENTRAL",
+      "place": "patio",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio"
+      ],
+      "text": "",
+      "dynamic": [
+        {
+          "flag": "t6_plano_zoe",
+          "text": "Clara cruza os braços ao ouvir os dois nomes.\n\nClara: — O Matteo consegue transformar até uma conversa sobre o tempo numa entrevista. Mas você escolhe com quem fala.\n\nMaya: — Exatamente. Não vamos confundir conversar com alguém e concordar com essa pessoa.\n\nLuka: — Nem decidir que alguém sabe de alguma coisa só por causa da posição no ranking.\n\nOtávio: — A gente pode se encontrar depois, sem exigir que todo mundo passe a festa grudado."
+        },
+        {
+          "flag": "t6_plano_grupo",
+          "text": "Clara: — Ótimo. Se o Luka não passar meia hora escolhendo a jaqueta.\n\nLuka: — Era uma vez. Uma única vez.\n\nOtávio: — Eu lembro. Foram quarenta minutos.\n\nMaya fecha o tablet por um instante, escondendo um sorriso.\n\nMaya: — Então combinamos de nos encontrar lá, mesmo que alguém se atrase."
+        },
+        {
+          "flag": "t6_plano_cautela",
+          "text": "Luka: — Obrigado. Finalmente alguém que diferencia uma hipótese de uma conclusão.\n\nClara: — Eu sei, eu sei. Só não gosto da ideia de fingir que está tudo normal.\n\nMaya: — Não estou pedindo isso. Quero que a gente converse sobre o que realmente sabemos.\n\nOtávio: — E que cada um possa dizer quando não se sente confortável."
+        }
+      ],
+      "textAfterDynamic": "Otávio: — Tem outra coisa: o sexto colocado pode ter uma família esperando notícias. Não vamos transformar isso numa disputa de ranking.\n\nClara baixa os olhos para o tablet fechado.\n\nClara: — É. Se fosse alguém daqui, eu odiaria ver gente tratando como fofoca.\n\nLuka: — Então a primeira coisa é separar as perguntas das respostas. Posso ajudar com isso.\n\nMaya: — E eu vou mostrar o que encontrei. Não espero que vocês concordem comigo em tudo.\n\nEla olha para cada um antes de voltar a atenção para você.\n\nMaya: — Antes de irmos, tem alguma coisa que você acha importante combinar?",
+      "choices": [
+        {
+          "label": "Propor que todos tenham liberdade para discordar.",
+          "speech": "Quero que todo mundo possa discordar. Ninguém precisa concordar só para agradar o grupo.",
+          "kind": "speech",
+          "to": "tarde_plano_fim",
+          "effects": {
+            "flags": {
+              "plano_dialogo": 1,
+              "tablet_concluido": true
+            },
+            "bonds": {
+              "maya": 1
+            }
+          }
+        },
+        {
+          "label": "Lembrar que o aluno desaparecido vem antes do ranking.",
+          "speech": "A prioridade tem que ser saber se ele está bem, não transformar isso em competição.",
+          "kind": "speech",
+          "to": "tarde_plano_fim",
+          "effects": {
+            "flags": {
+              "plano_dialogo": 2,
+              "tablet_concluido": true
+            },
+            "bonds": {
+              "otavio": 1
+            }
+          }
+        },
+        {
+          "label": "Dizer que prefere ouvir antes de assumir compromissos.",
+          "speech": "Por enquanto, quero ouvir vocês. Depois decido até onde consigo participar.",
+          "kind": "speech",
+          "to": "tarde_plano_fim",
+          "effects": {
+            "flags": {
+              "plano_dialogo": 3,
+              "tablet_concluido": true
+            },
+            "bonds": {}
+          }
+        }
+      ]
+    },
+    "tarde_plano_fim": {
+      "id": "tarde_plano_fim",
+      "title": "Combinado entre amigos",
+      "time": "18:47",
+      "stage": "PÁTIO CENTRAL",
+      "place": "patio",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio"
+      ],
+      "text": "",
+      "dynamic": [
+        {
+          "equals": {
+            "key": "plano_dialogo",
+            "value": 1
+          },
+          "text": "Clara: — Até quando eu estiver errada?\n\nLuka: — Principalmente quando você estiver errada.\n\nClara faz uma careta, mas acaba rindo.\n\nMaya: — É uma boa regra."
+        },
+        {
+          "equals": {
+            "key": "plano_dialogo",
+            "value": 2
+          },
+          "text": "Otávio: — Concordo. Ele merece ser tratado como pessoa, não como o número seis.\n\nClara: — Finalmente alguma coisa que esse campus devia aprender.\n\nMaya: — Vamos manter isso em mente."
+        },
+        {
+          "equals": {
+            "key": "plano_dialogo",
+            "value": 3
+          },
+          "text": "Maya: — Tudo bem. Ouvir não é o mesmo que prometer.\n\nClara: — Só não some sem avisar, tá?\n\nOtávio: — E se mudar de ideia, pode falar com a gente."
+        }
+      ],
+      "textAfterDynamic": "Luka guarda o caderno na mochila e confere o horário.\n\nLuka: — Bom, reunião encerrada? Tenho que achar uma roupa que a Clara não critique.\n\nClara: — Boa sorte com essa missão impossível.\n\nOtávio: — Vejo vocês mais tarde. Aproveitem a festa também, pelo amor de Deus.\n\nMaya: — Até as dez e meia, então.\n\nO grupo se despede. Vocês seguem para os respectivos alojamentos, com algumas horas livres antes da festa.",
+      "choices": [
+        {
+          "label": "Voltar ao alojamento para se preparar",
+          "kind": "action",
+          "to": "tarde_7",
+          "effects": {
+            "flags": {},
+            "bonds": {}
+          }
         }
       ]
     }
