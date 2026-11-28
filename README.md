@@ -86,3 +86,9 @@ Sintaxe JS, destinos de cenas e teste de lógica em Node com DOM simulado. Naveg
 ## 0.18.1 — Avaliação na arena
 - Oito etapas: chamada, demonstração, exercício em equipe, incidente, reação, avaliação, convite e despedida. Todos os seis estudantes participam. Onze caminhos de poder e alternativas sem uso de poderes. Memórias e consequências limitadas aos participantes. Mantém o caminho para a reitoria e flags anteriores. Novo ponto de salvamento na arena. Nenhuma trilha sonora.
 - Os saves que já passaram pela arena não retornam automaticamente.
+
+## 0.18.2 — Consequências e equilíbrio
+- Decisões importantes por capítulo na retrospectiva e no diário; escolhas anteriores recuperadas pelo histórico quando identificáveis.
+- Vitalidade representa condição física e energia; estresse representa tensão e desgaste. Custos moderados na arena, reitoria e festa; recuperação nas pausas. Flashbacks não transferem desgaste físico para o presente em novas partidas.
+- Mudanças de recursos aparecem na cena seguinte e no diário. Não se reaplicam ao abrir menus ou recarregar a página; saves existentes conservam os valores atuais.
+- Mantidos os 159 nós e a correção das falas do almoço. Sem trilha sonora.

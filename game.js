@@ -1,4 +1,4 @@
-/* Gen V: Campus Godolkin — Motor Jogável V0.18.1
+/* Gen V: Campus Godolkin — Motor Jogável V0.18.2
  * Inclui:
  * - Ranking Oficial Completo (#1 ao #100) com Elenco Principal, 92 NPCs da Universidade e o Protagonista
  * - Aba "RANKING" no Menu Principal e no Drawer com filtros (Top 10, Perto de Você, Calouros, Todos #1–#100)
@@ -72,7 +72,7 @@
     { id: 'briguento', nome: 'Briguento', sub: 'Luta suja mesmo sem poderes', tipo: 'normal' },
     { id: 'tolerancia_dor', nome: 'Tolerância à Dor', sub: 'Aguenta ferimentos graves de pé', tipo: 'normal' },
     { id: 'furtivo', nome: 'Furtivo', sub: 'Age em silêncio à noite', tipo: 'normal' },
-    { id: 'metabolismo', nome: 'Metabolismo Rápido', sub: 'Recupera vitalidade entre cenas', tipo: 'normal' },
+    { id: 'metabolismo', nome: 'Metabolismo Rápido', sub: 'Recupera 1 ponto extra de vitalidade nas pausas', tipo: 'normal' },
     { id: 'intimidador', nome: 'Intimidador', sub: 'Impõe respeito pela postura', tipo: 'normal' },
     { id: 'maos_firmes', nome: 'Mãos Firmes', sub: 'Precisão cirúrgica com poderes', tipo: 'normal' },
     { id: 'resistente', nome: 'Resistente', sub: 'Suporta sedativos e toxinas', tipo: 'normal' },
@@ -365,6 +365,60 @@
     return level;
   }
 
+  const RESOURCE_DEFAULTS={vitalidade:100,vitalidade_max:100,estresse:0,estresse_max:100};
+  function normalizeResources(state){
+    const src=state.recursos||{}; const r={...src};
+    for(const [key,def] of Object.entries(RESOURCE_DEFAULTS)){
+      const val=src[key]; const num=val===null||val===undefined||val===''?NaN:Number(val);
+      r[key]=Number.isFinite(num)?Math.round(num):def;
+    }
+    for(const key of ['vitalidade','estresse']){
+      r[key+'_max']=Math.max(1,Math.min(100,r[key+'_max']));
+      r[key]=Math.max(0,Math.min(r[key+'_max'],r[key]));
+    }
+    state.recursos=r; return r;
+  }
+  function chapterInfo(n){return {id:n?.chapterId||DATA.meta.chapterId||'prologo',title:n?.chapterTitle||DATA.meta.chapterTitle||'Prólogo'};}
+  function decisionInfo(n,c){
+    if(!n||!(c?.important===true||(c?.important!==false&&n.decisionTitle)))return null;
+    return {chapter:chapterInfo(n),title:c?.decisionTitle||n.decisionTitle||n.title};
+  }
+  function importantDecisionsHtml(){
+    const groups=new Map();
+    for(const h of save.history||[]){
+      const n=SCENES[h.from], c=n?.choices?.find(x=>x.label===h.label);
+      const d=h.importantDecision||decisionInfo(n,c);
+      if(!d?.chapter?.id||!d.title)continue;
+      const key=d.chapter.id;
+      if(!groups.has(key))groups.set(key,{title:d.chapter.title,items:[],seen:new Set()});
+      const group=groups.get(key), unique=JSON.stringify([h.from,h.label]);
+      if(group.seen.has(unique))continue;
+      group.seen.add(unique);group.items.push({title:d.title,label:h.label});
+    }
+    return [...groups.values()].map(group=>`<details class="extra-panel" open><summary><b>${safe(group.title)} · ${group.items.length} decisões</b></summary><ol class="history">${group.items.map(x=>`<li><small>${safe(x.title)}</small><span>${safe(x.label)}</span></li>`).join('')}</ol></details>`).join('')||'<p class="fine">Nenhuma decisão importante registrada ainda.</p>';
+  }
+  function applyResourceChange(choice,to,changes,repeated){
+    const r=normalizeResources(save);
+    if(repeated)return;
+    const reset=save.node.startsWith('infancia_')&&to==='recrutamento_vought';
+    for(const key of ['vitalidade','estresse']){
+      const before=r[key], raw=Number(choice.cost?.[key]||0);
+      const delta=Number.isFinite(raw)?raw:0;
+      let after=reset?(key==='vitalidade'?r[key+'_max']:0):before+delta;
+      if(!reset&&key==='vitalidade'&&delta>0&&save.perfil.caracteristicas?.includes('metabolismo'))after+=1;
+      after=Math.max(0,Math.min(r[key+'_max'],Math.round(after)));
+      r[key]=after;
+      if(after!==before)changes.push({name:key==='vitalidade'?'Vitalidade':'Estresse',from:before,to:after,type:'resource',improved:key==='vitalidade'?after>before:after<before});
+    }
+  }
+  function resourceFeedback(){
+    const last=save.history?.at(-1);
+    if(last?.to!==save.node)return '';
+    const changes=(last.changes||[]).filter(c=>c.type==='resource');
+    if(!changes.length)return '';
+    return `<div class="fine resource-feedback" role="status">${changes.map(c=>`${safe(c.name)} ${c.to>c.from?'+':''}${c.to-c.from} p.p.`).join(' · ')}</div>`;
+  }
+
   function readSlot(n) {
     try {
       const raw = localStorage.getItem(SAVE_KEY + n);
@@ -373,6 +427,7 @@
       if (obj && obj.game === 'genv-campus-godolkin' && SCENES[obj.node]) {
         if (!obj.romance) obj.romance = { ...BASE_ROMANCE };
         if (typeof obj.lastRankDelta !== 'number') obj.lastRankDelta = 0;
+        normalizeResources(obj);
         return obj;
       }
       return null;
@@ -383,6 +438,7 @@
 
   function store() {
     if (!save) return;
+    normalizeResources(save);
     save.version = DATA.meta.version;
     save.updated = Date.now();
     try {
@@ -425,7 +481,7 @@
     return `<header class="app-header">
       <button class="brand" data-action="menu" aria-label="Menu principal">${wordmark()}</button>
       <div class="header-right">
-        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : 'PRÓLOGO · V0.18.1'}</span>
+        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : 'PRÓLOGO · V0.18.2'}</span>
         <button class="menu-btn" data-action="drawer" aria-expanded="${drawerOpen}">
           <span class="menu-btn-bars">${drawerOpen ? '✕' : '☰'}</span>
           <span>${drawerOpen ? 'FECHAR' : 'MENU'}</span>
@@ -503,7 +559,7 @@
   const PARTY_VISITS=['festa_2','festa_zoe','festa_amigos','festa_lounge','festa_salao','festa_pista'];
   function partyCount(){return PARTY_VISITS.filter(id=>save.visited.includes(id)).length;}
   function snapshotAct(){if(!save||!ACTS[save.node])return;save.checkpoints||={};if(save.checkpoints[save.node])return;const {checkpoints, ...state}=save;save.checkpoints[save.node]=JSON.parse(JSON.stringify(state));}
-  function restoreAct(id){if(!save?.checkpoints?.[id])return;const target=[1,2,3].find(n=>!readSlot(n));if(!target){alert('Libere um slot antes de revisitar um ato. A partida atual foi preservada.');return;}const source=save;save=JSON.parse(JSON.stringify(source.checkpoints[id]));save.checkpoints={[id]:JSON.parse(JSON.stringify(save))};save.slot=target;save.version='0.18.1';slot=target;store();game();}
+  function restoreAct(id){if(!save?.checkpoints?.[id])return;const target=[1,2,3].find(n=>!readSlot(n));if(!target){alert('Libere um slot antes de revisitar um ato. A partida atual foi preservada.');return;}const source=save;save=JSON.parse(JSON.stringify(source.checkpoints[id]));save.checkpoints={[id]:JSON.parse(JSON.stringify(save))};save.slot=target;save.version='0.18.2';slot=target;store();game();}
   function recordEnding(){if(!save||save.node!=='end')return null;const result=save.prologueEnding ||= endingResult();const gallery=localRead(GALLERY_KEY,{});gallery[result[0]]=true;localWrite(GALLERY_KEY,gallery);return result;}
   function layout(body) {
     root.innerHTML = `<div class="layout${screen === 'menu' ? ' layout--home' : ''} reading-${['small','normal','large'].includes(readingPrefs.size)?readingPrefs.size:'normal'} ${readingPrefs.immersive&&screen==='game'?'immersive-play':''}">
@@ -701,7 +757,7 @@
   function finishCreation() {
     save = {
       game: 'genv-campus-godolkin',
-      version: '0.18.1',
+      version: '0.18.2',
       slot,
       node: DATA.meta.start,
       perfil: {
@@ -859,14 +915,7 @@
       const oldStages = CHAIN_REACTIONS.map(d => chainStage(d, save.flags));
       const changes = [];
 
-      if (choice.cost) {
-        if (choice.cost.vitalidade) {
-          save.recursos.vitalidade = Math.max(0, Math.min(100, save.recursos.vitalidade + choice.cost.vitalidade));
-        }
-        if (choice.cost.estresse) {
-          save.recursos.estresse = Math.max(0, Math.min(100, save.recursos.estresse + choice.cost.estresse));
-        }
-      }
+      applyResourceChange(choice,to,changes,repeated);
 
       if (choice.effects) {
         for (const [k, v] of Object.entries(choice.effects.flags || {})) {
@@ -916,6 +965,7 @@
         to,
         label: choice.label,
         time: SCENES[save.node]?.time || '',
+        importantDecision: decisionInfo(SCENES[save.node],choice),
         changes
       });
 
@@ -970,6 +1020,7 @@
   function game() {
     if (!save) { menu(); return; }
     screen = 'game';
+    normalizeResources(save);
     const n = SCENES[save.node];
     if (!n) { menu(); return; }
     if(ACTS[save.node]&&!save.checkpoints?.[save.node]){snapshotAct();store();}
@@ -1038,6 +1089,7 @@
           <div class="hud-meters">
             <span class="hud-hp">VITALIDADE: ${save.recursos.vitalidade}%</span>
             <span class="hud-stress">ESTRESSE: ${save.recursos.estresse}%</span>
+            ${resourceFeedback()}
           </div>
         </div>
 
@@ -1235,8 +1287,8 @@
         <small>${safe(h.time)}</small>
         <span>${safe(h.label)}</span>
         ${(h.changes || []).length ? `<div class="affinity-changes">${h.changes.map(c => {
-          const isUp = c.type === 'rank' ? c.improved : (c.to > c.from);
-          return `<span class="affinity-change ${isUp ? 'positive' : 'negative'}">${safe(c.name)} <strong>${c.from} ${isUp ? '↗' : '↘'} ${c.to}</strong></span>`;
+          const isUp = ['rank','resource'].includes(c.type) ? c.improved : (c.to > c.from);
+          return `<span class="affinity-change ${isUp ? 'positive' : 'negative'}">${safe(c.name)} <strong>${safe(c.from)} ${c.type==='resource'?(c.to>c.from?'↗':'↘'):(isUp?'↗':'↘')} ${safe(c.to)}</strong></span>`;
         }).join('')}</div>` : ''}
       </li>
     `).join('');
@@ -1264,7 +1316,7 @@
             }).join('')}
           </section>
           <section>
-            <h2>Memórias dos personagens (${(save.memories||[]).length})</h2><ol class="history">${(save.memories||[]).slice().reverse().map(m=>`<li><small>${m.people.map(id=>safe(getFirstName(CAST.find(c=>c.id===id)?.name||id))).join(' · ')}</small><span>${safe(m.label)}</span></li>`).join('')||'<li>Nenhuma memória registrada ainda.</li>'}</ol><h2>Decisões Registradas (${save.history.length})</h2>
+            <h2>Decisões importantes</h2>${importantDecisionsHtml()}<h2>Memórias dos personagens (${(save.memories||[]).length})</h2><ol class="history">${(save.memories||[]).slice().reverse().map(m=>`<li><small>${m.people.map(id=>safe(getFirstName(CAST.find(c=>c.id===id)?.name||id))).join(' · ')}</small><span>${safe(m.label)}</span></li>`).join('')||'<li>Nenhuma memória registrada ainda.</li>'}</ol><h2>Decisões Registradas (${save.history.length})</h2>
             <ol class="history">${entries || '<li>Suas escolhas aparecerão aqui conforme você avança.</li>'}</ol>
           </section>
         </div>
@@ -1508,7 +1560,7 @@
         <h1>${safe(result[0])}</h1><p>${safe(result[2])}</p>${epilogueHtml(result)}
         <p>Da infância até o primeiro toque de recolher como calouro, a jornada de <strong>${safe(firstName)}</strong> (${safe(save.perfil.nome)}) está apenas começando.</p>
         <div class="end-summary">
-          <h2>RESUMO DO SEU DOSSIÊ</h2><p>Seguidores: ${Math.round(reputation().popularidade*25)} · Memórias: ${(save.memories||[]).length} · Histórias pessoais: ${CAST.filter(c=>save.visited.includes("pessoal_"+c.id)).length}/6 · Pistas: ${result[3]}/5</p><p>Personalidade: ${safe(labelOf(ARQUETIPOS,save.perfil.personalidade||save.perfil.arquetipo))}</p><p>Decisões recentes:</p>${save.history.slice(-4).map(h=>`<p>• ${safe(h.label)}</p>`).join("")}
+          <h2>RESUMO DO SEU DOSSIÊ</h2><p>Seguidores: ${Math.round(reputation().popularidade*25)} · Memórias: ${(save.memories||[]).length} · Histórias pessoais: ${CAST.filter(c=>save.visited.includes("pessoal_"+c.id)).length}/6 · Pistas: ${result[3]}/5</p><p>Personalidade: ${safe(labelOf(ARQUETIPOS,save.perfil.personalidade||save.perfil.arquetipo))}</p><h2>Decisões importantes</h2>${importantDecisionsHtml()}
           <p>• Aluno Matriculado: <strong>${safe(save.perfil.nome)}</strong></p>
           <p>• Situação Acadêmica: <strong>Calouro (1º Ano) · ${save.perfil.idade} anos</strong></p>
           <p>• Ranking Atual no Campus: <strong>#${save.perfil.ranking_campus} / 100 (${safe(getRankTier(save.perfil.ranking_campus))})</strong></p>
@@ -1519,6 +1571,7 @@
         <div class="button-row">
           <button class="primary" data-action="ranking">VER RANKING OFICIAL (#1–#100)</button>
           <button class="secondary" data-action="export">EXPORTAR SAVE DO PRÓLOGO</button><button class="secondary" data-action="gallery">GALERIA DE FINAIS</button><button class="secondary" data-action="acts">REVISITAR ATOS</button>
+          <button class="secondary" data-action="journal">DIÁRIO E DECISÕES</button>
           <button class="secondary" data-action="cast">VER RELAÇÕES COM ALUNOS</button>
           <button class="secondary" data-action="menu">MENU PRINCIPAL</button>
         </div>
