@@ -1,4 +1,4 @@
-/* Gen V: Campus Godolkin — Motor Jogável V0.18.2
+/* Gen V: Campus Godolkin — Motor Jogável V0.19.0
  * Inclui:
  * - Ranking Oficial Completo (#1 ao #100) com Elenco Principal, 92 NPCs da Universidade e o Protagonista
  * - Aba "RANKING" no Menu Principal e no Drawer com filtros (Top 10, Perto de Você, Calouros, Todos #1–#100)
@@ -14,7 +14,9 @@
   }
 
   const SCENES = DATA.scenes;
-  const CAST = DATA.cast;
+  const ALL_CAST = DATA.cast;
+  const CAST = ALL_CAST.slice(0,6);
+  const newCast = ALL_CAST.slice(6);
   const root = document.getElementById('app');
   const SAVE_KEY = 'genv_godolkin_v03_slot_';
 
@@ -315,6 +317,7 @@
 
   // Monta a tabela dinâmica de 100 posições (#1 a #100) inserindo o jogador na sua posição exata
   function buildFullRankingList() {
+    if(save?.season190?.ranking) return save.season190.ranking;
     const playerRank = save ? Math.max(1, Math.min(100, save.perfil.ranking_campus)) : 48;
     const playerDelta = save ? (save.lastRankDelta || 0) : 0;
     const playerPowerObj = save ? PODERES.find(p => p.id === save.perfil.poder_id) : null;
@@ -357,6 +360,31 @@
     return list;
   }
 
+  // Capítulo I: estado separado para migração não destrutiva.
+  const isC1=()=>!!save?.node?.startsWith('c1_');
+  const S190_NAMES={dominio:'Domínio da mutação',academico:'Desempenho acadêmico',cooperacao:'Cooperação',popularidade:'Popularidade',publica:'Reputação pública',credibilidade:'Credibilidade',controversia:'Controvérsia',comercial:'Valor comercial',midia:'Presença na mídia',vought:'Confiança da Vought',suspeita:'Suspeita institucional',xp:'XP de mutação'};
+  const END_KEYS={'A Estrela da Vought':'estrela','O Inconformado':'inconformado','O Estrategista':'estrategista','O Fantasma':'fantasma','O Pacto':'pacto','A Anomalia':'anomalia'};
+  const POWER_SKILLS={hemocinese:['Pulso Carmesim','Chicote Carmesim','Assinatura Vital','Restauração avançada','Ascensão Carmesim'],superforca:['Força ampliada','Controle de intensidade','Resistência ampliada','Adaptação corporal','Potencial titânico'],tecnopatia:['Sensibilidade digital','Interface fictícia','Coordenação de sistemas simulados','Percepção tecnológica','Nexus avançado'],telecinese:['Suspensão','Precisão espacial','Órbita múltipla','Campo espacial','Campo avançado'],troca_corpo:['Alternância de formas','Transição estável','Adaptação das formas','Fluidez avançada','Domínio das formas'],eletrocinese:['Pulso luminoso','Controle energético','Projeções complexas','Percepção energética','Aura avançada'],umbracinese:['Formas sombrias','Projeção estável','Escultura umbral','Energia própria','Domínio umbral'],criocinese:['Cristal básico','Controle térmico','Estrutura cristalina','Adaptação térmica','Domínio glacial'],campos_forca:['Barreira básica','Barreira direcionada','Estruturas simultâneas','Campo adaptável','Égide coletiva'],duplicacao:['Duplicata','Coordenação','Múltiplas cópias','Autonomia limitada','Consciência compartilhada'],ilusionismo:['Miragem','Projeção detalhada','Ilusão multissensorial','Cenário complexo','Domínio perceptivo']};
+  function init190(){if(save.season190)return save.season190;const r=reputation(); const rank=save.perfil.ranking_campus; const original=buildFullRankingList();const missing=original.findIndex(r=>r.missing);if(missing>=0&&missing!==5){const swapped=original[5];original[5]={...original[missing],pos:6};original[missing]={...swapped,pos:missing+1};if(swapped.isPlayer)save.perfil.ranking_campus=missing+1;} const a=save.atributos||{};const st=save.season190={stats:{xp:0,dominio:Math.min(18,8+(a.controle||1)*2),academico:50,cooperacao:40,popularidade:r.popularidade,publica:r.aprovacao,credibilidade:r.credibilidade,controversia:r.controversia,comercial:Math.round((r.popularidade+r.aprovacao)/2),midia:35,vought:r.aprovacao,suspeita:r.controversia},level:1,pe:0,free:{tue:0,fri:0},known:CAST.map(c=>c.id),knowledge:[],applied:[],chains:{},notes:{},grades:{},ranking:original.map(row=>({...row,delta:0})),rankBase:rank,baseScore:null,rankDone:false,relationships:{},chapterComplete:false};const a0=st.stats;st.baseScore=.25*a0.dominio+.20*a0.popularidade+.20*a0.publica+.15*a0.comercial+.10*a0.academico+.10*a0.midia;return st;}
+  function start190(){if(save?.node!=='end')return;recordEnding();init190();save.flags['c1_end_'+(END_KEYS[save.prologueEnding[0]]||'pacto')]=true;save.lastUtterance=null;save.node='c1_morning';if(!save.visited.includes(save.node))save.visited.push(save.node);normalizeResources(save);save.recursos.vitalidade=Math.min(100,save.recursos.vitalidade+12);save.recursos.estresse=Math.max(0,save.recursos.estresse-12);if(save.flags.salvou_clara||save.flags.hesitou_arena)chain190('first','O primeiro gesto','Prólogo','A atitude na arena foi registrada.');snapshotAct();store();game();}
+  function chain190(id,title,chapter,text){const st=save.season190;const c=st.chains[id]||={title,updates:[],status:'open'};if(c.updates.some(u=>u.chapter===chapter&&u.text===text))return;const fresh=!c.updates.length;c.updates.push({chapter,text});chainFlash={title,isNew:fresh};}
+  function ranking190(){const st=save.season190;if(st.rankDone)return;const old=st.ranking;const a=st.stats;const score=.25*a.dominio+.20*a.popularidade+.20*a.publica+.15*a.comercial+.10*a.academico+.10*a.midia;
+    // NPCs receive deterministic week-one changes; player score is anchored to the previous placement.
+    const baseScore=st.baseScore??score;
+    const reserved=old.find(r=>r.missing);const ordered=old.filter(r=>!r.missing).map(r=>({...r,oldPos:r.pos,score:r.isPlayer?100-r.pos+(score-baseScore)*1.5:100-r.pos+((r.pos*17)%9-4)*.8})).sort((a,b)=>b.score-a.score||a.oldPos-b.oldPos);const out=[];for(let pos=1;pos<=100;pos++){if(pos===6&&reserved){out.push({...reserved,pos,delta:reserved.pos-pos});continue;}const row=ordered.shift();if(!row)break;out.push({...row,pos,delta:row.oldPos-pos,tag:getRankTier(pos)});}st.ranking=out;const player=out.find(r=>r.isPlayer);if(player){save.perfil.ranking_campus=player.pos;save.lastRankDelta=player.delta;if(player.delta)rankFlash={from:player.oldPos,to:player.pos,diff:player.delta};}st.rankDone=true;}
+  function apply190(choice,to,repeated,changes){if(!isC1())return;const st=init190(),n=SCENES[to];if(!repeated){for(const [k,delta] of Object.entries(choice?.stats190||{})){if(!(k in st.stats))continue;const old=st.stats[k];st.stats[k]=k==='xp'?Math.max(0,old+delta):clampSocial(old+delta);if(old!==st.stats[k])changes.push({name:S190_NAMES[k],from:old,to:st.stats[k],type:'attribute'});}if(choice?.free190)st.free[choice.free190]++;if(choice?.interest190){const id=choice.interest190;const q=socialFor(id);const open=q.trust>=32&&q.respect>=30&&((save.bonds[id]||28)>=30);save.flags['c1_recip_'+id]=open?'aberto':'neutro';st.relationships[id]={interest:true,response:open?'aberto':'neutro'};}if(choice?.rank190)ranking190();}
+    if(to==='c1_free_tue'||to==='c1_free_fri'){save.flags.c1_period_tue=to.endsWith('tue');save.flags.c1_period_fri=to.endsWith('fri');}
+    for(const id of n?.meet190||[])if(!st.known.includes(id))st.known.push(id);
+    for(const fact of n?.knowledge190||[])if(!st.knowledge.some(k=>k.fact===fact))st.knowledge.push({fact,source:to,people:['player',...(n.people||[])],kind:'relato'});
+    st.grades||={};if(to==='c1_team_result')st.grades.hart=Math.min(10,6+(choice?.stats190?.academico||0)*.6+(st.stats.dominio/100));if(to.startsWith('c1_reed_'))st.grades.reed=Math.min(10,6+(choice?.stats190?.academico||0)*.8);if(to.startsWith('c1_sloane_'))st.grades.sloane=8;if(to.startsWith('c1_media_'))st.grades.blake=Math.min(10,7+(choice?.stats190?.midia||0)*.5);if(to==='c1_hart')st.notes.hart='Aula iniciada';if(to==='c1_team_result')st.notes.hart='Avaliação concluída';if(to.startsWith('c1_reed_'))st.notes.reed='Atividade concluída';if(to.startsWith('c1_sloane_'))st.notes.sloane='Participação registrada';if(to.startsWith('c1_media_'))st.notes.blake='Declaração registrada';
+    if(save.flags.c1_talent)chain190('talent','Uma oportunidade de ouro','I','A escolha sobre o programa de talentos foi registrada: '+save.flags.c1_talent+'.');if(save.flags.c1_power_eval)chain190('mutation','A primeira manifestação','I','A avaliação de Hart registrou a direção escolhida.');if(save.flags.c1_promise)chain190('promise','Uma promessa antiga','I','O compromisso com a apresentação do curta foi assumido.');if(to==='c1_lunch_friends'&&st.chains.first)chain190('first','O primeiro gesto','I','O grupo voltou a se reunir na primeira semana.');if(to==='c1_end')st.chapterComplete=true;if(to==='c1_friday'&&!st.weekRecovery){st.weekRecovery=true;save.recursos.vitalidade=Math.min(100,save.recursos.vitalidade+10);save.recursos.estresse=Math.max(0,save.recursos.estresse-8);}if(to==='c1_elite'&&!st.peerWeek){st.peerWeek=true;save.peerChanges||={};save.peerChanges['matteo:dante']=1;save.peerChanges['zoe:matteo']=1;}
+  }
+  function seasonPanel190(){if(!isC1()){game();return;}const st=init190();newPanel('profile190','Perfil e atributos',`<div class="season-intro"><span>CAPÍTULO I · ALUNO</span><strong>#${save.perfil.ranking_campus}</strong><p>${safe(save.perfil.nome)}</p></div><div class="s190-grid">${Object.entries(st.stats).filter(([k])=>k!=='xp').map(([k,v])=>`<div class="s190-stat"><small>${safe(S190_NAMES[k])}</small><b>${v}%</b><div class="meter"><i style="width:${v}%"></i></div></div>`).join('')}</div><div class="button-row"><button data-action="dossier" class="secondary">Ficha de matrícula</button><button data-action="mutation190" class="secondary">Mutação</button></div>`);}
+  function mutation190(){if(!isC1()){game();return;}const st=init190(),a=st.stats,pod=PODERES.find(p=>p.id===save.perfil.poder_id),skills=POWER_SKILLS[save.perfil.poder_id]||[];newPanel('mutation190','Minha mutação',`<div class="season-intro"><span>NÍVEL I · MANIFESTAÇÃO</span><h2>${safe(pod.nome)}</h2><p>Direção: ${safe(save.flags.c1_specialization||'Ainda não definida')}</p><strong>${a.xp}/100 XP</strong><div class="meter"><i style="width:${Math.min(100,a.xp)}%"></i></div><p>Domínio: ${a.dominio}% · PE: ${st.pe}</p></div><p class="fine">Níveis avançados dependem de oportunidades narrativas futuras.</p>${skills.map((k,i)=>`<div class="s190-entry"><b>${i===0?'✓':'🔒'} ${safe(k)}</b><small>${i===0?'Manifestação disponível':'Nível '+(i+1)+' · capítulos futuros'}</small></div>`).join('')}`);}
+  function academic190(){if(!isC1()){game();return;}const st=init190();newPanel('academic190','Portal acadêmico',`<div class="season-intro"><span>SEMANA 1</span><h2>Agenda de Godolkin</h2><p>Desempenho: ${st.stats.academico}%</p></div><details open class="s190-section"><summary>Segunda-feira</summary><p>08:30 Orientação · 10:00 Desenvolvimento de Poderes · 14:00 História dos Supers</p></details><details class="s190-section"><summary>Terça-feira</summary><p>09:00 Psicologia · 11:00 Programa de talentos · 16:00 Atividades livres (${st.free.tue}/2)</p></details><details class="s190-section"><summary>Sexta-feira</summary><p>10:00 Comunicação · 15:00 Clubes (${st.free.fri}/1) · 19:00 Ranking</p></details><h2>Atividades registradas</h2>${[['hart','Desenvolvimento de Poderes'],['reed','História dos Supers'],['sloane','Psicologia Super-Humana'],['blake','Comunicação e Imagem Pública']].map(([k,n])=>`<div class="s190-entry"><b>${n}</b><small>${safe(st.notes[k]||'Pendente')}${Number.isFinite(st.grades?.[k])?' · '+st.grades[k].toFixed(1).replace('.',',')+'/10':''}</small></div>`).join('')}<h2>Compromissos</h2><p>${save.flags.c1_promise?'Apresentação do curta de Otávio · Semana 4 · Pendente':'Nenhum compromisso pessoal assumido.'}</p>`);}
+  function chains190(){if(!isC1()){chainView();return;}const st=init190();newPanel('chains190','Reação em Cadeia',`<p class="fine">As consequências ainda não ocorridas permanecem ocultas. Uma cadeia pode ficar aberta por vários capítulos.</p>${Object.values(st.chains).map(c=>`<details class="s190-section" open><summary>${safe(c.title)} · ${c.status==='open'?'Em andamento':'Concluída'}</summary>${c.updates.map(u=>`<p><small>${safe(u.chapter)}</small> · ${safe(u.text)}</p>`).join('')}<p class="fine">Próximos desdobramentos desconhecidos.</p></details>`).join('')||'<p>Nenhuma cadeia nova descoberta.</p>'}<button class="secondary" data-action="chainLegacy">Consultar cadeias do prólogo</button>`);}
+  function people190(){if(!isC1()){castView();return;}const st=init190();newPanel('people190','Pessoas do campus',`<p class="fine">Somente estudantes conhecidos durante a partida. Os demais serão apresentados aos poucos.</p>${ALL_CAST.filter(c=>st.known.includes(c.id)).map(c=>`<details class="s190-section"><summary>${safe(c.name)} · ${safe(c.role.split(' · ')[1])}</summary><p>${safe(c.personality)}</p><p>${safe(c.age)}</p><p>Preferências: ${save.flags['gostos_'+c.id]?safe(c.depth.hobbies.join(' · ')):'Em descoberta'}</p><p>Confiança ${socialFor(c.id).trust}% · Respeito ${socialFor(c.id).respect}% · Afinidade ${save.bonds[c.id]??28}%</p>${st.relationships[c.id]?'<p>Interesse sinalizado · sem compromisso</p>':''}${save.flags['c1_story_'+c.id]?'<p>✓ Atividade pessoal concluída.</p>':''}</details>`).join('')}<h2>Equipe acadêmica</h2>${[['hart','Evelyn Hart','Desenvolvimento de Poderes'],['brinker','William Brinker','Simulação de Campo'],['sloane','Adrian Sloane','Psicologia'],['reed','Nathaniel Reed','História'],['blake','Cassandra Blake','Comunicação'],['rosa','Rosa Martinez','Cafeteria']].filter(([id])=>st.known.includes(id)).map(([id,n,t])=>`<div class="s190-entry"><b>${n}</b><small>${t}</small></div>`).join('')}`);}
+  function chapterEnd190(){const st=init190();screen='chapterEnd190';drawerOpen=false;layout(`<main class="panel-view"><div class="panel"><div class="kicker">FIM DO CAPÍTULO I</div><h1>Bem-vindo ao espetáculo</h1><p>Seu progresso foi salvo. Capítulo II — O preço de subir ainda não está disponível.</p><div class="s190-grid"><div class="s190-stat"><small>Ranking</small><b>#${save.perfil.ranking_campus}</b></div><div class="s190-stat"><small>XP da mutação</small><b>${st.stats.xp}</b></div><div class="s190-stat"><small>Atividades concluídas</small><b>${st.free.tue+st.free.fri}</b></div><div class="s190-stat"><small>Cadeias em andamento</small><b>${Object.keys(st.chains).length}</b></div></div><h2>Decisões importantes</h2>${importantDecisionsHtml()}<div class="button-row"><button class="primary" data-action="export">EXPORTAR SAVE</button><button class="secondary" data-action="chains190">Reação em Cadeia</button><button class="secondary" data-action="menu">Menu principal</button></div></div></main>`);}
   function chainStage(def, f) {
     let level = 0;
     for (let i = 0; i < def.steps.length; i++) {
@@ -414,9 +442,9 @@
   function resourceFeedback(){
     const last=save.history?.at(-1);
     if(last?.to!==save.node)return '';
-    const changes=(last.changes||[]).filter(c=>c.type==='resource');
+    const changes=(last.changes||[]).filter(c=>c.type==='resource'||c.type==='attribute');
     if(!changes.length)return '';
-    return `<div class="fine resource-feedback" role="status">${changes.map(c=>`${safe(c.name)} ${c.to>c.from?'+':''}${c.to-c.from} p.p.`).join(' · ')}</div>`;
+    return `<div class="fine resource-feedback" role="status">${changes.map(c=>`${safe(c.name)} ${c.to>c.from?'+':''}${c.to-c.from} ${c.name==='XP de mutação'?'XP':'p.p.'}`).join(' · ')}</div>`;
   }
 
   function readSlot(n) {
@@ -481,27 +509,19 @@
     return `<header class="app-header">
       <button class="brand" data-action="menu" aria-label="Menu principal">${wordmark()}</button>
       <div class="header-right">
-        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : 'PRÓLOGO · V0.18.2'}</span>
+        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC1()?'CAPÍTULO I · V0.19.0':'PRÓLOGO · V0.19.0')}</span>
         <button class="menu-btn" data-action="drawer" aria-expanded="${drawerOpen}">
           <span class="menu-btn-bars">${drawerOpen ? '✕' : '☰'}</span>
           <span>${drawerOpen ? 'FECHAR' : 'MENU'}</span>
         </button>
       </div>
     </header>
-    ${drawerOpen ? `<nav class="drawer" aria-label="Menu do jogo">
-      ${save ? '<button data-action="resume">Retomar a história</button>' : ''}
-      ${save ? '<button data-action="dossier">Ficha do Meu Aluno</button>' : ''}
-      ${save ? '<button data-action="map">Mapa de Godolkin</button>' : ''}
-      <button data-action="ranking">Ranking Oficial (#1–#100)</button>
-      ${save ? '<button data-action="journal">Diário de Escolhas</button>' : ''}
-      ${save ? '<button data-action="dialogues">Histórico de diálogos</button><button data-action="investigation">Arquivo F-01</button><button data-action="convictions">Convicções</button><button data-action="acts">Atos e pontos de salvamento</button>' : ''}
-      <button data-action="gallery">Galeria de finais</button><button data-action="reading">Configurações de leitura</button>
-      <button data-action="chain">Reação em Cadeia</button>
-      <button data-action="cast">Alunos de Godolkin</button>
-      <button data-action="slots">Partidas e Slots</button>
-      <button data-action="export">Exportar Save (JSON)</button>
-      <button data-action="import">Importar Save</button>
-      <button data-action="menu">Tela Inicial</button>
+    ${drawerOpen ? `<nav class="drawer drawer190" aria-label="Menu do jogo">
+      ${save?'<button class="drawer-resume" data-action="resume">▶ Retomar história</button>':''}
+      ${save?`<details open><summary>Meu aluno</summary><button data-action="${isC1()?'profile190':'dossier'}">Perfil e atributos</button>${isC1()?'<button data-action="mutation190">Mutação</button><button data-action="academic190">Portal acadêmico</button>':''}<button data-action="convictions">Convicções</button></details>`:''}
+      <details><summary>Campus</summary>${save?'<button data-action="map">Mapa</button><button data-action="phone">Celular</button>':''}<button data-action="ranking">Ranking oficial</button><button data-action="${isC1()?'people190':'cast'}">Pessoas do campus</button></details>
+      <details><summary>História e consequências</summary>${save?'<button data-action="journal">Diário de escolhas</button><button data-action="dialogues">Histórico de diálogos</button><button data-action="investigation">Arquivo F-01</button><button data-action="acts">Pontos de salvamento</button>':''}<button data-action="${isC1()?'chains190':'chain'}">Reação em Cadeia</button><button data-action="gallery">Galeria de finais</button></details>
+      <details><summary>Partidas e ajustes</summary><button data-action="slots">Partidas e slots</button><button data-action="export">Exportar save</button><button data-action="import">Importar save</button><button data-action="reading">Leitura</button><button data-action="menu">Tela inicial</button></details>
     </nav>` : ''}`;
   }
 
@@ -554,12 +574,12 @@
   function localRead(key,fallback){try{return JSON.parse(localStorage.getItem(key))??fallback;}catch{return fallback;}}
   function localWrite(key,value){try{localStorage.setItem(key,JSON.stringify(value));}catch{}}
   let readingPrefs={size:'normal',immersive:false,notices:true,...localRead(PREF_KEY,{})};
-  const ACTS={origem_roteador:'O despertar',recrutamento_vought:'O recrutamento',chegada_campus:'Chegada a Godolkin',arena_1:'Avaliação na arena',aula_1:'A aula inaugural',festa_1:'A noite na Torre Norte'};
+  const ACTS={c1_morning:'Capítulo I · A manhã seguinte',c1_hart:'Capítulo I · Desenvolvimento de poderes',c1_tuesday:'Capítulo I · Terça-feira',c1_friday:'Capítulo I · Sexta-feira',origem_roteador:'O despertar',recrutamento_vought:'O recrutamento',chegada_campus:'Chegada a Godolkin',arena_1:'Avaliação na arena',aula_1:'A aula inaugural',festa_1:'A noite na Torre Norte'};
   const AXES=[['coletividade','Individualismo','Coletividade'],['integridade','Ambição','Integridade'],['idealismo','Pragmatismo','Idealismo'],['questionamento','Conformidade','Questionamento'],['espontaneidade','Cautela','Espontaneidade']];
   const PARTY_VISITS=['festa_2','festa_zoe','festa_amigos','festa_lounge','festa_salao','festa_pista'];
   function partyCount(){return PARTY_VISITS.filter(id=>save.visited.includes(id)).length;}
   function snapshotAct(){if(!save||!ACTS[save.node])return;save.checkpoints||={};if(save.checkpoints[save.node])return;const {checkpoints, ...state}=save;save.checkpoints[save.node]=JSON.parse(JSON.stringify(state));}
-  function restoreAct(id){if(!save?.checkpoints?.[id])return;const target=[1,2,3].find(n=>!readSlot(n));if(!target){alert('Libere um slot antes de revisitar um ato. A partida atual foi preservada.');return;}const source=save;save=JSON.parse(JSON.stringify(source.checkpoints[id]));save.checkpoints={[id]:JSON.parse(JSON.stringify(save))};save.slot=target;save.version='0.18.2';slot=target;store();game();}
+  function restoreAct(id){if(!save?.checkpoints?.[id])return;const target=[1,2,3].find(n=>!readSlot(n));if(!target){alert('Libere um slot antes de revisitar um ato. A partida atual foi preservada.');return;}const source=save;save=JSON.parse(JSON.stringify(source.checkpoints[id]));save.checkpoints={[id]:JSON.parse(JSON.stringify(save))};save.slot=target;save.version='0.19.0';slot=target;store();game();}
   function recordEnding(){if(!save||save.node!=='end')return null;const result=save.prologueEnding ||= endingResult();const gallery=localRead(GALLERY_KEY,{});gallery[result[0]]=true;localWrite(GALLERY_KEY,gallery);return result;}
   function layout(body) {
     root.innerHTML = `<div class="layout${screen === 'menu' ? ' layout--home' : ''} reading-${['small','normal','large'].includes(readingPrefs.size)?readingPrefs.size:'normal'} ${readingPrefs.immersive&&screen==='game'?'immersive-play':''}">
@@ -567,7 +587,7 @@
       ${body}
       ${toastsHtml()}
       <footer class="app-footer">
-        <span>GEN V: CAMPUS GODOLKIN · PRÓLOGO INTERATIVO</span>
+        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V0.19.0</span>
         <span class="vought-footer-mark">V7 VOUGHT</span>
       </footer>
     </div>`;
@@ -595,12 +615,10 @@
           <span class="torn-quote-watermark">V7</span>
         </div>
         <div class="menu-stack-buttons">
-          ${hasSave ? `<button class="primary" data-action="resume">CONTINUAR COMO ${safe(firstName.toUpperCase())} (RANK #${save.perfil.ranking_campus}) <span>›</span></button>` : ''}
+          ${hasSave ? `<button class="primary" data-action="resume">CONTINUAR · ${safe(firstName.toUpperCase())} · ${isC1()?'CAP. I':'PRÓLOGO'} <span>›</span></button>` : ''}
           <button class="${hasSave ? 'secondary' : 'primary'}" data-action="new">${hasSave ? 'NOVO ALUNO (RECOMEÇAR)' : 'CRIAR ALUNO E INICIAR'} <span>›</span></button>
           <button class="secondary" data-action="slots">PARTIDAS E SLOTS</button>
-          <button class="secondary" data-action="cast">ELENCO DO CAMPUS</button>
-          <button class="secondary" data-action="chain">REAÇÃO EM CADEIA</button>
-          <button class="secondary" data-action="ranking">RANKING OFICIAL (#1–#100)</button>
+          <div class="home-shortcuts"><button class="secondary" data-action="${isC1()?'people190':'cast'}">PESSOAS</button><button class="secondary" data-action="ranking">RANKING</button><button class="secondary" data-action="${isC1()?'chains190':'chain'}">REAÇÃO EM CADEIA</button><button class="secondary" data-action="reading">AJUSTES</button></div>
           <button class="quiet" data-action="import">IMPORTAR SAVE</button>
         </div>
       </div>
@@ -757,7 +775,7 @@
   function finishCreation() {
     save = {
       game: 'genv-campus-godolkin',
-      version: '0.18.2',
+      version: '0.19.0',
       slot,
       node: DATA.meta.start,
       perfil: {
@@ -839,6 +857,7 @@
     return entry('cotidiano_'+id,'Cotidiano e interesses',!!save&&knownStudent(id),'Conheça o estudante primeiro')+entry('pessoal_'+id,npc.depth.title,!blocked,blocked)+`<div class="depth-entry"><b>🔒 Confidências profundas</b><p>Capítulos futuros · confiança 55–85, memórias e acontecimentos específicos. Não basta acumular pontos.</p></div>`;
   }
   function evaluateChoice(c) {
+    if(isC1()){const st=init190();if(c.free190&&st.free[c.free190]>=(c.free190==='tue'?2:1))return {visible:false};if(c.requireVital190&&save.recursos.vitalidade<c.requireVital190)return {visible:true,enabled:false,lockText:'Vitalidade insuficiente'};if(c.cost?.vitalidade<0&&save.recursos.vitalidade<-c.cost.vitalidade)return {visible:true,enabled:false,lockText:'Vitalidade insuficiente'};}
     if (c.once && save.visited.includes(c.once)) return {visible:false};
     if (SCENES[save.node]?.hub === 'afternoon' && c.once && afternoonCount() >= (save.flags.favor_aceito ? 2 : 3)) return {visible:false};
     if(SCENES[save.node]?.hub==='party' && c.once && partyCount()>=3)return {visible:false};
@@ -959,6 +978,7 @@
         }
       }
 
+      apply190(choice,to,repeated,changes);
       save.lastUtterance={to,kind:choice.speech?'speech':choice.kind||'action',text:choice.speech||choice.thought||choice.label};
       save.history.push({
         from: save.node,
@@ -1021,6 +1041,7 @@
     if (!save) { menu(); return; }
     screen = 'game';
     normalizeResources(save);
+    if(save.node==='c1_end'){chapterEnd190();return;}
     const n = SCENES[save.node];
     if (!n) { menu(); return; }
     if(ACTS[save.node]&&!save.checkpoints?.[save.node]){snapshotAct();store();}
@@ -1074,8 +1095,8 @@
         }).join('')}</div>`
       : `<div class="button-row"><button class="primary" data-action="end">VER RESULTADO DO PRÓLOGO <span>›</span></button></div>`;
 
-    const hub = n.id==='almoco_escolher' ? `<div class="explore-status">Conversas disponíveis: ${Math.max(0,2-['clara','luka','maya','otavio'].filter(id=>save.visited.includes('almoco_'+id)).length)}</div>` : n.hub==='party'?`<div class="explore-status">Encontros disponíveis: ${Math.max(0,3-partyCount())} / 3 · A reunião será às 23:50.</div>`: n.hub ? `<div class="explore-status">${n.hub==='morning'?`Encontros disponíveis: ${Math.max(0,2-morningCount())}`:`Atividades disponíveis: ${Math.max(0,(save.flags.favor_aceito?2:3)-afternoonCount())}`} · <button data-action="map">Abrir mapa ↗</button></div>` : "";
-    const pct = save.node === 'end' ? 100 : save.visited.includes('festa_1')?85:save.visited.includes('tarde_6')?75:save.visited.includes('aula_1')?60:save.visited.includes('tarde_5')?48:save.visited.includes('arena_1')?35:save.visited.includes('chegada_campus')?22:10;
+    const hub = n.freeHub190?`<div class="explore-status">Atividades disponíveis: ${Math.max(0,n.limit190-init190().free[n.freeHub190])} · ${n.freeHub190==='tue'?'Terça-feira':'Sexta-feira'}</div>`: n.id==='almoco_escolher' ? `<div class="explore-status">Conversas disponíveis: ${Math.max(0,2-['clara','luka','maya','otavio'].filter(id=>save.visited.includes('almoco_'+id)).length)}</div>` : n.hub==='party'?`<div class="explore-status">Encontros disponíveis: ${Math.max(0,3-partyCount())} / 3 · A reunião será às 23:50.</div>`: n.hub ? `<div class="explore-status">${n.hub==='morning'?`Encontros disponíveis: ${Math.max(0,2-morningCount())}`:`Atividades disponíveis: ${Math.max(0,(save.flags.favor_aceito?2:3)-afternoonCount())}`} · <button data-action="map">Abrir mapa ↗</button></div>` : "";
+    const pct = isC1()?Math.min(99,Math.round(save.visited.filter(k=>k.startsWith('c1_')).length/55*100)): save.node === 'end' ? 100 : save.visited.includes('festa_1')?85:save.visited.includes('tarde_6')?75:save.visited.includes('aula_1')?60:save.visited.includes('tarde_5')?48:save.visited.includes('arena_1')?35:save.visited.includes('chegada_campus')?22:10;
 
     layout(`<main class="play-view">
       <div class="play-content">
@@ -1095,7 +1116,7 @@
 
         <div class="story-meta">
           <div>
-            <div class="kicker">PRÓLOGO · ${safe(firstName.toUpperCase())}</div>
+            <div class="kicker">${isC1()?'CAPÍTULO I':'PRÓLOGO'} · ${safe(firstName.toUpperCase())}</div>
             <h2>${safe(n.title)}</h2>
             <p>${safe(n.stage)} • ${safe(n.time)}</p>
           </div>
@@ -1124,9 +1145,10 @@
   const morningCount=()=>['calouros_1','elite_1','arcadas_1','favor_clara','biblioteca_m'].filter(k=>save.visited.includes(k)).length;
   const afternoonCount=()=>['clara_retorno','maya_tarde','dorm_tarde','grupo_conversa',...CAST.flatMap(c=>['pessoal_'+c.id,'cotidiano_'+c.id])].filter(k=>save.visited.includes(k)).length;
   const MAP_PLACES=[['gate','Portões / recepção',50,91],['male','Dormitório masculino',16,70],['female','Dormitório feminino',83,70],['single','Alojamento individual',50,76],['patio','Pátio central',50,51],['stairs','Escadarias',17,48],['library','Biblioteca',16,25],['arcade','Arcadas',83,47],['vip','Área VIP',83,25],['arena','Pavilhão B / arena',50,27],['office','Reitoria',50,9],['food','Refeitório',16,9],['tower','Torre Norte',83,9]];
-  const scenePlace=k=>SCENES[k]?.place|| (/^dorm_(pre|pos)/.test(k)?(save.flags.dorm_m?'male':save.flags.dorm_f?'female':'single'):k==='end'?(save.flags.dorm_m?'male':save.flags.dorm_f?'female':'single'):k==='chegada_campus'||k==='dorm_escolha'?'gate':k==='dorm_m'?'male':k==='dorm_f'?'female':k==='dorm_ind'?'single':k==='dorm_tarde'||k==='tarde_7'?(save.flags.dorm_m?'male':save.flags.dorm_f?'female':'single'):k.startsWith('calouros')||k==='favor_clara'?'stairs':k.startsWith('elite')?'vip':k.startsWith('arcadas')?'arcade':k.startsWith('arena')?'arena':k==='biblioteca_m'||k==='maya_tarde'?'library':/^tarde_[234]$/.test(k)?'office':/^tarde_[56]$/.test(k)?'food':k.startsWith('festa')||k==='end'?'tower':k.startsWith('explorar')||k==='clara_retorno'||k==='tarde_1'?'patio':null);
+  const scenePlace=k=>k.startsWith('c1_')&&SCENES[k]?.stage==='DORMITÓRIO'?(save.flags.dorm_m?'male':save.flags.dorm_f?'female':'single'):SCENES[k]?.place|| (/^dorm_(pre|pos)/.test(k)?(save.flags.dorm_m?'male':save.flags.dorm_f?'female':'single'):k==='end'?(save.flags.dorm_m?'male':save.flags.dorm_f?'female':'single'):k==='chegada_campus'||k==='dorm_escolha'?'gate':k==='dorm_m'?'male':k==='dorm_f'?'female':k==='dorm_ind'?'single':k==='dorm_tarde'||k==='tarde_7'?(save.flags.dorm_m?'male':save.flags.dorm_f?'female':'single'):k.startsWith('calouros')||k==='favor_clara'?'stairs':k.startsWith('elite')?'vip':k.startsWith('arcadas')?'arcade':k.startsWith('arena')?'arena':k==='biblioteca_m'||k==='maya_tarde'?'library':/^tarde_[234]$/.test(k)?'office':/^tarde_[56]$/.test(k)?'food':k.startsWith('festa')||k==='end'?'tower':k.startsWith('explorar')||k==='clara_retorno'||k==='tarde_1'?'patio':null);
   function campusPositions(){
     const k=save.node, here=scenePlace(k); if(!here)return {};
+    if(isC1()){const pos={};for(const id of SCENES[k]?.people||[])if(ALL_CAST.some(c=>c.id===id))pos[id]=here;return {...pos,player:here};}
     let pos={clara:'stairs',luka:'stairs',maya:'arcade',otavio:'arcade',matteo:'vip',zoe:'vip'};
     if(k==='dorm_m')Object.assign(pos,{luka:'male',otavio:'male'});
     if(k==='dorm_f')Object.assign(pos,{clara:'female',maya:'female'});
@@ -1152,11 +1174,11 @@
   }
   function mapView(){
     if(!save){menu();return;} screen='map';drawerOpen=false;
-    const positions=campusPositions(), selected=MAP_PLACES.find(p=>p[0]===mapSelected), names=id=>id==='player'?getFirstName(save.perfil.nome)+' (você)':getFirstName(CAST.find(x=>x.id===id)?.name||id);
+    const positions=campusPositions(), selected=MAP_PLACES.find(p=>p[0]===mapSelected), names=id=>id==='player'?getFirstName(save.perfil.nome)+' (você)':getFirstName(ALL_CAST.find(x=>x.id===id)?.name||id);
     const choices=SCENES[save.node]?.choices||[];
-    const access=selected&&SCENES[save.node]?.hub?choices.map((c,i)=>({c,i})).filter(({c})=>scenePlace(c.to)===selected[0]&&evaluateChoice(c).visible&&evaluateChoice(c).enabled):[];
+    const access=selected&&(SCENES[save.node]?.hub||SCENES[save.node]?.freeHub190)?choices.map((c,i)=>({c,i})).filter(({c})=>scenePlace(c.to)===selected[0]&&evaluateChoice(c).visible&&evaluateChoice(c).enabled):[];
     const scroll=document.querySelector('.map-viewport'); const oldX=scroll?.scrollLeft||0,oldY=scroll?.scrollTop||0;
-    layout(`<main class="play-view"><div class="play-content"><div class="kicker">GODOLKIN // GUIA DO CAMPUS</div><h2>Mapa da universidade</h2><p class="fine">${safe(SCENES[save.node]?.time)} · Localização narrativa do grupo. Toque em um prédio.</p><div class="map-tools"><button data-map-zoom="-1" aria-label="Diminuir zoom">−</button><span>${Math.round(mapZoom*100)}% · Arraste para navegar</span><button data-map-zoom="1" aria-label="Aumentar zoom">+</button></div><div class="map-viewport"><div class="campus-map campus-illustrated ${scenePlace(save.node)==='tower'?'map-night':SCENES[save.node]?.hub==='afternoon'?'map-afternoon':''}" style="width:${mapZoom*100}%;height:${Math.round(mapZoom*540)}px">${mapArt()}${MAP_PLACES.map(([id,label,x,y])=>{const people=Object.keys(positions).filter(k=>positions[k]===id);return `<button class="campus-pin ${people.includes('player')?'here':''} ${mapSelected===id?'selected':''}" data-map-pin="${id}" style="left:${x}%;top:${y}%"><span>${safe(label)}</span><small>${people.map(k=>`<i class="map-avatar" style="--pin-color:${MAP_COLORS[k]}" title="${safe(names(k))}">${safe(k==='player'?'P':k==='matteo'?'Mt':k==='maya'?'My':names(k).slice(0,1))}</i>`).join('')||'◇'}</small></button>`}).join('')}</div></div><section class="map-detail"><h3>${selected?safe(selected[1]):'Onde está o grupo?'}</h3>${(selected?Object.entries(positions).filter(([k,v])=>v===selected[0]):Object.entries(positions)).map(([k,v])=>`<div class="map-person"><b><i class="map-avatar" style="--pin-color:${MAP_COLORS[k]}">${safe(k==='player'?'P':k==='matteo'?'Mt':k==='maya'?'My':names(k).slice(0,1))}</i> ${safe(names(k))}</b><span>${safe(MAP_PLACES.find(p=>p[0]===v)?.[1])}</span></div>`).join('')||'<p>Nenhuma localização conhecida neste ponto da história.</p>'}${access.map(({c,i})=>`<button class="choice" data-map-choice="${i}">${safe(c.label)} ↗</button>`).join('')}${selected&&!access.length?'<p class="fine">Deslocamento disponível apenas nos intervalos e destinos liberados.</p>':''}</section><button class="primary" data-action="resume">← VOLTAR À HISTÓRIA</button></div></main>`);
+    layout(`<main class="play-view"><div class="play-content"><div class="kicker">GODOLKIN // GUIA DO CAMPUS</div><h2>Mapa da universidade</h2><p class="fine">${safe(SCENES[save.node]?.time)} · Localização narrativa do grupo. Toque em um prédio.</p><div class="map-tools"><button data-map-zoom="-1" aria-label="Diminuir zoom">−</button><span>${Math.round(mapZoom*100)}% · Arraste para navegar</span><button data-map-zoom="1" aria-label="Aumentar zoom">+</button></div><div class="map-viewport"><div class="campus-map campus-illustrated ${scenePlace(save.node)==='tower'?'map-night':SCENES[save.node]?.hub==='afternoon'?'map-afternoon':''}" style="width:${mapZoom*100}%;height:${Math.round(mapZoom*540)}px">${mapArt()}${MAP_PLACES.map(([id,label,x,y])=>{const people=Object.keys(positions).filter(k=>positions[k]===id);return `<button class="campus-pin ${people.includes('player')?'here':''} ${mapSelected===id?'selected':''}" data-map-pin="${id}" style="left:${x}%;top:${y}%"><span>${safe(label)}</span><small>${people.map(k=>`<i class="map-avatar" style="--pin-color:${MAP_COLORS[k]||'#a7abb4'}" title="${safe(names(k))}">${safe(k==='player'?'P':k==='matteo'?'Mt':k==='maya'?'My':names(k).slice(0,1))}</i>`).join('')||'◇'}</small></button>`}).join('')}</div></div><section class="map-detail"><h3>${selected?safe(selected[1]):'Onde está o grupo?'}</h3>${(selected?Object.entries(positions).filter(([k,v])=>v===selected[0]):Object.entries(positions)).map(([k,v])=>`<div class="map-person"><b><i class="map-avatar" style="--pin-color:${MAP_COLORS[k]||'#a7abb4'}">${safe(k==='player'?'P':k==='matteo'?'Mt':k==='maya'?'My':names(k).slice(0,1))}</i> ${safe(names(k))}</b><span>${safe(MAP_PLACES.find(p=>p[0]===v)?.[1])}</span></div>`).join('')||'<p>Nenhuma localização conhecida neste ponto da história.</p>'}${access.map(({c,i})=>`<button class="choice" data-map-choice="${i}">${safe(c.label)} ↗</button>`).join('')}${selected&&!access.length?'<p class="fine">Deslocamento disponível apenas nos intervalos e destinos liberados.</p>':''}</section><button class="primary" data-action="resume">← VOLTAR À HISTÓRIA</button></div></main>`);
     const viewport=document.querySelector('.map-viewport');if(viewport){viewport.scrollLeft=oldX;viewport.scrollTop=oldY;}
   }
 
@@ -1179,9 +1201,9 @@
 
     layout(`<main class="panel-view">
       <div class="panel">
-        <div class="kicker">PAINEL OFICIAL VOUGHT+ // ATUALIZAÇÃO EM TEMPO REAL</div>
+        <div class="kicker">PAINEL OFICIAL VOUGHT+ // CLASSIFICAÇÃO</div>
         <h1>Ranking Oficial (#1 – #100)</h1>
-        <p class="fine">A classificação oficial dos 100 melhores estudantes da Universidade Godolkin. Suas decisões na Arena, diante dos patrocinadores e nos eventos do campus fazem você subir ou cair em tempo real.</p>
+        <p class="fine">A classificação oficial dos 100 melhores estudantes da Universidade Godolkin. No Capítulo I, a classificação é atualizada no fechamento semanal. As posições dos colegas também podem mudar.</p>
 
         <div class="rank-hero-card">
           <div>
@@ -1219,7 +1241,7 @@
             <tbody>
               ${filtered.map(row => {
                 const rowCls = row.isPlayer ? 'is-player' : row.castId ? 'is-cast' : row.missing ? 'is-missing' : '';
-                const deltaTag = row.isPlayer && row.delta !== 0
+                const deltaTag = row.delta !== 0 && !row.missing
                   ? `<span class="row-delta ${row.delta > 0 ? 'up' : 'down'}">${row.delta > 0 ? `▲ +${row.delta}` : `▼ ${row.delta}`}</span>`
                   : '';
                 return `<tr class="${rowCls}" ${row.castId ? `data-open-cast="${row.castId}" style="cursor:pointer" title="Clique para ver dossiê"` : ''}>
@@ -1507,7 +1529,7 @@
   let phoneApp='home', phoneContact='';
   const phoneApps=[['messages','✉','Mensagens'],['feed','V+','Vought+'],['contacts','☷','Contatos'],['map','▧','Mapa'],['agenda','◷','Agenda'],['ranking','★','Ranking'],['news','▤','Notícias'],['files','▣','Arquivos'],['profile','◉','Perfil']];
   const phoneReady=()=>save?.visited?.includes('chegada_campus');
-  const reputation=()=>{const f=save.flags||{}, p=phoneData(); const rank=save.perfil.ranking_campus; const count=ks=>ks.filter(k=>f[k]).length; return {popularidade:clampSocial(22+Math.round((100-rank)/2)+p.posts.length*2+count(['salvou_clara','f5_usou_poder'])*5),aprovacao:clampSocial(35+count(['t2_dir_ambicioso','t2_dir_diplomatico','t3_dir_concordou','ar2_confirmou_zoe'])*12-count(['t2_dir_questionou','f4_zoe_confronto'])*9),credibilidade:clampSocial(40+count(['t4_contou_tudo','f2_matteo_honesto','salvou_clara'])*9+p.replies.filter(r=>r.kind===0).length*3),controversia:clampSocial(10+count(['t2_dir_questionou','ar2_criticou_matteo','f4_zoe_confronto','f2_matteo_desafiou'])*13+p.posts.filter(x=>x.kind===1).length*5)};};
+  const reputation=()=>{if(save?.season190){const a=save.season190.stats;return {popularidade:a.popularidade,aprovacao:a.publica,credibilidade:a.credibilidade,controversia:a.controversia};}const f=save.flags||{}, p=phoneData(); const rank=save.perfil.ranking_campus; const count=ks=>ks.filter(k=>f[k]).length; return {popularidade:clampSocial(22+Math.round((100-rank)/2)+p.posts.length*2+count(['salvou_clara','f5_usou_poder'])*5),aprovacao:clampSocial(35+count(['t2_dir_ambicioso','t2_dir_diplomatico','t3_dir_concordou','ar2_confirmou_zoe'])*12-count(['t2_dir_questionou','f4_zoe_confronto'])*9),credibilidade:clampSocial(40+count(['t4_contou_tudo','f2_matteo_honesto','salvou_clara'])*9+p.replies.filter(r=>r.kind===0).length*3),controversia:clampSocial(10+count(['t2_dir_questionou','ar2_criticou_matteo','f4_zoe_confronto','f2_matteo_desafiou'])*13+p.posts.filter(x=>x.kind===1).length*5)};};
   function phoneData(){return save.phone ||= {read:[],replies:[],likes:[],following:[],posts:[],comments:{}};}
   function phoneMessages(){const v=save.visited, f=save.flags; const m=[]; const add=(id,who,text)=>m.push({id,who,text});
     if(v.includes('chegada_campus'))add('welcome','group','Godolkin: bem-vindos! Confiram a agenda da recepção.');
@@ -1521,18 +1543,20 @@
     if(f.favor_aceito||f.favor_recusado)add('clara3','clara',f.favor_aceito?'Obrigada por me ouvir mais cedo.':'Ainda estou pensando na nossa conversa.');
     if(v.includes('almoco_saida')||v.includes('tarde_6'))add('lunch','group','Otávio: alguém vai passar no dormitório antes da festa?');
     if(v.includes('festa_7'))add('mystery','group','Maya: precisamos conversar sobre o que descobrimos hoje.');
+    if(isC1()){add('c1_calendar','group','O portal publicou a agenda da primeira semana.');if(v.includes('c1_free_intro'))add('c1_clubs','group','Clara: clubes abertos nesta semana. Quem vai aparecer?');if(f.c1_promise)add('c1_promise','otavio','Valeu pelo apoio ao curta! A apresentação será na quarta semana.');if(v.includes('c1_nicolas'))add('c1_nicolas','group','Maya: registrei a inconsistência da transferência. Vamos separar fatos e hipóteses.');}
     return m;
   }
   const phoneReplyOptions={"welcome": ["Valeu! Vou conferir a agenda.", "Onde fica a recepção?", "Vou me organizar por aqui."], "clara1": ["Mais ou menos. Esse campus é enorme.", "Já sim! Valeu por perguntar.", "Ainda estou explorando, depois te conto."], "luka1": ["Sim! Parece que estamos num anúncio.", "Achei interessante, até.", "Só quero saber quando acaba."], "maya1": ["Valeu pela dica. Gosto de lugares tranquilos.", "Talvez eu passe por lá mais tarde.", "Por enquanto vou ficar no pátio."], "otavio1": ["Boa ideia! Podemos almoçar juntos.", "Valeu pelo convite, vou ver meu horário.", "Hoje vou almoçar por conta própria."], "zoe1": ["Até a Torre Norte, então.", "Prefiro que me conheçam aos poucos.", "Ainda não decidi se vou."], "matteo1": ["Estou me adaptando. Obrigado por perguntar.", "Interessante ouvir isso de você.", "Ainda estou formando minha opinião."], "clara2": ["Fico feliz que esteja bem.", "Foi uma decisão de equipe.", "Podemos conversar sobre isso depois."], "clara3": ["Também fiquei pensando nisso.", "Espero que entenda minha decisão.", "Podemos conversar com calma depois."], "lunch": ["Vou passar no quarto antes da festa.", "Ainda tenho algumas coisas para fazer.", "Encontro vocês mais tarde."], "mystery": ["Concordo. Vamos conversar com calma.", "Precisamos separar fatos de rumores.", "Prefiro deixar essa conversa para amanhã."]};
   const replyOptions=m=>phoneReplyOptions[m.id]||["Entendi.","Vamos conversar depois."];
   const phoneName=id=>id==='group'?'Grupo Godolkin':CAST.find(c=>c.id===id)?.name||id;
   const unreadPhone=()=>phoneReady()?phoneMessages().filter(m=>!phoneData().read.includes(m.id)).length:0;
-  function feedPosts(){const v=save.visited,f=save.flags;const posts=[{id:'welcome',name:'Godolkin Oficial',text:'Bem-vindos à nova turma! A avaliação acontece no Pavilhão B.',likes:2486},{id:'m0',name:'Matteo Valença',text:'Novo semestre. O trabalho continua, mesmo longe das câmeras.',likes:12800},{id:'z0',name:'Zoe Lee',text:'Boa sorte aos novos estudantes. Primeiras impressões importam.',likes:8294}];if(v.includes('arena_2'))posts.push({id:'arena',name:'Godolkin Oficial',text:f.salvou_clara?'A avaliação dos calouros chamou atenção pela cooperação entre estudantes.':'A avaliação dos calouros foi concluída. Acompanhem o ranking oficial.',likes:1300});if(v.includes('festa_1'))posts.push({id:'tower',name:'Clara Vance',text:'A Torre Norte está lotada. Será que alguém veio só pela conversa?',likes:482});return [...posts,...phoneData().posts.map((p,i)=>({id:'player'+i,name:save.perfil.nome,text:p.text,likes:12+i*3}))].reverse();}
+  function feedPosts(){const v=save.visited,f=save.flags;const posts=[{id:'welcome',name:'Godolkin Oficial',text:'Bem-vindos à nova turma! A avaliação acontece no Pavilhão B.',likes:2486},{id:'m0',name:'Matteo Valença',text:'Novo semestre. O trabalho continua, mesmo longe das câmeras.',likes:12800},{id:'z0',name:'Zoe Lee',text:'Boa sorte aos novos estudantes. Primeiras impressões importam.',likes:8294}];if(v.includes('arena_2'))posts.push({id:'arena',name:'Godolkin Oficial',text:f.salvou_clara?'A avaliação dos calouros chamou atenção pela cooperação entre estudantes.':'A avaliação dos calouros foi concluída. Acompanhem o ranking oficial.',likes:1300});if(v.includes('c1_rank'))posts.push({id:'c1_week',name:'Godolkin Oficial',text:'Resultados da primeira semana disponíveis no ranking oficial.',likes:1530});if(v.includes('c1_announcement'))posts.push({id:'c1_challenge',name:'Godolkin Oficial',text:'O Desafio de Ascensão começa na próxima semana.',likes:2847});if(v.includes('festa_1'))posts.push({id:'tower',name:'Clara Vance',text:'A Torre Norte está lotada. Será que alguém veio só pela conversa?',likes:482});return [...posts,...phoneData().posts.map((p,i)=>({id:'player'+i,name:save.perfil.nome,text:p.text,likes:12+i*3}))].reverse();}
   function phoneView(){if(!phoneReady()){game();return;}screen='phone';drawerOpen=false;const p=phoneData(), msgs=phoneMessages(), rep=reputation();const btn=(label,attr)=>`<button class="phone-btn" ${attr}>${safe(label)}</button>`;let content='';
-    if(phoneApp==='home')content=`<h2>${safe(SCENES[save.node]?.time||'Godolkin')}</h2><p>Primeiro dia · Godolkin</p><div class="phone-grid">${phoneApps.map(([id,icon,name])=>`<button data-phone-app="${id}"><strong>${icon}</strong>${name}${id==='messages'&&unreadPhone()?` <small>${unreadPhone()}</small>`:''}</button>`).join('')}</div>`;
-    else if(phoneApp==='messages'){if(!phoneContact){const latest=[...new Map(msgs.map(m=>[m.who,m])).values()].reverse();content=`<div class="phone-app-title"><h2>Conversas</h2><small>${unreadPhone()} não lidas</small></div>`+latest.map(m=>`<button class="phone-thread" data-phone-contact="${m.who}"><span class="phone-avatar">${safe(phoneName(m.who).slice(0,1))}</span><span class="thread-body"><b>${safe(phoneName(m.who))}</b><span>${safe(m.text)}</span></span>${msgs.some(x=>x.who===m.who&&!p.read.includes(x.id))?'<small>●</small>':''}</button>`).join('');}else content=`<div class="chat-head"><span class="phone-avatar">${safe(phoneName(phoneContact).slice(0,1))}</span><div><h3>${safe(phoneName(phoneContact))}</h3><small>Godolkin Mobile</small></div></div><div class="chat-date">Primeiro dia · Godolkin</div>`+msgs.filter(m=>m.who===phoneContact).map(m=>{const r=p.replies.find(x=>x.id===m.id);return `<div class="phone-message">${safe(m.text)}<small>Recebida</small></div>${r?`<div class="phone-message outgoing">${safe(r.text)}<small>Enviada ✓</small></div>`:`<div class="phone-actions"><small>ESCOLHA UMA RESPOSTA</small>${replyOptions(m).map((t,i)=>btn(t,`data-phone-reply="${m.id}:${i}"`)).join('')}</div>`}`;}).join('')+btn('‹ Conversas','data-phone-app="messages"');}
+    if(phoneApp==='home')content=`<h2>${safe(SCENES[save.node]?.time||'Godolkin')}</h2><p>${isC1()?'Semana 1':'Primeiro dia'} · Godolkin</p><div class="phone-grid">${phoneApps.map(([id,icon,name])=>`<button data-phone-app="${id}"><strong>${icon}</strong>${name}${id==='messages'&&unreadPhone()?` <small>${unreadPhone()}</small>`:''}</button>`).join('')}</div>`;
+    else if(phoneApp==='messages'){if(!phoneContact){const latest=[...new Map(msgs.map(m=>[m.who,m])).values()].reverse();content=`<div class="phone-app-title"><h2>Conversas</h2><small>${unreadPhone()} não lidas</small></div>`+latest.map(m=>`<button class="phone-thread" data-phone-contact="${m.who}"><span class="phone-avatar">${safe(phoneName(m.who).slice(0,1))}</span><span class="thread-body"><b>${safe(phoneName(m.who))}</b><span>${safe(m.text)}</span></span>${msgs.some(x=>x.who===m.who&&!p.read.includes(x.id))?'<small>●</small>':''}</button>`).join('');}else content=`<div class="chat-head"><span class="phone-avatar">${safe(phoneName(phoneContact).slice(0,1))}</span><div><h3>${safe(phoneName(phoneContact))}</h3><small>Godolkin Mobile</small></div></div><div class="chat-date">${isC1()?'Semana 1':'Primeiro dia'} · Godolkin</div>`+msgs.filter(m=>m.who===phoneContact).map(m=>{const r=p.replies.find(x=>x.id===m.id);return `<div class="phone-message">${safe(m.text)}<small>Recebida</small></div>${r?`<div class="phone-message outgoing">${safe(r.text)}<small>Enviada ✓</small></div>`:`<div class="phone-actions"><small>ESCOLHA UMA RESPOSTA</small>${replyOptions(m).map((t,i)=>btn(t,`data-phone-reply="${m.id}:${i}"`)).join('')}</div>`}`;}).join('')+btn('‹ Conversas','data-phone-app="messages"');}
     else if(phoneApp==='feed')content=`<div class="phone-app-title feed-brand"><h2>VOUGHT<span>+</span></h2><small>Campus • Feed</small></div><div class="phone-compose"><textarea id="phone-post" maxlength="240" placeholder="Compartilhe algo sobre seu dia"></textarea>${btn('Publicar','data-phone-publish="1"')}</div>`+feedPosts().map(x=>`<article class="phone-post"><div class="post-author"><span class="phone-avatar">${safe(x.name.slice(0,1))}</span><div><b>${safe(x.name)}</b><small>Campus · Primeiro dia</small></div></div><p>${safe(x.text)}</p>${btn(`${p.likes.includes(x.id)?'♥':'♡'} ${x.likes+(p.likes.includes(x.id)?1:0)}`,`data-phone-like="${x.id}"`)}<div>${(p.comments[x.id]||[]).map(t=>`<p class="fine">${safe(save.perfil.nome)}: ${safe(t)}</p>`).join('')}</div><input id="comment-${x.id}" maxlength="120" placeholder="Comentar">${btn('Enviar',`data-phone-comment="${x.id}"`)}</article>`).join('');
     else if(phoneApp==='contacts')content=CAST.filter(c=>msgs.some(m=>m.who===c.id)).map(c=>`<article class="phone-post"><b>${safe(c.name)}</b>${btn(p.following.includes(c.id)?'Seguindo':'Seguir',`data-phone-follow="${c.id}"`)}${btn('Mensagem',`data-phone-contact="${c.id}"`)}</article>`).join('')||'<p>Conheça alunos para desbloquear contatos.</p>';
+    else if(phoneApp==='agenda'&&isC1())content=`<p>Semana 1 · Terça e sexta: períodos livres.</p>${btn('Abrir portal acadêmico','data-action="academic190"')}`;
     else if(phoneApp==='agenda')content=['08:15 — Recepção','08:30 — Dormitórios e exploração','10:00 — Avaliação','12:00 — Almoço','14:10 — Aula inaugural','16:30 — Intervalo','22:30 — Torre Norte'].map(t=>`<p>${safe(t)}</p>`).join('');
     else if(phoneApp==='news')content=feedPosts().filter(x=>x.name==='Godolkin Oficial').map(x=>`<article class="phone-post">${safe(x.text)}</article>`).join('');
     else if(phoneApp==='files')content=`<p>F-01 · ${save.visited.includes('festa_7')?'Código registrado':'Acesso restrito'}</p>${btn('Abrir arquivo F-01','data-action="investigation"')}`;
@@ -1569,7 +1593,7 @@
         </div>
         <div class="torn-quote-box"><p>“Eles nos criaram para serem heróis na TV. Ninguém perguntou o que acontece quando desligam as câmeras.”</p><span class="torn-quote-watermark">V7</span></div>
         <div class="button-row">
-          <button class="primary" data-action="ranking">VER RANKING OFICIAL (#1–#100)</button>
+          <button class="primary" data-action="start190">INICIAR CAPÍTULO I ›</button><button class="secondary" data-action="ranking">VER RANKING OFICIAL (#1–#100)</button>
           <button class="secondary" data-action="export">EXPORTAR SAVE DO PRÓLOGO</button><button class="secondary" data-action="gallery">GALERIA DE FINAIS</button><button class="secondary" data-action="acts">REVISITAR ATOS</button>
           <button class="secondary" data-action="journal">DIÁRIO E DECISÕES</button>
           <button class="secondary" data-action="cast">VER RELAÇÕES COM ALUNOS</button>
@@ -1587,10 +1611,10 @@
     'O Pacto':'Uma mensagem de Maya chega ao grupo: “Amanhã conversamos. Sem pressa.” Luka reage com um lembrete da aula, Clara reclama do horário e Otávio deseja boa noite. Você deixa o telefone de lado. A história do sexto colocado não terminou, mas ninguém precisa resolvê-la sozinho.',
     'A Anomalia':'O portal acadêmico envia um aviso de revisão cadastral. Há uma referência ao código F-01 junto à sua matrícula. A tela não explica por quê. Você registra a dúvida e decide pedir esclarecimentos quando o dia amanhecer.'
   };
-  function epilogueHtml(result){return `<section class="extra-panel epilogue"><div class="kicker">EPÍLOGO · ${safe(result[0])}</div><p>${safe(END_EPILOGUES[result[0]]||result[2])}</p><p class="fine">O Capítulo I ainda não está disponível.</p></section>`;}
+  function epilogueHtml(result){return `<section class="extra-panel epilogue"><div class="kicker">EPÍLOGO · ${safe(result[0])}</div><p>${safe(END_EPILOGUES[result[0]]||result[2])}</p><p class="fine">O Capítulo I está disponível após o resultado do prólogo.</p></section>`;}
   function newPanel(which,title,body){screen=which;drawerOpen=false;layout(`<main class="panel-view"><div class="panel"><div class="kicker">GODOLKIN // ${safe(title.toUpperCase())}</div><h1>${safe(title)}</h1>${body}<div class="button-row"><button class="primary" data-action="${save?'resume':'menu'}">${save?'VOLTAR À HISTÓRIA':'MENU PRINCIPAL'}</button></div></div></main>`);}
   function dialogues(){if(!save){menu();return;}const log=save.dialogueLog||[], n=SCENES[save.node], recorded=log.map(x=>`<details class="extra-panel"><summary>${safe(x.title)} · ${safe(x.time)}</summary>${x.player?.kind==='speech'?`<div class="line spoken protagonist-line"><strong>${safe(getFirstName(save.perfil.nome))} · VOCÊ</strong><span>— ${safe(x.player.text)}</span></div>`:''}${x.parts.map(formatNarrative).join('')}<p class="fine">${x.kind==='speech'?'Sua fala':'Sua escolha'}: ${safe(x.choice)}</p></details>`).reverse().join('');const older=(save.history||[]).slice(0,Math.max(0,(save.history||[]).length-log.length));newPanel('dialogues','Histórico de diálogos',`<p class="fine">Texto das cenas registrado no momento da escolha. Partidas anteriores à 0.18.0 mantêm apenas as escolhas antigas.</p>${recorded||'<p>Nenhuma conversa registrada nesta versão ainda.</p>'}${older.length?`<details class="extra-panel"><summary>Escolhas anteriores à atualização (${older.length})</summary>${older.map(h=>`<p>${safe(h.time)} · ${safe(h.label)}</p>`).join('')}</details>`:''}`);}
-  function investigation(){if(!save){menu();return;}const f=save.flags||{},v=save.visited||[], facts=[],questions=[];if(v.includes('tarde_6')||v.includes('festa_7')){facts.push('O sexto colocado deixou de constar como ativo no ranking. A universidade anunciou uma transferência. Maya identificou inconsistências nos registros.');questions.push('Qual é a situação real do estudante?');}if(v.includes('festa_7')){facts.push('Maya encontrou uma referência ao código F-01. Seu significado não está confirmado.');questions.push('O que significa F-01 e por que aparece nos registros?');}if(f.t3_dir_perguntou_transf)questions.push('O que a reitoria pode esclarecer sobre as transferências?');if(f.detectou_espiao)questions.push('A impressão de estar sendo observado tem alguma relação com o caso?');newPanel('investigation','Arquivo F-01',`<p class="fine">Somente informações conhecidas nesta partida. Hipóteses não são provas.</p><section class="extra-panel"><h2>Fatos registrados</h2>${facts.map(x=>`<p>• ${safe(x)}</p>`).join('')||'<p>Nenhum registro disponível neste ponto da história.</p>'}</section><section class="extra-panel"><h2>Perguntas em aberto</h2>${questions.map(x=>`<p>• ${safe(x)}</p>`).join('')||'<p>Ainda não há perguntas registradas.</p>'}</section>`);}
+  function investigation(){if(!save){menu();return;}const f=save.flags||{},v=save.visited||[], facts=[],questions=[];if(v.includes('tarde_6')||v.includes('festa_7')){facts.push('O sexto colocado deixou de constar como ativo no ranking. A universidade anunciou uma transferência. Maya identificou inconsistências nos registros.');questions.push('Qual é a situação real do estudante?');}if(v.includes('festa_7')){facts.push('Maya encontrou uma referência ao código F-01. Seu significado não está confirmado.');questions.push('O que significa F-01 e por que aparece nos registros?');}if(v.includes('c1_nicolas')){facts.push('O nome do sexto colocado é Nicolas Avelar. O comunicado de transferência não coincide com o registro acadêmico.');questions.push('Por que a transferência não está concluída?');}if(v.includes('c1_otavio_history'))facts.push('Otávio relatou ter recebido acompanhamento de Sloane no primeiro ano.');if(f.t3_dir_perguntou_transf)questions.push('O que a reitoria pode esclarecer sobre as transferências?');if(f.detectou_espiao)questions.push('A impressão de estar sendo observado tem alguma relação com o caso?');newPanel('investigation','Arquivo F-01',`<p class="fine">Somente informações conhecidas nesta partida. Hipóteses não são provas.</p><section class="extra-panel"><h2>Fatos registrados</h2>${facts.map(x=>`<p>• ${safe(x)}</p>`).join('')||'<p>Nenhum registro disponível neste ponto da história.</p>'}</section><section class="extra-panel"><h2>Perguntas em aberto</h2>${questions.map(x=>`<p>• ${safe(x)}</p>`).join('')||'<p>Ainda não há perguntas registradas.</p>'}</section>`);}
   function convictions(){if(!save){menu();return;}newPanel('convictions','Convicções do protagonista',`<p class="fine">Tendências narrativas, não notas de caráter. As decisões da história modificam os eixos.</p>${AXES.map(([id,a,b])=>{const val=save.convictions?.[id]||0;return `<div class="extra-panel"><div class="axis-label"><span>${safe(a)}</span><span>${safe(b)}</span></div><div class="axis-track"><i style="left:${50+val*2.5}%"></i></div><p class="fine">${val===0?'Em aberto':safe(val>0?b:a)}</p></div>`}).join('')}`);}
   function galleryView(){if(save?.node==='end'){recordEnding();store();}const unlocked=localRead(GALLERY_KEY,{});newPanel('gallery','Galeria de finais',`<p class="fine">${Object.keys(END_EPILOGUES).filter(k=>unlocked[k]).length}/6 finais descobertos neste navegador.</p>${Object.keys(END_EPILOGUES).map(k=>`<section class="extra-panel"><h2>${unlocked[k]?safe(k):'🔒 Final ainda não descoberto'}</h2>${unlocked[k]?`<p>${safe(END_EPILOGUES[k])}</p>`:''}</section>`).join('')}`);}
   function actsView(){if(!save){menu();return;}newPanel('acts','Atos e pontos de salvamento',`<p class="fine">Revisite um ponto registrado em outro slot vazio. O progresso da partida original não será sobrescrito. Atos de saves antigos não têm cópias retroativas.</p>${Object.entries(ACTS).map(([id,title])=>`<div class="extra-panel"><h2>${safe(title)}</h2><p class="fine">${save.checkpoints?.[id]?'Ponto salvo':'Ainda não registrado nesta versão'}</p>${save.checkpoints?.[id]?`<button class="secondary" data-replay-act="${id}">Revisitar em novo slot</button>`:''}</div>`).join('')}`);}
@@ -1635,7 +1659,8 @@
   }
 
   function render() {
-    if (screen === 'creator') creator();
+    if(screen==='profile190')seasonPanel190();else if(screen==='mutation190')mutation190();else if(screen==='academic190')academic190();else if(screen==='chains190')chains190();else if(screen==='people190')people190();else if(screen==='chapterEnd190')chapterEnd190();
+    else if (screen === 'creator') creator();
     else if (screen === 'game') game();
     else if (screen === 'phone') phoneView();
     else if (screen === 'map') mapView();
@@ -1701,7 +1726,7 @@
     if(btn.dataset.readingToggle){const k=btn.dataset.readingToggle;if(['immersive','notices'].includes(k))readingPrefs[k]=!readingPrefs[k];localWrite(PREF_KEY,readingPrefs);readingView();return;}
     if(btn.dataset.replayAct){restoreAct(btn.dataset.replayAct);return;}
 
-    if(phoneReady() && Object.keys(btn.dataset).some(k=>k.startsWith('phone'))){const d=btn.dataset,p=phoneData();if(d.phoneApp){phoneContact='';if(d.phoneApp==='map'){mapSelected=null;mapView();return;}if(d.phoneApp==='ranking'){rankingView();return;}phoneApp=d.phoneApp;}if(d.phoneContact){phoneContact=d.phoneContact;phoneApp='messages';for(const m of phoneMessages().filter(m=>m.who===phoneContact))if(!p.read.includes(m.id))p.read.push(m.id);}if(d.phoneReply){const [id,k]=d.phoneReply.split(':'),m=phoneMessages().find(x=>x.id===id);if(m&&!p.replies.some(x=>x.id===id)){const kind=Number(k),text=replyOptions(m)[kind];if(typeof text!=='string')return;p.replies.push({id,kind,text});if(m.who!=='group'){const a=socialFor(m.who);a.trust=clampSocial(a.trust+(kind===0?1:0));}}}if(d.phoneLike){p.likes=p.likes.includes(d.phoneLike)?p.likes.filter(x=>x!==d.phoneLike):[...p.likes,d.phoneLike];}if(d.phoneFollow){p.following=p.following.includes(d.phoneFollow)?p.following.filter(x=>x!==d.phoneFollow):[...p.following,d.phoneFollow];}if(d.phonePublish){const t=document.getElementById('phone-post')?.value.trim();if(t&&p.posts.length<20)p.posts.push({text:t.slice(0,240),kind:0});}if(d.phoneComment){const t=document.getElementById('comment-'+d.phoneComment)?.value.trim();const list=p.comments[d.phoneComment]||=[];if(t&&list.length<10)list.push(t.slice(0,120));}store();phoneView();return;}
+    if(phoneReady() && Object.keys(btn.dataset).some(k=>k.startsWith('phone'))){const d=btn.dataset,p=phoneData();if(d.phoneApp){phoneContact='';if(d.phoneApp==='map'){mapSelected=null;mapView();return;}if(d.phoneApp==='ranking'){rankingView();return;}phoneApp=d.phoneApp;}if(d.phoneContact){phoneContact=d.phoneContact;phoneApp='messages';for(const m of phoneMessages().filter(m=>m.who===phoneContact))if(!p.read.includes(m.id))p.read.push(m.id);}if(d.phoneReply){const [id,k]=d.phoneReply.split(':'),m=phoneMessages().find(x=>x.id===id);if(m&&!p.replies.some(x=>x.id===id)){const kind=Number(k),text=replyOptions(m)[kind];if(typeof text!=='string')return;p.replies.push({id,kind,text});if(m.who!=='group'){const a=socialFor(m.who);a.trust=clampSocial(a.trust+(kind===0?1:0));}}}if(d.phoneLike){p.likes=p.likes.includes(d.phoneLike)?p.likes.filter(x=>x!==d.phoneLike):[...p.likes,d.phoneLike];}if(d.phoneFollow){p.following=p.following.includes(d.phoneFollow)?p.following.filter(x=>x!==d.phoneFollow):[...p.following,d.phoneFollow];}if(d.phonePublish){const t=document.getElementById('phone-post')?.value.trim();if(t&&p.posts.length<20){p.posts.push({text:t.slice(0,240),kind:0});if(isC1()&&!save.season190.firstPost){save.season190.firstPost=true;save.season190.stats.popularidade=clampSocial(save.season190.stats.popularidade+1);save.season190.stats.midia=clampSocial(save.season190.stats.midia+1);}}}if(d.phoneComment){const t=document.getElementById('comment-'+d.phoneComment)?.value.trim();const list=p.comments[d.phoneComment]||=[];if(t&&list.length<10)list.push(t.slice(0,120));}store();phoneView();return;}
     if (btn.hasAttribute('data-rank-filter')) {
       rankingFilter = btn.dataset.rankFilter;
       rankingView();
@@ -1763,6 +1788,13 @@
     }
 
     switch (btn.dataset.action) {
+      case 'start190': start190();break;
+      case 'profile190':seasonPanel190();break;
+      case 'mutation190':mutation190();break;
+      case 'academic190':academic190();break;
+      case 'chains190':chains190();break;
+      case 'chainLegacy':chainView();break;
+      case 'people190':people190();break;
       case 'drawer': drawerOpen = !drawerOpen; if (screen === 'menu') menu(true); else render(); break;
       case 'menu': menu(); break;
       case 'new':
@@ -1790,8 +1822,8 @@
       case 'gallery': galleryView(); break;
       case 'acts': actsView(); break;
       case 'reading': readingView(); break;
-      case 'chain': chainView(); break;
-      case 'cast': castView(); break;
+      case 'chain': isC1()?chains190():chainView(); break;
+      case 'cast': isC1()?people190():castView(); break;
       case 'slots': slotsView(); break;
       case 'end': ending(); break;
       case 'export': exportSave(); break;
