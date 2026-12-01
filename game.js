@@ -1,4 +1,4 @@
-/* Gen V: Campus Godolkin — Motor Jogável V0.19.0
+/* Gen V: Campus Godolkin — Motor Jogável V0.19.1
  * Inclui:
  * - Ranking Oficial Completo (#1 ao #100) com Elenco Principal, 92 NPCs da Universidade e o Protagonista
  * - Aba "RANKING" no Menu Principal e no Drawer com filtros (Top 10, Perto de Você, Calouros, Todos #1–#100)
@@ -383,7 +383,7 @@
   function mutation190(){if(!isC1()){game();return;}const st=init190(),a=st.stats,pod=PODERES.find(p=>p.id===save.perfil.poder_id),skills=POWER_SKILLS[save.perfil.poder_id]||[];newPanel('mutation190','Minha mutação',`<div class="season-intro"><span>NÍVEL I · MANIFESTAÇÃO</span><h2>${safe(pod.nome)}</h2><p>Direção: ${safe(save.flags.c1_specialization||'Ainda não definida')}</p><strong>${a.xp}/100 XP</strong><div class="meter"><i style="width:${Math.min(100,a.xp)}%"></i></div><p>Domínio: ${a.dominio}% · PE: ${st.pe}</p></div><p class="fine">Níveis avançados dependem de oportunidades narrativas futuras.</p>${skills.map((k,i)=>`<div class="s190-entry"><b>${i===0?'✓':'🔒'} ${safe(k)}</b><small>${i===0?'Manifestação disponível':'Nível '+(i+1)+' · capítulos futuros'}</small></div>`).join('')}`);}
   function academic190(){if(!isC1()){game();return;}const st=init190();newPanel('academic190','Portal acadêmico',`<div class="season-intro"><span>SEMANA 1</span><h2>Agenda de Godolkin</h2><p>Desempenho: ${st.stats.academico}%</p></div><details open class="s190-section"><summary>Segunda-feira</summary><p>08:30 Orientação · 10:00 Desenvolvimento de Poderes · 14:00 História dos Supers</p></details><details class="s190-section"><summary>Terça-feira</summary><p>09:00 Psicologia · 11:00 Programa de talentos · 16:00 Atividades livres (${st.free.tue}/2)</p></details><details class="s190-section"><summary>Sexta-feira</summary><p>10:00 Comunicação · 15:00 Clubes (${st.free.fri}/1) · 19:00 Ranking</p></details><h2>Atividades registradas</h2>${[['hart','Desenvolvimento de Poderes'],['reed','História dos Supers'],['sloane','Psicologia Super-Humana'],['blake','Comunicação e Imagem Pública']].map(([k,n])=>`<div class="s190-entry"><b>${n}</b><small>${safe(st.notes[k]||'Pendente')}${Number.isFinite(st.grades?.[k])?' · '+st.grades[k].toFixed(1).replace('.',',')+'/10':''}</small></div>`).join('')}<h2>Compromissos</h2><p>${save.flags.c1_promise?'Apresentação do curta de Otávio · Semana 4 · Pendente':'Nenhum compromisso pessoal assumido.'}</p>`);}
   function chains190(){if(!isC1()){chainView();return;}const st=init190();newPanel('chains190','Reação em Cadeia',`<p class="fine">As consequências ainda não ocorridas permanecem ocultas. Uma cadeia pode ficar aberta por vários capítulos.</p>${Object.values(st.chains).map(c=>`<details class="s190-section" open><summary>${safe(c.title)} · ${c.status==='open'?'Em andamento':'Concluída'}</summary>${c.updates.map(u=>`<p><small>${safe(u.chapter)}</small> · ${safe(u.text)}</p>`).join('')}<p class="fine">Próximos desdobramentos desconhecidos.</p></details>`).join('')||'<p>Nenhuma cadeia nova descoberta.</p>'}<button class="secondary" data-action="chainLegacy">Consultar cadeias do prólogo</button>`);}
-  function people190(){if(!isC1()){castView();return;}const st=init190();newPanel('people190','Pessoas do campus',`<p class="fine">Somente estudantes conhecidos durante a partida. Os demais serão apresentados aos poucos.</p>${ALL_CAST.filter(c=>st.known.includes(c.id)).map(c=>`<details class="s190-section"><summary>${safe(c.name)} · ${safe(c.role.split(' · ')[1])}</summary><p>${safe(c.personality)}</p><p>${safe(c.age)}</p><p>Preferências: ${save.flags['gostos_'+c.id]?safe(c.depth.hobbies.join(' · ')):'Em descoberta'}</p><p>Confiança ${socialFor(c.id).trust}% · Respeito ${socialFor(c.id).respect}% · Afinidade ${save.bonds[c.id]??28}%</p>${st.relationships[c.id]?'<p>Interesse sinalizado · sem compromisso</p>':''}${save.flags['c1_story_'+c.id]?'<p>✓ Atividade pessoal concluída.</p>':''}</details>`).join('')}<h2>Equipe acadêmica</h2>${[['hart','Evelyn Hart','Desenvolvimento de Poderes'],['brinker','William Brinker','Simulação de Campo'],['sloane','Adrian Sloane','Psicologia'],['reed','Nathaniel Reed','História'],['blake','Cassandra Blake','Comunicação'],['rosa','Rosa Martinez','Cafeteria']].filter(([id])=>st.known.includes(id)).map(([id,n,t])=>`<div class="s190-entry"><b>${n}</b><small>${t}</small></div>`).join('')}`);}
+  function people190(){castView();}
   function chapterEnd190(){const st=init190();screen='chapterEnd190';drawerOpen=false;layout(`<main class="panel-view"><div class="panel"><div class="kicker">FIM DO CAPÍTULO I</div><h1>Bem-vindo ao espetáculo</h1><p>Seu progresso foi salvo. Capítulo II — O preço de subir ainda não está disponível.</p><div class="s190-grid"><div class="s190-stat"><small>Ranking</small><b>#${save.perfil.ranking_campus}</b></div><div class="s190-stat"><small>XP da mutação</small><b>${st.stats.xp}</b></div><div class="s190-stat"><small>Atividades concluídas</small><b>${st.free.tue+st.free.fri}</b></div><div class="s190-stat"><small>Cadeias em andamento</small><b>${Object.keys(st.chains).length}</b></div></div><h2>Decisões importantes</h2>${importantDecisionsHtml()}<div class="button-row"><button class="primary" data-action="export">EXPORTAR SAVE</button><button class="secondary" data-action="chains190">Reação em Cadeia</button><button class="secondary" data-action="menu">Menu principal</button></div></div></main>`);}
   function chainStage(def, f) {
     let level = 0;
@@ -509,7 +509,7 @@
     return `<header class="app-header">
       <button class="brand" data-action="menu" aria-label="Menu principal">${wordmark()}</button>
       <div class="header-right">
-        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC1()?'CAPÍTULO I · V0.19.0':'PRÓLOGO · V0.19.0')}</span>
+        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC1()?'CAPÍTULO I · V0.19.1':'PRÓLOGO · V0.19.1')}</span>
         <button class="menu-btn" data-action="drawer" aria-expanded="${drawerOpen}">
           <span class="menu-btn-bars">${drawerOpen ? '✕' : '☰'}</span>
           <span>${drawerOpen ? 'FECHAR' : 'MENU'}</span>
@@ -579,7 +579,7 @@
   const PARTY_VISITS=['festa_2','festa_zoe','festa_amigos','festa_lounge','festa_salao','festa_pista'];
   function partyCount(){return PARTY_VISITS.filter(id=>save.visited.includes(id)).length;}
   function snapshotAct(){if(!save||!ACTS[save.node])return;save.checkpoints||={};if(save.checkpoints[save.node])return;const {checkpoints, ...state}=save;save.checkpoints[save.node]=JSON.parse(JSON.stringify(state));}
-  function restoreAct(id){if(!save?.checkpoints?.[id])return;const target=[1,2,3].find(n=>!readSlot(n));if(!target){alert('Libere um slot antes de revisitar um ato. A partida atual foi preservada.');return;}const source=save;save=JSON.parse(JSON.stringify(source.checkpoints[id]));save.checkpoints={[id]:JSON.parse(JSON.stringify(save))};save.slot=target;save.version='0.19.0';slot=target;store();game();}
+  function restoreAct(id){if(!save?.checkpoints?.[id])return;const target=[1,2,3].find(n=>!readSlot(n));if(!target){alert('Libere um slot antes de revisitar um ato. A partida atual foi preservada.');return;}const source=save;save=JSON.parse(JSON.stringify(source.checkpoints[id]));save.checkpoints={[id]:JSON.parse(JSON.stringify(save))};save.slot=target;save.version='0.19.1';slot=target;store();game();}
   function recordEnding(){if(!save||save.node!=='end')return null;const result=save.prologueEnding ||= endingResult();const gallery=localRead(GALLERY_KEY,{});gallery[result[0]]=true;localWrite(GALLERY_KEY,gallery);return result;}
   function layout(body) {
     root.innerHTML = `<div class="layout${screen === 'menu' ? ' layout--home' : ''} reading-${['small','normal','large'].includes(readingPrefs.size)?readingPrefs.size:'normal'} ${readingPrefs.immersive&&screen==='game'?'immersive-play':''}">
@@ -587,7 +587,7 @@
       ${body}
       ${toastsHtml()}
       <footer class="app-footer">
-        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V0.19.0</span>
+        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V0.19.1</span>
         <span class="vought-footer-mark">V7 VOUGHT</span>
       </footer>
     </div>`;
@@ -775,7 +775,7 @@
   function finishCreation() {
     save = {
       game: 'genv-campus-godolkin',
-      version: '0.19.0',
+      version: '0.19.1',
       slot,
       node: DATA.meta.start,
       perfil: {
@@ -1394,108 +1394,38 @@
     </main>`);
   }
 
-  function castView() {
-    if (!save) enter();
-    screen = 'cast';
-    drawerOpen = false;
-    const sel = CAST.find(c => c.id === castSelected) || CAST[0];
-    const playerBond = save ? (save.bonds[sel.id] ?? BASE_BONDS[sel.id] ?? 28) : (BASE_BONDS[sel.id] ?? 28);
-    const playerRom = (save && sel.romanceable) ? (save.romance?.[sel.id] ?? 0) : 0;
-    const relStatus = getRelationshipStatus(playerBond, playerRom);
-    const playerFirstName = save ? getFirstName(save.perfil.nome) : 'Você (Calouro)';
-
-    layout(`<main class="panel-view">
-      <div class="panel">
-        <div class="kicker">CORPO DISCENTE // TOQUE EM UM ALUNO PARA INSPECIONAR</div>
-        <h1>Alunos de Godolkin</h1>
-        <p class="fine">Selecione o card de cada estudante para ver sua personalidade, status de relacionamento, intimidade com <strong>${safe(playerFirstName)}</strong> e as barras de afinidade com os outros alunos.</p>
-
-        <div class="cast-grid">
-          ${CAST.map(c => {
-            const isSel = c.id === sel.id;
-            const bVal = save ? (save.bonds[c.id] ?? BASE_BONDS[c.id] ?? 28) : (BASE_BONDS[c.id] ?? 28);
-            const rVal = (save && c.romanceable) ? (save.romance?.[c.id] ?? 0) : 0;
-            return `<button type="button" class="cast-card-btn ${isSel ? 'selected' : ''}" data-pick-cast="${c.id}">
-              <div class="cast-avatar">${safe(c.name[0])}</div>
-              <div class="cast-info">
-                <strong>${safe(c.name)}</strong>
-                <small>${safe(c.role)}</small>
-                <span>${safe(c.age)} • ${safe(c.relationshipStatus || '')}</span>
-                <em>Afinidade: ${bVal}/100${c.romanceable && rVal > 0 ? ` · ♥ Interesse sinalizado` : ''}</em>
-              </div>
-            </button>`;
-          }).join('')}
-        </div>
-
-        <section class="cast-dossier" aria-live="polite">
-          <div class="cast-dossier-header">
-            <div>
-              <div class="kicker">DOSSIÊ INDIVIDUAL · ${safe(sel.age.toUpperCase())}</div>
-              <h2 style="font-family:'Anton',sans-serif;font-size:28px;color:#fff;margin:4px 0;">${safe(sel.name)} — ${safe(sel.role)}</h2>
-              <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:4px;">
-                <span class="opt-badge">${safe(sel.archetype)}</span>
-                <span class="opt-badge" style="background:${sel.romanceable ? '#ec4899' : '#3f3f46'};color:#fff;">${safe(sel.relationshipStatus || '')}</span>
-              </div>
-            </div>
-          </div>
-
-          <p><strong>Poder Exclusivo:</strong> ${safe(sel.powerDesc)}</p>
-          <p><strong>Personalidade:</strong> ${safe(sel.personality)}</p>
-          <p class="fine">${safe(sel.bio)}</p>
-
-          <section class="depth-panel"><h2>Arquivo em descoberta</h2>
-            <p><strong>História pessoal:</strong> ${safe(sel.depth.title)}</p>
-            <p><strong>Rotina habitual:</strong> ${Object.entries(sel.depth.routine).map(([t,l])=>safe(({morning:'Manhã',afternoon:'Tarde',night:'Noite'})[t])+': '+safe(MAP_PLACES.find(p=>p[0]===l)?.[1])).join(' · ')}</p>
-            <h3>Conversas e descobertas</h3>${personalArchive(sel)}
-            <div class="depth-entry"><b>Gostos e hábitos</b><p>${save?.flags?.['gostos_'+sel.id]||save?.flags?.['revelado_'+sel.id]?safe(sel.depth.hobbies.join(' · ')):'🔒 Descubra conversando no campus.'}</p></div>
-            <div class="depth-entry"><b>Convicções e dilemas</b><p>${save?.flags?.['valores_'+sel.id]?safe(sel.depth.conviction+' '+sel.depth.dilemma):'🔒 Conheça suas opiniões ao longo da história.'}</p></div>
-            ${[['Histórico',sel.depth.history],['Maior medo',sel.depth.fear],['Contradição',sel.depth.contradiction],['Confidência',sel.depth.secret]].map(([label,value])=>`<div class="depth-entry"><b>${safe(label)}</b><p>🔒 Revelação reservada aos próximos capítulos.</p></div>`).join('')}
-            <h3>Memórias com você</h3>${(save?.memories||[]).filter(m=>m.people.includes(sel.id)).map(m=>`<p class="fine">${safe(m.label)}</p>`).join('')||'<p class="fine">Nenhuma memória registrada.</p>'}
-          </section>
-          <h2>Relação com ${safe(playerFirstName)}</h2>
-          <div class="depth-panel">${[['Afinidade',playerBond],...Object.entries(socialFor(sel.id)).map(([k,v])=>[({trust:'Confiança',respect:'Respeito',rivalry:'Rivalidade',closeness:'Proximidade'})[k],v])].map(([label,v])=>`<div class="depth-entry"><b>${safe(label)} · ${v}/100</b><div class="meter"><i style="width:${v}%"></i></div></div>`).join('')}</div>
-          <div class="cast-rel-list">
-            <div class="cast-rel-item player-rel">
-              <strong>${safe(playerFirstName)} • ${safe(relStatus.label)}</strong>
-              <div class="rel-meter-row">
-                <div class="meter"><i style="width:${playerBond}%"></i></div>
-                <b>${playerBond}</b>
-              </div>
-              ${romanceAvailable(sel.id) ? `
-                <div style="font-size:11px;color:#f9a8d4;font-weight:800;margin-top:6px;">${playerRom>0?'♥ Interesse sinalizado · reciprocidade não definida':'Vínculo de amizade · interesse opcional'}</div>
-              ` : `<div style="font-size:11px;color:#a1a1aa;margin-top:4px;">Status: ${safe(sel.relationshipStatus || 'Compromissado(a)')}</div>`}
-              <span>${save
-                ? (socialFor(sel.id).trust >= 55
-                    ? `${sel.name} já demonstra confiança real em ${playerFirstName} e compartilha informações sem rodeios.`
-                    : socialFor(sel.id).trust >= 36
-                    ? `${sel.name} começa a se aproximar e enxerga ${playerFirstName} como um colega promissor no campus.`
-                    : `${sel.name} ainda vê ${playerFirstName} como um calouro recém-chegado — a confiança precisa ser conquistada passo a passo.`)
-                : 'Inicie uma partida para construir laços e aumentar sua intimidade com este personagem.'}</span>
-            </div>
-          </div>
-
-          <h2>Relações &amp; Afinidade com os Outros Alunos</h2>
-          <div class="cast-rel-list">
-            ${(sel.relations || []).map(r => {
-              const aff = peerScore(sel.id,r);
-              return `<div class="cast-rel-item">
-                <strong>${safe(r.target)} • ${safe(r.label)}${aff!==(r.affinity??50)?` · ${aff>(r.affinity??50)?'aproximação':'atrito'}`:''}</strong>
-                <div class="rel-meter-row">
-                  <div class="meter"><i style="width:${aff}%"></i></div>
-                  <b>${aff}</b>
-                </div>
-                <span>${safe(r.desc)}</span>
-              </div>`;
-            }).join('')}
-          </div>
-        </section>
-
-        <div class="button-row">
-          <button class="primary" data-action="${save ? 'resume' : 'menu'}">${save ? 'VOLTAR À HISTÓRIA' : 'VOLTAR AO MENU'}</button>
-          <button class="secondary" data-action="ranking">VER RANKING #1–#100</button>
-        </div>
-      </div>
-    </main>`);
+  // V0.19.1: directory and compact, independent character dossier tabs.
+  let castDetail=false, castTab='profile', castPage=0, castSubpage=0, castGroup='students', castBack='list';
+  const castTabs=[['profile','Perfil'],['bond','Seu vínculo'],['archive','Descobertas'],['memories','Memórias'],['peers','Outros alunos']];
+  function castDirectory(){castDetail=false;castGroup='students';castPage=0;castBack='list';castView();window.scrollTo(0,0);}
+  function castStudents(){return isC1()?ALL_CAST.filter(c=>init190().known.includes(c.id)):CAST;}
+  function openCast(id,back='list'){
+    if(!castStudents().some(c=>c.id===id))return;
+    castSelected=id;castDetail=true;castTab='profile';castSubpage=0;castBack=back;castView();window.scrollTo(0,0);
+  }
+  function castRank(c){const row=buildFullRankingList().find(r=>!r.isPlayer&&r.name.toLocaleLowerCase('pt-BR')===c.name.toLocaleLowerCase('pt-BR'));return row?'#'+row.pos:(c.role.match(/Rank #([0-9]+)/i)?'#'+c.role.match(/Rank #([0-9]+)/i)[1]:'—');}
+  function castPager(page,total,attr){return total>1?`<nav class="cp-pager" aria-label="Paginação"><button data-${attr}="${page-1}" ${page===0?'disabled':''}>‹ Anterior</button><span>${page+1} / ${total}</span><button data-${attr}="${page+1}" ${page>=total-1?'disabled':''}>Próxima ›</button></nav>`:'';}
+  function castView(){
+    if(!save)enter();screen='cast';drawerOpen=false;
+    const people=castStudents(),sel=people.find(c=>c.id===castSelected),main=sel&&CAST.some(c=>c.id===sel.id);
+    const actions=`<div class="cp-actions"><button class="secondary" data-action="ranking">Ranking</button><button class="primary" data-action="${save?'resume':'menu'}">${save?'Voltar à história':'Voltar ao menu'}</button></div>`;
+    if(!castDetail||!sel){
+      castDetail=false;
+      const staff=isC1()?[['hart','Evelyn Hart','Desenvolvimento de Poderes'],['brinker','William Brinker','Simulação de Campo'],['sloane','Adrian Sloane','Psicologia'],['reed','Nathaniel Reed','História'],['blake','Cassandra Blake','Comunicação'],['rosa','Rosa Martinez','Cafeteria']].filter(([id])=>init190().known.includes(id)):[];
+      const total=Math.max(1,Math.ceil(people.length/6));castPage=Math.min(Math.max(castPage,0),total-1);
+      layout(`<main class="panel-view cp-view"><div class="panel cp-panel"><div class="kicker">CORPO DISCENTE</div><h1>Pessoas do campus</h1><p class="fine cp-lead">Escolha um estudante para abrir seu dossiê.</p>${isC1()?`<div class="cp-groups"><button data-cast-group="students" aria-pressed="${castGroup==='students'}">Alunos (${people.length})</button><button data-cast-group="staff" aria-pressed="${castGroup==='staff'}">Equipe (${staff.length})</button></div>`:''}${castGroup==='staff'&&isC1()?`<div class="cp-directory">${staff.map(([id,n,t])=>`<article class="cp-person"><span class="cp-avatar">${safe(n[0])}</span><strong>${safe(n)}</strong><small>${safe(t)}</small></article>`).join('')||'<p class="fine">Equipe ainda não conhecida.</p>'}</div>`:`<div class="cp-directory">${people.slice(castPage*6,castPage*6+6).map(c=>`<button class="cp-person" data-pick-cast="${safe(c.id)}"><span class="cp-avatar">${safe(c.name[0])}</span><strong>${safe(c.name)}</strong><small>Rank ${safe(castRank(c))}</small><span class="cp-mini">Afinidade ${save?.bonds?.[c.id]??BASE_BONDS[c.id]??28}/100</span></button>`).join('')}</div>${castPager(castPage,total,'cast-page')}`}${actions}</div></main>`);return;
+    }
+    const bond=save?.bonds?.[sel.id]??BASE_BONDS[sel.id]??28, social=socialFor(sel.id), rom=main&&sel.romanceable?(save?.romance?.[sel.id]??0):0, flags=save?.flags||{}, first=save?getFirstName(save.perfil.nome):'Você';
+    const role=sel.role.replace(/^Rank #\d+\s*[·—-]\s*/i,'');
+    const memories=(save?.memories||[]).filter(m=>m.people?.includes(sel.id)).slice().reverse();
+    const peers=sel.relations||[];
+    let body='';
+    if(castTab==='profile')body=`<div class="cp-content"><p><b>Poder</b> ${safe(sel.powerDesc)}</p><p><b>Personalidade</b> ${safe(sel.personality)}</p><p class="fine">${safe(sel.bio)}</p><details class="cp-disclosure"><summary>Rotina habitual</summary><p>${Object.entries(sel.depth.routine||{}).map(([t,l])=>safe(({morning:'Manhã',afternoon:'Tarde',night:'Noite'})[t])+': '+safe(MAP_PLACES.find(p=>p[0]===l)?.[1]||'Em descoberta')).join(' · ')}</p></details></div>`;
+    if(castTab==='bond')body=`<div class="cp-content"><div class="cp-bond-head"><strong>${safe(first)} · ${safe(getRelationshipStatus(bond,rom).label)}</strong><p class="fine">${save?(social.trust>=55?'Confiança desenvolvida.':social.trust>=36?'Vínculo em desenvolvimento.':'Confiança inicial, em construção.'):'Inicie uma partida para criar vínculos.'}</p></div><div class="cp-metrics">${[['Afinidade',bond],['Confiança',social.trust],['Respeito',social.respect],['Rivalidade',social.rivalry],['Proximidade',social.closeness]].map(([n,v])=>`<div><span>${n}</span><b>${v}/100</b><div class="meter"><i style="width:${v}%"></i></div></div>`).join('')}</div><p class="fine">${romanceAvailable(sel.id)?(rom>0||save?.season190?.relationships?.[sel.id]?'♥ Interesse sinalizado · reciprocidade não definida':'Amizade · interesse opcional'):'Status: '+safe(sel.relationshipStatus||'Em descoberta')}</p></div>`;
+    if(castTab==='archive')body=`<div class="cp-content"><p><b>História pessoal</b> ${safe(sel.depth.title)}</p>${flags['c1_story_'+sel.id]?'<p class="fine">✓ Atividade pessoal concluída.</p>':''}<details class="cp-disclosure"><summary>Conversas e atividades</summary>${main?personalArchive(sel):'<p class="fine">Novas conversas serão reveladas durante a campanha.</p>'}</details><details class="cp-disclosure"><summary>Gostos e hábitos</summary><p>${flags['gostos_'+sel.id]||flags['revelado_'+sel.id]?safe(sel.depth.hobbies.join(' · ')):'🔒 Descubra conversando no campus.'}</p></details><details class="cp-disclosure"><summary>Convicções e dilemas</summary><p>${flags['valores_'+sel.id]?safe(sel.depth.conviction+' '+sel.depth.dilemma):'🔒 Conheça suas opiniões ao longo da história.'}</p></details><details class="cp-disclosure"><summary>Arquivo reservado · 4 tópicos</summary><p>🔒 Histórico, maior medo, contradição e confidência: revelações reservadas aos próximos capítulos.</p></details></div>`;
+    if(castTab==='memories'){const total=Math.max(1,Math.ceil(memories.length/4));castSubpage=Math.min(Math.max(castSubpage,0),total-1);body=`<div class="cp-content"><p class="fine">${memories.length} memória(s) registrada(s)</p>${memories.slice(castSubpage*4,castSubpage*4+4).map(m=>`<div class="cp-memory">${safe(m.label)}</div>`).join('')||'<p>Nenhuma memória registrada.</p>'}${castPager(castSubpage,total,'cast-subpage')}</div>`;}
+    if(castTab==='peers'){const total=Math.max(1,Math.ceil(peers.length/3));castSubpage=Math.min(Math.max(castSubpage,0),total-1);body=`<div class="cp-content">${peers.slice(castSubpage*3,castSubpage*3+3).map(r=>{const v=peerScore(sel.id,r);return `<details class="cp-disclosure cp-peer"><summary><strong>${safe(r.target)}</strong><small>${safe(r.label)}${v!==(r.affinity??50)?' · '+(v>(r.affinity??50)?'aproximação':'atrito'):''} · ${v}/100</small><div class="meter"><i style="width:${v}%"></i></div></summary><p>${safe(r.desc)}</p></details>`;}).join('')||'<p class="fine">Relações ainda em descoberta.</p>'}${castPager(castSubpage,total,'cast-subpage')}</div>`;}
+    layout(`<main class="panel-view cp-view"><div class="panel cp-panel"><button class="cp-back" data-cast-back="1">‹ ${castBack==='ranking'?'Voltar ao ranking':'Todos os alunos'}</button><div class="cp-hero"><span class="cp-avatar">${safe(sel.name[0])}</span><div><div class="kicker">RANK ${safe(castRank(sel))} · ${safe(sel.age)}</div><h1>${safe(sel.name)}</h1><p>${safe(role)}</p></div></div><div class="cp-tags"><span>${safe(sel.archetype)}</span><span>${safe(sel.relationshipStatus)}</span></div><div class="cp-tabs" aria-label="Seções do dossiê">${castTabs.map(([id,n])=>`<button data-cast-tab="${id}" aria-pressed="${castTab===id}">${n}</button>`).join('')}</div><section aria-label="${safe(castTabs.find(t=>t[0]===castTab)?.[1])}">${body}</section>${actions}</div></main>`);
   }
 
   function slotsView() {
@@ -1716,8 +1646,7 @@
     }
     const castRow = e.target.closest('[data-open-cast]');
     if (castRow) {
-      castSelected = castRow.dataset.openCast;
-      castView();
+      openCast(castRow.dataset.openCast,'ranking');
       return;
     }
     const btn = e.target.closest('button');
@@ -1770,9 +1699,13 @@
       if (c && evaluateChoice(c).visible && evaluateChoice(c).enabled) move(c.to, c);
       return;
     }
+    if(btn.dataset.castBack){if(castBack==='ranking'){castDetail=false;rankingView();window.scrollTo(0,0);}else{castDetail=false;castView();window.scrollTo(0,0);}return;}
+    if(btn.dataset.castTab){castTab=btn.dataset.castTab;castSubpage=0;castView();window.scrollTo(0,0);return;}
+    if(btn.dataset.castPage!==undefined){castPage=Number(btn.dataset.castPage);castView();window.scrollTo(0,0);return;}
+    if(btn.dataset.castSubpage!==undefined){castSubpage=Number(btn.dataset.castSubpage);castView();window.scrollTo(0,0);return;}
+    if(btn.dataset.castGroup){castGroup=btn.dataset.castGroup;castView();window.scrollTo(0,0);return;}
     if (btn.hasAttribute('data-pick-cast')) {
-      castSelected = btn.dataset.pickCast;
-      castView();
+      openCast(btn.dataset.pickCast);
       return;
     }
     if (btn.hasAttribute('data-chain')) {
@@ -1794,7 +1727,7 @@
       case 'academic190':academic190();break;
       case 'chains190':chains190();break;
       case 'chainLegacy':chainView();break;
-      case 'people190':people190();break;
+      case 'people190':castDirectory();break;
       case 'drawer': drawerOpen = !drawerOpen; if (screen === 'menu') menu(true); else render(); break;
       case 'menu': menu(); break;
       case 'new':
@@ -1823,7 +1756,7 @@
       case 'acts': actsView(); break;
       case 'reading': readingView(); break;
       case 'chain': isC1()?chains190():chainView(); break;
-      case 'cast': isC1()?people190():castView(); break;
+      case 'cast': castDirectory(); break;
       case 'slots': slotsView(); break;
       case 'end': ending(); break;
       case 'export': exportSave(); break;

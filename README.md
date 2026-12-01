@@ -1,3 +1,7 @@
+# V0.19.1 — Dossiês compactos
+
+Lista paginada, fichas individuais com cinco abas, relações expansíveis, memórias paginadas, retorno ao ranking e integração com pessoas conhecidas no Capítulo I. Sem alterações de história, atributos ou formato de save.
+
 # Gen V: Campus Godolkin — V0.19.0
 ## Capítulo I — Bem-vindo ao espetáculo
 
