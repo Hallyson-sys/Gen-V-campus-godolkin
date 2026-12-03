@@ -1,4 +1,4 @@
-/* Gen V: Campus Godolkin — Motor Jogável V0.19.1
+/* Gen V: Campus Godolkin — Motor Jogável V0.19.3
  * Inclui:
  * - Ranking Oficial Completo (#1 ao #100) com Elenco Principal, 92 NPCs da Universidade e o Protagonista
  * - Aba "RANKING" no Menu Principal e no Drawer com filtros (Top 10, Perto de Você, Calouros, Todos #1–#100)
@@ -382,7 +382,22 @@
   function seasonPanel190(){if(!isC1()){game();return;}const st=init190();newPanel('profile190','Perfil e atributos',`<div class="season-intro"><span>CAPÍTULO I · ALUNO</span><strong>#${save.perfil.ranking_campus}</strong><p>${safe(save.perfil.nome)}</p></div><div class="s190-grid">${Object.entries(st.stats).filter(([k])=>k!=='xp').map(([k,v])=>`<div class="s190-stat"><small>${safe(S190_NAMES[k])}</small><b>${v}%</b><div class="meter"><i style="width:${v}%"></i></div></div>`).join('')}</div><div class="button-row"><button data-action="dossier" class="secondary">Ficha de matrícula</button><button data-action="mutation190" class="secondary">Mutação</button></div>`);}
   function mutation190(){if(!isC1()){game();return;}const st=init190(),a=st.stats,pod=PODERES.find(p=>p.id===save.perfil.poder_id),skills=POWER_SKILLS[save.perfil.poder_id]||[];newPanel('mutation190','Minha mutação',`<div class="season-intro"><span>NÍVEL I · MANIFESTAÇÃO</span><h2>${safe(pod.nome)}</h2><p>Direção: ${safe(save.flags.c1_specialization||'Ainda não definida')}</p><strong>${a.xp}/100 XP</strong><div class="meter"><i style="width:${Math.min(100,a.xp)}%"></i></div><p>Domínio: ${a.dominio}% · PE: ${st.pe}</p></div><p class="fine">Níveis avançados dependem de oportunidades narrativas futuras.</p>${skills.map((k,i)=>`<div class="s190-entry"><b>${i===0?'✓':'🔒'} ${safe(k)}</b><small>${i===0?'Manifestação disponível':'Nível '+(i+1)+' · capítulos futuros'}</small></div>`).join('')}`);}
   function academic190(){if(!isC1()){game();return;}const st=init190();newPanel('academic190','Portal acadêmico',`<div class="season-intro"><span>SEMANA 1</span><h2>Agenda de Godolkin</h2><p>Desempenho: ${st.stats.academico}%</p></div><details open class="s190-section"><summary>Segunda-feira</summary><p>08:30 Orientação · 10:00 Desenvolvimento de Poderes · 14:00 História dos Supers</p></details><details class="s190-section"><summary>Terça-feira</summary><p>09:00 Psicologia · 11:00 Programa de talentos · 16:00 Atividades livres (${st.free.tue}/2)</p></details><details class="s190-section"><summary>Sexta-feira</summary><p>10:00 Comunicação · 15:00 Clubes (${st.free.fri}/1) · 19:00 Ranking</p></details><h2>Atividades registradas</h2>${[['hart','Desenvolvimento de Poderes'],['reed','História dos Supers'],['sloane','Psicologia Super-Humana'],['blake','Comunicação e Imagem Pública']].map(([k,n])=>`<div class="s190-entry"><b>${n}</b><small>${safe(st.notes[k]||'Pendente')}${Number.isFinite(st.grades?.[k])?' · '+st.grades[k].toFixed(1).replace('.',',')+'/10':''}</small></div>`).join('')}<h2>Compromissos</h2><p>${save.flags.c1_promise?'Apresentação do curta de Otávio · Semana 4 · Pendente':'Nenhum compromisso pessoal assumido.'}</p>`);}
-  function chains190(){if(!isC1()){chainView();return;}const st=init190();newPanel('chains190','Reação em Cadeia',`<p class="fine">As consequências ainda não ocorridas permanecem ocultas. Uma cadeia pode ficar aberta por vários capítulos.</p>${Object.values(st.chains).map(c=>`<details class="s190-section" open><summary>${safe(c.title)} · ${c.status==='open'?'Em andamento':'Concluída'}</summary>${c.updates.map(u=>`<p><small>${safe(u.chapter)}</small> · ${safe(u.text)}</p>`).join('')}<p class="fine">Próximos desdobramentos desconhecidos.</p></details>`).join('')||'<p>Nenhuma cadeia nova descoberta.</p>'}<button class="secondary" data-action="chainLegacy">Consultar cadeias do prólogo</button>`);}
+  function chains190(){
+    if(!isC1()){chainView();return;}
+    screen='chains190';
+    drawerOpen=false;
+    const st=init190();
+    const entries=Object.entries(st.chains||{});
+    if(!entries.length){
+      layout(`<main class="panel-view"><div class="panel"><div class="kicker">SISTEMA DE CONSEQUÊNCIAS</div><h1>Reação em Cadeia</h1><p class="fine">As consequências ainda não ocorreram em linhas novas do Capítulo I.</p><div class="button-row"><button class="secondary" data-action="chainLegacy">Consultar cadeias do prólogo</button><button class="primary" data-action="resume">Voltar à história</button></div></div></main>`);
+      return;
+    }
+    if(!chainSelected || !st.chains[chainSelected]) chainSelected=entries[0][0];
+    const tiles=entries.map(([id,c])=>`<button class="butterfly-tile is-unlocked ${chainSelected===id?'active':''}" data-chain190="${safe(id)}"><b>🧬 ${safe(c.title)}</b><small>${c.status==='open'?'ATIVO':'CONCLUÍDO'} · ESTÁGIO ${c.updates.length}/${Math.max(c.updates.length+1,2)}</small></button>`).join('');
+    const sel=st.chains[chainSelected];
+    const detail=sel?`<div class="butterfly-detail"><div class="kicker">EFEITO EM ANDAMENTO</div><h2 style="margin:6px 0;">${safe(sel.title)}</h2><p class="fine">As consequências ainda não ocorridas permanecem ocultas. Uma cadeia pode ficar aberta por vários capítulos.</p><ol>${sel.updates.map(u=>`<li><strong>✦ Consequência Registrada</strong><span><small>${safe(u.chapter)}</small> · ${safe(u.text)}</span></li>`).join('')}<li><strong>Ainda em aberto</strong><span>Os próximos desdobramentos só serão revelados quando suas escolhas voltarem a tocar nesta cadeia.</span></li></ol></div>`:'<p class="fine">Selecione uma cadeia para ver o andamento.</p>';
+    layout(`<main class="panel-view"><div class="panel"><div class="kicker">SISTEMA DE CONSEQUÊNCIAS</div><h1>Reação em Cadeia</h1><p class="fine">Em Godolkin, nenhuma ação fica isolada. Cada escolha altera reputação, alianças e o rumo da investigação (${entries.length} em andamento).</p><div class="butterfly-grid">${tiles}</div>${detail}<div class="button-row"><button class="secondary" data-action="chainLegacy">Consultar cadeias do prólogo</button><button class="primary" data-action="resume">Voltar à história</button></div></div></main>`);
+  }
   function people190(){castView();}
   function chapterEnd190(){const st=init190();screen='chapterEnd190';drawerOpen=false;layout(`<main class="panel-view"><div class="panel"><div class="kicker">FIM DO CAPÍTULO I</div><h1>Bem-vindo ao espetáculo</h1><p>Seu progresso foi salvo. Capítulo II — O preço de subir ainda não está disponível.</p><div class="s190-grid"><div class="s190-stat"><small>Ranking</small><b>#${save.perfil.ranking_campus}</b></div><div class="s190-stat"><small>XP da mutação</small><b>${st.stats.xp}</b></div><div class="s190-stat"><small>Atividades concluídas</small><b>${st.free.tue+st.free.fri}</b></div><div class="s190-stat"><small>Cadeias em andamento</small><b>${Object.keys(st.chains).length}</b></div></div><h2>Decisões importantes</h2>${importantDecisionsHtml()}<div class="button-row"><button class="primary" data-action="export">EXPORTAR SAVE</button><button class="secondary" data-action="chains190">Reação em Cadeia</button><button class="secondary" data-action="menu">Menu principal</button></div></div></main>`);}
   function chainStage(def, f) {
@@ -414,7 +429,7 @@
   function importantDecisionsHtml(){
     const groups=new Map();
     for(const h of save.history||[]){
-      const n=SCENES[h.from], c=n?.choices?.find(x=>x.label===h.label);
+      const n=SCENES[h.from], c=n?.choices?.find(x=>x.label===h.label||x.legacyLabels?.includes(h.label));
       const d=h.importantDecision||decisionInfo(n,c);
       if(!d?.chapter?.id||!d.title)continue;
       const key=d.chapter.id;
@@ -509,7 +524,7 @@
     return `<header class="app-header">
       <button class="brand" data-action="menu" aria-label="Menu principal">${wordmark()}</button>
       <div class="header-right">
-        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC1()?'CAPÍTULO I · V0.19.1':'PRÓLOGO · V0.19.1')}</span>
+        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC1()?'CAPÍTULO I · V0.19.3':'PRÓLOGO · V0.19.3')}</span>
         <button class="menu-btn" data-action="drawer" aria-expanded="${drawerOpen}">
           <span class="menu-btn-bars">${drawerOpen ? '✕' : '☰'}</span>
           <span>${drawerOpen ? 'FECHAR' : 'MENU'}</span>
@@ -579,7 +594,7 @@
   const PARTY_VISITS=['festa_2','festa_zoe','festa_amigos','festa_lounge','festa_salao','festa_pista'];
   function partyCount(){return PARTY_VISITS.filter(id=>save.visited.includes(id)).length;}
   function snapshotAct(){if(!save||!ACTS[save.node])return;save.checkpoints||={};if(save.checkpoints[save.node])return;const {checkpoints, ...state}=save;save.checkpoints[save.node]=JSON.parse(JSON.stringify(state));}
-  function restoreAct(id){if(!save?.checkpoints?.[id])return;const target=[1,2,3].find(n=>!readSlot(n));if(!target){alert('Libere um slot antes de revisitar um ato. A partida atual foi preservada.');return;}const source=save;save=JSON.parse(JSON.stringify(source.checkpoints[id]));save.checkpoints={[id]:JSON.parse(JSON.stringify(save))};save.slot=target;save.version='0.19.1';slot=target;store();game();}
+  function restoreAct(id){if(!save?.checkpoints?.[id])return;const target=[1,2,3].find(n=>!readSlot(n));if(!target){alert('Libere um slot antes de revisitar um ato. A partida atual foi preservada.');return;}const source=save;save=JSON.parse(JSON.stringify(source.checkpoints[id]));save.checkpoints={[id]:JSON.parse(JSON.stringify(save))};save.slot=target;save.version='0.19.3';slot=target;store();game();}
   function recordEnding(){if(!save||save.node!=='end')return null;const result=save.prologueEnding ||= endingResult();const gallery=localRead(GALLERY_KEY,{});gallery[result[0]]=true;localWrite(GALLERY_KEY,gallery);return result;}
   function layout(body) {
     root.innerHTML = `<div class="layout${screen === 'menu' ? ' layout--home' : ''} reading-${['small','normal','large'].includes(readingPrefs.size)?readingPrefs.size:'normal'} ${readingPrefs.immersive&&screen==='game'?'immersive-play':''}">
@@ -587,7 +602,7 @@
       ${body}
       ${toastsHtml()}
       <footer class="app-footer">
-        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V0.19.1</span>
+        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V0.19.3</span>
         <span class="vought-footer-mark">V7 VOUGHT</span>
       </footer>
     </div>`;
@@ -775,7 +790,7 @@
   function finishCreation() {
     save = {
       game: 'genv-campus-godolkin',
-      version: '0.19.1',
+      version: '0.19.3',
       slot,
       node: DATA.meta.start,
       perfil: {
@@ -907,7 +922,7 @@
     if(to==='tarde_6' && save.flags.tablet_concluido) to='tarde_7';
     if (!SCENES[to]) return;
     for(const c of CAST) socialFor(c.id);
-    const repeated=!!choice && (save.history||[]).some(h=>h.from===save.node && h.label===choice.label);
+    const repeated=!!choice && (save.history||[]).some(h=>h.from===save.node && (h.label===choice.label||choice.legacyLabels?.includes(h.label)));
     if(repeated) choice={...choice,social:{},peerChanges:[],memory:[],silentMemory:[],convictions:{},effects:{...choice.effects,bonds:{},romance:{}}};
     if(choice?.memory && Array.isArray(SCENES[save.node]?.people)) {
       const present=SCENES[save.node].people;
@@ -1394,7 +1409,7 @@
     </main>`);
   }
 
-  // V0.19.1: directory and compact, independent character dossier tabs.
+  // V0.19.3: directory and compact, independent character dossier tabs.
   let castDetail=false, castTab='profile', castPage=0, castSubpage=0, castGroup='students', castBack='list';
   const castTabs=[['profile','Perfil'],['bond','Seu vínculo'],['archive','Descobertas'],['memories','Memórias'],['peers','Outros alunos']];
   function castDirectory(){castDetail=false;castGroup='students';castPage=0;castBack='list';castView();window.scrollTo(0,0);}
@@ -1413,7 +1428,7 @@
       castDetail=false;
       const staff=isC1()?[['hart','Evelyn Hart','Desenvolvimento de Poderes'],['brinker','William Brinker','Simulação de Campo'],['sloane','Adrian Sloane','Psicologia'],['reed','Nathaniel Reed','História'],['blake','Cassandra Blake','Comunicação'],['rosa','Rosa Martinez','Cafeteria']].filter(([id])=>init190().known.includes(id)):[];
       const total=Math.max(1,Math.ceil(people.length/6));castPage=Math.min(Math.max(castPage,0),total-1);
-      layout(`<main class="panel-view cp-view"><div class="panel cp-panel"><div class="kicker">CORPO DISCENTE</div><h1>Pessoas do campus</h1><p class="fine cp-lead">Escolha um estudante para abrir seu dossiê.</p>${isC1()?`<div class="cp-groups"><button data-cast-group="students" aria-pressed="${castGroup==='students'}">Alunos (${people.length})</button><button data-cast-group="staff" aria-pressed="${castGroup==='staff'}">Equipe (${staff.length})</button></div>`:''}${castGroup==='staff'&&isC1()?`<div class="cp-directory">${staff.map(([id,n,t])=>`<article class="cp-person"><span class="cp-avatar">${safe(n[0])}</span><strong>${safe(n)}</strong><small>${safe(t)}</small></article>`).join('')||'<p class="fine">Equipe ainda não conhecida.</p>'}</div>`:`<div class="cp-directory">${people.slice(castPage*6,castPage*6+6).map(c=>`<button class="cp-person" data-pick-cast="${safe(c.id)}"><span class="cp-avatar">${safe(c.name[0])}</span><strong>${safe(c.name)}</strong><small>Rank ${safe(castRank(c))}</small><span class="cp-mini">Afinidade ${save?.bonds?.[c.id]??BASE_BONDS[c.id]??28}/100</span></button>`).join('')}</div>${castPager(castPage,total,'cast-page')}`}${actions}</div></main>`);return;
+      layout(`<main class="panel-view cp-view"><div class="panel cp-panel cp-university"><div class="kicker">GODOLKIN // CORPO DISCENTE</div><h1>Pessoas do campus</h1><p class="fine cp-lead">Escolha um estudante para abrir seu dossiê.</p>${isC1()?`<div class="cp-groups"><button data-cast-group="students" aria-pressed="${castGroup==='students'}">Alunos (${people.length})</button><button data-cast-group="staff" aria-pressed="${castGroup==='staff'}">Equipe (${staff.length})</button></div>`:''}${castGroup==='staff'&&isC1()?`<div class="cp-directory">${staff.map(([id,n,t])=>`<article class="cp-person"><span class="cp-avatar">${safe(n[0])}</span><strong>${safe(n)}</strong><small>${safe(t)}</small></article>`).join('')||'<p class="fine">Equipe ainda não conhecida.</p>'}</div>`:`<div class="cp-directory">${people.slice(castPage*6,castPage*6+6).map(c=>`<button class="cp-person" data-pick-cast="${safe(c.id)}"><span class="cp-card-top"><span class="cp-avatar">${safe(c.name[0])}</span><small class="cp-rank">RANK ${safe(castRank(c))}</small></span><strong>${safe(c.name)}</strong><span class="cp-mini">Afinidade ${save?.bonds?.[c.id]??BASE_BONDS[c.id]??28}/100</span></button>`).join('')}</div>${castPager(castPage,total,'cast-page')}`}${actions}</div></main>`);return;
     }
     const bond=save?.bonds?.[sel.id]??BASE_BONDS[sel.id]??28, social=socialFor(sel.id), rom=main&&sel.romanceable?(save?.romance?.[sel.id]??0):0, flags=save?.flags||{}, first=save?getFirstName(save.perfil.nome):'Você';
     const role=sel.role.replace(/^Rank #\d+\s*[·—-]\s*/i,'');
@@ -1462,7 +1477,7 @@
   const reputation=()=>{if(save?.season190){const a=save.season190.stats;return {popularidade:a.popularidade,aprovacao:a.publica,credibilidade:a.credibilidade,controversia:a.controversia};}const f=save.flags||{}, p=phoneData(); const rank=save.perfil.ranking_campus; const count=ks=>ks.filter(k=>f[k]).length; return {popularidade:clampSocial(22+Math.round((100-rank)/2)+p.posts.length*2+count(['salvou_clara','f5_usou_poder'])*5),aprovacao:clampSocial(35+count(['t2_dir_ambicioso','t2_dir_diplomatico','t3_dir_concordou','ar2_confirmou_zoe'])*12-count(['t2_dir_questionou','f4_zoe_confronto'])*9),credibilidade:clampSocial(40+count(['t4_contou_tudo','f2_matteo_honesto','salvou_clara'])*9+p.replies.filter(r=>r.kind===0).length*3),controversia:clampSocial(10+count(['t2_dir_questionou','ar2_criticou_matteo','f4_zoe_confronto','f2_matteo_desafiou'])*13+p.posts.filter(x=>x.kind===1).length*5)};};
   function phoneData(){return save.phone ||= {read:[],replies:[],likes:[],following:[],posts:[],comments:{}};}
   function phoneMessages(){const v=save.visited, f=save.flags; const m=[]; const add=(id,who,text)=>m.push({id,who,text});
-    if(v.includes('chegada_campus'))add('welcome','group','Godolkin: bem-vindos! Confiram a agenda da recepção.');
+    if(v.includes('chegada_campus'))add('welcome','godolkin','Godolkin: bem-vindos! Confiram a agenda da recepção.');
     if(v.includes('calouros_1')||v.includes('dorm_f'))add('clara1','clara','E aí, já conseguiu se localizar?');
     if(v.includes('calouros_1')||v.includes('dorm_m'))add('luka1','luka','A recepção parece um comercial interminável, né?');
     if(v.includes('arcadas_1')||v.includes('dorm_f'))add('maya1','maya','Se precisar de um lugar tranquilo, a biblioteca costuma estar vazia.');
@@ -1473,12 +1488,12 @@
     if(f.favor_aceito||f.favor_recusado)add('clara3','clara',f.favor_aceito?'Obrigada por me ouvir mais cedo.':'Ainda estou pensando na nossa conversa.');
     if(v.includes('almoco_saida')||v.includes('tarde_6'))add('lunch','group','Otávio: alguém vai passar no dormitório antes da festa?');
     if(v.includes('festa_7'))add('mystery','group','Maya: precisamos conversar sobre o que descobrimos hoje.');
-    if(isC1()){add('c1_calendar','group','O portal publicou a agenda da primeira semana.');if(v.includes('c1_free_intro'))add('c1_clubs','group','Clara: clubes abertos nesta semana. Quem vai aparecer?');if(f.c1_promise)add('c1_promise','otavio','Valeu pelo apoio ao curta! A apresentação será na quarta semana.');if(v.includes('c1_nicolas'))add('c1_nicolas','group','Maya: registrei a inconsistência da transferência. Vamos separar fatos e hipóteses.');}
+    if(isC1()){add('c1_calendar','godolkin','O portal publicou a agenda da primeira semana.');if(v.includes('c1_free_intro'))add('c1_clubs','group','Clara: clubes abertos nesta semana. Quem vai aparecer?');if(f.c1_promise)add('c1_promise','otavio','Valeu pelo apoio ao curta! A apresentação será na quarta semana.');if(v.includes('c1_nicolas'))add('c1_nicolas','group','Maya: registrei a inconsistência da transferência. Vamos separar fatos e hipóteses.');}
     return m;
   }
-  const phoneReplyOptions={"welcome": ["Valeu! Vou conferir a agenda.", "Onde fica a recepção?", "Vou me organizar por aqui."], "clara1": ["Mais ou menos. Esse campus é enorme.", "Já sim! Valeu por perguntar.", "Ainda estou explorando, depois te conto."], "luka1": ["Sim! Parece que estamos num anúncio.", "Achei interessante, até.", "Só quero saber quando acaba."], "maya1": ["Valeu pela dica. Gosto de lugares tranquilos.", "Talvez eu passe por lá mais tarde.", "Por enquanto vou ficar no pátio."], "otavio1": ["Boa ideia! Podemos almoçar juntos.", "Valeu pelo convite, vou ver meu horário.", "Hoje vou almoçar por conta própria."], "zoe1": ["Até a Torre Norte, então.", "Prefiro que me conheçam aos poucos.", "Ainda não decidi se vou."], "matteo1": ["Estou me adaptando. Obrigado por perguntar.", "Interessante ouvir isso de você.", "Ainda estou formando minha opinião."], "clara2": ["Fico feliz que esteja bem.", "Foi uma decisão de equipe.", "Podemos conversar sobre isso depois."], "clara3": ["Também fiquei pensando nisso.", "Espero que entenda minha decisão.", "Podemos conversar com calma depois."], "lunch": ["Vou passar no quarto antes da festa.", "Ainda tenho algumas coisas para fazer.", "Encontro vocês mais tarde."], "mystery": ["Concordo. Vamos conversar com calma.", "Precisamos separar fatos de rumores.", "Prefiro deixar essa conversa para amanhã."]};
+  const phoneReplyOptions={"welcome": ["Valeu! Vou conferir a agenda.", "Onde fica a recepção?", "Vou me organizar por aqui."], "clara1": ["Mais ou menos. Esse campus é enorme.", "Já sim! Valeu por perguntar.", "Ainda estou explorando, depois te conto."], "luka1": ["Sim! Parece que estamos num anúncio.", "Achei interessante, até.", "Só quero saber quando acaba."], "maya1": ["Valeu pela dica. Gosto de lugares tranquilos.", "Talvez eu passe por lá mais tarde.", "Por enquanto vou ficar no pátio."], "otavio1": ["Boa ideia! Podemos almoçar juntos.", "Valeu pelo convite, vou ver meu horário.", "Hoje vou almoçar por conta própria."], "zoe1": ["Até a Torre Norte, então.", "Prefiro que me conheçam aos poucos.", "Ainda não decidi se vou."], "matteo1": ["Estou me adaptando. Obrigado por perguntar.", "Interessante ouvir isso de você.", "Ainda estou formando minha opinião."], "clara2": ["Fico feliz que esteja bem.", "Foi uma decisão de equipe.", "Podemos conversar sobre isso depois."], "clara3": ["Também fiquei pensando nisso.", "Espero que entenda minha decisão.", "Podemos conversar com calma depois."], "lunch": ["Vou passar no quarto antes da festa.", "Ainda tenho algumas coisas para fazer.", "Encontro vocês mais tarde."], "mystery": ["Concordo. Vamos conversar com calma.", "Precisamos separar fatos de rumores.", "Prefiro deixar essa conversa para amanhã."], "c1_calendar": ["Valeu. Vou organizar meus horários.", "Quero ver essa agenda agora.", "Tomara que eu consiga acompanhar tudo."], "c1_clubs": ["Quero passar no clube de música.", "Talvez eu dê uma olhada no clube de cinema.", "Ainda estou decidindo onde aparecer."], "c1_promise": ["Quando chegar o dia, eu apareço.", "Quero ver como esse curta vai ficar.", "Depois me conta se precisar de ajuda."], "c1_nicolas": ["Certo. Vamos separar fatos de hipóteses.", "Se descobrir algo novo, me avisa.", "Isso me deixou ainda mais desconfiado."]};
   const replyOptions=m=>phoneReplyOptions[m.id]||["Entendi.","Vamos conversar depois."];
-  const phoneName=id=>id==='group'?'Grupo Godolkin':CAST.find(c=>c.id===id)?.name||id;
+  const phoneName=id=>id==='group'?'Grupo Godolkin':id==='godolkin'?'Portal Godolkin':CAST.find(c=>c.id===id)?.name||id;
   const unreadPhone=()=>phoneReady()?phoneMessages().filter(m=>!phoneData().read.includes(m.id)).length:0;
   function feedPosts(){const v=save.visited,f=save.flags;const posts=[{id:'welcome',name:'Godolkin Oficial',text:'Bem-vindos à nova turma! A avaliação acontece no Pavilhão B.',likes:2486},{id:'m0',name:'Matteo Valença',text:'Novo semestre. O trabalho continua, mesmo longe das câmeras.',likes:12800},{id:'z0',name:'Zoe Lee',text:'Boa sorte aos novos estudantes. Primeiras impressões importam.',likes:8294}];if(v.includes('arena_2'))posts.push({id:'arena',name:'Godolkin Oficial',text:f.salvou_clara?'A avaliação dos calouros chamou atenção pela cooperação entre estudantes.':'A avaliação dos calouros foi concluída. Acompanhem o ranking oficial.',likes:1300});if(v.includes('c1_rank'))posts.push({id:'c1_week',name:'Godolkin Oficial',text:'Resultados da primeira semana disponíveis no ranking oficial.',likes:1530});if(v.includes('c1_announcement'))posts.push({id:'c1_challenge',name:'Godolkin Oficial',text:'O Desafio de Ascensão começa na próxima semana.',likes:2847});if(v.includes('festa_1'))posts.push({id:'tower',name:'Clara Vance',text:'A Torre Norte está lotada. Será que alguém veio só pela conversa?',likes:482});return [...posts,...phoneData().posts.map((p,i)=>({id:'player'+i,name:save.perfil.nome,text:p.text,likes:12+i*3}))].reverse();}
   function phoneView(){if(!phoneReady()){game();return;}screen='phone';drawerOpen=false;const p=phoneData(), msgs=phoneMessages(), rep=reputation();const btn=(label,attr)=>`<button class="phone-btn" ${attr}>${safe(label)}</button>`;let content='';
@@ -1706,6 +1721,11 @@
     if(btn.dataset.castGroup){castGroup=btn.dataset.castGroup;castView();window.scrollTo(0,0);return;}
     if (btn.hasAttribute('data-pick-cast')) {
       openCast(btn.dataset.pickCast);
+      return;
+    }
+    if (btn.hasAttribute('data-chain190')) {
+      chainSelected = btn.dataset.chain190;
+      chains190();
       return;
     }
     if (btn.hasAttribute('data-chain')) {

@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "0.19.1",
+    "version": "0.19.3",
     "chapter": "Prólogo + Capítulo I — Bem-vindo ao espetáculo",
     "start": "origem_roteador",
     "chapterId": "prologo",
@@ -12767,7 +12767,7 @@
       "title": "O dia seguinte",
       "time": "Seg · 07:30",
       "stage": "DORMITÓRIO",
-      "text": "A luz da manhã atravessa a janela. O campus está silencioso por alguns minutos, antes que o corredor se encha de passos e alarmes. A festa da Torre Norte parece distante, embora ainda seja possível lembrar das últimas palavras trocadas na varanda. O portal acadêmico confirma que hoje começam as atividades regulares. O semestre finalmente deixa de ser uma promessa.",
+      "text": "O despertador vibra contra a madeira. Por um instante, você confunde o teto do dormitório com o de casa. Então lembra da Torre Norte, das conversas na varanda e do crachá pendurado perto da cama. Do corredor vem o barulho de alguém procurando uma chave. A primeira manhã de aulas começou.",
       "choices": [
         {
           "label": "Continuar",
@@ -12798,15 +12798,15 @@
         },
         {
           "flag": "pacto_investigacao",
-          "text": "O grupo ainda tem um compromisso de procurar respostas sobre F-01, mas os primeiros horários do semestre exigem atenção."
+          "text": "As palavras trocadas na varanda ainda estão na sua cabeça. F-01. Duas letras, dois números, e nenhuma explicação."
         },
         {
           "flag": "pacto_duplo",
-          "text": "Os convites de diferentes grupos continuam aparecendo. A escolha de manter contato com todos, sem abandonar os amigos, ainda está em aberto."
+          "text": "No celular, há notificações de pessoas que você conheceu em grupos diferentes. Parece que a varanda não foi o fim da conversa."
         },
         {
           "flag": "pacto_silencio",
-          "text": "O calendário acadêmico parece uma boa oportunidade de priorizar os estudos, como você decidiu na varanda."
+          "text": "Você abre a agenda primeiro. Ontem, decidiu dar prioridade às aulas; hoje terá a oportunidade de começar."
         }
       ],
       "place": "single"
@@ -12859,7 +12859,7 @@
       "title": "Uma proposta inesperada",
       "time": "Seg · 07:45",
       "stage": "DORMITÓRIO",
-      "text": "A assessoria de talentos enviou um convite para uma apresentação institucional. Não é um contrato; o convite promete explicar como a universidade apresenta seus estudantes ao mercado. Matteo deixou uma mensagem dizendo que a primeira conversa não precisa definir toda a carreira.",
+      "text": "Na tela, um logotipo dourado ocupa mais espaço que o próprio convite. A assessoria quer apresentar o programa de talentos aos calouros. Você encontra outra mensagem logo abaixo, de Matteo: “Não precisa sair de lá com uma carreira decidida. Só ouve o que eles têm pra dizer.”",
       "choices": [
         {
           "label": "Quero saber quais oportunidades existem.",
@@ -12915,7 +12915,7 @@
       "title": "Antes da aula",
       "time": "Seg · 08:05",
       "stage": "PÁTIO",
-      "text": "A assessoria registra o interesse e envia os horários de terça-feira. O movimento no pátio aumenta. Estudantes com bolsas e cadernos ocupam as escadarias. O horário da primeira aula se aproxima.",
+      "text": "A assessoria responde com um horário. No pátio, um telão repete a imagem sorridente de Dante. Um calouro tenta tirar uma selfie com a tela. Você desvia dele a caminho do pavilhão.",
       "choices": [
         {
           "label": "Continuar",
@@ -12933,7 +12933,7 @@
       "title": "Antes da aula",
       "time": "Seg · 08:05",
       "stage": "PÁTIO",
-      "text": "O portal encaminha uma descrição do programa, sem exigir assinatura. O movimento no pátio aumenta. Estudantes com bolsas e cadernos ocupam as escadarias. O horário da primeira aula se aproxima.",
+      "text": "Chega um arquivo com o resumo do programa. São quatro páginas, duas delas com fotos de alunos sorrindo. Você guarda o documento para ler depois e segue o fluxo de calouros.",
       "choices": [
         {
           "label": "Continuar",
@@ -12951,7 +12951,7 @@
       "title": "Antes da aula",
       "time": "Seg · 08:05",
       "stage": "PÁTIO",
-      "text": "A assessoria confirma que o convite não é obrigatório. O movimento no pátio aumenta. Estudantes com bolsas e cadernos ocupam as escadarias. O horário da primeira aula se aproxima.",
+      "text": "O convite desaparece da lista de pendências. Do lado de fora, dois estudantes discutem onde fica a primeira aula. Você guarda o celular e segue para o pavilhão.",
       "choices": [
         {
           "label": "Continuar",
@@ -12969,7 +12969,7 @@
       "title": "Uma segunda impressão",
       "time": "Seg · 07:45",
       "stage": "DORMITÓRIO",
-      "text": "A assistente da reitoria enviou um aviso. Caldwell gostaria de retomar a conversa anterior, mas a reunião é opcional. No texto, a palavra “expectativas” aparece duas vezes. A assistente esclarece que nenhum estudante precisa responder imediatamente.",
+      "text": "A primeira mensagem da reitoria chega cedo demais. Caldwell gostaria de conversar sobre suas “expectativas acadêmicas”. O mesmo termo aparece no assunto e na primeira linha. A assistente esclarece que o encontro é opcional.",
       "choices": [
         {
           "label": "Mantenho o que disse ontem.",
@@ -13025,7 +13025,7 @@
       "title": "Antes da aula",
       "time": "Seg · 08:05",
       "stage": "PÁTIO",
-      "text": "A assistente informa que a opinião foi registrada; a reunião permanece opcional. O movimento no pátio aumenta. Estudantes com bolsas e cadernos ocupam as escadarias. O horário da primeira aula se aproxima.",
+      "text": "A resposta da assistente é breve: “O diretor foi informado.” Você relê a mensagem, guarda o celular e atravessa o pátio, onde uma fila já se forma diante do pavilhão.",
       "choices": [
         {
           "label": "Continuar",
@@ -13043,7 +13043,7 @@
       "title": "Antes da aula",
       "time": "Seg · 08:05",
       "stage": "PÁTIO",
-      "text": "A assistente diz que encaminhará um horário depois das aulas. O movimento no pátio aumenta. Estudantes com bolsas e cadernos ocupam as escadarias. O horário da primeira aula se aproxima.",
+      "text": "A assistente promete enviar um horário. Você ainda não sabe o que Caldwell pretende acrescentar à conversa de ontem. O sinal do pavilhão toca antes que tenha tempo de pensar nisso.",
       "choices": [
         {
           "label": "Continuar",
@@ -13061,7 +13061,7 @@
       "title": "Antes da aula",
       "time": "Seg · 08:05",
       "stage": "PÁTIO",
-      "text": "A assistente confirma que não é necessário comparecer hoje. O movimento no pátio aumenta. Estudantes com bolsas e cadernos ocupam as escadarias. O horário da primeira aula se aproxima.",
+      "text": "“Sem problemas. Bom início de semestre”, responde a assistente. Você deixa a reitoria para outro dia. Há uma turma inteira tentando descobrir em qual corredor fica a primeira aula.",
       "choices": [
         {
           "label": "Continuar",
@@ -13079,7 +13079,7 @@
       "title": "Entre dois convites",
       "time": "Seg · 07:45",
       "stage": "DORMITÓRIO",
-      "text": "Maya sugere conversar no intervalo sobre a noite anterior. Zoe também convida para conhecer a apresentação de talentos. As duas atividades inicialmente coincidem. Nenhuma delas exige uma resposta definitiva.",
+      "text": "Duas notificações chegam quase juntas. Maya quer retomar a conversa da varanda. Zoe, por sua vez, sugere conhecer a apresentação de talentos. Os horários se sobrepõem. Você olha a agenda e percebe que vai precisar negociar pelo menos um dos convites.",
       "choices": [
         {
           "label": "Vou conversar primeiro com Maya.",
@@ -13135,7 +13135,7 @@
       "title": "Antes da aula",
       "time": "Seg · 08:05",
       "stage": "PÁTIO",
-      "text": "Maya sugere retomar o assunto em um intervalo. Zoe recebe uma resposta de que você tem outro compromisso. O movimento no pátio aumenta. Estudantes com bolsas e cadernos ocupam as escadarias. O horário da primeira aula se aproxima.",
+      "text": "Maya responde: “No intervalo, então.” Zoe aceita a mudança sem insistir. Você guarda o telefone quando percebe uma aglomeração diante do quadro de salas.",
       "choices": [
         {
           "label": "Continuar",
@@ -13153,7 +13153,7 @@
       "title": "Antes da aula",
       "time": "Seg · 08:05",
       "stage": "PÁTIO",
-      "text": "Zoe informa que a apresentação acontecerá na terça-feira; Maya concorda em conversar em outro momento. O movimento no pátio aumenta. Estudantes com bolsas e cadernos ocupam as escadarias. O horário da primeira aula se aproxima.",
+      "text": "Zoe confirma que a apresentação será na terça. Maya sugere outro intervalo. Ao chegar ao pavilhão, você vê Luka tentando decifrar o mapa de salas.",
       "choices": [
         {
           "label": "Continuar",
@@ -13171,7 +13171,7 @@
       "title": "Antes da aula",
       "time": "Seg · 08:05",
       "stage": "PÁTIO",
-      "text": "Maya e Zoe respondem que podem organizar outros horários. O movimento no pátio aumenta. Estudantes com bolsas e cadernos ocupam as escadarias. O horário da primeira aula se aproxima.",
+      "text": "Maya responde com um horário alternativo; Zoe diz que consegue ajustar o convite. Pela primeira vez desde a chegada, a agenda parece administrável. Você entra no pavilhão.",
       "choices": [
         {
           "label": "Continuar",
@@ -13189,7 +13189,7 @@
       "title": "Remetente desconhecido",
       "time": "Seg · 07:45",
       "stage": "DORMITÓRIO",
-      "text": "Uma mensagem sem identificação afirma que a palavra “transferido” não significa necessariamente que alguém deixou a universidade. O aplicativo não mostra nenhuma prova. A conversa pode ser uma provocação ou uma informação incompleta.",
+      "text": "Entre os avisos de aula, uma mensagem de remetente desconhecido chama sua atenção: “Transferido não é a mesma coisa que ter ido embora.” Não há assinatura nem explicação. Você encara a tela por alguns segundos. A conversa da Torre Norte volta à memória.",
       "choices": [
         {
           "label": "Vou guardar a mensagem para analisar depois.",
@@ -13245,7 +13245,7 @@
       "title": "Antes da aula",
       "time": "Seg · 08:05",
       "stage": "PÁTIO",
-      "text": "O aviso fica registrado como informação não confirmada. O movimento no pátio aumenta. Estudantes com bolsas e cadernos ocupam as escadarias. O horário da primeira aula se aproxima.",
+      "text": "Você guarda a mensagem. A tela volta a exibir os horários das aulas, mas aquela frase continua na sua cabeça durante o caminho até o pavilhão.",
       "choices": [
         {
           "label": "Continuar",
@@ -13263,7 +13263,7 @@
       "title": "Antes da aula",
       "time": "Seg · 08:05",
       "stage": "PÁTIO",
-      "text": "A mensagem é guardada para uma conversa posterior com o grupo. O movimento no pátio aumenta. Estudantes com bolsas e cadernos ocupam as escadarias. O horário da primeira aula se aproxima.",
+      "text": "Você deixa a mensagem separada para mostrar a alguém em quem confia. Do lado de fora, os calouros se apressam pelas escadas. A conversa terá de esperar.",
       "choices": [
         {
           "label": "Continuar",
@@ -13281,7 +13281,7 @@
       "title": "Antes da aula",
       "time": "Seg · 08:05",
       "stage": "PÁTIO",
-      "text": "A mensagem é arquivada sem aceitar sua afirmação como fato. O movimento no pátio aumenta. Estudantes com bolsas e cadernos ocupam as escadarias. O horário da primeira aula se aproxima.",
+      "text": "Você fecha a notificação. Uma frase anônima não explica o que aconteceu. Quando chega ao pavilhão, a preocupação mais imediata é descobrir a sala certa.",
       "choices": [
         {
           "label": "Continuar",
@@ -13299,7 +13299,7 @@
       "title": "A primeira reunião",
       "time": "Seg · 07:45",
       "stage": "DORMITÓRIO",
-      "text": "No grupo, Maya propõe retomar as perguntas da noite anterior. Luka quer separar os fatos das hipóteses, Clara lembra que a primeira aula está prestes a começar e Otávio sugere marcar uma conversa depois das atividades.",
+      "text": "O grupo já está acordado.\n\nMaya: — Sobre ontem. Temos um código, uma transferência e nenhuma resposta decente.\n\nLuka: — Duas perguntas e meia, então.\n\nClara: — Antes do café? Vocês são doentes.\n\nOtávio: — Depois da aula, gente. A universidade ainda cobra presença.",
       "choices": [
         {
           "label": "Continuo disposto a procurar respostas.",
@@ -13355,7 +13355,7 @@
       "title": "Antes da aula",
       "time": "Seg · 08:05",
       "stage": "PÁTIO",
-      "text": "Maya responde que o grupo pode conversar depois das aulas. O movimento no pátio aumenta. Estudantes com bolsas e cadernos ocupam as escadarias. O horário da primeira aula se aproxima.",
+      "text": "Maya: — Combinado. Depois da aula a gente vê isso direito.\n\nClara manda uma foto de um copo de café quase vazio. Você sorri e segue para o pavilhão.",
       "choices": [
         {
           "label": "Continuar",
@@ -13373,7 +13373,7 @@
       "title": "Antes da aula",
       "time": "Seg · 08:05",
       "stage": "PÁTIO",
-      "text": "Luka concorda em organizar as perguntas sem comprometer os estudos. O movimento no pátio aumenta. Estudantes com bolsas e cadernos ocupam as escadarias. O horário da primeira aula se aproxima.",
+      "text": "Luka: — Justo. Não vou reprovar por causa de uma teoria minha.\n\nClara: — Vou guardar essa mensagem.\n\nVocê fecha o grupo e sai para a aula.",
       "choices": [
         {
           "label": "Continuar",
@@ -13391,7 +13391,7 @@
       "title": "Antes da aula",
       "time": "Seg · 08:05",
       "stage": "PÁTIO",
-      "text": "Maya concorda que precisam de informações concretas antes de tirar conclusões. O movimento no pátio aumenta. Estudantes com bolsas e cadernos ocupam as escadarias. O horário da primeira aula se aproxima.",
+      "text": "Maya: — Melhor assim. Não quero que ninguém compre uma história só porque eu contei.\n\nO grupo silencia quando chega o primeiro aviso de aula. Você segue para o pavilhão.",
       "choices": [
         {
           "label": "Continuar",
@@ -13409,7 +13409,7 @@
       "title": "Um registro incompleto",
       "time": "Seg · 07:45",
       "stage": "DORMITÓRIO",
-      "text": "O portal acadêmico exibe um aviso de revisão cadastral ao lado da matrícula. O código não corresponde às disciplinas. Um segundo aviso informa que a solicitação pode ser esclarecida pela secretaria. Não há resposta sobre a origem da inconsistência.",
+      "text": "Ao abrir o portal, você encontra um aviso que não aparece na lista de disciplinas: revisão cadastral pendente. O código ao lado da matrícula parece deslocado. Você tenta abrir os detalhes, mas a página só oferece o contato da secretaria.",
       "choices": [
         {
           "label": "Vou solicitar esclarecimentos.",
@@ -13465,7 +13465,7 @@
       "title": "Antes da aula",
       "time": "Seg · 08:05",
       "stage": "PÁTIO",
-      "text": "A secretaria confirma que recebeu o pedido de esclarecimento. O movimento no pátio aumenta. Estudantes com bolsas e cadernos ocupam as escadarias. O horário da primeira aula se aproxima.",
+      "text": "A secretaria confirma o recebimento da pergunta. Nenhuma explicação acompanha a resposta. Você guarda o celular ao ouvir estudantes discutindo o número das salas.",
       "choices": [
         {
           "label": "Continuar",
@@ -13483,7 +13483,7 @@
       "title": "Antes da aula",
       "time": "Seg · 08:05",
       "stage": "PÁTIO",
-      "text": "O aviso é guardado no diário, sem uma interpretação definitiva. O movimento no pátio aumenta. Estudantes com bolsas e cadernos ocupam as escadarias. O horário da primeira aula se aproxima.",
+      "text": "Você guarda uma cópia do aviso junto às anotações. A página continua igual. No corredor, os calouros começam a procurar suas salas.",
       "choices": [
         {
           "label": "Continuar",
@@ -13501,7 +13501,7 @@
       "title": "Antes da aula",
       "time": "Seg · 08:05",
       "stage": "PÁTIO",
-      "text": "O portal informa que a revisão cadastral não impede a participação nas aulas. O movimento no pátio aumenta. Estudantes com bolsas e cadernos ocupam as escadarias. O horário da primeira aula se aproxima.",
+      "text": "O aviso não impede o acesso à agenda. Você fecha a página, ainda sem entender a origem do código. O primeiro horário está chegando.",
       "choices": [
         {
           "label": "Continuar",
@@ -13694,7 +13694,7 @@
       "title": "Uma semana de verdade",
       "time": "Seg · 08:30",
       "stage": "SALA ACADÊMICA",
-      "text": "A orientação explica o funcionamento do semestre: disciplinas obrigatórias, avaliações de mutação, projetos coletivos e atividades extracurriculares. Os veteranos possuem agendas diferentes; os calouros não terão aula com todos eles. A secretaria libera o calendário no celular e informa que as notas serão registradas após as avaliações, não a cada conversa.\n\nClara: — Se eu faltar à aula de marketing, será que minha imagem pública melhora?\n\nLuka: — Cientificamente, precisamos de dados.\n\nSofia ri, mas abre a agenda para anotar os horários.",
+      "text": "Na sala de orientação, uma veterana passa slides com horários, projetos e prazos. Metade da turma tenta copiar tudo antes que a tela mude. O calendário já está no celular.\n\nClara: — Se eu faltar à aula de marketing, será que minha imagem pública melhora?\n\nLuka: — Cientificamente, precisamos de dados.\n\nSofia ri e salva uma captura dos horários.",
       "choices": [
         {
           "label": "Conferir o calendário e seguir para a aula",
@@ -13900,7 +13900,7 @@
       "title": "Avaliação individual",
       "time": "Seg · 10:22",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart confere a ficha da matrícula e seleciona a atividade apropriada. O exercício será ajustado à mutação registrada.",
+      "text": "Hart encontra sua ficha na pilha e indica a bancada com seu nome. Ao redor, os calouros começam a ocupar seus lugares.",
       "choices": [
         {
           "label": "Iniciar avaliação: Hemocinese",
@@ -13968,7 +13968,7 @@
       "title": "Hemocinese · Primeira avaliação",
       "time": "Seg · 10:25",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "A bancada apresenta projeções carmesins estilizadas. A avaliação tem objetivos de aprendizagem, não uma disputa de posições.\n\nHart: — Observe o que acontece. Não precisamos transformar este exercício em uma apresentação.\n\nAs formas parecem responder com uma precisão inesperada. O simulador registra uma assinatura adicional, relacionada à percepção biológica fictícia. Hart anota a diferença sem tirar conclusões.\n\nHart: — Qual aspecto você gostaria de compreender primeiro?",
+      "text": "As formas carmesins do simulador oscilam sob a luz branca. Hart acompanha a projeção, até perceber uma segunda leitura no monitor. Ela inclina a cabeça.\n\nHart: — Estranho. Tem algo aqui que não acompanha o movimento da projeção. Você percebeu alguma diferença?\n\nHart espera sua decisão, com a caneta apoiada sobre a ficha.",
       "choices": [
         {
           "label": "Explorar formas carmesins",
@@ -14058,7 +14058,7 @@
       "title": "Hemocinese · Formas carmesins",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Esse caminho valoriza a expressão da mutação. Vamos comparar a consistência, não apenas a intensidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — A forma ficou mais nítida. Isso é progresso, mesmo sem fazer mais barulho.\n\nAs formas se desfazem e o reflexo vermelho some do vidro.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14076,7 +14076,7 @@
       "title": "Hemocinese · Biopercepção",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Essa aplicação exige atenção a detalhes. É uma ótima oportunidade para entender o que você já percebe.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Essa segunda leitura merece atenção. Não vou dar um nome a ela antes de entender o que vimos.\n\nHart circula uma leitura no relatório, depois guarda a folha.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14094,7 +14094,7 @@
       "title": "Hemocinese · Restauração",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Interessante. Esse caminho abre possibilidades de colaboração e estabilidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Interessante. Quero estudar essa possibilidade com você nas próximas aulas.\n\nEla separa a anotação das demais, pensativa.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14112,7 +14112,7 @@
       "title": "Hemocinese · Equilíbrio",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Ótima escolha. Reconhecer dúvidas é parte de aprender. Vamos registrar uma avaliação inicial sem forçar nada.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Tudo bem. Já temos bastante para discutir sem exigir outra manifestação.\n\nA professora encerra o simulador e oferece um lugar para descansar.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14130,7 +14130,7 @@
       "title": "Superforça · Primeira avaliação",
       "time": "Seg · 10:25",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "A bancada apresenta estruturas cenográficas de resistência variável. A avaliação tem objetivos de aprendizagem, não uma disputa de posições.\n\nHart: — Observe o que acontece. Não precisamos transformar este exercício em uma apresentação.\n\nO painel registra variações de força, mas a pontuação mais interessante vem da estabilidade da manifestação. Hart lembra que não é preciso demonstrar potência máxima.\n\nHart: — Qual aspecto você gostaria de compreender primeiro?",
+      "text": "A bancada sustenta uma série de peças cenográficas. Brinker observa, mas Hart presta mais atenção ao comportamento dos indicadores do que ao tamanho das peças.\n\nHart: — Todo mundo espera um espetáculo de quem tem superforça. Eu quero saber o que você aprende quando não tem plateia.\n\nHart espera sua decisão, com a caneta apoiada sobre a ficha.",
       "choices": [
         {
           "label": "Explorar titã",
@@ -14220,7 +14220,7 @@
       "title": "Superforça · Titã",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Esse caminho valoriza a expressão da mutação. Vamos comparar a consistência, não apenas a intensidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Boa. Há uma diferença entre capacidade e resultado consistente.\n\nBrinker confere a peça e faz um breve aceno.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14238,7 +14238,7 @@
       "title": "Superforça · Bastião",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Essa aplicação exige atenção a detalhes. É uma ótima oportunidade para entender o que você já percebe.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Sua estabilidade chama atenção. Vamos explorar isso em outra aula.\n\nO painel fica verde e Hart anota a observação.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14256,7 +14256,7 @@
       "title": "Superforça · Precisão",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Interessante. Esse caminho abre possibilidades de colaboração e estabilidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Precisão também é força. Nem todo mundo entende essa parte.\n\nA professora sorri ao conferir a última leitura.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14274,7 +14274,7 @@
       "title": "Superforça · Equilíbrio",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Ótima escolha. Reconhecer dúvidas é parte de aprender. Vamos registrar uma avaliação inicial sem forçar nada.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Não precisa provar nada hoje. Vamos começar pelo que já está confortável.\n\nA bancada volta ao modo de espera.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14292,7 +14292,7 @@
       "title": "Tecnopatia · Primeira avaliação",
       "time": "Seg · 10:25",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "A bancada apresenta interfaces isoladas de treinamento. A avaliação tem objetivos de aprendizagem, não uma disputa de posições.\n\nHart: — Observe o que acontece. Não precisamos transformar este exercício em uma apresentação.\n\nAs telas do simulador respondem à assinatura da mutação. Hart observa que há diferenças entre perceber e controlar o ambiente digital fictício.\n\nHart: — Qual aspecto você gostaria de compreender primeiro?",
+      "text": "Uma interface de treinamento desperta quando você se aproxima. O simulador exibe formas abstratas que parecem acompanhar a manifestação. Hart observa a mudança sem tocar na tela.\n\nHart: — Você percebe a interface como uma presença, ou como um conjunto de informações? Não precisa responder agora.\n\nHart espera sua decisão, com a caneta apoiada sobre a ficha.",
       "choices": [
         {
           "label": "Explorar nexus",
@@ -14382,7 +14382,7 @@
       "title": "Tecnopatia · Nexus",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Esse caminho valoriza a expressão da mutação. Vamos comparar a consistência, não apenas a intensidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — A conexão apareceu com bastante clareza. Quero entender como você a percebe.\n\nA tela volta ao símbolo de Godolkin.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14400,7 +14400,7 @@
       "title": "Tecnopatia · Artífice",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Essa aplicação exige atenção a detalhes. É uma ótima oportunidade para entender o que você já percebe.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Olha só. A interface reagiu de um jeito diferente. Vale retomar essa observação.\n\nHart aponta para um detalhe no gráfico e anota o resultado.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14418,7 +14418,7 @@
       "title": "Tecnopatia · Oráculo",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Interessante. Esse caminho abre possibilidades de colaboração e estabilidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Perceber não é necessariamente controlar. Essa diferença é fascinante.\n\nO monitor pisca uma última vez antes de voltar ao início.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14436,7 +14436,7 @@
       "title": "Tecnopatia · Equilíbrio",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Ótima escolha. Reconhecer dúvidas é parte de aprender. Vamos registrar uma avaliação inicial sem forçar nada.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Vamos deixar as telas descansarem também. Já conseguimos uma boa leitura.\n\nA professora desliga a interface de treinamento.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14454,7 +14454,7 @@
       "title": "Telecinese · Primeira avaliação",
       "time": "Seg · 10:25",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "A bancada apresenta objetos leves suspensos no campo simulado. A avaliação tem objetivos de aprendizagem, não uma disputa de posições.\n\nHart: — Observe o que acontece. Não precisamos transformar este exercício em uma apresentação.\n\nOs objetos parecem formar uma órbita irregular. Hart identifica uma diferença entre a estabilidade da posição e a complexidade do movimento.\n\nHart: — Qual aspecto você gostaria de compreender primeiro?",
+      "text": "Pequenas formas geométricas flutuam no espaço de simulação. Uma delas oscila enquanto Hart observa a projeção espacial na tela.\n\nHart: — Não estou interessada em quantos objetos você consegue impressionar. Quero entender como você percebe o espaço.\n\nHart espera sua decisão, com a caneta apoiada sobre a ficha.",
       "choices": [
         {
           "label": "Explorar vetor",
@@ -14544,7 +14544,7 @@
       "title": "Telecinese · Vetor",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Esse caminho valoriza a expressão da mutação. Vamos comparar a consistência, não apenas a intensidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — A trajetória foi bastante clara. Na próxima aula, vamos conversar sobre consistência.\n\nAs formas retornam ao centro da bancada.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14562,7 +14562,7 @@
       "title": "Telecinese · Maestro",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Essa aplicação exige atenção a detalhes. É uma ótima oportunidade para entender o que você já percebe.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Boa percepção. Você parece notar detalhes que o monitor mal consegue mostrar.\n\nHart observa o gráfico e parece satisfeita com a leitura.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14580,7 +14580,7 @@
       "title": "Telecinese · Guardião",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Interessante. Esse caminho abre possibilidades de colaboração e estabilidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Interessante pensar no espaço como algo que também pode proteger.\n\nA composição se desfaz diante do vidro.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14598,7 +14598,7 @@
       "title": "Telecinese · Equilíbrio",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Ótima escolha. Reconhecer dúvidas é parte de aprender. Vamos registrar uma avaliação inicial sem forçar nada.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Podemos terminar por aqui. Não há necessidade de transformar a primeira aula em prova final.\n\nOs indicadores se apagam um a um.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14616,7 +14616,7 @@
       "title": "Troca de Corpo / Fluidez · Primeira avaliação",
       "time": "Seg · 10:25",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "A bancada apresenta um ambiente de avaliação das duas formas. A avaliação tem objetivos de aprendizagem, não uma disputa de posições.\n\nHart: — Observe o que acontece. Não precisamos transformar este exercício em uma apresentação.\n\nA forma densa e a forma ágil produzem registros diferentes. Hart explica que a transição entre elas também é uma habilidade a ser desenvolvida.\n\nHart: — Qual aspecto você gostaria de compreender primeiro?",
+      "text": "Hart consulta os registros das duas formas corporais. A tela mostra duas assinaturas distintas da mesma mutação. Ela olha de volta para você, intrigada.\n\nHart: — Não são duas pessoas. São duas possibilidades do mesmo corpo. Quero entender o que muda entre elas.\n\nHart espera sua decisão, com a caneta apoiada sobre a ficha.",
       "choices": [
         {
           "label": "Explorar forma resistente",
@@ -14706,7 +14706,7 @@
       "title": "Troca de Corpo / Fluidez · Forma resistente",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Esse caminho valoriza a expressão da mutação. Vamos comparar a consistência, não apenas a intensidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — A forma resistente apresentou uma leitura estável. Vamos estudar a adaptação com calma.\n\nEla compara a leitura com o cadastro.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14724,7 +14724,7 @@
       "title": "Troca de Corpo / Fluidez · Forma ágil",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Essa aplicação exige atenção a detalhes. É uma ótima oportunidade para entender o que você já percebe.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — A forma ágil tem uma assinatura bem diferente. Isso abre perguntas interessantes.\n\nO gráfico se estabiliza, e Hart destaca uma coluna.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14742,7 +14742,7 @@
       "title": "Troca de Corpo / Fluidez · Transição",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Interessante. Esse caminho abre possibilidades de colaboração e estabilidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — A passagem entre as duas formas talvez seja a parte que mais precisamos compreender.\n\nA professora deixa uma interrogação ao lado da anotação.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14760,7 +14760,7 @@
       "title": "Troca de Corpo / Fluidez · Equilíbrio",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Ótima escolha. Reconhecer dúvidas é parte de aprender. Vamos registrar uma avaliação inicial sem forçar nada.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Uma avaliação curta é suficiente. Vamos respeitar o ritmo dessa mudança.\n\nVocê se afasta da bancada enquanto a tela volta ao início.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14778,7 +14778,7 @@
       "title": "Eletrocinese · Primeira avaliação",
       "time": "Seg · 10:25",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "A bancada apresenta manifestações luminosas de energia. A avaliação tem objetivos de aprendizagem, não uma disputa de posições.\n\nHart: — Observe o que acontece. Não precisamos transformar este exercício em uma apresentação.\n\nAs luzes do painel acompanham a manifestação energética. A professora registra a diferença entre intensidade e consistência.\n\nHart: — Qual aspecto você gostaria de compreender primeiro?",
+      "text": "Uma sequência de luzes coloridas aparece no simulador. Hart acompanha a assinatura energética da manifestação e ergue uma sobrancelha quando o desenho muda.\n\nHart: — Energia não é sinônimo de espetáculo. Vamos descobrir o que diferencia a sua assinatura das outras.\n\nHart espera sua decisão, com a caneta apoiada sobre a ficha.",
       "choices": [
         {
           "label": "Explorar tempestade",
@@ -14868,7 +14868,7 @@
       "title": "Eletrocinese · Tempestade",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Esse caminho valoriza a expressão da mutação. Vamos comparar a consistência, não apenas a intensidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — A projeção teve uma identidade bem definida. Quero observar como ela evolui.\n\nO brilho desaparece da bancada.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14886,7 +14886,7 @@
       "title": "Eletrocinese · Condutor",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Essa aplicação exige atenção a detalhes. É uma ótima oportunidade para entender o que você já percebe.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — A leitura ficou mais regular. Isso me interessa muito mais que os aplausos.\n\nEla compara as linhas do gráfico, satisfeita.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14904,7 +14904,7 @@
       "title": "Eletrocinese · Circuito",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Interessante. Esse caminho abre possibilidades de colaboração e estabilidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Você parece perceber mudanças que ainda não aparecem no desenho. Vamos anotar isso.\n\nO painel retorna ao padrão neutro.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14922,7 +14922,7 @@
       "title": "Eletrocinese · Equilíbrio",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Ótima escolha. Reconhecer dúvidas é parte de aprender. Vamos registrar uma avaliação inicial sem forçar nada.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Chega por hoje. A primeira leitura já nos deu bastante material.\n\nA professora encerra a avaliação.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -14940,7 +14940,7 @@
       "title": "Umbracinese · Primeira avaliação",
       "time": "Seg · 10:25",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "A bancada apresenta formas de sombra no cenário simulado. A avaliação tem objetivos de aprendizagem, não uma disputa de posições.\n\nHart: — Observe o que acontece. Não precisamos transformar este exercício em uma apresentação.\n\nAs projeções variam com a iluminação cenográfica. Hart nota que algumas formas persistem mais do que esperava.\n\nHart: — Qual aspecto você gostaria de compreender primeiro?",
+      "text": "As sombras projetadas no simulador parecem ganhar contornos próprios. Hart observa a diferença entre a iluminação da sala e a manifestação no painel.\n\nHart: — Que curioso. Nem toda sombra aqui está obedecendo à mesma lógica.\n\nHart espera sua decisão, com a caneta apoiada sobre a ficha.",
       "choices": [
         {
           "label": "Explorar eclipse",
@@ -15030,7 +15030,7 @@
       "title": "Umbracinese · Eclipse",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Esse caminho valoriza a expressão da mutação. Vamos comparar a consistência, não apenas a intensidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Essa projeção tem uma assinatura própria. Vamos acompanhar o desenvolvimento.\n\nOs contornos desaparecem e as luzes da sala voltam ao normal.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -15048,7 +15048,7 @@
       "title": "Umbracinese · Escultor",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Essa aplicação exige atenção a detalhes. É uma ótima oportunidade para entender o que você já percebe.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Gosto da definição dessas formas. Há mais possibilidades aqui do que eu esperava.\n\nEla esboça a forma no canto da ficha.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -15066,7 +15066,7 @@
       "title": "Umbracinese · Umbra",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Interessante. Esse caminho abre possibilidades de colaboração e estabilidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — A estabilidade da manifestação merece uma avaliação só para ela.\n\nHart compara duas imagens do simulador.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -15084,7 +15084,7 @@
       "title": "Umbracinese · Equilíbrio",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Ótima escolha. Reconhecer dúvidas é parte de aprender. Vamos registrar uma avaliação inicial sem forçar nada.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Já vimos o suficiente para começar. Deixemos o resto para outra aula.\n\nA bancada volta a ficar vazia.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -15102,7 +15102,7 @@
       "title": "Criocinese · Primeira avaliação",
       "time": "Seg · 10:25",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "A bancada apresenta estruturas cristalinas fictícias. A avaliação tem objetivos de aprendizagem, não uma disputa de posições.\n\nHart: — Observe o que acontece. Não precisamos transformar este exercício em uma apresentação.\n\nUma forma cristalina permanece estável no simulador. Valerie observa o resultado com curiosidade acadêmica; Hart pergunta quais propriedades interessam mais ao estudante.\n\nHart: — Qual aspecto você gostaria de compreender primeiro?",
+      "text": "Uma pequena composição cristalina aparece na bancada de avaliação. A iluminação transforma suas bordas em linhas azuis. Hart se aproxima do visor para observar a formação.\n\nHart: — É fácil admirar uma estrutura assim. Difícil é compreender por que ela se mantém.\n\nHart espera sua decisão, com a caneta apoiada sobre a ficha.",
       "choices": [
         {
           "label": "Explorar glacial",
@@ -15192,7 +15192,7 @@
       "title": "Criocinese · Glacial",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Esse caminho valoriza a expressão da mutação. Vamos comparar a consistência, não apenas a intensidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — A manifestação ficou bem definida. Quero comparar esse resultado na próxima semana.\n\nOs cristais desaparecem do simulador.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -15210,7 +15210,7 @@
       "title": "Criocinese · Cristal",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Essa aplicação exige atenção a detalhes. É uma ótima oportunidade para entender o que você já percebe.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — O desenho dos cristais é interessante. Não parece uma formação qualquer.\n\nHart arquiva a imagem da estrutura.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -15228,7 +15228,7 @@
       "title": "Criocinese · Arquiteto",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Interessante. Esse caminho abre possibilidades de colaboração e estabilidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Pensar em formas úteis abre um caminho que muita gente ignora.\n\nEla anota uma ideia para a aula seguinte.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -15246,7 +15246,7 @@
       "title": "Criocinese · Equilíbrio",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Ótima escolha. Reconhecer dúvidas é parte de aprender. Vamos registrar uma avaliação inicial sem forçar nada.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Uma estrutura pequena também conta como resultado. Podemos parar por aqui.\n\nA luz azul se apaga.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -15264,7 +15264,7 @@
       "title": "Campos de Força · Primeira avaliação",
       "time": "Seg · 10:25",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "A bancada apresenta barreiras luminosas no simulador. A avaliação tem objetivos de aprendizagem, não uma disputa de posições.\n\nHart: — Observe o que acontece. Não precisamos transformar este exercício em uma apresentação.\n\nO campo muda de formato, e a duração oscila. Sofia acompanha a avaliação de sua própria bancada e comenta que nunca tinha pensado em formas diferentes.\n\nHart: — Qual aspecto você gostaria de compreender primeiro?",
+      "text": "Uma forma translúcida surge diante do painel. O simulador acompanha a duração e a estabilidade da manifestação. Sofia, na bancada vizinha, observa com curiosidade.\n\nHart: — Uma barreira pode ser muito mais do que uma parede bonita. Quero entender como a sua se comporta.\n\nHart espera sua decisão, com a caneta apoiada sobre a ficha.",
       "choices": [
         {
           "label": "Explorar égide",
@@ -15354,7 +15354,7 @@
       "title": "Campos de Força · Égide",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Esse caminho valoriza a expressão da mutação. Vamos comparar a consistência, não apenas a intensidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — A estrutura se manteve clara. Boa observação para a próxima etapa.\n\nSofia faz um pequeno aceno antes de voltar à própria avaliação.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -15372,7 +15372,7 @@
       "title": "Campos de Força · Vetor",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Essa aplicação exige atenção a detalhes. É uma ótima oportunidade para entender o que você já percebe.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Essa assinatura é diferente da primeira leitura. Vamos estudá-la.\n\nO painel apresenta a última leitura, e Hart a guarda.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -15390,7 +15390,7 @@
       "title": "Campos de Força · Geômetra",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Interessante. Esse caminho abre possibilidades de colaboração e estabilidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — As formas que você imaginou dão margem a aplicações bem criativas.\n\nA estrutura translúcida desaparece do visor.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -15408,7 +15408,7 @@
       "title": "Campos de Força · Equilíbrio",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Ótima escolha. Reconhecer dúvidas é parte de aprender. Vamos registrar uma avaliação inicial sem forçar nada.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — A duração de hoje é suficiente. Não precisamos insistir.\n\nHart encerra a simulação com um aceno.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -15426,7 +15426,7 @@
       "title": "Duplicação · Primeira avaliação",
       "time": "Seg · 10:25",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "A bancada apresenta uma cópia temporária em uma atividade de coordenação. A avaliação tem objetivos de aprendizagem, não uma disputa de posições.\n\nHart: — Observe o que acontece. Não precisamos transformar este exercício em uma apresentação.\n\nA duplicata e o original recebem estímulos distintos. Hart observa o esforço de atenção compartilhada e lembra que a experiência das cópias também importa.\n\nHart: — Qual aspecto você gostaria de compreender primeiro?",
+      "text": "A avaliação registra assinaturas semelhantes, mas não perfeitamente idênticas. Hart observa as leituras lado a lado. Ao fundo, alguém pergunta se a presença vai contar duas vezes.\n\nHart: — Excelente pergunta para a secretaria. Para mim, interessa saber o que acontece com a percepção.\n\nHart espera sua decisão, com a caneta apoiada sobre a ficha.",
       "choices": [
         {
           "label": "Explorar legião",
@@ -15516,7 +15516,7 @@
       "title": "Duplicação · Legião",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Esse caminho valoriza a expressão da mutação. Vamos comparar a consistência, não apenas a intensidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — A multiplicidade é a parte mais evidente. Ainda precisamos entender as diferenças.\n\nBrinker pede que a turma pare de discutir a chamada.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -15534,7 +15534,7 @@
       "title": "Duplicação · Elo",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Essa aplicação exige atenção a detalhes. É uma ótima oportunidade para entender o que você já percebe.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — A coordenação parece ser uma questão central dessa mutação.\n\nHart alinha as duas leituras na tela.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -15552,7 +15552,7 @@
       "title": "Duplicação · Reflexo",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Interessante. Esse caminho abre possibilidades de colaboração e estabilidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — A autonomia dessas manifestações é uma pergunta interessante. Não vou antecipar respostas.\n\nEla guarda a comparação para a próxima aula.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -15570,7 +15570,7 @@
       "title": "Duplicação · Equilíbrio",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Ótima escolha. Reconhecer dúvidas é parte de aprender. Vamos registrar uma avaliação inicial sem forçar nada.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Podemos avaliar só a manifestação básica hoje. Está ótimo.\n\nO simulador volta ao estado inicial.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -15588,7 +15588,7 @@
       "title": "Ilusionismo · Primeira avaliação",
       "time": "Seg · 10:25",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "A bancada apresenta projeções sensoriais fictícias. A avaliação tem objetivos de aprendizagem, não uma disputa de posições.\n\nHart: — Observe o que acontece. Não precisamos transformar este exercício em uma apresentação.\n\nA imagem se mantém por alguns instantes antes de perder definição. Hart observa que uma ilusão pequena e consistente pode ser mais complexa do que uma cena inteira.\n\nHart: — Qual aspecto você gostaria de compreender primeiro?",
+      "text": "Uma imagem impossível aparece no simulador. Por um momento, o desenho parece mais convincente do que a própria parede atrás dele. Hart olha da projeção para a tela.\n\nHart: — Isso é muito mais interessante que uma fotografia. Quero saber o que torna uma manifestação convincente.\n\nHart espera sua decisão, com a caneta apoiada sobre a ficha.",
       "choices": [
         {
           "label": "Explorar miragem",
@@ -15678,7 +15678,7 @@
       "title": "Ilusionismo · Miragem",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Esse caminho valoriza a expressão da mutação. Vamos comparar a consistência, não apenas a intensidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — A imagem ficou muito bem definida. Vamos observar como essa clareza se desenvolve.\n\nO cenário retorna à aparência habitual.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -15696,7 +15696,7 @@
       "title": "Ilusionismo · Sonhador",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Essa aplicação exige atenção a detalhes. É uma ótima oportunidade para entender o que você já percebe.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Há uma diferença interessante entre o que o painel indica e o que percebemos.\n\nHart deixa uma anotação ao lado da imagem.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -15714,7 +15714,7 @@
       "title": "Ilusionismo · Cenógrafo",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Interessante. Esse caminho abre possibilidades de colaboração e estabilidade.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Você tem um caminho criativo enorme pela frente. Podemos explorar isso em outros projetos.\n\nA professora menciona que Monroe adoraria conhecer o resultado.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -15732,7 +15732,7 @@
       "title": "Ilusionismo · Equilíbrio",
       "time": "Seg · 10:30",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Ótima escolha. Reconhecer dúvidas é parte de aprender. Vamos registrar uma avaliação inicial sem forçar nada.\n\nA professora entrega um resumo da avaliação. O relatório não concede automaticamente uma nova habilidade; indica uma direção que poderá ser retomada nas próximas semanas. Outros estudantes terminam suas próprias atividades e começam a comparar experiências.\n\nHart: — Guardem o que aprenderam. Na próxima avaliação, quero que consigam explicar uma diferença entre o que imaginavam e o que descobriram.",
+      "text": "Hart: — Uma manifestação simples já nos ensina bastante. Não precisamos aumentar a complexidade hoje.\n\nO simulador encerra a projeção.\n\nBrinker chama os calouros para a próxima atividade.",
       "choices": [
         {
           "label": "Continuar",
@@ -15817,7 +15817,7 @@
       "title": "A composição coletiva",
       "time": "Seg · 10:50",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Clara: — Se você me deixar improvisar um pouco, acho que vai funcionar.\n\nEla sorri quando o simulador reconhece a primeira forma. Depois, observa que o resultado ainda não está completo.\n\nA equipe pode optar por uma demonstração simples ou elaborar uma composição mais exigente. Brinker lembra que ambos os caminhos são válidos.",
+      "text": "Clara: — Se você me deixar improvisar um pouco, acho que vai funcionar.\n\nEla sorri quando o simulador reconhece a primeira forma. Depois, observa que o resultado ainda não está completo.\n\nBrinker olha para o painel.\n\nBrinker: — Decidam juntos como querem terminar.",
       "choices": [
         {
           "label": "Usar uma manifestação básica para completar o desenho",
@@ -15887,7 +15887,7 @@
       "title": "A composição coletiva",
       "time": "Seg · 10:50",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Luka: — Tenho três ideias. Duas são exageradas. Vamos começar pela terceira.\n\nEle confere o painel e percebe que a composição permite várias soluções.\n\nA equipe pode optar por uma demonstração simples ou elaborar uma composição mais exigente. Brinker lembra que ambos os caminhos são válidos.",
+      "text": "Luka: — Tenho três ideias. Duas são exageradas. Vamos começar pela terceira.\n\nEle confere o painel e percebe que a composição permite várias soluções.\n\nBrinker olha para o painel.\n\nBrinker: — Decidam juntos como querem terminar.",
       "choices": [
         {
           "label": "Usar uma manifestação básica para completar o desenho",
@@ -15957,7 +15957,7 @@
       "title": "A composição coletiva",
       "time": "Seg · 10:50",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Sofia: — Posso cuidar da parte de estabilidade.\n\nAisha: — E eu posso orientar o desenho geral. Não precisamos fazer tudo ao mesmo tempo.\n\nA equipe pode optar por uma demonstração simples ou elaborar uma composição mais exigente. Brinker lembra que ambos os caminhos são válidos.",
+      "text": "Sofia: — Posso cuidar da parte de estabilidade.\n\nAisha: — E eu posso orientar o desenho geral. Não precisamos fazer tudo ao mesmo tempo.\n\nBrinker olha para o painel.\n\nBrinker: — Decidam juntos como querem terminar.",
       "choices": [
         {
           "label": "Usar uma manifestação básica para completar o desenho",
@@ -16028,7 +16028,7 @@
       "title": "A composição coletiva",
       "time": "Seg · 10:50",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Enzo: — Prometo que desta vez vou ler as instruções.\n\nEle se concentra por alguns instantes e depois aponta para uma seção do painel que ainda está vazia.\n\nA equipe pode optar por uma demonstração simples ou elaborar uma composição mais exigente. Brinker lembra que ambos os caminhos são válidos.",
+      "text": "Enzo: — Prometo que desta vez vou ler as instruções.\n\nEle se concentra por alguns instantes e depois aponta para uma seção do painel que ainda está vazia.\n\nBrinker olha para o painel.\n\nBrinker: — Decidam juntos como querem terminar.",
       "choices": [
         {
           "label": "Usar uma manifestação básica para completar o desenho",
@@ -16098,7 +16098,7 @@
       "title": "Resultados da manhã",
       "time": "Seg · 11:10",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Os registros já estão no portal. Vocês terão novas oportunidades de experimentar durante o semestre.\n\nBrinker: — Não confunda o resultado do simulador com o valor de um estudante.\n\nO grupo deixa as bancadas. Os veteranos retornam às próprias atividades. A turma começa a falar de comida, aulas e clubes, como se o assunto de poderes finalmente pudesse descansar.",
+      "text": "Hart: — Anotem o que descobriram hoje. Quero ouvir vocês na próxima aula.\n\nBrinker: — Não confunda o resultado do simulador com o valor de um estudante.\n\nO grupo deixa as bancadas. Os veteranos retornam às próprias atividades. A turma começa a falar de comida, aulas e clubes, como se o assunto de poderes finalmente pudesse descansar.",
       "choices": [
         {
           "label": "Continuar",
@@ -16139,7 +16139,7 @@
       "title": "Mais do que uma mesa",
       "time": "Seg · 12:00",
       "stage": "REFEITÓRIO",
-      "text": "O refeitório está cheio. O quadro de avisos anuncia clubes, horários de biblioteca e atividades esportivas. Clara acena de uma mesa, enquanto Matteo conversa com Dante perto da janela. Os novos calouros encontraram lugares do outro lado. Ninguém exige que você escolha uma aliança por causa de um almoço.",
+      "text": "O cheiro de comida chega antes da porta do refeitório. Clara acena com um garfo na mão; perto da janela, Matteo discute alguma coisa com Dante. Enzo ergue a mão do outro lado, cercado pelos calouros. Há uma mesa vazia perto da janela, também.",
       "choices": [
         {
           "label": "Sentar com Clara, Luka, Maya e Otávio",
@@ -16318,7 +16318,7 @@
       "title": "Conversas de intervalo",
       "time": "Seg · 12:15",
       "stage": "REFEITÓRIO",
-      "text": "Otávio: — Comédia, terror ou algo que ninguém entenda no final?\n\nLuka: — Terror.\n\nClara: — Desde que você não explique a lógica do filme durante a sessão.\n\nMaya: — Eu aceito, se escolhermos juntos.\n\nO almoço segue com comentários sobre o campus e as aulas. O próximo horário aparece no portal. Os estudantes recolhem as bandejas sem pressa e combinam de se encontrar quando suas agendas permitirem.",
+      "text": "Otávio: — Comédia, terror ou um filme que ninguém entenda no final?\n\nLuka: — Terror.\n\nClara: — Desde que você não pause a cada cinco minutos.\n\nMaya: — Eu voto em escolher um filme antes de começar a discutir o próximo.\n\nOtávio pega o celular para anotar as sugestões. O almoço acaba com uma lista de filmes quase maior que a lista de disciplinas.",
       "choices": [
         {
           "label": "Comentar mais um pouco antes de ir",
@@ -16342,7 +16342,7 @@
       "title": "Conversas de intervalo",
       "time": "Seg · 12:15",
       "stage": "REFEITÓRIO",
-      "text": "Maya: — Literatura. E talvez cinema.\n\nLuka: — Vôlei e ciências.\n\nClara: — Música, se o clube não for insuportável.\n\nOtávio: — Cinema. Vou tentar montar um projeto.\n\nO almoço segue com comentários sobre o campus e as aulas. O próximo horário aparece no portal. Os estudantes recolhem as bandejas sem pressa e combinam de se encontrar quando suas agendas permitirem.",
+      "text": "Maya: — Literatura. Talvez cinema.\n\nLuka: — Vôlei e ciências.\n\nClara: — Música. Se não me obrigarem a cantar hino da Vought.\n\nOtávio: — Cinema. Tenho uma ideia de curta, mas ainda está um caos.\n\nEle encontra uma anotação no celular e promete organizar as ideias antes de mostrar a alguém. Clara rouba a última batata do prato dele.",
       "choices": [
         {
           "label": "Comentar mais um pouco antes de ir",
@@ -16366,7 +16366,7 @@
       "title": "Conversas de intervalo",
       "time": "Seg · 12:15",
       "stage": "REFEITÓRIO",
-      "text": "Clara: — Exatamente. A universidade tem trezentas placas e nenhuma indica onde encontrar café decente.\n\nMaya: — A cafeteria fica literalmente atrás de você.\n\nClara: — Isso não prova a qualidade do café.\n\nO almoço segue com comentários sobre o campus e as aulas. O próximo horário aparece no portal. Os estudantes recolhem as bandejas sem pressa e combinam de se encontrar quando suas agendas permitirem.",
+      "text": "Clara: — A universidade tem trezentas placas e nenhuma indica onde encontrar café decente.\n\nMaya: — A cafeteria fica literalmente atrás de você.\n\nClara: — Isso não prova a qualidade do café.\n\nOtávio oferece uma colherada de sobremesa ao grupo. Quando Luka percebe o horário, todos já estão rindo de alguma história da recepção.",
       "choices": [
         {
           "label": "Comentar mais um pouco antes de ir",
@@ -16390,7 +16390,7 @@
       "title": "Conversas de intervalo",
       "time": "Seg · 12:15",
       "stage": "REFEITÓRIO",
-      "text": "Valerie: — Finalmente. Se quiser conhecer o laboratório, a professora Hart costuma divulgar as atividades abertas.\n\nDante: — Aproveite. A primeira semana é a melhor para descobrir o que interessa.\n\nO almoço segue com comentários sobre o campus e as aulas. O próximo horário aparece no portal. Os estudantes recolhem as bandejas sem pressa e combinam de se encontrar quando suas agendas permitirem.",
+      "text": "Valerie: — Finalmente alguém interessado no laboratório. A Hart costuma divulgar horários abertos.\n\nDante: — Aproveita enquanto sua agenda ainda tem espaços em branco.\n\nMatteo: — Vocês conseguem transformar até uma lasanha em orientação acadêmica.\n\nValerie termina de comer e aponta o corredor das próximas aulas.",
       "choices": [
         {
           "label": "Comentar mais um pouco antes de ir",
@@ -16414,7 +16414,7 @@
       "title": "Conversas de intervalo",
       "time": "Seg · 12:15",
       "stage": "REFEITÓRIO",
-      "text": "Zoe: — Se organizarmos a agenda, sim. Eu tento reservar uma tarde para fotografar sem compromisso.\n\nMatteo: — E eu cozinho quando consigo. Sem roteiro de campanha.\n\nDante: — Eu jogo xadrez. Valerie sempre diz que preciso de outro hobby.\n\nO almoço segue com comentários sobre o campus e as aulas. O próximo horário aparece no portal. Os estudantes recolhem as bandejas sem pressa e combinam de se encontrar quando suas agendas permitirem.",
+      "text": "Zoe: — Eu tento reservar uma tarde para fotografar sem compromisso.\n\nMatteo: — Eu cozinho quando consigo.\n\nDante: — Xadrez.\n\nValerie: — Ele diz isso como se tivesse outros hobbies.\n\nDante: — Tenho. Ganhar no xadrez.\n\nO grupo ri; Zoe olha o relógio e avisa que precisa voltar à reunião dos representantes.",
       "choices": [
         {
           "label": "Comentar mais um pouco antes de ir",
@@ -16438,7 +16438,7 @@
       "title": "Conversas de intervalo",
       "time": "Seg · 12:15",
       "stage": "REFEITÓRIO",
-      "text": "Sofia: — Vou conhecer o clube de artes.\n\nEnzo: — Se aparecerem na quadra, prometo não errar o nome de ninguém.\n\nAisha: — Promessa registrada.\n\nO almoço segue com comentários sobre o campus e as aulas. O próximo horário aparece no portal. Os estudantes recolhem as bandejas sem pressa e combinam de se encontrar quando suas agendas permitirem.",
+      "text": "Sofia: — Quero conhecer o clube de artes.\n\nEnzo: — Se vocês aparecerem na quadra, prometo não errar o nome de ninguém.\n\nAisha: — Começa lembrando o seu horário, por favor.\n\nEnzo pega o celular, encontra o aviso de aula e levanta de um salto. Aisha ri enquanto recolhe a bandeja.",
       "choices": [
         {
           "label": "Comentar mais um pouco antes de ir",
@@ -16462,7 +16462,7 @@
       "title": "Conversas de intervalo",
       "time": "Seg · 12:15",
       "stage": "REFEITÓRIO",
-      "text": "Aisha: — Desde que ninguém transforme isso em competição.\n\nSofia: — Eu adoraria. Podemos dividir as anotações.\n\nEnzo: — Eu levo os lanches. Isso conta como contribuição acadêmica?\n\nO almoço segue com comentários sobre o campus e as aulas. O próximo horário aparece no portal. Os estudantes recolhem as bandejas sem pressa e combinam de se encontrar quando suas agendas permitirem.",
+      "text": "Aisha: — Desde que ninguém transforme isso em competição.\n\nSofia: — Podemos dividir as anotações!\n\nEnzo: — Eu levo os lanches. Isso conta como contribuição acadêmica?\n\nSofia: — Depende dos lanches.\n\nA conversa rende um nome provisório para o grupo de estudos. Enzo insiste em uma opção absurda até todos precisarem sair para a aula.",
       "choices": [
         {
           "label": "Comentar mais um pouco antes de ir",
@@ -16553,7 +16553,7 @@
       "title": "O que ficou de fora",
       "time": "Seg · 14:25",
       "stage": "AUDITÓRIO",
-      "text": "Reed: — Procure a origem das informações e o contexto. Uma fonte pode estar equivocada sem estar mentindo.\n\nA aula termina com uma tarefa: comparar duas narrativas fictícias sobre um acontecimento histórico. Luka anota o prazo. Clara dobra o material e promete que vai ler depois. O restante da tarde passa entre orientações e pequenas tarefas. À noite, o grupo troca mensagens sobre a primeira semana.",
+      "text": "Reed: — Comece perguntando quem produziu cada versão. Uma pessoa pode estar errada sem estar mentindo.\n\nEle coloca dois relatos lado a lado sobre a mesa. Luka já está fazendo anotações. A tarefa fica para a próxima aula.",
       "choices": [
         {
           "label": "Continuar",
@@ -16574,7 +16574,7 @@
       "title": "O que ficou de fora",
       "time": "Seg · 14:25",
       "stage": "AUDITÓRIO",
-      "text": "Reed: — A pergunta é válida. O financiamento não deveria impedir a discussão acadêmica. Espero que vocês continuem fazendo perguntas.\n\nA aula termina com uma tarefa: comparar duas narrativas fictícias sobre um acontecimento histórico. Luka anota o prazo. Clara dobra o material e promete que vai ler depois. O restante da tarde passa entre orientações e pequenas tarefas. À noite, o grupo troca mensagens sobre a primeira semana.",
+      "text": "Reed: — Uma pergunta legítima. E espero que continue legítima depois de vocês receberem a primeira proposta de patrocínio.\n\nAlguns alunos riem. Clara olha para Luka, que parece prestes a levantar a mão. Reed distribui o trabalho da semana antes que a discussão se estenda.",
       "choices": [
         {
           "label": "Continuar",
@@ -16595,7 +16595,7 @@
       "title": "O que ficou de fora",
       "time": "Seg · 14:25",
       "stage": "AUDITÓRIO",
-      "text": "Reed: — Consulte a bibliografia do curso. Vamos discutir como as versões públicas sobre as mutações mudaram ao longo das décadas.\n\nA aula termina com uma tarefa: comparar duas narrativas fictícias sobre um acontecimento histórico. Luka anota o prazo. Clara dobra o material e promete que vai ler depois. O restante da tarde passa entre orientações e pequenas tarefas. À noite, o grupo troca mensagens sobre a primeira semana.",
+      "text": "Reed: — A biblioteca tem uma seção inteira dedicada a isso. Procure a bibliotecária; ela conhece o acervo melhor que eu.\n\nLuka anota a indicação. Clara dobra a folha da tarefa e enfia no caderno. O restante da segunda passa entre aulas e mensagens no grupo.",
       "choices": [
         {
           "label": "Continuar",
@@ -16616,7 +16616,7 @@
       "title": "Quem você pretende ser?",
       "time": "Ter · 09:00",
       "stage": "SALA DE PSICOLOGIA",
-      "text": "Na manhã seguinte, Adrian Sloane recebe os calouros com um sorriso. Em vez de iniciar com uma apresentação de resultados, pede que cada estudante pense nas próprias expectativas.\n\nSloane: — Vocês passaram boa parte da vida ouvindo que possuem um dom. Mas alguém já perguntou o que gostariam de fazer com ele?\n\nSofia parece refletir. Aisha cruza os braços, curiosa. Não existe uma resposta certa, explica o professor, e ninguém precisa compartilhar informações particulares.",
+      "text": "Na terça, Adrian Sloane espera os calouros sentado na beirada da mesa. Não há slides, nem câmeras.\n\nSloane: — Vocês passaram boa parte da vida ouvindo que possuem um dom. Mas alguém já perguntou o que gostariam de fazer com ele?\n\nAisha cruza os braços, interessada. Sofia olha para o caderno.\n\nSloane: — Quem quiser falar, fale. Quem preferir pensar sozinho, também pode.",
       "choices": [
         {
           "label": "Quero desenvolver meus poderes e descobrir minhas possibilidades.",
@@ -16677,7 +16677,7 @@
       "title": "Expectativas",
       "time": "Ter · 09:20",
       "stage": "SALA DE PSICOLOGIA",
-      "text": "Sloane: — É uma expectativa legítima. Lembre-se de reservar espaço para outros objetivos também.\n\nO professor propõe que a turma escreva objetivos fictícios para o semestre. As anotações ficam com os alunos. Ele encerra a atividade perguntando de que forma o campus pode ser um lugar de aprendizado, e não apenas uma competição. A turma se dispersa pelo corredor.",
+      "text": "Sloane: — E quando você descobrir o que consegue fazer, o que vai querer fazer com isso?\n\nEle deixa a pergunta no ar. Sofia escreve algo e risca a primeira frase. A turma passa alguns minutos anotando seus objetivos antes de sair.",
       "choices": [
         {
           "label": "Continuar",
@@ -16695,7 +16695,7 @@
       "title": "Expectativas",
       "time": "Ter · 09:20",
       "stage": "SALA DE PSICOLOGIA",
-      "text": "Sloane: — Independência pode significar coisas diferentes para cada pessoa. O importante é compreender suas próprias escolhas.\n\nO professor propõe que a turma escreva objetivos fictícios para o semestre. As anotações ficam com os alunos. Ele encerra a atividade perguntando de que forma o campus pode ser um lugar de aprendizado, e não apenas uma competição. A turma se dispersa pelo corredor.",
+      "text": "Sloane: — Independência. Uma palavra interessante nesta universidade.\n\nEle sorri, mas não desenvolve o comentário. Aisha inclina a cabeça, como se esperasse ouvir mais. O professor pede que cada aluno escreva seus objetivos para si mesmo.",
       "choices": [
         {
           "label": "Continuar",
@@ -16713,7 +16713,7 @@
       "title": "Expectativas",
       "time": "Ter · 09:20",
       "stage": "SALA DE PSICOLOGIA",
-      "text": "Sloane: — Não saber ainda é uma resposta perfeitamente válida.\n\nO professor propõe que a turma escreva objetivos fictícios para o semestre. As anotações ficam com os alunos. Ele encerra a atividade perguntando de que forma o campus pode ser um lugar de aprendizado, e não apenas uma competição. A turma se dispersa pelo corredor.",
+      "text": "Sloane: — Excelente. Uma dúvida honesta vale mais que uma resposta decorada.\n\nEnzo parece aliviado. O professor distribui folhas em branco e deixa os alunos escreverem em silêncio. O sinal toca antes que todos terminem.",
       "choices": [
         {
           "label": "Continuar",
@@ -16731,7 +16731,7 @@
       "title": "Expectativas",
       "time": "Ter · 09:20",
       "stage": "SALA DE PSICOLOGIA",
-      "text": "Sloane: — Ninguém é obrigado a compartilhar uma reflexão pessoal.\n\nO professor propõe que a turma escreva objetivos fictícios para o semestre. As anotações ficam com os alunos. Ele encerra a atividade perguntando de que forma o campus pode ser um lugar de aprendizado, e não apenas uma competição. A turma se dispersa pelo corredor.",
+      "text": "Sloane: — Claro. Não precisamos transformar toda reflexão em apresentação.\n\nEle continua a atividade com quem deseja participar. Você observa a turma até o sinal tocar.",
       "choices": [
         {
           "label": "Continuar",
@@ -16776,7 +16776,7 @@
       "title": "Uma explicação comum",
       "time": "Ter · 10:06",
       "stage": "CORREDOR",
-      "text": "Otávio: — Ele me acompanhou durante o primeiro ano. Eu estava tentando entender melhor algumas coisas sobre meu poder.\n\nEle olha para a pasta.\n\nOtávio: — Hoje estou mais preocupado com a apresentação do meu projeto. Quer ver a ideia quando eu organizar as cenas?\n\nO assunto muda naturalmente para cinema. Não há motivo para concluir algo além do que ele contou.",
+      "text": "Otávio: — Ele me acompanhou no primeiro ano. Eu estava tentando entender algumas coisas sobre meu poder.\n\nOtávio aperta a pasta contra o corpo e dá de ombros.\n\nOtávio: — Hoje minha maior preocupação é um curta que ainda não tem final. A Monroe vai arrancar meus cabelos.\n\nEle mostra a capa do roteiro, cheia de rabiscos, antes de olhar o relógio.",
       "choices": [
         {
           "label": "Continuar",
@@ -16879,7 +16879,7 @@
       "title": "Uma escolha em aberto",
       "time": "Ter · 11:15",
       "stage": "PAVILHÃO ACADÊMICO",
-      "text": "Matteo: — Boa. Quando as propostas chegarem, leia tudo antes de decidir.\n\nZoe: — Exatamente. Interesse não significa compromisso definitivo.\n\nA resposta é registrada no portal. Nenhum contrato foi assumido. A próxima oportunidade poderá surgir somente quando houver um evento de patrocinadores. Enquanto isso, o semestre continua.",
+      "text": "Matteo: — Boa. Só lê as letras miúdas. Eles adoram letras miúdas.\n\nZoe: — E fotografias enormes.\n\nMatteo: — As fotos geralmente ficam boas.\n\nVocê fecha a tela do convite. Por enquanto, não há contrato para assinar. Zoe se despede para voltar aos compromissos da representação estudantil.",
       "choices": [
         {
           "label": "Continuar",
@@ -16900,7 +16900,7 @@
       "title": "Uma escolha em aberto",
       "time": "Ter · 11:15",
       "stage": "PAVILHÃO ACADÊMICO",
-      "text": "Zoe: — Faz sentido. É melhor saber o que estão oferecendo antes de escolher.\n\nMatteo: — Se aparecerem dúvidas, posso contar como foram minhas primeiras reuniões.\n\nA resposta é registrada no portal. Nenhum contrato foi assumido. A próxima oportunidade poderá surgir somente quando houver um evento de patrocinadores. Enquanto isso, o semestre continua.",
+      "text": "Zoe: — Melhor pedir detalhes agora do que descobrir depois.\n\nMatteo: — Na minha primeira reunião eu nem sabia metade das siglas. Se precisar, eu traduzo.\n\nZoe: — Ele finalmente admite.\n\nO aviso fica na caixa de entrada. Os dois recolhem suas coisas e voltam à rotina.",
       "choices": [
         {
           "label": "Continuar",
@@ -16921,7 +16921,7 @@
       "title": "Uma escolha em aberto",
       "time": "Ter · 11:15",
       "stage": "PAVILHÃO ACADÊMICO",
-      "text": "Matteo: — Entendo. Existem outros caminhos.\n\nZoe: — E projetos independentes também podem ser excelentes. Só não deixe que alguém escolha por você.\n\nA resposta é registrada no portal. Nenhum contrato foi assumido. A próxima oportunidade poderá surgir somente quando houver um evento de patrocinadores. Enquanto isso, o semestre continua.",
+      "text": "Matteo: — Justo. Só não deixa de aproveitar a universidade por causa deles.\n\nZoe: — Tem muita coisa acontecendo fora dessas salas de reunião.\n\nEla aponta para um cartaz da exposição estudantil. Você sai do pavilhão enquanto os dois retomam uma conversa sobre a própria agenda.",
       "choices": [
         {
           "label": "Continuar",
@@ -16942,7 +16942,7 @@
       "title": "A vida fora das aulas",
       "time": "Ter · 16:00",
       "stage": "PÁTIO",
-      "text": "As últimas atividades obrigatórias terminam. O calendário mostra duas janelas livres nesta semana: a tarde de terça e a apresentação dos clubes na sexta. O grupo de mensagens está movimentado. Cada encontro tem um assunto próprio, e ninguém consegue comparecer a tudo.\n\nClara: — Vou passar pelo clube de música.\n\nLuka: — Quadra, depois biblioteca.\n\nMaya: — Estarei na biblioteca parte da tarde.\n\nOtávio: — Se alguém gostar de cinema, tenho um projeto que precisa de opiniões.\n\nAs outras opções aparecem na agenda. É possível descansar ou seguir direto para sexta.",
+      "text": "A tarde finalmente chega sem uma aula marcada. No grupo, as mensagens se acumulam.\n\nClara: — Música. Quem quiser ouvir gente discutindo sobre guitarra, apareça.\n\nLuka: — Quadra primeiro. Biblioteca depois.\n\nMaya: — Estarei na biblioteca. Sem guitarra, por favor.\n\nOtávio: — Estúdio. Preciso de opiniões e talvez de café.\n\nDo lado de fora, os clubes começam a abrir as portas. Você confere quanto tempo ainda tem antes do próximo compromisso.",
       "choices": [
         {
           "label": "Continuar",
@@ -16965,7 +16965,7 @@
       "title": "Lado B",
       "time": "Período livre",
       "stage": "CLUBE DE MÚSICA",
-      "text": "Clara está separando discos e cartões de apresentação de bandas. Kieran está ensaiando bateria numa sala vizinha. Ela mostra uma fotografia antiga de uma loja de discos, sem revelar detalhes pessoais.\n\nClara: — Minha mãe fotografava lojas assim. Acho engraçado como as pessoas escolhem uma música e acham que ela explica a vida inteira delas.",
+      "text": "Clara está perto do equipamento de som, discutindo uma lista de músicas com Kieran. Ele insiste numa faixa; ela risca o nome com uma caneta.\n\nClara: — Se ele escolher mais uma música de comercial de energético, eu peço demissão de um clube que nem entrei ainda.",
       "choices": [
         {
           "label": "Qual gênero você mais escuta?",
@@ -16997,7 +16997,7 @@
       "title": "Lado B · Conversa",
       "time": "Período livre",
       "stage": "CLUBE DE MÚSICA",
-      "text": "Clara: — Alternativo, principalmente. Mas não tenho paciência para gente que transforma gosto musical em prova de inteligência.\n\nClara: — E você, costuma ouvir música para se distrair ou para prestar atenção em tudo?",
+      "text": "Clara: — Alternativo, indie, umas bandas que ninguém sabe pronunciar. Depende do dia.\n\nKieran: — E ela reclama do meu gosto.\n\nClara: — Com razão. O que você procura numa música?",
       "choices": [
         {
           "label": "Ouço para me distrair.",
@@ -17025,7 +17025,7 @@
       "title": "Lado B · Conversa",
       "time": "Período livre",
       "stage": "CLUBE DE MÚSICA",
-      "text": "Clara: — Às vezes é só a lembrança de onde eu estava quando ouvi. Não precisa ser uma obra-prima.\n\nClara: — E você, costuma ouvir música para se distrair ou para prestar atenção em tudo?",
+      "text": "Clara: — Quando dá vontade de ouvir de novo sem saber exatamente por quê.\n\nEla passa a lista para Kieran e pergunta o que você costuma procurar numa música.",
       "choices": [
         {
           "label": "Ouço para me distrair.",
@@ -17053,10 +17053,10 @@
       "title": "Lado B · Mais do que uma atividade",
       "time": "Período livre",
       "stage": "CLUBE DE MÚSICA",
-      "text": "Clara: — Justo. Uma música boa consegue desligar um dia péssimo.\n\nO clube começa a organizar a próxima apresentação. Clara guarda a fotografia e comenta que o campus parece um pouco menos artificial quando ninguém está pensando em câmeras.\n\nClara: — Se quiser voltar outra hora, vou estar por aqui.",
+      "text": "Clara: — Certíssimo. Tem dia que ouvir três minutos de guitarra resolve mais que uma palestra.\n\nClara passa a caneta para Kieran. Ele está tentando recuperar a música que ela riscou.",
       "choices": [
         {
-          "label": "Demonstrar interesse em continuar a amizade",
+          "label": "Combinar de conversar outra hora",
           "to": "c1_act_clara_friend",
           "social": {
             "clara": {
@@ -17071,26 +17071,35 @@
             "bonds": {
               "clara": 1
             }
-          }
+          },
+          "legacyLabels": [
+            "Demonstrar interesse em continuar a amizade"
+          ]
         },
         {
-          "label": "Sinalizar interesse afetivo leve, sem compromisso",
+          "label": "Demonstrar interesse em conhecer melhor",
           "to": "c1_act_clara_interest",
           "effects": {
             "flags": {
               "c1_interest_clara": true
             }
           },
-          "interest190": "clara"
+          "interest190": "clara",
+          "legacyLabels": [
+            "Sinalizar interesse afetivo leve, sem compromisso"
+          ]
         },
         {
-          "label": "Agradecer pela conversa e manter o vínculo casual",
+          "label": "Agradecer pela companhia",
           "to": "c1_act_clara_casual",
           "effects": {
             "flags": {
               "gostos_clara": true
             }
-          }
+          },
+          "legacyLabels": [
+            "Agradecer pela conversa e manter o vínculo casual"
+          ]
         }
       ],
       "people": [
@@ -17106,10 +17115,10 @@
       "title": "Lado B · Mais do que uma atividade",
       "time": "Período livre",
       "stage": "CLUBE DE MÚSICA",
-      "text": "Clara: — Então provavelmente vai perceber quando eu reclamar de uma guitarra fora do ritmo.\n\nO clube começa a organizar a próxima apresentação. Clara guarda a fotografia e comenta que o campus parece um pouco menos artificial quando ninguém está pensando em câmeras.\n\nClara: — Se quiser voltar outra hora, vou estar por aqui.",
+      "text": "Clara: — Então você é daquele tipo que descobre um instrumento novo na quinta vez que ouve? Respeito.\n\nClara passa a caneta para Kieran. Ele está tentando recuperar a música que ela riscou.",
       "choices": [
         {
-          "label": "Demonstrar interesse em continuar a amizade",
+          "label": "Combinar de conversar outra hora",
           "to": "c1_act_clara_friend",
           "social": {
             "clara": {
@@ -17124,26 +17133,35 @@
             "bonds": {
               "clara": 1
             }
-          }
+          },
+          "legacyLabels": [
+            "Demonstrar interesse em continuar a amizade"
+          ]
         },
         {
-          "label": "Sinalizar interesse afetivo leve, sem compromisso",
+          "label": "Demonstrar interesse em conhecer melhor",
           "to": "c1_act_clara_interest",
           "effects": {
             "flags": {
               "c1_interest_clara": true
             }
           },
-          "interest190": "clara"
+          "interest190": "clara",
+          "legacyLabels": [
+            "Sinalizar interesse afetivo leve, sem compromisso"
+          ]
         },
         {
-          "label": "Agradecer pela conversa e manter o vínculo casual",
+          "label": "Agradecer pela companhia",
           "to": "c1_act_clara_casual",
           "effects": {
             "flags": {
               "gostos_clara": true
             }
-          }
+          },
+          "legacyLabels": [
+            "Agradecer pela conversa e manter o vínculo casual"
+          ]
         }
       ],
       "people": [
@@ -17159,7 +17177,7 @@
       "title": "Lado B · Uma amizade em desenvolvimento",
       "time": "Período livre",
       "stage": "CLUBE DE MÚSICA",
-      "text": "Clara: — Fechado. Vou separar algumas recomendações para a próxima vez.\n\nO assunto volta à atividade. Os dois conversam mais um pouco sobre os próximos eventos e as preferências do grupo. Não existe obrigação de transformar a amizade em algo diferente.",
+      "text": "Clara: — Aparece no próximo ensaio. Quero ver se você concorda comigo ou se vou ter que reclamar de mais uma pessoa.",
       "choices": [
         {
           "label": "Continuar",
@@ -17180,7 +17198,7 @@
       "title": "Lado B · Uma boa conversa",
       "time": "Período livre",
       "stage": "CLUBE DE MÚSICA",
-      "text": "Clara: — Fechado. Vou separar algumas recomendações para a próxima vez.\n\nA atividade termina sem compromissos. O personagem volta a organizar seus materiais, e o encontro deixa uma impressão cotidiana.",
+      "text": "Clara: — Valeu pela companhia. Agora preciso impedir esse crime contra o repertório.",
       "choices": [
         {
           "label": "Continuar",
@@ -17201,20 +17219,26 @@
       "title": "Lado B · Uma aproximação",
       "time": "Período livre",
       "stage": "CLUBE DE MÚSICA",
-      "text": "O protagonista sinaliza que gostaria de conhecer o colega melhor. A reação depende da convivência anterior; a conversa não cria um relacionamento nem exige reciprocidade.",
+      "text": "A conversa faz uma breve pausa enquanto Clara confere a lista de músicas.",
       "choices": [
         {
-          "label": "Respeitar a reação e continuar falando da atividade",
-          "to": "c1_act_clara_follow"
+          "label": "Voltar ao assunto do ensaio",
+          "to": "c1_act_clara_follow",
+          "legacyLabels": [
+            "Respeitar a reação e continuar falando da atividade"
+          ]
         },
         {
-          "label": "Manter a conversa como amizade",
+          "label": "Manter a amizade e mudar de assunto",
           "to": "c1_act_clara_follow",
           "effects": {
             "flags": {
               "c1_interest_respected_clara": true
             }
-          }
+          },
+          "legacyLabels": [
+            "Manter a conversa como amizade"
+          ]
         }
       ],
       "people": [
@@ -17240,14 +17264,14 @@
           "text": "Clara: — Sem pressa, tá? Ainda estamos nos conhecendo."
         }
       ],
-      "textAfterDynamic": "A conversa segue sem pressão. O personagem continua com os próprios planos."
+      "textAfterDynamic": "Clara ajusta a lista e chama Kieran para conferir a próxima música."
     },
     "c1_act_clara_close": {
       "id": "c1_act_clara_close",
       "title": "Lado B · Até a próxima",
       "time": "Período livre",
       "stage": "CLUBE DE MÚSICA",
-      "text": "Os materiais são organizados e os horários seguintes conferidos. O encontro chega ao fim por causa da agenda, não porque a conversa tenha deixado de importar. O personagem comenta que haverá outras oportunidades de conversar durante o semestre.",
+      "text": "Clara guarda a folha no bolso. Kieran já está reclamando do próximo ensaio. Você se despede dos dois e volta ao corredor.",
       "choices": [
         {
           "label": "Voltar ao período livre",
@@ -17278,7 +17302,7 @@
       "title": "Fora da estratégia",
       "time": "Período livre",
       "stage": "QUADRA",
-      "text": "Luka está conferindo a tabela de um jogo recreativo. Enzo tenta convencer Marcus a reorganizar as equipes, enquanto Luka observa as posições marcadas no quadro.\n\nLuka: — Eu gosto de vôlei justamente porque não dá para prever tudo. Mesmo quando acho que consigo.",
+      "text": "A quadra está ocupada por Marcus e Enzo. Luka observa um placar improvisado e discute com Marcus se a regra faz sentido.\n\nEnzo: — É vôlei, não uma tese.\n\nLuka: — Uma tese pode ter regras mais simples.",
       "choices": [
         {
           "label": "Você sempre foi competitivo?",
@@ -17312,7 +17336,7 @@
       "title": "Fora da estratégia · Conversa",
       "time": "Período livre",
       "stage": "QUADRA",
-      "text": "Luka: — Um pouco. Minha irmã diz que eu transformava jogos de tabuleiro em trabalhos de pesquisa.\n\nLuka: — Prefere jogar para ganhar ou para se divertir?",
+      "text": "Luka: — Desde pequeno. A Clara diz que até escolher filme comigo virou competição.\n\nMarcus: — A gente podia jogar sem placar hoje.\n\nLuka: — Calma, também não precisa radicalizar.",
       "choices": [
         {
           "label": "O importante é a equipe aproveitar.",
@@ -17341,7 +17365,7 @@
       "title": "Fora da estratégia · Conversa",
       "time": "Período livre",
       "stage": "QUADRA",
-      "text": "Luka: — Quando todo mundo participa, a melhor ideia pode vir de onde você não esperava.\n\nLuka: — Prefere jogar para ganhar ou para se divertir?",
+      "text": "Luka: — A graça é descobrir que o plano era ruim sem precisar jogar o jogo inteiro.\n\nEnzo: — Eu faço isso todos os dias sem querer.",
       "choices": [
         {
           "label": "O importante é a equipe aproveitar.",
@@ -17370,10 +17394,10 @@
       "title": "Fora da estratégia · Mais do que uma atividade",
       "time": "Período livre",
       "stage": "QUADRA",
-      "text": "Luka: — Ótimo. Talvez o Enzo finalmente pare de discutir a pontuação.\n\nA atividade termina e os estudantes conversam perto das arquibancadas. Luka conta que também gosta de filmes de terror, mesmo quando as histórias não fazem sentido.\n\nLuka: — Podemos continuar essa discussão na próxima partida.",
+      "text": "Luka: — Justo. Talvez o Enzo finalmente pare de discutir o placar.\n\nMarcus recolhe a bola enquanto Enzo sugere uma revanche.",
       "choices": [
         {
-          "label": "Demonstrar interesse em continuar a amizade",
+          "label": "Combinar de conversar outra hora",
           "to": "c1_act_luka_friend",
           "social": {
             "luka": {
@@ -17388,26 +17412,35 @@
             "bonds": {
               "luka": 1
             }
-          }
+          },
+          "legacyLabels": [
+            "Demonstrar interesse em continuar a amizade"
+          ]
         },
         {
-          "label": "Sinalizar interesse afetivo leve, sem compromisso",
+          "label": "Demonstrar interesse em conhecer melhor",
           "to": "c1_act_luka_interest",
           "effects": {
             "flags": {
               "c1_interest_luka": true
             }
           },
-          "interest190": "luka"
+          "interest190": "luka",
+          "legacyLabels": [
+            "Sinalizar interesse afetivo leve, sem compromisso"
+          ]
         },
         {
-          "label": "Agradecer pela conversa e manter o vínculo casual",
+          "label": "Agradecer pela companhia",
           "to": "c1_act_luka_casual",
           "effects": {
             "flags": {
               "gostos_luka": true
             }
-          }
+          },
+          "legacyLabels": [
+            "Agradecer pela conversa e manter o vínculo casual"
+          ]
         }
       ],
       "people": [
@@ -17424,10 +17457,10 @@
       "title": "Fora da estratégia · Mais do que uma atividade",
       "time": "Período livre",
       "stage": "QUADRA",
-      "text": "Luka: — Justo. Competição saudável é divertida. O problema começa quando vira obrigação.\n\nA atividade termina e os estudantes conversam perto das arquibancadas. Luka conta que também gosta de filmes de terror, mesmo quando as histórias não fazem sentido.\n\nLuka: — Podemos continuar essa discussão na próxima partida.",
+      "text": "Luka: — É, eu devia ouvir isso com mais frequência. Não conta pra Clara.\n\nMarcus recolhe a bola enquanto Enzo sugere uma revanche.",
       "choices": [
         {
-          "label": "Demonstrar interesse em continuar a amizade",
+          "label": "Combinar de conversar outra hora",
           "to": "c1_act_luka_friend",
           "social": {
             "luka": {
@@ -17442,26 +17475,35 @@
             "bonds": {
               "luka": 1
             }
-          }
+          },
+          "legacyLabels": [
+            "Demonstrar interesse em continuar a amizade"
+          ]
         },
         {
-          "label": "Sinalizar interesse afetivo leve, sem compromisso",
+          "label": "Demonstrar interesse em conhecer melhor",
           "to": "c1_act_luka_interest",
           "effects": {
             "flags": {
               "c1_interest_luka": true
             }
           },
-          "interest190": "luka"
+          "interest190": "luka",
+          "legacyLabels": [
+            "Sinalizar interesse afetivo leve, sem compromisso"
+          ]
         },
         {
-          "label": "Agradecer pela conversa e manter o vínculo casual",
+          "label": "Agradecer pela companhia",
           "to": "c1_act_luka_casual",
           "effects": {
             "flags": {
               "gostos_luka": true
             }
-          }
+          },
+          "legacyLabels": [
+            "Agradecer pela conversa e manter o vínculo casual"
+          ]
         }
       ],
       "people": [
@@ -17478,7 +17520,7 @@
       "title": "Fora da estratégia · Uma amizade em desenvolvimento",
       "time": "Período livre",
       "stage": "QUADRA",
-      "text": "Luka: — Então tá combinado: próxima vez, nada de planilha de estratégia. Talvez.\n\nO assunto volta à atividade. Os dois conversam mais um pouco sobre os próximos eventos e as preferências do grupo. Não existe obrigação de transformar a amizade em algo diferente.",
+      "text": "Luka: — A próxima sessão de terror vai ter regras muito mais simples. Só escolher o filme já vai ser um desafio.",
       "choices": [
         {
           "label": "Continuar",
@@ -17500,7 +17542,7 @@
       "title": "Fora da estratégia · Uma boa conversa",
       "time": "Período livre",
       "stage": "QUADRA",
-      "text": "Luka: — Então tá combinado: próxima vez, nada de planilha de estratégia. Talvez.\n\nA atividade termina sem compromissos. O personagem volta a organizar seus materiais, e o encontro deixa uma impressão cotidiana.",
+      "text": "Luka: — Valeu por passar aqui. Vou tentar descobrir como o Enzo chegou à conclusão de que ganhou.",
       "choices": [
         {
           "label": "Continuar",
@@ -17522,20 +17564,26 @@
       "title": "Fora da estratégia · Uma aproximação",
       "time": "Período livre",
       "stage": "QUADRA",
-      "text": "O protagonista sinaliza que gostaria de conhecer o colega melhor. A reação depende da convivência anterior; a conversa não cria um relacionamento nem exige reciprocidade.",
+      "text": "A conversa faz uma breve pausa enquanto Luka procura a garrafa de água.",
       "choices": [
         {
-          "label": "Respeitar a reação e continuar falando da atividade",
-          "to": "c1_act_luka_follow"
+          "label": "Conversar sobre os filmes",
+          "to": "c1_act_luka_follow",
+          "legacyLabels": [
+            "Respeitar a reação e continuar falando da atividade"
+          ]
         },
         {
-          "label": "Manter a conversa como amizade",
+          "label": "Manter a amizade e mudar de assunto",
           "to": "c1_act_luka_follow",
           "effects": {
             "flags": {
               "c1_interest_respected_luka": true
             }
-          }
+          },
+          "legacyLabels": [
+            "Manter a conversa como amizade"
+          ]
         }
       ],
       "people": [
@@ -17562,14 +17610,14 @@
           "text": "Luka: — Ainda estou me adaptando a tudo isso. Prefiro ir devagar."
         }
       ],
-      "textAfterDynamic": "A conversa segue sem pressão. O personagem continua com os próprios planos."
+      "textAfterDynamic": "Luka pega a garrafa de água e olha para as sugestões de filmes no celular."
     },
     "c1_act_luka_close": {
       "id": "c1_act_luka_close",
       "title": "Fora da estratégia · Até a próxima",
       "time": "Período livre",
       "stage": "QUADRA",
-      "text": "Os materiais são organizados e os horários seguintes conferidos. O encontro chega ao fim por causa da agenda, não porque a conversa tenha deixado de importar. O personagem comenta que haverá outras oportunidades de conversar durante o semestre.",
+      "text": "Marcus chama Luka de volta à quadra. Enzo insiste que o placar está errado. Você recolhe suas coisas enquanto os dois retomam a discussão.",
       "choices": [
         {
           "label": "Voltar ao período livre",
@@ -17601,7 +17649,7 @@
       "title": "Entre páginas",
       "time": "Período livre",
       "stage": "BIBLIOTECA",
-      "text": "Maya está folheando um romance perto da janela. Eleanor organiza as devoluções. Há um caderno fechado ao lado da pilha de livros. Maya indica uma cadeira livre.\n\nMaya: — As pessoas acham que só leio livros difíceis porque estou sempre fazendo anotações. Na verdade, adoro romances.",
+      "text": "Maya está na biblioteca, com dois livros empilhados e um caderno aberto. Uma fita marca a página de um romance. Ela levanta os olhos quando percebe sua presença.\n\nMaya: — Se veio procurar um manual da Vought, felizmente está na estante errada.",
       "choices": [
         {
           "label": "Que tipo de romance você gosta de ler?",
@@ -17631,7 +17679,7 @@
       "title": "Entre páginas · Conversa",
       "time": "Período livre",
       "stage": "BIBLIOTECA",
-      "text": "Maya: — Os que deixam os personagens terem uma vida fora do relacionamento. Um final bonito não conserta uma história sem desenvolvimento.\n\nMaya: — Qual tipo de personagem prende sua atenção?",
+      "text": "Maya: — Romance que deixa os personagens existirem fora do casal. Quando todo o resto desaparece, eu perco a paciência.\n\nEla fecha o livro sobre o dedo para marcar a página.\n\nMaya: — E você? Que tipo de personagem gosta de acompanhar?",
       "choices": [
         {
           "label": "Aqueles que mudam aos poucos.",
@@ -17658,7 +17706,7 @@
       "title": "Entre páginas · Conversa",
       "time": "Período livre",
       "stage": "BIBLIOTECA",
-      "text": "Maya: — Escrevo algumas coisas. Ainda não mostro muito, mas gosto de inventar finais alternativos.\n\nMaya: — Qual tipo de personagem prende sua atenção?",
+      "text": "Maya: — Escrevo. Tenho uns cadernos cheios de histórias que provavelmente nunca vão sair deles.\n\nEla olha a capa do livro e pergunta que tipo de personagem você prefere.",
       "choices": [
         {
           "label": "Aqueles que mudam aos poucos.",
@@ -17685,10 +17733,10 @@
       "title": "Entre páginas · Mais do que uma atividade",
       "time": "Período livre",
       "stage": "BIBLIOTECA",
-      "text": "Maya: — Também gosto. Mudanças repentinas raramente me convencem.\n\nUma estudante devolve um livro e Eleanor faz sinal de silêncio para um grupo no corredor. Maya fecha o romance e comenta que talvez participe do clube de literatura na sexta.\n\nMaya: — É bom conversar sobre algo que não seja a universidade.",
+      "text": "Maya: — Também. Uma mudança pequena às vezes diz mais que um discurso inteiro.\n\nEla empurra o segundo livro um pouco para o lado e comenta que o clube está preparando uma coletânea.",
       "choices": [
         {
-          "label": "Demonstrar interesse em continuar a amizade",
+          "label": "Combinar de conversar outra hora",
           "to": "c1_act_maya_friend",
           "social": {
             "maya": {
@@ -17703,26 +17751,35 @@
             "bonds": {
               "maya": 1
             }
-          }
+          },
+          "legacyLabels": [
+            "Demonstrar interesse em continuar a amizade"
+          ]
         },
         {
-          "label": "Sinalizar interesse afetivo leve, sem compromisso",
+          "label": "Demonstrar interesse em conhecer melhor",
           "to": "c1_act_maya_interest",
           "effects": {
             "flags": {
               "c1_interest_maya": true
             }
           },
-          "interest190": "maya"
+          "interest190": "maya",
+          "legacyLabels": [
+            "Sinalizar interesse afetivo leve, sem compromisso"
+          ]
         },
         {
-          "label": "Agradecer pela conversa e manter o vínculo casual",
+          "label": "Agradecer pela companhia",
           "to": "c1_act_maya_casual",
           "effects": {
             "flags": {
               "gostos_maya": true
             }
-          }
+          },
+          "legacyLabels": [
+            "Agradecer pela conversa e manter o vínculo casual"
+          ]
         }
       ],
       "people": [
@@ -17737,10 +17794,10 @@
       "title": "Entre páginas · Mais do que uma atividade",
       "time": "Período livre",
       "stage": "BIBLIOTECA",
-      "text": "Maya: — Exatamente. Ninguém deveria existir só para completar a história de outra pessoa.\n\nUma estudante devolve um livro e Eleanor faz sinal de silêncio para um grupo no corredor. Maya fecha o romance e comenta que talvez participe do clube de literatura na sexta.\n\nMaya: — É bom conversar sobre algo que não seja a universidade.",
+      "text": "Maya: — Sim. É difícil acreditar num personagem que só existe para servir à história de outro.\n\nEla empurra o segundo livro um pouco para o lado e comenta que o clube está preparando uma coletânea.",
       "choices": [
         {
-          "label": "Demonstrar interesse em continuar a amizade",
+          "label": "Combinar de conversar outra hora",
           "to": "c1_act_maya_friend",
           "social": {
             "maya": {
@@ -17755,26 +17812,35 @@
             "bonds": {
               "maya": 1
             }
-          }
+          },
+          "legacyLabels": [
+            "Demonstrar interesse em continuar a amizade"
+          ]
         },
         {
-          "label": "Sinalizar interesse afetivo leve, sem compromisso",
+          "label": "Demonstrar interesse em conhecer melhor",
           "to": "c1_act_maya_interest",
           "effects": {
             "flags": {
               "c1_interest_maya": true
             }
           },
-          "interest190": "maya"
+          "interest190": "maya",
+          "legacyLabels": [
+            "Sinalizar interesse afetivo leve, sem compromisso"
+          ]
         },
         {
-          "label": "Agradecer pela conversa e manter o vínculo casual",
+          "label": "Agradecer pela companhia",
           "to": "c1_act_maya_casual",
           "effects": {
             "flags": {
               "gostos_maya": true
             }
-          }
+          },
+          "legacyLabels": [
+            "Agradecer pela conversa e manter o vínculo casual"
+          ]
         }
       ],
       "people": [
@@ -17789,7 +17855,7 @@
       "title": "Entre páginas · Uma amizade em desenvolvimento",
       "time": "Período livre",
       "stage": "BIBLIOTECA",
-      "text": "Maya: — Posso recomendar um livro quando souber melhor seus gostos.\n\nO assunto volta à atividade. Os dois conversam mais um pouco sobre os próximos eventos e as preferências do grupo. Não existe obrigação de transformar a amizade em algo diferente.",
+      "text": "Maya: — Se encontrar alguma coisa interessante na estante de romances, me conta. Estou sempre procurando o próximo livro.",
       "choices": [
         {
           "label": "Continuar",
@@ -17809,7 +17875,7 @@
       "title": "Entre páginas · Uma boa conversa",
       "time": "Período livre",
       "stage": "BIBLIOTECA",
-      "text": "Maya: — Posso recomendar um livro quando souber melhor seus gostos.\n\nA atividade termina sem compromissos. O personagem volta a organizar seus materiais, e o encontro deixa uma impressão cotidiana.",
+      "text": "Maya: — Foi uma boa conversa. Vou terminar esse capítulo antes que esqueça a página.",
       "choices": [
         {
           "label": "Continuar",
@@ -17829,20 +17895,26 @@
       "title": "Entre páginas · Uma aproximação",
       "time": "Período livre",
       "stage": "BIBLIOTECA",
-      "text": "O protagonista sinaliza que gostaria de conhecer o colega melhor. A reação depende da convivência anterior; a conversa não cria um relacionamento nem exige reciprocidade.",
+      "text": "A conversa faz uma breve pausa enquanto Maya ajeita o marcador do livro.",
       "choices": [
         {
-          "label": "Respeitar a reação e continuar falando da atividade",
-          "to": "c1_act_maya_follow"
+          "label": "Retomar o assunto da coletânea",
+          "to": "c1_act_maya_follow",
+          "legacyLabels": [
+            "Respeitar a reação e continuar falando da atividade"
+          ]
         },
         {
-          "label": "Manter a conversa como amizade",
+          "label": "Manter a amizade e mudar de assunto",
           "to": "c1_act_maya_follow",
           "effects": {
             "flags": {
               "c1_interest_respected_maya": true
             }
-          }
+          },
+          "legacyLabels": [
+            "Manter a conversa como amizade"
+          ]
         }
       ],
       "people": [
@@ -17867,14 +17939,14 @@
           "text": "Maya: — Prefiro manter as coisas simples por enquanto."
         }
       ],
-      "textAfterDynamic": "A conversa segue sem pressão. O personagem continua com os próprios planos."
+      "textAfterDynamic": "Maya aponta para o aviso da coletânea preso no quadro da biblioteca."
     },
     "c1_act_maya_close": {
       "id": "c1_act_maya_close",
       "title": "Entre páginas · Até a próxima",
       "time": "Período livre",
       "stage": "BIBLIOTECA",
-      "text": "Os materiais são organizados e os horários seguintes conferidos. O encontro chega ao fim por causa da agenda, não porque a conversa tenha deixado de importar. O personagem comenta que haverá outras oportunidades de conversar durante o semestre.",
+      "text": "Maya marca a página com a fita. Eleanor passa entre as estantes, recolhendo livros. Você se despede e sai da biblioteca.",
       "choices": [
         {
           "label": "Voltar ao período livre",
@@ -17904,7 +17976,7 @@
       "title": "Antes dos créditos",
       "time": "Período livre",
       "stage": "ESTÚDIO AUDIOVISUAL",
-      "text": "Otávio espalhou algumas ideias de cenas sobre uma mesa. A professora Monroe deixou comentários em um roteiro. Ele apresenta uma história sobre estudantes que enxergam o mesmo acontecimento de maneiras diferentes.\n\nOtávio: — Eu quero que o filme tenha pessoas de verdade, não só gente com poderes fazendo pose.",
+      "text": "O estúdio parece ter sido atingido por uma tempestade de papéis. Otávio tenta encaixar duas páginas num fichário que já não fecha.\n\nOtávio: — A Monroe pediu um curta. Eu aparentemente escrevi uma temporada inteira.\n\nEle mostra os primeiros esboços: estudantes contando versões diferentes de um mesmo acontecimento.",
       "choices": [
         {
           "label": "Por que você gosta tanto de cinema?",
@@ -17934,7 +18006,7 @@
       "title": "Antes dos créditos · Conversa",
       "time": "Período livre",
       "stage": "ESTÚDIO AUDIOVISUAL",
-      "text": "Otávio: — Meu pai trabalhava com som. Quando era pequeno, gostava de perceber como uma cena mudava dependendo do áudio.\n\nOtávio: — Você prefere filmes que deixam perguntas ou os que fecham tudo?",
+      "text": "Otávio: — Meu pai trabalhava com som. Eu adorava perceber como uma cena mudava só por causa do áudio.\n\nEle mostra uma página rabiscada.\n\nOtávio: — Agora estou nessa briga com o final. Você gosta de final aberto?",
       "choices": [
         {
           "label": "Gosto de finais abertos quando fazem sentido.",
@@ -17961,7 +18033,7 @@
       "title": "Antes dos créditos · Conversa",
       "time": "Período livre",
       "stage": "ESTÚDIO AUDIOVISUAL",
-      "text": "Otávio: — Que a mesma pessoa pode ter dias completamente diferentes. E que ninguém precisa ser interessante o tempo inteiro.\n\nOtávio: — Você prefere filmes que deixam perguntas ou os que fecham tudo?",
+      "text": "Otávio: — Quero que pareça gente de verdade. Sabe quando o filme tenta explicar tudo que o personagem sente? Eu queria fugir disso.\n\nEle vira a última página.\n\nOtávio: — E final aberto? Você gosta ou sai reclamando?",
       "choices": [
         {
           "label": "Gosto de finais abertos quando fazem sentido.",
@@ -17988,10 +18060,10 @@
       "title": "Antes dos créditos · Mais do que uma atividade",
       "time": "Período livre",
       "stage": "ESTÚDIO AUDIOVISUAL",
-      "text": "Otávio: — Concordo. Mas não dá para deixar tudo sem resposta e chamar de arte.\n\nEle reorganiza o roteiro e separa um papel com a data da apresentação do projeto, prevista para a quarta semana. A ideia ainda está em desenvolvimento.\n\nOtávio: — Quando estiver pronto, quero saber o que você achou.",
+      "text": "Otávio: — Concordo. Mas deixar tudo sem resposta e chamar de arte é um golpe baixo.\n\nEle risca uma anotação e mostra a data da apresentação, na quarta semana.\n\nOtávio: — Até lá eu tenho tempo. Teoricamente.",
       "choices": [
         {
-          "label": "Demonstrar interesse em continuar a amizade",
+          "label": "Combinar de conversar outra hora",
           "to": "c1_act_otavio_friend",
           "social": {
             "otavio": {
@@ -18006,26 +18078,35 @@
             "bonds": {
               "otavio": 1
             }
-          }
+          },
+          "legacyLabels": [
+            "Demonstrar interesse em continuar a amizade"
+          ]
         },
         {
-          "label": "Sinalizar interesse afetivo leve, sem compromisso",
+          "label": "Demonstrar interesse em conhecer melhor",
           "to": "c1_act_otavio_interest",
           "effects": {
             "flags": {
               "c1_interest_otavio": true
             }
           },
-          "interest190": "otavio"
+          "interest190": "otavio",
+          "legacyLabels": [
+            "Sinalizar interesse afetivo leve, sem compromisso"
+          ]
         },
         {
-          "label": "Agradecer pela conversa e manter o vínculo casual",
+          "label": "Agradecer pela companhia",
           "to": "c1_act_otavio_casual",
           "effects": {
             "flags": {
               "gostos_otavio": true
             }
-          }
+          },
+          "legacyLabels": [
+            "Agradecer pela conversa e manter o vínculo casual"
+          ]
         }
       ],
       "people": [
@@ -18040,10 +18121,10 @@
       "title": "Antes dos créditos · Mais do que uma atividade",
       "time": "Período livre",
       "stage": "ESTÚDIO AUDIOVISUAL",
-      "text": "Otávio: — Também. Nem todo final precisa ser feliz, mas precisa fazer sentido.\n\nEle reorganiza o roteiro e separa um papel com a data da apresentação do projeto, prevista para a quarta semana. A ideia ainda está em desenvolvimento.\n\nOtávio: — Quando estiver pronto, quero saber o que você achou.",
+      "text": "Otávio: — Sim. Não precisa acabar bem, só não pode parecer que esqueceram de filmar a última cena.\n\nEle risca uma anotação e mostra a data da apresentação, na quarta semana.\n\nOtávio: — Até lá eu tenho tempo. Teoricamente.",
       "choices": [
         {
-          "label": "Demonstrar interesse em continuar a amizade",
+          "label": "Combinar de conversar outra hora",
           "to": "c1_act_otavio_friend",
           "social": {
             "otavio": {
@@ -18058,26 +18139,35 @@
             "bonds": {
               "otavio": 1
             }
-          }
+          },
+          "legacyLabels": [
+            "Demonstrar interesse em continuar a amizade"
+          ]
         },
         {
-          "label": "Sinalizar interesse afetivo leve, sem compromisso",
+          "label": "Demonstrar interesse em conhecer melhor",
           "to": "c1_act_otavio_interest",
           "effects": {
             "flags": {
               "c1_interest_otavio": true
             }
           },
-          "interest190": "otavio"
+          "interest190": "otavio",
+          "legacyLabels": [
+            "Sinalizar interesse afetivo leve, sem compromisso"
+          ]
         },
         {
-          "label": "Agradecer pela conversa e manter o vínculo casual",
+          "label": "Agradecer pela companhia",
           "to": "c1_act_otavio_casual",
           "effects": {
             "flags": {
               "gostos_otavio": true
             }
-          }
+          },
+          "legacyLabels": [
+            "Agradecer pela conversa e manter o vínculo casual"
+          ]
         }
       ],
       "people": [
@@ -18092,7 +18182,7 @@
       "title": "Antes dos créditos · Uma amizade em desenvolvimento",
       "time": "Período livre",
       "stage": "ESTÚDIO AUDIOVISUAL",
-      "text": "Otávio: — Valeu pela opinião. A Monroe vai ficar orgulhosa se eu cortar duas páginas.\n\nO assunto volta à atividade. Os dois conversam mais um pouco sobre os próximos eventos e as preferências do grupo. Não existe obrigação de transformar a amizade em algo diferente.",
+      "text": "Otávio: — Valeu. Vou colocar seu nome na lista de gente que pode me dizer que o roteiro ficou ruim.",
       "choices": [
         {
           "label": "Continuar",
@@ -18112,7 +18202,7 @@
       "title": "Antes dos créditos · Uma boa conversa",
       "time": "Período livre",
       "stage": "ESTÚDIO AUDIOVISUAL",
-      "text": "Otávio: — Valeu pela opinião. A Monroe vai ficar orgulhosa se eu cortar duas páginas.\n\nA atividade termina sem compromissos. O personagem volta a organizar seus materiais, e o encontro deixa uma impressão cotidiana.",
+      "text": "Otávio: — Valeu pela opinião. Se eu cortar duas páginas hoje, a Monroe vai achar que aconteceu um milagre.",
       "choices": [
         {
           "label": "Continuar",
@@ -18132,20 +18222,26 @@
       "title": "Antes dos créditos · Uma aproximação",
       "time": "Período livre",
       "stage": "ESTÚDIO AUDIOVISUAL",
-      "text": "O protagonista sinaliza que gostaria de conhecer o colega melhor. A reação depende da convivência anterior; a conversa não cria um relacionamento nem exige reciprocidade.",
+      "text": "A conversa faz uma breve pausa enquanto Otávio junta os papéis sobre a mesa.",
       "choices": [
         {
-          "label": "Respeitar a reação e continuar falando da atividade",
-          "to": "c1_act_otavio_follow"
+          "label": "Voltar a falar do curta",
+          "to": "c1_act_otavio_follow",
+          "legacyLabels": [
+            "Respeitar a reação e continuar falando da atividade"
+          ]
         },
         {
-          "label": "Manter a conversa como amizade",
+          "label": "Manter a amizade e mudar de assunto",
           "to": "c1_act_otavio_follow",
           "effects": {
             "flags": {
               "c1_interest_respected_otavio": true
             }
-          }
+          },
+          "legacyLabels": [
+            "Manter a conversa como amizade"
+          ]
         }
       ],
       "people": [
@@ -18170,14 +18266,14 @@
           "text": "Otávio: — Gosto da nossa convivência. Prefiro não criar expectativas agora."
         }
       ],
-      "textAfterDynamic": "A conversa segue sem pressão. O personagem continua com os próprios planos."
+      "textAfterDynamic": "Otávio abre o caderno na página dos possíveis títulos."
     },
     "c1_act_otavio_close": {
       "id": "c1_act_otavio_close",
       "title": "Antes dos créditos · Até a próxima",
       "time": "Período livre",
       "stage": "ESTÚDIO AUDIOVISUAL",
-      "text": "Os materiais são organizados e os horários seguintes conferidos. O encontro chega ao fim por causa da agenda, não porque a conversa tenha deixado de importar. Otávio menciona a apresentação do curta na quarta semana, mas deixa claro que o convite não é obrigação.",
+      "text": "Otávio prende os papéis no fichário.\n\nOtávio: — A apresentação é na quarta semana. Se puder aparecer, ótimo. Se não, eu te conto como foi.",
       "choices": [
         {
           "label": "Confirmar presença na apresentação do curta",
@@ -18224,7 +18320,7 @@
       "title": "Sem roteiro",
       "time": "Período livre",
       "stage": "COZINHA ESTUDANTIL",
-      "text": "Matteo e Brenda organizam ingredientes de uma atividade culinária supervisionada. Matteo explica que a mãe tem um restaurante e que gosta de cozinhar sem transformar isso em uma competição.\n\nMatteo: — Minha mãe sempre dizia que apresentação bonita não salva uma comida ruim. Acho que ela deveria dar aula na Vought.",
+      "text": "No clube de culinária, Matteo discute com Brenda sobre a apresentação de uma receita. Ela observa o prato, depois olha para ele.\n\nBrenda: — Não é uma entrevista, Valença.\n\nMatteo: — Eu sei. Minha mãe ia rir da minha cara se me visse tentando fazer isso bonito.",
       "choices": [
         {
           "label": "Você aprendeu a cozinhar com ela?",
@@ -18256,7 +18352,7 @@
       "title": "Sem roteiro · Conversa",
       "time": "Período livre",
       "stage": "COZINHA ESTUDANTIL",
-      "text": "Matteo: — Sim. Comecei ajudando no restaurante. Errava bastante, mas ninguém fazia ranking de receita.\n\nBrenda: — E qual seria seu prato favorito para um encontro de amigos?",
+      "text": "Matteo: — Aprendi no restaurante dela. O primeiro prato que fiz ficou horrível.\n\nBrenda: — Finalmente uma informação que devia estar no dossiê oficial.\n\nEla pergunta o que você serviria num encontro com amigos.",
       "choices": [
         {
           "label": "Algo simples que todo mundo possa aproveitar.",
@@ -18284,7 +18380,7 @@
       "title": "Sem roteiro · Conversa",
       "time": "Período livre",
       "stage": "COZINHA ESTUDANTIL",
-      "text": "Matteo: — No começo, sim. Hoje acho até necessário. Tem horas em que não quero explicar o que estou fazendo.\n\nBrenda: — E qual seria seu prato favorito para um encontro de amigos?",
+      "text": "Matteo: — No início, era estranho. Agora é um alívio ninguém pedir uma foto.\n\nBrenda: — Falando nisso, o que você serviria num encontro com amigos?",
       "choices": [
         {
           "label": "Algo simples que todo mundo possa aproveitar.",
@@ -18312,10 +18408,10 @@
       "title": "Sem roteiro · Mais do que uma atividade",
       "time": "Período livre",
       "stage": "COZINHA ESTUDANTIL",
-      "text": "Matteo: — Essa é uma boa resposta. Comida não precisa impressionar ninguém.\n\nO grupo organiza a bancada e comenta sobre o festival de clubes. Matteo parece mais descontraído do que durante a apresentação da manhã.\n\nMatteo: — Se aparecer outra atividade dessas, vale a pena participar.",
+      "text": "Matteo: — É isso. Comida pra dividir, não pra colocar num outdoor.\n\nBrenda prova o resultado e dá um veredito que Matteo considera injusto. Ele ri e começa a arrumar a bancada.",
       "choices": [
         {
-          "label": "Demonstrar interesse em continuar a amizade",
+          "label": "Combinar de conversar outra hora",
           "to": "c1_act_matteo_friend",
           "social": {
             "matteo": {
@@ -18330,16 +18426,22 @@
             "bonds": {
               "matteo": 1
             }
-          }
+          },
+          "legacyLabels": [
+            "Demonstrar interesse em continuar a amizade"
+          ]
         },
         {
-          "label": "Agradecer pela conversa e manter o vínculo casual",
+          "label": "Agradecer pela companhia",
           "to": "c1_act_matteo_casual",
           "effects": {
             "flags": {
               "gostos_matteo": true
             }
-          }
+          },
+          "legacyLabels": [
+            "Agradecer pela conversa e manter o vínculo casual"
+          ]
         }
       ],
       "people": [
@@ -18355,10 +18457,10 @@
       "title": "Sem roteiro · Mais do que uma atividade",
       "time": "Período livre",
       "stage": "COZINHA ESTUDANTIL",
-      "text": "Matteo: — Eu também. Às vezes dá certo. Às vezes a Brenda precisa salvar a receita.\n\nO grupo organiza a bancada e comenta sobre o festival de clubes. Matteo parece mais descontraído do que durante a apresentação da manhã.\n\nMatteo: — Se aparecer outra atividade dessas, vale a pena participar.",
+      "text": "Matteo: — Também gosto. A Brenda provavelmente vai reclamar das minhas ideias.\n\nBrenda prova o resultado e dá um veredito que Matteo considera injusto. Ele ri e começa a arrumar a bancada.",
       "choices": [
         {
-          "label": "Demonstrar interesse em continuar a amizade",
+          "label": "Combinar de conversar outra hora",
           "to": "c1_act_matteo_friend",
           "social": {
             "matteo": {
@@ -18373,16 +18475,22 @@
             "bonds": {
               "matteo": 1
             }
-          }
+          },
+          "legacyLabels": [
+            "Demonstrar interesse em continuar a amizade"
+          ]
         },
         {
-          "label": "Agradecer pela conversa e manter o vínculo casual",
+          "label": "Agradecer pela companhia",
           "to": "c1_act_matteo_casual",
           "effects": {
             "flags": {
               "gostos_matteo": true
             }
-          }
+          },
+          "legacyLabels": [
+            "Agradecer pela conversa e manter o vínculo casual"
+          ]
         }
       ],
       "people": [
@@ -18398,7 +18506,7 @@
       "title": "Sem roteiro · Uma amizade em desenvolvimento",
       "time": "Período livre",
       "stage": "COZINHA ESTUDANTIL",
-      "text": "Matteo: — Vou levar a ideia para a próxima reunião do clube.\n\nO assunto volta à atividade. Os dois conversam mais um pouco sobre os próximos eventos e as preferências do grupo. Não existe obrigação de transformar a amizade em algo diferente.",
+      "text": "Matteo: — Na próxima, você ajuda a escolher a receita. Quero testemunhas se a Brenda reclamar.",
       "choices": [
         {
           "label": "Continuar",
@@ -18419,7 +18527,7 @@
       "title": "Sem roteiro · Uma boa conversa",
       "time": "Período livre",
       "stage": "COZINHA ESTUDANTIL",
-      "text": "Matteo: — Vou levar a ideia para a próxima reunião do clube.\n\nA atividade termina sem compromissos. O personagem volta a organizar seus materiais, e o encontro deixa uma impressão cotidiana.",
+      "text": "Matteo: — Valeu por passar. Vou tentar recuperar minha reputação culinária.",
       "choices": [
         {
           "label": "Continuar",
@@ -18440,7 +18548,7 @@
       "title": "Sem roteiro · Até a próxima",
       "time": "Período livre",
       "stage": "COZINHA ESTUDANTIL",
-      "text": "Os materiais são organizados e os horários seguintes conferidos. O encontro chega ao fim por causa da agenda, não porque a conversa tenha deixado de importar. O personagem comenta que haverá outras oportunidades de conversar durante o semestre.",
+      "text": "Brenda começa a recolher os utensílios. Matteo dá uma última olhada no prato e fotografa o resultado para mandar à mãe. Você volta ao pavilhão.",
       "choices": [
         {
           "label": "Voltar ao período livre",
@@ -18471,7 +18579,7 @@
       "title": "Além da fotografia perfeita",
       "time": "Período livre",
       "stage": "CLUBE DE FOTOGRAFIA",
-      "text": "Zoe está selecionando fotografias para uma exposição estudantil. Sienna compara duas imagens do pátio: uma cuidadosamente produzida e outra espontânea. Zoe pede uma opinião antes de decidir.\n\nZoe: — A universidade sempre prefere a foto impecável. Mas nem sempre ela conta a história mais interessante.",
+      "text": "Zoe e Sienna espalharam fotografias sobre uma mesa. Numa, o pátio parece um anúncio de matrícula; na outra, uma estudante ri com a mochila aberta.\n\nZoe: — Adivinha qual delas a universidade escolheria.",
       "choices": [
         {
           "label": "Qual delas você prefere?",
@@ -18503,7 +18611,7 @@
       "title": "Além da fotografia perfeita · Conversa",
       "time": "Período livre",
       "stage": "CLUBE DE FOTOGRAFIA",
-      "text": "Zoe: — A espontânea. Gosto de momentos que não precisam parecer propaganda.\n\nZoe: — O que chama sua atenção numa fotografia?",
+      "text": "Zoe: — A espontânea. A outra é bonita, mas eu já vi aquela foto umas cinquenta vezes.\n\nSienna: — Só trocaram o calouro.\n\nZoe pergunta o que você costuma reparar numa fotografia.",
       "choices": [
         {
           "label": "As pessoas e as histórias que aparecem.",
@@ -18531,7 +18639,7 @@
       "title": "Além da fotografia perfeita · Conversa",
       "time": "Período livre",
       "stage": "CLUBE DE FOTOGRAFIA",
-      "text": "Zoe: — Quero ter projetos meus, sem depender da carreira de outras pessoas. Fotografia é uma parte disso.\n\nZoe: — O que chama sua atenção numa fotografia?",
+      "text": "Zoe: — Quero ter um projeto com meu nome, não só participar das campanhas dos outros.\n\nSienna aponta para as duas imagens. Zoe pergunta o que chama sua atenção primeiro.",
       "choices": [
         {
           "label": "As pessoas e as histórias que aparecem.",
@@ -18559,10 +18667,10 @@
       "title": "Além da fotografia perfeita · Mais do que uma atividade",
       "time": "Período livre",
       "stage": "CLUBE DE FOTOGRAFIA",
-      "text": "Zoe: — Também gosto disso. Às vezes o que está no fundo explica tudo.\n\nSienna precisa retornar ao jornal. Zoe anota ideias para o projeto e comenta que não pretende publicar todas as fotos imediatamente.\n\nZoe: — Obrigada pela opinião. É bom ouvir alguém sem roteiro de campanha.",
+      "text": "Zoe: — Exato. Às vezes a história está no canto que ninguém olhou.\n\nSienna recolhe a bolsa para voltar ao jornal. Zoe separa algumas imagens para revisar depois.",
       "choices": [
         {
-          "label": "Demonstrar interesse em continuar a amizade",
+          "label": "Combinar de conversar outra hora",
           "to": "c1_act_zoe_friend",
           "social": {
             "zoe": {
@@ -18577,16 +18685,22 @@
             "bonds": {
               "zoe": 1
             }
-          }
+          },
+          "legacyLabels": [
+            "Demonstrar interesse em continuar a amizade"
+          ]
         },
         {
-          "label": "Agradecer pela conversa e manter o vínculo casual",
+          "label": "Agradecer pela companhia",
           "to": "c1_act_zoe_casual",
           "effects": {
             "flags": {
               "gostos_zoe": true
             }
-          }
+          },
+          "legacyLabels": [
+            "Agradecer pela conversa e manter o vínculo casual"
+          ]
         }
       ],
       "people": [
@@ -18602,10 +18716,10 @@
       "title": "Além da fotografia perfeita · Mais do que uma atividade",
       "time": "Período livre",
       "stage": "CLUBE DE FOTOGRAFIA",
-      "text": "Zoe: — Exatamente. E dá para construir uma imagem sem apagar o que torna o momento verdadeiro.\n\nSienna precisa retornar ao jornal. Zoe anota ideias para o projeto e comenta que não pretende publicar todas as fotos imediatamente.\n\nZoe: — Obrigada pela opinião. É bom ouvir alguém sem roteiro de campanha.",
+      "text": "Zoe: — A composição conta muita coisa. Inclusive o que a pessoa decidiu deixar fora.\n\nSienna recolhe a bolsa para voltar ao jornal. Zoe separa algumas imagens para revisar depois.",
       "choices": [
         {
-          "label": "Demonstrar interesse em continuar a amizade",
+          "label": "Combinar de conversar outra hora",
           "to": "c1_act_zoe_friend",
           "social": {
             "zoe": {
@@ -18620,16 +18734,22 @@
             "bonds": {
               "zoe": 1
             }
-          }
+          },
+          "legacyLabels": [
+            "Demonstrar interesse em continuar a amizade"
+          ]
         },
         {
-          "label": "Agradecer pela conversa e manter o vínculo casual",
+          "label": "Agradecer pela companhia",
           "to": "c1_act_zoe_casual",
           "effects": {
             "flags": {
               "gostos_zoe": true
             }
-          }
+          },
+          "legacyLabels": [
+            "Agradecer pela conversa e manter o vínculo casual"
+          ]
         }
       ],
       "people": [
@@ -18645,7 +18765,7 @@
       "title": "Além da fotografia perfeita · Uma amizade em desenvolvimento",
       "time": "Período livre",
       "stage": "CLUBE DE FOTOGRAFIA",
-      "text": "Zoe: — Se houver uma exposição, aviso pelo portal.\n\nO assunto volta à atividade. Os dois conversam mais um pouco sobre os próximos eventos e as preferências do grupo. Não existe obrigação de transformar a amizade em algo diferente.",
+      "text": "Zoe: — Quando a exposição estiver pronta, eu aviso. Quero ouvir opiniões fora do circuito das campanhas.",
       "choices": [
         {
           "label": "Continuar",
@@ -18666,7 +18786,7 @@
       "title": "Além da fotografia perfeita · Uma boa conversa",
       "time": "Período livre",
       "stage": "CLUBE DE FOTOGRAFIA",
-      "text": "Zoe: — Se houver uma exposição, aviso pelo portal.\n\nA atividade termina sem compromissos. O personagem volta a organizar seus materiais, e o encontro deixa uma impressão cotidiana.",
+      "text": "Zoe: — Obrigada. Agora preciso escolher entre quarenta imagens quase iguais.",
       "choices": [
         {
           "label": "Continuar",
@@ -18687,7 +18807,7 @@
       "title": "Além da fotografia perfeita · Até a próxima",
       "time": "Período livre",
       "stage": "CLUBE DE FOTOGRAFIA",
-      "text": "Os materiais são organizados e os horários seguintes conferidos. O encontro chega ao fim por causa da agenda, não porque a conversa tenha deixado de importar. O personagem comenta que haverá outras oportunidades de conversar durante o semestre.",
+      "text": "Zoe guarda as fotografias numa pasta e confere o próximo compromisso. Você se despede enquanto ela envia uma mensagem a Sienna.",
       "choices": [
         {
           "label": "Voltar ao período livre",
@@ -18753,7 +18873,7 @@
       "title": "Relatório complementar",
       "time": "Período livre",
       "stage": "CENTRO DE TREINAMENTO",
-      "text": "Hart: — Ótimo. O próximo nível não precisa acontecer hoje. A evolução depende da prática e da compreensão do que está mudando.\n\nEla registra o progresso e encerra a atividade. O portal indica que haverá novas avaliações na próxima semana.",
+      "text": "Hart: — Guarda essa sensação para a próxima aula. Nem tudo precisa ser resolvido de uma vez.\n\nEla confere a última leitura e encerra o simulador. No corredor, o barulho dos clubes volta a preencher o silêncio.",
       "choices": [
         {
           "label": "Continuar",
@@ -18771,7 +18891,7 @@
       "title": "Um tempo para si",
       "time": "Período livre",
       "stage": "DORMITÓRIO",
-      "text": "O quarto está tranquilo. O protagonista aproveita a pausa para organizar materiais e descansar. A rotina acadêmica também precisa de intervalos. Uma mensagem no grupo pergunta como foi o dia, sem exigir resposta imediata.",
+      "text": "Você deixa a mochila junto à cama e se acomoda. Lá fora, alguém reclama do horário da lavanderia. No grupo, Enzo manda uma foto de um cartaz que encontrou no campus. Por alguns minutos, nada exige sua atenção.",
       "choices": [
         {
           "label": "Descansar e retornar à agenda",
@@ -18792,7 +18912,7 @@
       "title": "Tempo livre",
       "time": "Ter · 16:00",
       "stage": "PÁTIO",
-      "text": "O calendário mostra as atividades disponíveis. Escolha o que deseja conhecer; as demais poderão aparecer em capítulos posteriores.",
+      "text": "A terça ainda tem um pouco de espaço na agenda. Pelo pátio, os estudantes se espalham entre as quadras, a biblioteca e os clubes.",
       "choices": [
         {
           "label": "Lado B · Clara",
@@ -18813,10 +18933,13 @@
           "free190": "tue"
         },
         {
-          "label": "Antes dos créditos · Otavio",
+          "label": "Antes dos créditos · Otávio",
           "to": "c1_act_otavio",
           "once": "c1_act_otavio",
-          "free190": "tue"
+          "free190": "tue",
+          "legacyLabels": [
+            "Antes dos créditos · Otavio"
+          ]
         },
         {
           "label": "Sem roteiro · Matteo",
@@ -18860,7 +18983,7 @@
       "title": "Tempo livre",
       "time": "Sex · 15:00",
       "stage": "PÁTIO",
-      "text": "O calendário mostra as atividades disponíveis. Escolha o que deseja conhecer; as demais poderão aparecer em capítulos posteriores.",
+      "text": "Cartazes cobrem as paredes do pavilhão. É sexta, os clubes estão de portas abertas e o campus parece menos preocupado com a próxima aula.",
       "choices": [
         {
           "label": "Lado B · Clara",
@@ -18881,10 +19004,13 @@
           "free190": "fri"
         },
         {
-          "label": "Antes dos créditos · Otavio",
+          "label": "Antes dos créditos · Otávio",
           "to": "c1_act_otavio",
           "once": "c1_act_otavio",
-          "free190": "fri"
+          "free190": "fri",
+          "legacyLabels": [
+            "Antes dos créditos · Otavio"
+          ]
         },
         {
           "label": "Sem roteiro · Matteo",
@@ -18928,7 +19054,7 @@
       "title": "De volta ao campus",
       "time": "Período livre",
       "stage": "PÁTIO",
-      "text": "O encontro foi registrado na agenda. Outros estudantes seguem suas próprias atividades. O calendário indica se ainda há tempo disponível.",
+      "text": "Você volta ao corredor. Alguns estudantes já estão mudando de sala, outros ainda têm tempo livre. O celular mostra o que resta da sua tarde.",
       "choices": [
         {
           "label": "Conferir agenda de terça",
@@ -19006,7 +19132,7 @@
       "title": "A imagem pública",
       "time": "Sex · 10:20",
       "stage": "PAVILHÃO ACADÊMICO",
-      "text": "Blake: — Uma mensagem clara. Reconhecer outras pessoas também ajuda a construir credibilidade.\n\nZoe: — A mesma declaração pode ser interpretada de muitas maneiras. Pelo menos a escolha do que dizer foi sua.\n\nO restante da manhã passa entre atividades acadêmicas. Depois do almoço, os clubes abrem suas portas para os novos estudantes. O portal lembra que ainda existe um período disponível.",
+      "text": "Blake: — Boa. Uma equipe pode ser uma história interessante sem inventar um vencedor individual.\n\nZoe: — Só lembra de mencionar as pessoas certas. O editor adora cortar nomes.\n\nA professora passa ao próximo aluno. Depois do almoço, os cartazes dos clubes começam a aparecer pelos corredores.",
       "choices": [
         {
           "label": "Continuar",
@@ -19026,7 +19152,7 @@
       "title": "A imagem pública",
       "time": "Sex · 10:20",
       "stage": "PAVILHÃO ACADÊMICO",
-      "text": "Blake: — Ambição pode ser uma mensagem forte quando existe um objetivo concreto.\n\nZoe: — A mesma declaração pode ser interpretada de muitas maneiras. Pelo menos a escolha do que dizer foi sua.\n\nO restante da manhã passa entre atividades acadêmicas. Depois do almoço, os clubes abrem suas portas para os novos estudantes. O portal lembra que ainda existe um período disponível.",
+      "text": "Blake: — Ambição vende. Mas uma promessa vazia vende uma vez só.\n\nZoe: — E a internet guarda promessas por muito tempo.\n\nUm aluno na primeira fila olha para o próprio celular e apaga uma anotação. A aula segue até o horário do almoço.",
       "choices": [
         {
           "label": "Continuar",
@@ -19046,7 +19172,7 @@
       "title": "A imagem pública",
       "time": "Sex · 10:20",
       "stage": "PAVILHÃO ACADÊMICO",
-      "text": "Blake: — Uma posição interessante. Lembre-se de distinguir crítica de informação não confirmada.\n\nZoe: — A mesma declaração pode ser interpretada de muitas maneiras. Pelo menos a escolha do que dizer foi sua.\n\nO restante da manhã passa entre atividades acadêmicas. Depois do almoço, os clubes abrem suas portas para os novos estudantes. O portal lembra que ainda existe um período disponível.",
+      "text": "Blake: — Isso vai render uma manchete. Agora pense se a manchete representa o que quis dizer.\n\nZoe: — Bem-vindo às entrevistas.\n\nBlake sorri e pede a próxima declaração. Na saída, o pavilhão já está cheio de cartazes do festival de clubes.",
       "choices": [
         {
           "label": "Continuar",
@@ -19066,7 +19192,7 @@
       "title": "O primeiro fechamento",
       "time": "Sex · 19:00",
       "stage": "PÁTIO CENTRAL",
-      "text": "O painel do pátio anuncia a atualização semanal do ranking. Os resultados combinam domínio, desempenho acadêmico, reputação e outros critérios de imagem pública. Alguns estudantes comemoram; outros observam a lista em silêncio. O sexto registro continua bloqueado.\n\nClara: — Uma semana inteira de aula e o lugar continua vazio.\n\nLuka: — O painel ainda trata aquilo como uma transferência.\n\nMaya chega com o tablet e pede que todos se sentem por alguns minutos.",
+      "text": "O telão do pátio muda de cor. Uma animação dourada anuncia a atualização semanal do ranking. Perto da tela, alguém grita ao reconhecer o próprio nome. Alguns estudantes comemoram; outros observam a lista em silêncio. O sexto registro continua bloqueado.\n\nClara: — Uma semana inteira de aula e o lugar continua vazio.\n\nLuka: — O painel ainda trata aquilo como uma transferência.\n\nMaya chega com o tablet e pede que todos se sentem por alguns minutos.",
       "choices": [
         {
           "label": "Consultar a atualização e ouvir Maya",
@@ -19155,7 +19281,7 @@
       "title": "Perguntas em aberto",
       "time": "Sex · 19:25",
       "stage": "PÁTIO CENTRAL",
-      "text": "Maya: — Também quero. Mas não precisamos decidir tudo hoje.\n\nClara: — Primeiro, vamos lembrar que ele é uma pessoa, não um número.\n\nO grupo fica alguns instantes em silêncio. O nome de Nicolas torna a história do sexto colocado mais concreta. A universidade ainda não explicou por que o comunicado e o registro não coincidem. Uma nova notificação interrompe a conversa.",
+      "text": "Maya: — Também quero. Só não sabemos por onde começar.\n\nClara: — Nicolas. Pelo menos agora tem um nome.\n\nOtávio olha para o tablet por um instante. Um aviso surge no celular de Luka e o grupo se volta para a tela.",
       "choices": [
         {
           "label": "Continuar",
@@ -19178,7 +19304,7 @@
       "title": "Perguntas em aberto",
       "time": "Sex · 19:25",
       "stage": "PÁTIO CENTRAL",
-      "text": "Luka: — Exatamente. Temos uma inconsistência administrativa, não uma explicação completa.\n\nMaya: — Vou registrar as duas coisas separadamente.\n\nO grupo fica alguns instantes em silêncio. O nome de Nicolas torna a história do sexto colocado mais concreta. A universidade ainda não explicou por que o comunicado e o registro não coincidem. Uma nova notificação interrompe a conversa.",
+      "text": "Luka: — Isso. O registro contradiz o comunicado, mas ainda não explica por quê.\n\nMaya: — Vou guardar os dois.\n\nClara tamborila os dedos na mesa. Antes que alguém acrescente outra hipótese, os celulares vibram quase ao mesmo tempo.",
       "choices": [
         {
           "label": "Continuar",
@@ -19201,7 +19327,7 @@
       "title": "Perguntas em aberto",
       "time": "Sex · 19:25",
       "stage": "PÁTIO CENTRAL",
-      "text": "Otávio: — Tudo bem. Ninguém precisa assumir um compromisso agora.\n\nMaya: — Se encontrarmos algo concreto, podemos conversar de novo.\n\nO grupo fica alguns instantes em silêncio. O nome de Nicolas torna a história do sexto colocado mais concreta. A universidade ainda não explicou por que o comunicado e o registro não coincidem. Uma nova notificação interrompe a conversa.",
+      "text": "Otávio: — Justo. A gente ainda tem um semestre inteiro pela frente.\n\nMaya: — Se descobrir algo concreto, eu aviso.\n\nEla fecha o tablet. Uma notificação oficial interrompe o silêncio.",
       "choices": [
         {
           "label": "Continuar",
@@ -19224,7 +19350,7 @@
       "title": "O desafio de ascensão",
       "time": "Sex · 19:30",
       "stage": "PÁTIO CENTRAL",
-      "text": "[COMUNICADO OFICIAL]\n\nNa próxima semana, nossos estudantes participarão da primeira competição de desenvolvimento super-humano do semestre. Desempenho, cooperação e potencial. Inscrições abertas na segunda-feira.\n\nClara: — Nossa. Uma competição de popularidade com outro nome.\n\nLuka: — Tecnicamente, ainda não divulgaram os critérios.\n\nMaya: — Você vai ler o regulamento inteiro, não vai?\n\nLuka: — Provavelmente.\n\nOtávio: — Então alguém lembra ele de dormir neste fim de semana.\n\nAs luzes do pátio começam a acender. A primeira semana chega ao fim com novas amizades, possibilidades e perguntas. Nicolas deixou de ser apenas uma posição vazia.",
+      "text": "[COMUNICADO OFICIAL]\n\nNa próxima semana, nossos estudantes participarão da primeira competição de desenvolvimento super-humano do semestre. Desempenho, cooperação e potencial. Inscrições abertas na segunda-feira.\n\nClara: — Nossa. Uma competição de popularidade com outro nome.\n\nLuka: — Tecnicamente, ainda não divulgaram os critérios.\n\nMaya: — Você vai ler o regulamento inteiro, não vai?\n\nLuka: — Provavelmente.\n\nOtávio: — Então alguém lembra ele de dormir neste fim de semana.\n\nAs luzes do pátio acendem. Luka ainda tenta abrir o regulamento no celular, apesar dos protestos de Clara. Na tela do ranking, o sexto lugar continua bloqueado.",
       "choices": [
         {
           "label": "Continuar",
@@ -19247,7 +19373,7 @@
       "title": "Fim do Capítulo I",
       "time": "Sex · 19:35",
       "stage": "PÁTIO CENTRAL",
-      "text": "A semana termina. O próximo capítulo será O preço de subir. As escolhas, os vínculos, a mutação e as Reações em Cadeia permanecem registrados para a continuação.",
+      "text": "O pátio vai esvaziando. No caminho de volta, as palavras de Maya voltam à sua cabeça: Nicolas Avelar. Amanhã, a universidade continuará exibindo seus alunos mais brilhantes. Mas aquele espaço vazio no ranking já não parece tão fácil de ignorar.",
       "choices": [],
       "people": [],
       "chapterId": "cap1",
@@ -19271,13 +19397,13 @@
         {
           "label": "Perguntar sobre a ideia da apresentação",
           "to": "c1_act_clara_follow_a",
-          "speech": "Perguntar sobre a ideia da apresentação?",
+          "speech": "Queria ouvir mais sobre a apresentação.",
           "kind": "speech"
         },
         {
           "label": "Comentar sobre o repertório",
           "to": "c1_act_clara_follow_b",
-          "speech": "Comentar sobre o repertório?",
+          "speech": "E o repertório, vocês já decidiram?",
           "kind": "speech"
         }
       ]
@@ -19294,7 +19420,7 @@
       "place": "arcade",
       "id": "c1_act_clara_follow_a",
       "title": "Lado B · Planos",
-      "text": "Clara: — A ideia é tocar porque a gente gosta. Se der certo, ótimo. Se não der, pelo menos a escolha foi nossa.\n\nO horário do próximo compromisso se aproxima. O encontro termina de maneira tranquila, e os dois continuam suas rotinas.",
+      "text": "Clara: — Tocar porque a gente gosta. Que conceito revolucionário, né?\n\nKieran ergue uma baqueta como se estivesse votando a favor. Clara ri e volta para a lista.",
       "choices": [
         {
           "label": "Encerrar o encontro",
@@ -19314,7 +19440,7 @@
       "place": "arcade",
       "id": "c1_act_clara_follow_b",
       "title": "Lado B · Planos",
-      "text": "Clara: — Quero que cada pessoa escolha uma música. Assim ninguém precisa fingir que tem o mesmo gosto.\n\nO horário do próximo compromisso se aproxima. O encontro termina de maneira tranquila, e os dois continuam suas rotinas.",
+      "text": "Clara: — Uma música por pessoa. Assim o Kieran não transforma isso num festival de bateria.\n\nKieran: — Protesto registrado.\n\nClara faz uma careta para ele e pega a lista.",
       "choices": [
         {
           "label": "Encerrar o encontro",
@@ -19340,13 +19466,13 @@
         {
           "label": "Sugerir uma votação entre amigos",
           "to": "c1_act_luka_follow_a",
-          "speech": "Sugerir uma votação entre amigos?",
+          "speech": "A gente podia resolver isso numa votação entre amigos.",
           "kind": "speech"
         },
         {
           "label": "Perguntar qual filme ele gostaria de rever",
           "to": "c1_act_luka_follow_b",
-          "speech": "Perguntar qual filme ele gostaria de rever?",
+          "speech": "Qual filme você escolheria para rever?",
           "kind": "speech"
         }
       ]
@@ -19364,7 +19490,7 @@
       "place": "arena",
       "id": "c1_act_luka_follow_a",
       "title": "Fora da estratégia · Planos",
-      "text": "Luka: — Uma votação resolve o problema. Desde que ninguém invente uma fórmula para desempatar.\n\nO horário do próximo compromisso se aproxima. O encontro termina de maneira tranquila, e os dois continuam suas rotinas.",
+      "text": "Luka: — Votação. Boa. Sem fórmula de desempate.\n\nEnzo: — Você promete?\n\nLuka: — Prometo tentar.\n\nMarcus chama os dois para recolher as bolas.",
       "choices": [
         {
           "label": "Encerrar o encontro",
@@ -19385,7 +19511,7 @@
       "place": "arena",
       "id": "c1_act_luka_follow_b",
       "title": "Fora da estratégia · Planos",
-      "text": "Luka: — Prefiro os filmes que deixam espaço para teorias. Mas prometo não pausar a sessão para explicar nenhuma delas.\n\nO horário do próximo compromisso se aproxima. O encontro termina de maneira tranquila, e os dois continuam suas rotinas.",
+      "text": "Luka: — Um daqueles filmes em que você percebe uma pista diferente toda vez. Mas vou me controlar pra não pausar.\n\nEnzo grita da quadra que tem uma revanche pendente.",
       "choices": [
         {
           "label": "Encerrar o encontro",
@@ -19409,13 +19535,13 @@
         {
           "label": "Perguntar sobre a coletânea",
           "to": "c1_act_maya_follow_a",
-          "speech": "Perguntar sobre a coletânea?",
+          "speech": "Você pretende participar da coletânea?",
           "kind": "speech"
         },
         {
           "label": "Comentar sobre a liberdade de escrever sem publicar",
           "to": "c1_act_maya_follow_b",
-          "speech": "Comentar sobre a liberdade de escrever sem publicar?",
+          "speech": "Gosto da ideia de escrever sem precisar publicar tudo.",
           "kind": "speech"
         }
       ]
@@ -19431,7 +19557,7 @@
       "place": "library",
       "id": "c1_act_maya_follow_a",
       "title": "Entre páginas · Planos",
-      "text": "Maya: — A proposta é interessante. Gosto da ideia de ler textos de pessoas que escrevem de jeitos diferentes.\n\nO horário do próximo compromisso se aproxima. O encontro termina de maneira tranquila, e os dois continuam suas rotinas.",
+      "text": "Maya: — Talvez. Quero ler o que os outros escreveram antes de decidir.\n\nEla anota a data no caderno e fecha o livro.",
       "choices": [
         {
           "label": "Encerrar o encontro",
@@ -19450,7 +19576,7 @@
       "place": "library",
       "id": "c1_act_maya_follow_b",
       "title": "Entre páginas · Planos",
-      "text": "Maya: — Concordo. Nem tudo que alguém cria precisa se tornar público.\n\nO horário do próximo compromisso se aproxima. O encontro termina de maneira tranquila, e os dois continuam suas rotinas.",
+      "text": "Maya: — Exatamente. Às vezes escrever já é a melhor parte.\n\nEleanor passa perto da mesa com uma pilha de livros, e Maya ajuda a abrir espaço.",
       "choices": [
         {
           "label": "Encerrar o encontro",
@@ -19474,13 +19600,13 @@
         {
           "label": "Conversar sobre possíveis títulos",
           "to": "c1_act_otavio_follow_a",
-          "speech": "Conversar sobre possíveis títulos?",
+          "speech": "Você já pensou em algum título?",
           "kind": "speech"
         },
         {
           "label": "Sugerir que a equipe discuta a ideia em conjunto",
           "to": "c1_act_otavio_follow_b",
-          "speech": "Sugerir que a equipe discuta a ideia em conjunto?",
+          "speech": "Talvez valha ouvir a equipe antes de decidir.",
           "kind": "speech"
         }
       ]
@@ -19496,7 +19622,7 @@
       "place": "arcade",
       "id": "c1_act_otavio_follow_a",
       "title": "Antes dos créditos · Planos",
-      "text": "Otávio: — O título pode mudar depois. Prefiro que a história encontre o próprio nome.\n\nO horário do próximo compromisso se aproxima. O encontro termina de maneira tranquila, e os dois continuam suas rotinas.",
+      "text": "Otávio: — Tenho três. Dois parecem nome de documentário ruim, e o terceiro é só uma palavra rabiscada.\n\nEle ri, vira o caderno e deixa a questão para a próxima reunião.",
       "choices": [
         {
           "label": "Encerrar o encontro",
@@ -19515,7 +19641,7 @@
       "place": "arcade",
       "id": "c1_act_otavio_follow_b",
       "title": "Antes dos créditos · Planos",
-      "text": "Otávio: — Boa. Quero ouvir a equipe antes de fechar a ideia. Ninguém precisa pensar exatamente como eu.\n\nO horário do próximo compromisso se aproxima. O encontro termina de maneira tranquila, e os dois continuam suas rotinas.",
+      "text": "Otávio: — Boa. A equipe já vai ter trabalho suficiente sem eu decidir tudo sozinho.\n\nEle circula uma anotação e junta as páginas espalhadas.",
       "choices": [
         {
           "label": "Encerrar o encontro",

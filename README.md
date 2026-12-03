@@ -1,4 +1,4 @@
-# V0.19.1 — Dossiês compactos
+# V0.19.3 — Dossiês compactos
 
 Lista paginada, fichas individuais com cinco abas, relações expansíveis, memórias paginadas, retorno ao ranking e integração com pessoas conhecidas no Capítulo I. Sem alterações de história, atributos ou formato de save.
 
@@ -33,3 +33,9 @@ Abra `index.html` em um navegador ou publique os oito arquivos na raiz do reposi
 
 ### Arquivos
 `index.html`, `index.php`, `game.js`, `story.js`, `story.json`, `style.css`, `campus.webp`, `grain.webp`, `README.md`.
+
+## V0.19.3 — Polimento narrativo e identidade visual
+- Revisão textual de 182 cenas do Capítulo I, incluindo as onze mutações e as 44 respostas de avaliação, seis aberturas e seis atividades pessoais. Não há mudança de destinos, efeitos ou estrutura dos saves.
+- Dossiês com estética de credencial Godolkin: vermelho, dourado, tipografia de impacto e rank no topo. Mantém duas colunas no celular, seis estudantes por página e cinco abas.
+- Regras para capítulos futuros: separar `label` (escolha) de `speech` (fala natural); ações sem fala são `kind: action`. Narrar em segunda pessoa; não explicar o funcionamento de flags, pontuações ou reciprocidade dentro das cenas. Cada personagem deve responder ao assunto concreto. Verificar presença e conhecimento antes de atribuir reações. Evitar finais de cena copiados; não transformar amizade em obrigação de romance. Manter os identificadores de cenas e os efeitos das escolhas para compatibilidade. Ao mudar o rótulo de uma escolha, registrar o anterior em `legacyLabels`.
+- Nenhum conteúdo do prólogo foi alterado. Nenhuma trilha sonora adicionada.
