@@ -1,3 +1,14 @@
+# V0.19.9 — Capítulo II: O preço de subir
+
+- Continuação do Capítulo I, com menu de capítulos, retrospectiva separada e saves compatíveis com a estrutura anterior.
+- Desafio de Ascensão: seis equipes de quatro, avaliação individual, desafio coletivo e cinco rodadas de simulação; resultados calculados e ranking semanal persistente.
+- Onze mutações com Nível II, XP, domínio, ponto de especialização e escolha de direção. Habilidades avançadas ficam para capítulos futuros.
+- Oito histórias pessoais, aproximações leves e opcionais separadas de amizade, três atividades livres e respostas condicionais. O romance não é compromisso nesta fase.
+- Investigação em vários momentos: biblioteca, mural, entrevistas com veteranos, questionamento institucional e convite especializado. Fatos e hipóteses permanecem separados.
+- Maya: primeiro indício de acompanhamento clínico e conflito de autonomia. Caldwell é o responsável pela pressão institucional e Sloane seu intermediário. A eventual participação de Maya nos acontecimentos posteriores será construída gradualmente, sem substituir a responsabilidade de Sloane pelas lacunas de memória nem o segredo anterior de Otávio. A revelação anteriormente planejada deverá distinguir as responsabilidades de cada um. Essas notas são para autores, não uma revelação na história jogável.
+- Ação estilizada, sem ferimentos gráficos, sem trilha sonora. Preservar os 392 nós anteriores, mapa, design e convenções de narração.
+- Meta de 45–50 min ainda não comprovada: a versão inicial do capítulo precisa de jogatina e eventual expansão. Não há garantia de ausência absoluta de bugs.
+
 # V0.19.8 — Encerramento da primeira semana
 
 - Capítulos: prólogo e I publicados; II–X bloqueados até publicação. Sem saltar etapas, preservando o save ativo.
