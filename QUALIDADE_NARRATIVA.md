@@ -1,0 +1,26 @@
+# Bíblia de qualidade — Temporada I
+
+## Escrita e continuidade
+- Narrar em segunda pessoa. Nunca explicar a mecânica ou a condição de uma escolha dentro da história. Feedback numérico pertence à interface.
+- Separar falas de ações: `speech` deve ser uma frase natural que a personagem jogável realmente diz; `label` identifica a escolha. Não transformar rótulos de ação em fala. A fala deve aparecer no contexto em que foi proferida, antes da resposta de quem ouviu.
+- Toda sequência relevante precisa de abertura, desenvolvimento, reação e encerramento; mudanças de dia, horário e lugar precisam ser preparadas. Não reutilizar falas de inscrição em competição, ou comentários da avaliação de terça na apresentação de sexta.
+- Dormitórios: reservar espaço para assuntos cotidianos, projetos, família e inseguranças, com aproximadamente cinco escolhas por rota quando a abertura pedir convivência. Manter alternativa para dormitório individual.
+- Investigação: descoberta, debate, decisão, deslocamento, conversa e consequência. Registrar fatos e hipóteses separadamente; evitar que apenas Maya entregue pistas nos encerramentos.
+- Personagens possuem objetivos, limites, humor e opiniões próprias. Não atribuir a um NPC conhecimentos que não recebeu. Atividades sociais e romances opcionais não são a mesma coisa: preservar separação das escolhas, amizade e autonomia, sem obrigar reciprocidade.
+
+## Elenco e arcos de longo prazo
+Matteo e Zoe acreditam inicialmente nas oportunidades da Vought, sem que isso os torne automaticamente antagonistas. Zoe valoriza sua autonomia e seu trabalho; Matteo valoriza ambição e reconhecimento, mas ambos têm limites. Clara mantém ressalvas por seu histórico com Matteo; Luka questiona as posições dele. Maya e Otávio têm opiniões e objetivos próprios. As aproximações são graduais e não apagam conflitos. Capítulos III–V devem criar situações compartilhadas e contradições institucionais; o Capítulo VI, com lacunas de memória, deve aprofundar a cooperação necessária. A eventual posição de Matteo e Zoe ao lado de Maya em questões do final da temporada permanece planejada, não implementada. Preservar a responsabilidade de Sloane, a influência de Caldwell, a história de Nicolas e o segredo de Otávio, sem revelar prematuramente.
+
+## Mecânicas e interface
+- Onze mutações, cinco níveis, descrição e categoria por habilidade. Níveis III–V são planejamento, não habilidades já jogáveis. A evolução depende de XP, domínio e acontecimentos. Treinamento complementar tem exercícios próprios, ganhos reais e alternativa acessível; respeitar limite de atividades.
+- Afinidade gradual. Selecionar equipe concede +1 por colega na entrada; evitar duplicar a mesma recompensa no diálogo subsequente. Respostas específicas do celular podem conceder +1 uma única vez por ID de mensagem. Respostas antigas não recebem bônus retroativo.
+- Grupo: uma mensagem por remetente; IDs únicos, preservar respostas e leitura de saves antigos. Avisos institucionais separados. Não repetir mensagens em renderizações.
+- Interface compacta, legível, preto/dourado/vermelho, sem trilha sonora. Dossiês paginados e por abas. Notificações fora da narração.
+- Reações em Cadeia: descrever a escolha real, ocultar consequências futuras e preservar cadeias em aberto entre capítulos.
+
+## Checklist de lançamento
+1. Conferir IDs e destinos, arquivos story.js e story.json equivalentes, metadados e cache.
+2. Simular as rotas de alojamento, mutação e equipe; verificar recursos, treino, ranking reservado #6, resultados, cadeias e retorno dos hubs.
+3. Verificar saves antigos, IDs de mensagens, recompensas únicas e continuidade da retrospectiva. Não alterar decisões já registradas.
+4. Revisar falas e narrações no contexto de origem e destino, sem duplicar texto entre etapas. Testar escolhas de amizade e rotas opcionais sem forçar interesse.
+5. Testar no navegador móvel e cronometrar jogatinas; não declarar duração nem ausência de bugs sem validação real.

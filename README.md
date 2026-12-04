@@ -1,3 +1,15 @@
+# V0.20.0 — Revisão estrutural do Capítulo II
+
+- 717 cenas totais, 101 novas; 159 cenas anteriores do Capítulo II alteradas. Prólogo e Capítulo I intactos.
+- Três aberturas de dormitório com cinco decisões cada; novos debates com Maya, investigação de Nicolas e almoço compartilhado com Clara, Luka, Maya, Otávio, Matteo e Zoe.
+- Revisão das 22 demonstrações individuais na arena, conversas das equipes e transições; novas falas do jogador nas atividades e diálogos.
+- Treino complementar: onze rotas, duas opções (30 XP / 5 domínio ou 22 XP / 6 domínio), além do limite original de atividades e requisitos de evolução. Níveis III–V continuam bloqueados.
+- Interface de mutações com 55 descrições; celular repaginado, remetentes separados e afinidade contextual sem duplicação de resposta. Mantido ID c2_group para resposta anterior; c2_group_luka herda o estado de leitura anterior.
+- +1 afinidade ao selecionar equipe para cada um de seus três colegas; +1 Zoe ao defender Beatriz. Não há ganhos retroativos para escolhas já realizadas.
+- Progresso do Capítulo II agora segue marcos da história em vez da quantidade de cenas. Notificação de Nível II corrigida.
+- Documento QUALIDADE_NARRATIVA.md inclui regras para próximos capítulos. Arquivos de saves e identificadores anteriores preservados.
+- Testes: 132 percursos simulados (11 mutações × 4 equipes × 3 alojamentos), com treinamento complementar, conclusão e ranking de 100 posições; mensagens separadas, resposta anterior preservada, teste de clique de afinidade sem duplicação. Validação de sintaxe e destinos. Não substitui jogatina real em navegador móvel.
+
 # V0.19.9 — Capítulo II: O preço de subir
 
 - Continuação do Capítulo I, com menu de capítulos, retrospectiva separada e saves compatíveis com a estrutura anterior.
