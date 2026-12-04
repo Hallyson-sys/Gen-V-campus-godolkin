@@ -39,3 +39,9 @@ Abra `index.html` em um navegador ou publique os oito arquivos na raiz do reposi
 - Dossiês com estética de credencial Godolkin: vermelho, dourado, tipografia de impacto e rank no topo. Mantém duas colunas no celular, seis estudantes por página e cinco abas.
 - Regras para capítulos futuros: separar `label` (escolha) de `speech` (fala natural); ações sem fala são `kind: action`. Narrar em segunda pessoa; não explicar o funcionamento de flags, pontuações ou reciprocidade dentro das cenas. Cada personagem deve responder ao assunto concreto. Verificar presença e conhecimento antes de atribuir reações. Evitar finais de cena copiados; não transformar amizade em obrigação de romance. Manter os identificadores de cenas e os efeitos das escolhas para compatibilidade. Ao mudar o rótulo de uma escolha, registrar o anterior em `legacyLabels`.
 - Nenhum conteúdo do prólogo foi alterado. Nenhuma trilha sonora adicionada.
+
+## V0.19.4 — Vínculos em desenvolvimento
+- Ganhos pequenos e contextualizados de afinidade nas seis atividades pessoais: +1 pela conversa inicial, +1 ou +2 pela resposta seguinte e +1 pela opção de amizade já existente. A aproximação afetiva não concede bônus automático. Sem exigir flerte ou compromisso.
+- Interações com alguns colegas secundários e conversas no almoço, corredor e aula também podem render +1. Confiança, respeito e proximidade continuam separados.
+- Feedback compacto no resultado da escolha, com nome e variação da afinidade. Histórico e dossiê continuam mostrando os valores. Mantém proteção contra repetir uma escolha, limites de atividade e chave do save. Não concede pontos retroativos.
+- Sem mudanças de diálogos, cenas, destinos, mapa ou música. Valores sujeitos a balanceamento em partidas reais.

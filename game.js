@@ -1,4 +1,4 @@
-/* Gen V: Campus Godolkin — Motor Jogável V0.19.3
+/* Gen V: Campus Godolkin — Motor Jogável V0.19.4
  * Inclui:
  * - Ranking Oficial Completo (#1 ao #100) com Elenco Principal, 92 NPCs da Universidade e o Protagonista
  * - Aba "RANKING" no Menu Principal e no Drawer com filtros (Top 10, Perto de Você, Calouros, Todos #1–#100)
@@ -462,6 +462,15 @@
     return `<div class="fine resource-feedback" role="status">${changes.map(c=>`${safe(c.name)} ${c.to>c.from?'+':''}${c.to-c.from} ${c.name==='XP de mutação'?'XP':'p.p.'}`).join(' · ')}</div>`;
   }
 
+  function affinityFeedback(){
+    if(!isC1())return '';
+    const last=save.history?.at(-1);
+    if(last?.to!==save.node)return '';
+    const changes=(last.changes||[]).filter(c=>c.type==='bond'&&c.from!==c.to);
+    if(!changes.length)return '';
+    return `<div class="affinity-feedback" role="status"><span class="affinity-feedback-label">VÍNCULOS</span>${changes.map(c=>`<span class="affinity-change ${c.to>c.from?'positive':'negative'}">${safe(c.name)} · ${c.to>c.from?'+':''}${c.to-c.from} afinidade</span>`).join('')}</div>`;
+  }
+
   function readSlot(n) {
     try {
       const raw = localStorage.getItem(SAVE_KEY + n);
@@ -524,7 +533,7 @@
     return `<header class="app-header">
       <button class="brand" data-action="menu" aria-label="Menu principal">${wordmark()}</button>
       <div class="header-right">
-        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC1()?'CAPÍTULO I · V0.19.3':'PRÓLOGO · V0.19.3')}</span>
+        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC1()?'CAPÍTULO I · V0.19.4':'PRÓLOGO · V0.19.4')}</span>
         <button class="menu-btn" data-action="drawer" aria-expanded="${drawerOpen}">
           <span class="menu-btn-bars">${drawerOpen ? '✕' : '☰'}</span>
           <span>${drawerOpen ? 'FECHAR' : 'MENU'}</span>
@@ -594,7 +603,7 @@
   const PARTY_VISITS=['festa_2','festa_zoe','festa_amigos','festa_lounge','festa_salao','festa_pista'];
   function partyCount(){return PARTY_VISITS.filter(id=>save.visited.includes(id)).length;}
   function snapshotAct(){if(!save||!ACTS[save.node])return;save.checkpoints||={};if(save.checkpoints[save.node])return;const {checkpoints, ...state}=save;save.checkpoints[save.node]=JSON.parse(JSON.stringify(state));}
-  function restoreAct(id){if(!save?.checkpoints?.[id])return;const target=[1,2,3].find(n=>!readSlot(n));if(!target){alert('Libere um slot antes de revisitar um ato. A partida atual foi preservada.');return;}const source=save;save=JSON.parse(JSON.stringify(source.checkpoints[id]));save.checkpoints={[id]:JSON.parse(JSON.stringify(save))};save.slot=target;save.version='0.19.3';slot=target;store();game();}
+  function restoreAct(id){if(!save?.checkpoints?.[id])return;const target=[1,2,3].find(n=>!readSlot(n));if(!target){alert('Libere um slot antes de revisitar um ato. A partida atual foi preservada.');return;}const source=save;save=JSON.parse(JSON.stringify(source.checkpoints[id]));save.checkpoints={[id]:JSON.parse(JSON.stringify(save))};save.slot=target;save.version='0.19.4';slot=target;store();game();}
   function recordEnding(){if(!save||save.node!=='end')return null;const result=save.prologueEnding ||= endingResult();const gallery=localRead(GALLERY_KEY,{});gallery[result[0]]=true;localWrite(GALLERY_KEY,gallery);return result;}
   function layout(body) {
     root.innerHTML = `<div class="layout${screen === 'menu' ? ' layout--home' : ''} reading-${['small','normal','large'].includes(readingPrefs.size)?readingPrefs.size:'normal'} ${readingPrefs.immersive&&screen==='game'?'immersive-play':''}">
@@ -602,7 +611,7 @@
       ${body}
       ${toastsHtml()}
       <footer class="app-footer">
-        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V0.19.3</span>
+        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V0.19.4</span>
         <span class="vought-footer-mark">V7 VOUGHT</span>
       </footer>
     </div>`;
@@ -790,7 +799,7 @@
   function finishCreation() {
     save = {
       game: 'genv-campus-godolkin',
-      version: '0.19.3',
+      version: '0.19.4',
       slot,
       node: DATA.meta.start,
       perfil: {
@@ -956,11 +965,11 @@
           save.flags[k] = v;
         }
         for (const [id, delta] of Object.entries(choice.effects.bonds || {})) {
-          const from = save.bonds[id] ?? 30;
+          const from = save.bonds[id] ?? BASE_BONDS[id] ?? 28;
           const toVal = Math.max(0, Math.min(100, from + delta));
           save.bonds[id] = toVal;
           if (toVal !== from) {
-            const name = CAST.find(x => x.id === id)?.name || id;
+            const name = ALL_CAST.find(x => x.id === id)?.name || id;
             changes.push({ name, from, to: toVal, type: 'bond' });
           }
         }
@@ -1139,7 +1148,7 @@
 
         <section class="story-window">
           <div class="story-scroll">${playerLine}${baseTextHtml}${extraTextHtml}${afterDynamicHtml}</div>
-          ${hub}${choicesHtml}
+          ${affinityFeedback()}${hub}${choicesHtml}
           <div class="story-bottom">
             <button data-action="dialogues">HISTÓRICO ↗</button><button data-action="reading">LEITURA ↗</button>
             <span>◉ Slot ${slot} · <button data-action="ranking">RANKING #1–#100</button></span>
@@ -1409,7 +1418,7 @@
     </main>`);
   }
 
-  // V0.19.3: directory and compact, independent character dossier tabs.
+  // V0.19.4: directory and compact, independent character dossier tabs.
   let castDetail=false, castTab='profile', castPage=0, castSubpage=0, castGroup='students', castBack='list';
   const castTabs=[['profile','Perfil'],['bond','Seu vínculo'],['archive','Descobertas'],['memories','Memórias'],['peers','Outros alunos']];
   function castDirectory(){castDetail=false;castGroup='students';castPage=0;castBack='list';castView();window.scrollTo(0,0);}

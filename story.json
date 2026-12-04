@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "0.19.3",
+    "version": "0.19.4",
     "chapter": "Prólogo + Capítulo I — Bem-vindo ao espetáculo",
     "start": "origem_roteador",
     "chapterId": "prologo",
@@ -13525,13 +13525,23 @@
           "label": "Acho que precisamos de um mapa para o mapa.",
           "to": "c1_faces_joke",
           "speech": "Acho que precisamos de um mapa para o mapa.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "enzo": 1
+            }
+          }
         },
         {
           "label": "Também sou calouro. Vamos descobrir juntos.",
           "to": "c1_faces_help",
           "speech": "Também sou calouro. Vamos descobrir juntos.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "sofia": 1
+            }
+          }
         },
         {
           "label": "Acompanhar a conversa antes de se apresentar",
@@ -13799,19 +13809,35 @@
           "label": "Qual foi a parte mais difícil de aprender?",
           "to": "c1_elite_question",
           "speech": "Qual foi a parte mais difícil de aprender?",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "dante": 1
+            }
+          }
         },
         {
           "label": "Vocês sempre competem assim?",
           "to": "c1_elite_compete",
           "speech": "Vocês sempre competem assim?",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "matteo": 1,
+              "dante": 1
+            }
+          }
         },
         {
           "label": "Quero entender melhor os critérios da avaliação.",
           "to": "c1_elite_study",
           "speech": "Quero entender melhor os critérios da avaliação.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "valerie": 1
+            }
+          }
         }
       ],
       "people": [
@@ -16202,19 +16228,37 @@
           "label": "Que tal escolhermos um filme para o fim de semana?",
           "to": "c1_lunch_movie",
           "speech": "Que tal escolhermos um filme para o fim de semana?",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "otavio": 1,
+              "luka": 1
+            }
+          }
         },
         {
           "label": "Quero saber quais clubes vocês pretendem frequentar.",
           "to": "c1_lunch_clubs",
           "speech": "Quero saber quais clubes vocês pretendem frequentar.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "maya": 1,
+              "clara": 1
+            }
+          }
         },
         {
           "label": "Finalmente uma conversa que não é sobre avaliações.",
           "to": "c1_lunch_fun",
           "speech": "Finalmente uma conversa que não é sobre avaliações.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "clara": 1,
+              "otavio": 1
+            }
+          }
         }
       ],
       "people": [
@@ -16244,13 +16288,24 @@
           "label": "Gostei mais da parte acadêmica.",
           "to": "c1_lunch_elite_study",
           "speech": "Gostei mais da parte acadêmica.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "valerie": 1
+            }
+          }
         },
         {
           "label": "Vocês conseguem ter tempo livre?",
           "to": "c1_lunch_elite_free",
           "speech": "Vocês conseguem ter tempo livre?",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "matteo": 1,
+              "zoe": 1
+            }
+          }
         }
       ],
       "people": [
@@ -16274,13 +16329,24 @@
           "label": "Quero conhecer os clubes também.",
           "to": "c1_lunch_new_club",
           "speech": "Quero conhecer os clubes também.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "aisha": 1,
+              "enzo": 1
+            }
+          }
         },
         {
           "label": "A gente devia montar um grupo de estudos.",
           "to": "c1_lunch_new_study",
           "speech": "A gente devia montar um grupo de estudos.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "sofia": 1
+            }
+          }
         }
       ],
       "people": [
@@ -16761,7 +16827,12 @@
           "label": "A aula foi interessante. Como está o filme?",
           "to": "c1_otavio_film",
           "speech": "A aula foi interessante. Como está o filme?",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            }
+          }
         }
       ],
       "people": [
@@ -16971,13 +17042,33 @@
           "label": "Qual gênero você mais escuta?",
           "to": "c1_act_clara_a",
           "speech": "Qual gênero você mais escuta?",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            }
+          },
+          "social": {
+            "clara": {
+              "closeness": 1
+            }
+          }
         },
         {
           "label": "O que torna uma música especial?",
           "to": "c1_act_clara_b",
           "speech": "O que torna uma música especial?",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            }
+          },
+          "social": {
+            "clara": {
+              "closeness": 1
+            }
+          }
         }
       ],
       "people": [
@@ -17003,13 +17094,35 @@
           "label": "Ouço para me distrair.",
           "to": "c1_act_clara_c",
           "speech": "Ouço para me distrair.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "clara": 2
+            }
+          },
+          "social": {
+            "clara": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         },
         {
           "label": "Gosto de perceber os detalhes.",
           "to": "c1_act_clara_d",
           "speech": "Gosto de perceber os detalhes.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            }
+          },
+          "social": {
+            "clara": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         }
       ],
       "people": [
@@ -17031,13 +17144,35 @@
           "label": "Ouço para me distrair.",
           "to": "c1_act_clara_c",
           "speech": "Ouço para me distrair.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "clara": 2
+            }
+          },
+          "social": {
+            "clara": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         },
         {
           "label": "Gosto de perceber os detalhes.",
           "to": "c1_act_clara_d",
           "speech": "Gosto de perceber os detalhes.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            }
+          },
+          "social": {
+            "clara": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         }
       ],
       "people": [
@@ -17308,13 +17443,33 @@
           "label": "Você sempre foi competitivo?",
           "to": "c1_act_luka_a",
           "speech": "Você sempre foi competitivo?",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            }
+          },
+          "social": {
+            "luka": {
+              "closeness": 1
+            }
+          }
         },
         {
           "label": "Qual é a graça de improvisar?",
           "to": "c1_act_luka_b",
           "speech": "Qual é a graça de improvisar?",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            }
+          },
+          "social": {
+            "luka": {
+              "closeness": 1
+            }
+          }
         }
       ],
       "people": [
@@ -17342,13 +17497,36 @@
           "label": "O importante é a equipe aproveitar.",
           "to": "c1_act_luka_c",
           "speech": "O importante é a equipe aproveitar.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "luka": 1,
+              "marcus": 1
+            }
+          },
+          "social": {
+            "luka": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         },
         {
           "label": "Gosto de competir, mas sem exagero.",
           "to": "c1_act_luka_d",
           "speech": "Gosto de competir, mas sem exagero.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "luka": 2
+            }
+          },
+          "social": {
+            "luka": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         }
       ],
       "people": [
@@ -17371,13 +17549,36 @@
           "label": "O importante é a equipe aproveitar.",
           "to": "c1_act_luka_c",
           "speech": "O importante é a equipe aproveitar.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "luka": 1,
+              "marcus": 1
+            }
+          },
+          "social": {
+            "luka": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         },
         {
           "label": "Gosto de competir, mas sem exagero.",
           "to": "c1_act_luka_d",
           "speech": "Gosto de competir, mas sem exagero.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "luka": 2
+            }
+          },
+          "social": {
+            "luka": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         }
       ],
       "people": [
@@ -17655,13 +17856,33 @@
           "label": "Que tipo de romance você gosta de ler?",
           "to": "c1_act_maya_a",
           "speech": "Que tipo de romance você gosta de ler?",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            }
+          },
+          "social": {
+            "maya": {
+              "closeness": 1
+            }
+          }
         },
         {
           "label": "Você também escreve histórias?",
           "to": "c1_act_maya_b",
           "speech": "Você também escreve histórias?",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            }
+          },
+          "social": {
+            "maya": {
+              "closeness": 1
+            }
+          }
         }
       ],
       "people": [
@@ -17685,13 +17906,35 @@
           "label": "Aqueles que mudam aos poucos.",
           "to": "c1_act_maya_c",
           "speech": "Aqueles que mudam aos poucos.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            }
+          },
+          "social": {
+            "maya": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         },
         {
           "label": "Aqueles que têm objetivos próprios.",
           "to": "c1_act_maya_d",
           "speech": "Aqueles que têm objetivos próprios.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "maya": 2
+            }
+          },
+          "social": {
+            "maya": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         }
       ],
       "people": [
@@ -17712,13 +17955,35 @@
           "label": "Aqueles que mudam aos poucos.",
           "to": "c1_act_maya_c",
           "speech": "Aqueles que mudam aos poucos.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            }
+          },
+          "social": {
+            "maya": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         },
         {
           "label": "Aqueles que têm objetivos próprios.",
           "to": "c1_act_maya_d",
           "speech": "Aqueles que têm objetivos próprios.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "maya": 2
+            }
+          },
+          "social": {
+            "maya": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         }
       ],
       "people": [
@@ -17982,13 +18247,33 @@
           "label": "Por que você gosta tanto de cinema?",
           "to": "c1_act_otavio_a",
           "speech": "Por que você gosta tanto de cinema?",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            }
+          },
+          "social": {
+            "otavio": {
+              "closeness": 1
+            }
+          }
         },
         {
           "label": "O que você quer transmitir com o curta?",
           "to": "c1_act_otavio_b",
           "speech": "O que você quer transmitir com o curta?",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            }
+          },
+          "social": {
+            "otavio": {
+              "closeness": 1
+            }
+          }
         }
       ],
       "people": [
@@ -18012,13 +18297,35 @@
           "label": "Gosto de finais abertos quando fazem sentido.",
           "to": "c1_act_otavio_c",
           "speech": "Gosto de finais abertos quando fazem sentido.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "otavio": 2
+            }
+          },
+          "social": {
+            "otavio": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         },
         {
           "label": "Prefiro que os personagens tenham uma conclusão.",
           "to": "c1_act_otavio_d",
           "speech": "Prefiro que os personagens tenham uma conclusão.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            }
+          },
+          "social": {
+            "otavio": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         }
       ],
       "people": [
@@ -18039,13 +18346,35 @@
           "label": "Gosto de finais abertos quando fazem sentido.",
           "to": "c1_act_otavio_c",
           "speech": "Gosto de finais abertos quando fazem sentido.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "otavio": 2
+            }
+          },
+          "social": {
+            "otavio": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         },
         {
           "label": "Prefiro que os personagens tenham uma conclusão.",
           "to": "c1_act_otavio_d",
           "speech": "Prefiro que os personagens tenham uma conclusão.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            }
+          },
+          "social": {
+            "otavio": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         }
       ],
       "people": [
@@ -18326,13 +18655,33 @@
           "label": "Você aprendeu a cozinhar com ela?",
           "to": "c1_act_matteo_a",
           "speech": "Você aprendeu a cozinhar com ela?",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            }
+          },
+          "social": {
+            "matteo": {
+              "closeness": 1
+            }
+          }
         },
         {
           "label": "É estranho estar longe das câmeras?",
           "to": "c1_act_matteo_b",
           "speech": "É estranho estar longe das câmeras?",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            }
+          },
+          "social": {
+            "matteo": {
+              "closeness": 1
+            }
+          }
         }
       ],
       "people": [
@@ -18358,13 +18707,36 @@
           "label": "Algo simples que todo mundo possa aproveitar.",
           "to": "c1_act_matteo_c",
           "speech": "Algo simples que todo mundo possa aproveitar.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "matteo": 2,
+              "brenda": 1
+            }
+          },
+          "social": {
+            "matteo": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         },
         {
           "label": "Gosto de experimentar receitas diferentes.",
           "to": "c1_act_matteo_d",
           "speech": "Gosto de experimentar receitas diferentes.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            }
+          },
+          "social": {
+            "matteo": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         }
       ],
       "people": [
@@ -18386,13 +18758,36 @@
           "label": "Algo simples que todo mundo possa aproveitar.",
           "to": "c1_act_matteo_c",
           "speech": "Algo simples que todo mundo possa aproveitar.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "matteo": 2,
+              "brenda": 1
+            }
+          },
+          "social": {
+            "matteo": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         },
         {
           "label": "Gosto de experimentar receitas diferentes.",
           "to": "c1_act_matteo_d",
           "speech": "Gosto de experimentar receitas diferentes.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            }
+          },
+          "social": {
+            "matteo": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         }
       ],
       "people": [
@@ -18585,13 +18980,33 @@
           "label": "Qual delas você prefere?",
           "to": "c1_act_zoe_a",
           "speech": "Qual delas você prefere?",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            }
+          },
+          "social": {
+            "zoe": {
+              "closeness": 1
+            }
+          }
         },
         {
           "label": "Você pensa em trabalhar com fotografia?",
           "to": "c1_act_zoe_b",
           "speech": "Você pensa em trabalhar com fotografia?",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            }
+          },
+          "social": {
+            "zoe": {
+              "closeness": 1
+            }
+          }
         }
       ],
       "people": [
@@ -18617,13 +19032,36 @@
           "label": "As pessoas e as histórias que aparecem.",
           "to": "c1_act_zoe_c",
           "speech": "As pessoas e as histórias que aparecem.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "zoe": 2,
+              "sienna": 1
+            }
+          },
+          "social": {
+            "zoe": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         },
         {
           "label": "A composição e os detalhes do cenário.",
           "to": "c1_act_zoe_d",
           "speech": "A composição e os detalhes do cenário.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            }
+          },
+          "social": {
+            "zoe": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         }
       ],
       "people": [
@@ -18645,13 +19083,36 @@
           "label": "As pessoas e as histórias que aparecem.",
           "to": "c1_act_zoe_c",
           "speech": "As pessoas e as histórias que aparecem.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "zoe": 2,
+              "sienna": 1
+            }
+          },
+          "social": {
+            "zoe": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         },
         {
           "label": "A composição e os detalhes do cenário.",
           "to": "c1_act_zoe_d",
           "speech": "A composição e os detalhes do cenário.",
-          "kind": "speech"
+          "kind": "speech",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            }
+          },
+          "social": {
+            "zoe": {
+              "respect": 1,
+              "closeness": 1
+            }
+          }
         }
       ],
       "people": [
