@@ -1,3 +1,17 @@
+# V0.19.6 — Conversas e aproximações graduais
+
+- Quatro rotas pessoais ampliadas: Clara, Luka, Maya e Otávio. Cada uma possui dois assuntos opcionais antes de uma escolha afetiva sinalizada, reações condicionais e dois novos assuntos após a escolha. Amizade permanece uma alternativa completa.
+- A escolha afetiva é opcional e não presume reciprocidade; o registro de interesse é independente da afinidade. Pode acrescentar 2 pontos uma vez no Capítulo I, mesmo com interesse sinalizado no prólogo. Registros anteriores são preservados; não há bônus retroativo.
+- Mantidos os identificadores existentes, os limites de atividades e a chave de armazenamento. Sem novos capítulos, alterações ao mapa ou música.
+- ZIP com arquivos na raiz, pronto para extração e publicação.
+
+# V0.19.5 — Reação em Cadeia e flerte gradual
+
+- Reação em Cadeia do Capítulo I agora usa descrições narrativas em estilo mais próximo ao efeito borboleta: cada etapa exibe um texto contextualizado, com teaser próprio, em vez de resumos genéricos.
+- Conversas de tempo livre ganharam uma etapa intermediária: "Puxar mais assunto" não sinaliza romance por si só. O flerte virou uma escolha separada, marcada com selo próprio, com cena curta de reação e pontos de interesse romântico independentes.
+- Ajuste visual no Diário de Consequências: o estado "Interesse sinalizado" agora aparece como selo compacto, sem deixar espaço vazio no bloco de afinidade.
+- Compatível com saves da V0.19.4.
+
 # V0.19.3 — Dossiês compactos
 
 Lista paginada, fichas individuais com cinco abas, relações expansíveis, memórias paginadas, retorno ao ranking e integração com pessoas conhecidas no Capítulo I. Sem alterações de história, atributos ou formato de save.

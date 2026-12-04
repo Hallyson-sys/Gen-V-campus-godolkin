@@ -1,4 +1,4 @@
-/* Gen V: Campus Godolkin — Motor Jogável V0.19.4
+/* Gen V: Campus Godolkin — Motor Jogável V0.19.6
  * Inclui:
  * - Ranking Oficial Completo (#1 ao #100) com Elenco Principal, 92 NPCs da Universidade e o Protagonista
  * - Aba "RANKING" no Menu Principal e no Drawer com filtros (Top 10, Perto de Você, Calouros, Todos #1–#100)
@@ -228,39 +228,39 @@
     {
       id: 'origem_cicatriz',
       title: 'Marcas da Infância & Adolescência',
-      teaser: 'O modo como você reagiu ao despertar do seu poder e viveu seus anos ocultos ainda ecoa no seu comportamento.',
+      teaser: 'As marcas do seu passado não desapareceram com a matrícula. Cada decisão atual ainda conversa com a forma como você aprendeu a sobreviver ao próprio poder.',
       steps: [
-        { when: f => f.infancia_escondeu || f.infancia_impos || f.infancia_descontrole || f.infancia_maestria, description: 'Você enfrentou o despertar do Composto V na infância e carregou essa marca pela adolescência.' },
-        { when: f => f.adolescencia_cautela || f.adolescencia_treino || f.adolescencia_investigou, description: 'Seus anos ocultos moldaram seu preparo antes mesmo da chegada dos executivos da Vought.' },
-        { when: f => f.motivacao_ambicao || f.motivacao_verdade || f.motivacao_controle || f.motivacao_negociador, description: 'Sua postura diante da Reitoria selou os termos da sua matrícula em Godolkin.' }
+        { when: f => f.infancia_escondeu || f.infancia_impos || f.infancia_descontrole || f.infancia_maestria, description: 'O despertar do seu poder na infância definiu a primeira forma como você aprendeu a sentir medo, controle ou orgulho de si mesmo.' },
+        { when: f => f.adolescencia_cautela || f.adolescencia_treino || f.adolescencia_investigou, description: 'Na adolescência, você transformou essa cicatriz em cautela, disciplina ou investigação silenciosa.' },
+        { when: f => f.motivacao_ambicao || f.motivacao_verdade || f.motivacao_controle || f.motivacao_negociador, description: 'A forma como você se apresentou diante da Reitoria selou o tom da sua entrada em Godolkin.' }
       ]
     },
     {
       id: 'olhar_reitoria',
       title: 'No Radar da Reitoria',
-      teaser: 'Ser chamado ao gabinete do Diretor Victor Caldwell no primeiro dia colocou você sob observação direta.',
+      teaser: 'Algumas escolhas não mudam só o que os amigos pensam de você. Elas definem como a própria instituição passa a observar seus passos.',
       steps: [
-        { when: f => f.t2_dir_ambicioso || f.t2_dir_controle || f.t2_dir_questionou || f.t2_dir_diplomatico, description: 'Você ficou cara a cara com o Diretor Caldwell e definiu como ele enxerga o seu perfil.' },
-        { when: f => f.t4_contou_tudo || f.t4_resumiu || f.t4_brincou, description: 'Sua decisão sobre revelar ou guardar o aviso das "transferências" moldou a confiança de Maya e Otávio.' }
+        { when: f => f.t2_dir_ambicioso || f.t2_dir_controle || f.t2_dir_questionou || f.t2_dir_diplomatico, description: 'No gabinete de Caldwell, você mostrou se quer jogar o jogo institucional, negociar espaço ou desafiá-lo.' },
+        { when: f => f.t4_contou_tudo || f.t4_resumiu || f.t4_brincou, description: 'Ao dividir — ou filtrar — o que ouviu sobre as “transferências”, você moldou a confiança que Maya e Otávio depositam em você.' }
       ]
     },
     {
       id: 'noite_torre_norte',
       title: 'Noite na Torre Norte',
-      teaser: 'Na festa da cobertura, você circulou entre a elite do Ranking e os segredos da varanda.',
+      teaser: 'A Torre Norte foi mais do que uma festa. Ali, imagem pública, ambição e segredos começaram a andar lado a lado.',
       steps: [
-        { when: f => f.f2_matteo_honesto || f.f2_matteo_misterio || f.f2_matteo_desafiou, description: 'Você conversou longe das câmeras com Matteo e entendeu o peso do Top 2.' },
-        { when: f => f.f5_usou_poder || f.f5_discreto, description: 'Sua postura durante o tumulto na pista definiu sua visibilidade antes da reunião na varanda.' },
-        { when: f => f.pacto_investigacao || f.pacto_duplo || f.pacto_silencio, description: 'O pacto selado sob as estrelas definiu o rumo do grupo para o Capítulo 1.' }
+        { when: f => f.f2_matteo_honesto || f.f2_matteo_misterio || f.f2_matteo_desafiou, description: 'Longe das câmeras, Matteo deixou claro que o topo do ranking cobra um preço que o público não vê.' },
+        { when: f => f.f5_usou_poder || f.f5_discreto, description: 'No tumulto da pista, você decidiu se destacar ou se preservar — e alguém certamente reparou nisso.' },
+        { when: f => f.pacto_investigacao || f.pacto_duplo || f.pacto_silencio, description: 'O pacto fechado na varanda desenhou o tipo de grupo que vocês tentariam formar a partir dali.' }
       ]
     },
     {
       id: 'primeiros_coracoes',
       title: 'Fagulhas no Campus',
-      teaser: 'Mesmo entre treinos e conspirações, gestos próximos e flertes começaram a criar conexões além da amizade.',
+      teaser: 'Nem toda aproximação vira romance, mas alguns gestos ficam no ar por mais tempo do que deveriam.',
       steps: [
-        { when: f => f.t5_flerte_maya || f.t5_flerte_clara || f.t5_flerte_otavio || f.t5_flerte_luka, description: 'Você demonstrou interesse romântico sutil durante o almoço no Refeitório Central.' },
-        { when: f => f.f6_flerte_maya || f.f6_flerte_clara || f.f6_flerte_otavio || f.f6_flerte_luka, description: 'Na festa da Torre Norte, o clima a dois ficou ainda mais evidente antes da reunião na varanda.' }
+        { when: f => f.t5_flerte_maya || f.t5_flerte_clara || f.t5_flerte_otavio || f.t5_flerte_luka, description: 'Entre uma conversa e outra no refeitório, você deixou escapar um primeiro sinal de interesse.' },
+        { when: f => f.f6_flerte_maya || f.f6_flerte_clara || f.f6_flerte_otavio || f.f6_flerte_luka, description: 'Na festa da Torre Norte, esse interesse ganhou um pouco mais de coragem antes da reunião na varanda.' }
       ]
     }
   ];
@@ -395,7 +395,7 @@
     if(!chainSelected || !st.chains[chainSelected]) chainSelected=entries[0][0];
     const tiles=entries.map(([id,c])=>`<button class="butterfly-tile is-unlocked ${chainSelected===id?'active':''}" data-chain190="${safe(id)}"><b>🧬 ${safe(c.title)}</b><small>${c.status==='open'?'ATIVO':'CONCLUÍDO'} · ESTÁGIO ${c.updates.length}/${Math.max(c.updates.length+1,2)}</small></button>`).join('');
     const sel=st.chains[chainSelected];
-    const detail=sel?`<div class="butterfly-detail"><div class="kicker">EFEITO EM ANDAMENTO</div><h2 style="margin:6px 0;">${safe(sel.title)}</h2><p class="fine">As consequências ainda não ocorridas permanecem ocultas. Uma cadeia pode ficar aberta por vários capítulos.</p><ol>${sel.updates.map(u=>`<li><strong>✦ Consequência Registrada</strong><span><small>${safe(u.chapter)}</small> · ${safe(u.text)}</span></li>`).join('')}<li><strong>Ainda em aberto</strong><span>Os próximos desdobramentos só serão revelados quando suas escolhas voltarem a tocar nesta cadeia.</span></li></ol></div>`:'<p class="fine">Selecione uma cadeia para ver o andamento.</p>';
+    const detail=sel?`<div class="butterfly-detail"><div class="kicker">EFEITO EM ANDAMENTO</div><h2 style="margin:6px 0;">${safe(sel.title)}</h2><p class="fine">${safe(sel.teaser || 'As consequências ainda não ocorridas permanecem ocultas. Uma cadeia pode ficar aberta por vários capítulos.')}</p><ol>${sel.updates.map(u=>`<li><strong>${safe(u.chapter)}</strong><span>${safe(u.text)}</span></li>`).join('')}<li><strong>Ainda em aberto</strong><span>Os próximos desdobramentos só serão revelados quando suas escolhas voltarem a tocar nesta cadeia.</span></li></ol></div>`:'<p class="fine">Selecione uma cadeia para ver o andamento.</p>';
     layout(`<main class="panel-view"><div class="panel"><div class="kicker">SISTEMA DE CONSEQUÊNCIAS</div><h1>Reação em Cadeia</h1><p class="fine">Em Godolkin, nenhuma ação fica isolada. Cada escolha altera reputação, alianças e o rumo da investigação (${entries.length} em andamento).</p><div class="butterfly-grid">${tiles}</div>${detail}<div class="button-row"><button class="secondary" data-action="chainLegacy">Consultar cadeias do prólogo</button><button class="primary" data-action="resume">Voltar à história</button></div></div></main>`);
   }
   function people190(){castView();}
@@ -466,9 +466,9 @@
     if(!isC1())return '';
     const last=save.history?.at(-1);
     if(last?.to!==save.node)return '';
-    const changes=(last.changes||[]).filter(c=>c.type==='bond'&&c.from!==c.to);
+    const changes=(last.changes||[]).filter(c=>['bond','romance'].includes(c.type)&&c.from!==c.to);
     if(!changes.length)return '';
-    return `<div class="affinity-feedback" role="status"><span class="affinity-feedback-label">VÍNCULOS</span>${changes.map(c=>`<span class="affinity-change ${c.to>c.from?'positive':'negative'}">${safe(c.name)} · ${c.to>c.from?'+':''}${c.to-c.from} afinidade</span>`).join('')}</div>`;
+    return `<div class="affinity-feedback" role="status"><span class="affinity-feedback-label">VÍNCULOS</span>${changes.map(c=>`<span class="affinity-change ${c.to>c.from?'positive':'negative'}">${safe(c.name)} · ${c.to>c.from?'+':''}${c.to-c.from} ${c.type==='romance'?'interesse':'afinidade'}</span>`).join('')}</div>`;
   }
 
   function readSlot(n) {
@@ -533,7 +533,7 @@
     return `<header class="app-header">
       <button class="brand" data-action="menu" aria-label="Menu principal">${wordmark()}</button>
       <div class="header-right">
-        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC1()?'CAPÍTULO I · V0.19.4':'PRÓLOGO · V0.19.4')}</span>
+        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC1()?'CAPÍTULO I · V0.19.6':'PRÓLOGO · V0.19.6')}</span>
         <button class="menu-btn" data-action="drawer" aria-expanded="${drawerOpen}">
           <span class="menu-btn-bars">${drawerOpen ? '✕' : '☰'}</span>
           <span>${drawerOpen ? 'FECHAR' : 'MENU'}</span>
@@ -611,7 +611,7 @@
       ${body}
       ${toastsHtml()}
       <footer class="app-footer">
-        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V0.19.4</span>
+        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V0.19.6</span>
         <span class="vought-footer-mark">V7 VOUGHT</span>
       </footer>
     </div>`;
@@ -799,7 +799,7 @@
   function finishCreation() {
     save = {
       game: 'genv-campus-godolkin',
-      version: '0.19.4',
+      version: '0.19.6',
       slot,
       node: DATA.meta.start,
       perfil: {
@@ -887,7 +887,7 @@
     if(SCENES[save.node]?.hub==='party' && c.once && partyCount()>=3)return {visible:false};
     if(c.requireKnown&&!knownStudent(c.requireKnown))return {visible:true,enabled:false,lockText:'Conheça o estudante primeiro'};
     if(c.requireBond){const reason=bondRequirement(c.requireBond);if(reason)return {visible:true,enabled:false,lockText:reason};}
-    if(c.romanceTarget && (!romanceAvailable(c.romanceTarget) || (save.romance?.[c.romanceTarget]||0)>0)) return {visible:false};
+    if(c.romanceTarget && (!romanceAvailable(c.romanceTarget) || (c.interest190 ? !!save.flags['c1_interest_'+c.romanceTarget] : (save.romance?.[c.romanceTarget]||0)>0))) return {visible:false};
     if(c.lunchPick && ["clara","luka","maya","otavio"].filter(id=>save.visited.includes("almoco_"+id)).length>=2)return {visible:false};
     if(c.requireFlag&&!save.flags[c.requireFlag])return {visible:false};
     if(c.requireTrust&&socialFor(c.requireTrust.id).trust<c.requireTrust.min)return {visible:true,enabled:false,lockText:'Requer confiança '+c.requireTrust.min};
@@ -976,7 +976,7 @@
         for (const [id, delta] of Object.entries(choice.effects.romance || {})) {
           if(!romanceAvailable(id) || choice.romanceTarget!==id) continue;
           const from = save.romance[id] ?? 0;
-          const toVal = Math.max(0, Math.min(1, from + Math.sign(delta)));
+          const toVal = Math.max(0, Math.min(100, from + (choice.interest190 ? delta : Math.sign(delta))));
           save.romance[id] = toVal;
           if (toVal !== from) {
             const name = CAST.find(x => x.id === id)?.name || id;
@@ -1096,7 +1096,10 @@
 
           let labelText = c.label;
           let badge = '';
-          if (labelText.startsWith('[Interesse]')) {
+          if (labelText.startsWith('[Flerte]')) {
+            labelText = labelText.replace(/^\[Flerte\]\s*/i, '');
+            badge = '<span class="choice-tag flirt">♥ FLERTE</span>';
+          } else if (labelText.startsWith('[Interesse]')) {
             labelText = labelText.replace(/^\[Interesse\]\s*/i, '');
             badge = '<span class="choice-tag romance">♥ OPCIONAL</span>';
           } else if (c.requireArq) {
@@ -1355,9 +1358,7 @@
                   <div class="meter"><i style="width:${val}%"></i></div>
                   <b>${val}</b>
                 </div>
-                ${c.romanceable && rom > 0 ? `<div class="bond romance-sub">
-                  <label>♥ Interesse sinalizado · reciprocidade não definida</label>
-                </div>` : ''}
+                ${c.romanceable && rom > 0 ? '<div class="bond-note romance-sub">♥ Interesse sinalizado</div>' : ''}
               </div>`;
             }).join('')}
           </section>
@@ -1418,7 +1419,7 @@
     </main>`);
   }
 
-  // V0.19.4: directory and compact, independent character dossier tabs.
+  // V0.19.6: directory and compact, independent character dossier tabs.
   let castDetail=false, castTab='profile', castPage=0, castSubpage=0, castGroup='students', castBack='list';
   const castTabs=[['profile','Perfil'],['bond','Seu vínculo'],['archive','Descobertas'],['memories','Memórias'],['peers','Outros alunos']];
   function castDirectory(){castDetail=false;castGroup='students';castPage=0;castBack='list';castView();window.scrollTo(0,0);}
@@ -1445,7 +1446,7 @@
     const peers=sel.relations||[];
     let body='';
     if(castTab==='profile')body=`<div class="cp-content"><p><b>Poder</b> ${safe(sel.powerDesc)}</p><p><b>Personalidade</b> ${safe(sel.personality)}</p><p class="fine">${safe(sel.bio)}</p><details class="cp-disclosure"><summary>Rotina habitual</summary><p>${Object.entries(sel.depth.routine||{}).map(([t,l])=>safe(({morning:'Manhã',afternoon:'Tarde',night:'Noite'})[t])+': '+safe(MAP_PLACES.find(p=>p[0]===l)?.[1]||'Em descoberta')).join(' · ')}</p></details></div>`;
-    if(castTab==='bond')body=`<div class="cp-content"><div class="cp-bond-head"><strong>${safe(first)} · ${safe(getRelationshipStatus(bond,rom).label)}</strong><p class="fine">${save?(social.trust>=55?'Confiança desenvolvida.':social.trust>=36?'Vínculo em desenvolvimento.':'Confiança inicial, em construção.'):'Inicie uma partida para criar vínculos.'}</p></div><div class="cp-metrics">${[['Afinidade',bond],['Confiança',social.trust],['Respeito',social.respect],['Rivalidade',social.rivalry],['Proximidade',social.closeness]].map(([n,v])=>`<div><span>${n}</span><b>${v}/100</b><div class="meter"><i style="width:${v}%"></i></div></div>`).join('')}</div><p class="fine">${romanceAvailable(sel.id)?(rom>0||save?.season190?.relationships?.[sel.id]?'♥ Interesse sinalizado · reciprocidade não definida':'Amizade · interesse opcional'):'Status: '+safe(sel.relationshipStatus||'Em descoberta')}</p></div>`;
+    if(castTab==='bond')body=`<div class="cp-content"><div class="cp-bond-head"><strong>${safe(first)} · ${safe(getRelationshipStatus(bond,rom).label)}</strong><p class="fine">${save?(social.trust>=55?'Confiança desenvolvida.':social.trust>=36?'Vínculo em desenvolvimento.':'Confiança inicial, em construção.'):'Inicie uma partida para criar vínculos.'}</p></div><div class="cp-metrics">${[['Afinidade',bond],['Confiança',social.trust],['Respeito',social.respect],['Rivalidade',social.rivalry],['Proximidade',social.closeness]].map(([n,v])=>`<div><span>${n}</span><b>${v}/100</b><div class="meter"><i style="width:${v}%"></i></div></div>`).join('')}</div><p class="fine">${romanceAvailable(sel.id)?(rom>0||save?.season190?.relationships?.[sel.id]?'♥ Interesse sinalizado':'Amizade · interesse opcional'):'Status: '+safe(sel.relationshipStatus||'Em descoberta')}</p></div>`;
     if(castTab==='archive')body=`<div class="cp-content"><p><b>História pessoal</b> ${safe(sel.depth.title)}</p>${flags['c1_story_'+sel.id]?'<p class="fine">✓ Atividade pessoal concluída.</p>':''}<details class="cp-disclosure"><summary>Conversas e atividades</summary>${main?personalArchive(sel):'<p class="fine">Novas conversas serão reveladas durante a campanha.</p>'}</details><details class="cp-disclosure"><summary>Gostos e hábitos</summary><p>${flags['gostos_'+sel.id]||flags['revelado_'+sel.id]?safe(sel.depth.hobbies.join(' · ')):'🔒 Descubra conversando no campus.'}</p></details><details class="cp-disclosure"><summary>Convicções e dilemas</summary><p>${flags['valores_'+sel.id]?safe(sel.depth.conviction+' '+sel.depth.dilemma):'🔒 Conheça suas opiniões ao longo da história.'}</p></details><details class="cp-disclosure"><summary>Arquivo reservado · 4 tópicos</summary><p>🔒 Histórico, maior medo, contradição e confidência: revelações reservadas aos próximos capítulos.</p></details></div>`;
     if(castTab==='memories'){const total=Math.max(1,Math.ceil(memories.length/4));castSubpage=Math.min(Math.max(castSubpage,0),total-1);body=`<div class="cp-content"><p class="fine">${memories.length} memória(s) registrada(s)</p>${memories.slice(castSubpage*4,castSubpage*4+4).map(m=>`<div class="cp-memory">${safe(m.label)}</div>`).join('')||'<p>Nenhuma memória registrada.</p>'}${castPager(castSubpage,total,'cast-subpage')}</div>`;}
     if(castTab==='peers'){const total=Math.max(1,Math.ceil(peers.length/3));castSubpage=Math.min(Math.max(castSubpage,0),total-1);body=`<div class="cp-content">${peers.slice(castSubpage*3,castSubpage*3+3).map(r=>{const v=peerScore(sel.id,r);return `<details class="cp-disclosure cp-peer"><summary><strong>${safe(r.target)}</strong><small>${safe(r.label)}${v!==(r.affinity??50)?' · '+(v>(r.affinity??50)?'aproximação':'atrito'):''} · ${v}/100</small><div class="meter"><i style="width:${v}%"></i></div></summary><p>${safe(r.desc)}</p></details>`;}).join('')||'<p class="fine">Relações ainda em descoberta.</p>'}${castPager(castSubpage,total,'cast-subpage')}</div>`;}

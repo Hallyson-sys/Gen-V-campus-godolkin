@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "0.19.4",
+    "version": "0.19.6",
     "chapter": "Prólogo + Capítulo I — Bem-vindo ao espetáculo",
     "start": "origem_roteador",
     "chapterId": "prologo",
@@ -17212,17 +17212,14 @@
           ]
         },
         {
-          "label": "Demonstrar interesse em conhecer melhor",
+          "label": "Puxar mais assunto",
           "to": "c1_act_clara_interest",
-          "effects": {
-            "flags": {
-              "c1_interest_clara": true
-            }
-          },
-          "interest190": "clara",
           "legacyLabels": [
+            "Puxar mais assunto",
+            "Demonstrar interesse em conhecer melhor",
             "Sinalizar interesse afetivo leve, sem compromisso"
-          ]
+          ],
+          "kind": "action"
         },
         {
           "label": "Agradecer pela companhia",
@@ -17274,17 +17271,14 @@
           ]
         },
         {
-          "label": "Demonstrar interesse em conhecer melhor",
+          "label": "Puxar mais assunto",
           "to": "c1_act_clara_interest",
-          "effects": {
-            "flags": {
-              "c1_interest_clara": true
-            }
-          },
-          "interest190": "clara",
           "legacyLabels": [
+            "Puxar mais assunto",
+            "Demonstrar interesse em conhecer melhor",
             "Sinalizar interesse afetivo leve, sem compromisso"
-          ]
+          ],
+          "kind": "action"
         },
         {
           "label": "Agradecer pela companhia",
@@ -17350,32 +17344,8 @@
       "place": "arcade"
     },
     "c1_act_clara_interest": {
-      "id": "c1_act_clara_interest",
-      "title": "Lado B · Uma aproximação",
       "time": "Período livre",
       "stage": "CLUBE DE MÚSICA",
-      "text": "A conversa faz uma breve pausa enquanto Clara confere a lista de músicas.",
-      "choices": [
-        {
-          "label": "Voltar ao assunto do ensaio",
-          "to": "c1_act_clara_follow",
-          "legacyLabels": [
-            "Respeitar a reação e continuar falando da atividade"
-          ]
-        },
-        {
-          "label": "Manter a amizade e mudar de assunto",
-          "to": "c1_act_clara_follow",
-          "effects": {
-            "flags": {
-              "c1_interest_respected_clara": true
-            }
-          },
-          "legacyLabels": [
-            "Manter a conversa como amizade"
-          ]
-        }
-      ],
       "people": [
         "clara",
         "kieran"
@@ -17383,23 +17353,43 @@
       "chapterId": "cap1",
       "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
       "place": "arcade",
-      "dynamic": [
+      "id": "c1_act_clara_interest",
+      "title": "Lado B · Mais um assunto",
+      "text": "Clara estende a folha do repertório sobre o amplificador. Kieran vai até o outro lado da sala buscar um cabo.\n\nClara: — Tem uma regra não escrita nesse clube: ninguém admite que gosta de uma música até outra pessoa admitir primeiro.\n\nEla aponta para dois nomes riscados. Uma das músicas foi escolhida para uma antiga apresentação no bairro.",
+      "choices": [
         {
-          "equals": {
-            "key": "c1_recip_clara",
-            "value": "aberto"
-          },
-          "text": "Clara: — Pode ser. Gosto de conversar sem transformar tudo em disputa."
+          "label": "Perguntar sobre a apresentação antiga",
+          "to": "c1_act_clara_topic_a",
+          "kind": "action",
+          "important": false,
+          "effects": {
+            "bonds": {
+              "clara": 1
+            }
+          }
         },
         {
-          "equals": {
-            "key": "c1_recip_clara",
-            "value": "neutro"
-          },
-          "text": "Clara: — Sem pressa, tá? Ainda estamos nos conhecendo."
+          "label": "Comentar sobre a regra do clube",
+          "to": "c1_act_clara_topic_b",
+          "kind": "action",
+          "important": false,
+          "effects": {
+            "bonds": {
+              "clara": 1
+            }
+          }
+        },
+        {
+          "label": "Retomar os planos da atividade",
+          "to": "c1_act_clara_follow",
+          "kind": "action",
+          "important": false,
+          "legacyLabels": [
+            "Continuar a conversa com calma",
+            "Manter a amizade e mudar de assunto"
+          ]
         }
-      ],
-      "textAfterDynamic": "Clara ajusta a lista e chama Kieran para conferir a próxima música."
+      ]
     },
     "c1_act_clara_close": {
       "id": "c1_act_clara_close",
@@ -17619,17 +17609,14 @@
           ]
         },
         {
-          "label": "Demonstrar interesse em conhecer melhor",
+          "label": "Puxar mais assunto",
           "to": "c1_act_luka_interest",
-          "effects": {
-            "flags": {
-              "c1_interest_luka": true
-            }
-          },
-          "interest190": "luka",
           "legacyLabels": [
+            "Puxar mais assunto",
+            "Demonstrar interesse em conhecer melhor",
             "Sinalizar interesse afetivo leve, sem compromisso"
-          ]
+          ],
+          "kind": "action"
         },
         {
           "label": "Agradecer pela companhia",
@@ -17682,17 +17669,14 @@
           ]
         },
         {
-          "label": "Demonstrar interesse em conhecer melhor",
+          "label": "Puxar mais assunto",
           "to": "c1_act_luka_interest",
-          "effects": {
-            "flags": {
-              "c1_interest_luka": true
-            }
-          },
-          "interest190": "luka",
           "legacyLabels": [
+            "Puxar mais assunto",
+            "Demonstrar interesse em conhecer melhor",
             "Sinalizar interesse afetivo leve, sem compromisso"
-          ]
+          ],
+          "kind": "action"
         },
         {
           "label": "Agradecer pela companhia",
@@ -17761,32 +17745,8 @@
       "place": "arena"
     },
     "c1_act_luka_interest": {
-      "id": "c1_act_luka_interest",
-      "title": "Fora da estratégia · Uma aproximação",
       "time": "Período livre",
       "stage": "QUADRA",
-      "text": "A conversa faz uma breve pausa enquanto Luka procura a garrafa de água.",
-      "choices": [
-        {
-          "label": "Conversar sobre os filmes",
-          "to": "c1_act_luka_follow",
-          "legacyLabels": [
-            "Respeitar a reação e continuar falando da atividade"
-          ]
-        },
-        {
-          "label": "Manter a amizade e mudar de assunto",
-          "to": "c1_act_luka_follow",
-          "effects": {
-            "flags": {
-              "c1_interest_respected_luka": true
-            }
-          },
-          "legacyLabels": [
-            "Manter a conversa como amizade"
-          ]
-        }
-      ],
       "people": [
         "luka",
         "enzo",
@@ -17795,23 +17755,43 @@
       "chapterId": "cap1",
       "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
       "place": "arena",
-      "dynamic": [
+      "id": "c1_act_luka_interest",
+      "title": "Fora da estratégia · Mais um assunto",
+      "text": "Luka encosta na arquibancada enquanto Marcus guarda o material. Enzo ainda discute um ponto do jogo com alguém na quadra.\n\nLuka: — Existe uma diferença entre ser competitivo e passar quinze minutos argumentando sobre uma bola. O Enzo está fazendo pesquisa de campo.\n\nEle tira do bolso um papel com uma lista de filmes de terror para a próxima sessão do grupo.",
+      "choices": [
         {
-          "equals": {
-            "key": "c1_recip_luka",
-            "value": "aberto"
-          },
-          "text": "Luka: — Gostei da conversa. Vamos nos conhecer melhor com calma."
+          "label": "Perguntar sobre a lista de filmes",
+          "to": "c1_act_luka_topic_a",
+          "kind": "action",
+          "important": false,
+          "effects": {
+            "bonds": {
+              "luka": 1
+            }
+          }
         },
         {
-          "equals": {
-            "key": "c1_recip_luka",
-            "value": "neutro"
-          },
-          "text": "Luka: — Ainda estou me adaptando a tudo isso. Prefiro ir devagar."
+          "label": "Conversar sobre a revanche de vôlei",
+          "to": "c1_act_luka_topic_b",
+          "kind": "action",
+          "important": false,
+          "effects": {
+            "bonds": {
+              "luka": 1
+            }
+          }
+        },
+        {
+          "label": "Retomar os planos da atividade",
+          "to": "c1_act_luka_follow",
+          "kind": "action",
+          "important": false,
+          "legacyLabels": [
+            "Continuar a conversa com calma",
+            "Manter a amizade e mudar de assunto"
+          ]
         }
-      ],
-      "textAfterDynamic": "Luka pega a garrafa de água e olha para as sugestões de filmes no celular."
+      ]
     },
     "c1_act_luka_close": {
       "id": "c1_act_luka_close",
@@ -18022,17 +18002,14 @@
           ]
         },
         {
-          "label": "Demonstrar interesse em conhecer melhor",
+          "label": "Puxar mais assunto",
           "to": "c1_act_maya_interest",
-          "effects": {
-            "flags": {
-              "c1_interest_maya": true
-            }
-          },
-          "interest190": "maya",
           "legacyLabels": [
+            "Puxar mais assunto",
+            "Demonstrar interesse em conhecer melhor",
             "Sinalizar interesse afetivo leve, sem compromisso"
-          ]
+          ],
+          "kind": "action"
         },
         {
           "label": "Agradecer pela companhia",
@@ -18083,17 +18060,14 @@
           ]
         },
         {
-          "label": "Demonstrar interesse em conhecer melhor",
+          "label": "Puxar mais assunto",
           "to": "c1_act_maya_interest",
-          "effects": {
-            "flags": {
-              "c1_interest_maya": true
-            }
-          },
-          "interest190": "maya",
           "legacyLabels": [
+            "Puxar mais assunto",
+            "Demonstrar interesse em conhecer melhor",
             "Sinalizar interesse afetivo leve, sem compromisso"
-          ]
+          ],
+          "kind": "action"
         },
         {
           "label": "Agradecer pela companhia",
@@ -18156,55 +18130,51 @@
       "place": "library"
     },
     "c1_act_maya_interest": {
-      "id": "c1_act_maya_interest",
-      "title": "Entre páginas · Uma aproximação",
       "time": "Período livre",
       "stage": "BIBLIOTECA",
-      "text": "A conversa faz uma breve pausa enquanto Maya ajeita o marcador do livro.",
-      "choices": [
-        {
-          "label": "Retomar o assunto da coletânea",
-          "to": "c1_act_maya_follow",
-          "legacyLabels": [
-            "Respeitar a reação e continuar falando da atividade"
-          ]
-        },
-        {
-          "label": "Manter a amizade e mudar de assunto",
-          "to": "c1_act_maya_follow",
-          "effects": {
-            "flags": {
-              "c1_interest_respected_maya": true
-            }
-          },
-          "legacyLabels": [
-            "Manter a conversa como amizade"
-          ]
-        }
-      ],
       "people": [
         "maya"
       ],
       "chapterId": "cap1",
       "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
       "place": "library",
-      "dynamic": [
+      "id": "c1_act_maya_interest",
+      "title": "Entre páginas · Mais um assunto",
+      "text": "Maya afasta o livro que estava lendo e abre o caderno na página em que anotou ideias para a coletânea.\n\nMaya: — O clube quer que cada pessoa escreva sobre uma escolha que mudou alguma coisa. Não precisa ser autobiográfico. Ainda bem.\n\nHá dois títulos provisórios e um desenho de uma janela no canto da folha.",
+      "choices": [
         {
-          "equals": {
-            "key": "c1_recip_maya",
-            "value": "aberto"
-          },
-          "text": "Maya: — Gostei da conversa. Prefiro que as coisas aconteçam naturalmente."
+          "label": "Perguntar de onde surgiu a ideia da coletânea",
+          "to": "c1_act_maya_topic_a",
+          "kind": "action",
+          "important": false,
+          "effects": {
+            "bonds": {
+              "maya": 1
+            }
+          }
         },
         {
-          "equals": {
-            "key": "c1_recip_maya",
-            "value": "neutro"
-          },
-          "text": "Maya: — Prefiro manter as coisas simples por enquanto."
+          "label": "Conversar sobre histórias de romance e escolhas",
+          "to": "c1_act_maya_topic_b",
+          "kind": "action",
+          "important": false,
+          "effects": {
+            "bonds": {
+              "maya": 1
+            }
+          }
+        },
+        {
+          "label": "Retomar os planos da atividade",
+          "to": "c1_act_maya_follow",
+          "kind": "action",
+          "important": false,
+          "legacyLabels": [
+            "Continuar a conversa com calma",
+            "Manter a amizade e mudar de assunto"
+          ]
         }
-      ],
-      "textAfterDynamic": "Maya aponta para o aviso da coletânea preso no quadro da biblioteca."
+      ]
     },
     "c1_act_maya_close": {
       "id": "c1_act_maya_close",
@@ -18413,17 +18383,14 @@
           ]
         },
         {
-          "label": "Demonstrar interesse em conhecer melhor",
+          "label": "Puxar mais assunto",
           "to": "c1_act_otavio_interest",
-          "effects": {
-            "flags": {
-              "c1_interest_otavio": true
-            }
-          },
-          "interest190": "otavio",
           "legacyLabels": [
+            "Puxar mais assunto",
+            "Demonstrar interesse em conhecer melhor",
             "Sinalizar interesse afetivo leve, sem compromisso"
-          ]
+          ],
+          "kind": "action"
         },
         {
           "label": "Agradecer pela companhia",
@@ -18474,17 +18441,14 @@
           ]
         },
         {
-          "label": "Demonstrar interesse em conhecer melhor",
+          "label": "Puxar mais assunto",
           "to": "c1_act_otavio_interest",
-          "effects": {
-            "flags": {
-              "c1_interest_otavio": true
-            }
-          },
-          "interest190": "otavio",
           "legacyLabels": [
+            "Puxar mais assunto",
+            "Demonstrar interesse em conhecer melhor",
             "Sinalizar interesse afetivo leve, sem compromisso"
-          ]
+          ],
+          "kind": "action"
         },
         {
           "label": "Agradecer pela companhia",
@@ -18547,55 +18511,51 @@
       "place": "arcade"
     },
     "c1_act_otavio_interest": {
-      "id": "c1_act_otavio_interest",
-      "title": "Antes dos créditos · Uma aproximação",
       "time": "Período livre",
       "stage": "ESTÚDIO AUDIOVISUAL",
-      "text": "A conversa faz uma breve pausa enquanto Otávio junta os papéis sobre a mesa.",
-      "choices": [
-        {
-          "label": "Voltar a falar do curta",
-          "to": "c1_act_otavio_follow",
-          "legacyLabels": [
-            "Respeitar a reação e continuar falando da atividade"
-          ]
-        },
-        {
-          "label": "Manter a amizade e mudar de assunto",
-          "to": "c1_act_otavio_follow",
-          "effects": {
-            "flags": {
-              "c1_interest_respected_otavio": true
-            }
-          },
-          "legacyLabels": [
-            "Manter a conversa como amizade"
-          ]
-        }
-      ],
       "people": [
         "otavio"
       ],
       "chapterId": "cap1",
       "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
       "place": "arcade",
-      "dynamic": [
+      "id": "c1_act_otavio_interest",
+      "title": "Antes dos créditos · Mais um assunto",
+      "text": "Otávio separa uma página do roteiro que está cheia de setas. Uma das cenas tem três versões do mesmo final.\n\nOtávio: — Eu escrevi isso na terça, achei brilhante na quarta e quase joguei fora na quinta. O processo criativo é maravilhoso.\n\nEle encontra um rascunho de cartaz por baixo das folhas e comenta que ainda falta decidir a identidade visual do curta.",
+      "choices": [
         {
-          "equals": {
-            "key": "c1_recip_otavio",
-            "value": "aberto"
-          },
-          "text": "Otávio: — Foi bom ter companhia aqui. Vamos conversar outras vezes, com calma."
+          "label": "Perguntar sobre a inspiração do filme",
+          "to": "c1_act_otavio_topic_a",
+          "kind": "action",
+          "important": false,
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            }
+          }
         },
         {
-          "equals": {
-            "key": "c1_recip_otavio",
-            "value": "neutro"
-          },
-          "text": "Otávio: — Gosto da nossa convivência. Prefiro não criar expectativas agora."
+          "label": "Conversar sobre o cartaz do curta",
+          "to": "c1_act_otavio_topic_b",
+          "kind": "action",
+          "important": false,
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            }
+          }
+        },
+        {
+          "label": "Retomar os planos da atividade",
+          "to": "c1_act_otavio_follow",
+          "kind": "action",
+          "important": false,
+          "legacyLabels": [
+            "Continuar a conversa com calma",
+            "Manter a amizade e mudar de assunto"
+          ]
         }
-      ],
-      "textAfterDynamic": "Otávio abre o caderno na página dos possíveis títulos."
+      ]
     },
     "c1_act_otavio_close": {
       "id": "c1_act_otavio_close",
@@ -20107,6 +20067,833 @@
         {
           "label": "Encerrar o encontro",
           "to": "c1_act_otavio_close"
+        }
+      ]
+    },
+    "c1_act_clara_flirt": {
+      "time": "Período livre",
+      "stage": "CLUBE DE MÚSICA",
+      "people": [
+        "clara",
+        "kieran"
+      ],
+      "chapterId": "cap1",
+      "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
+      "place": "arcade",
+      "id": "c1_act_clara_flirt",
+      "title": "Lado B · Uma possibilidade",
+      "text": "A aproximação de {NOME} surge durante a conversa sobre música, sem interromper o assunto. Clara percebe que o elogio se refere à sua personalidade, não à posição no ranking.",
+      "choices": [
+        {
+          "label": "Comentar sobre o estilo musical da apresentação",
+          "to": "c1_act_clara_flirt_a",
+          "kind": "action",
+          "important": false,
+          "legacyLabels": [
+            "Retomar a conversa sobre a apresentação"
+          ]
+        },
+        {
+          "label": "Perguntar como Clara conheceu a banda",
+          "to": "c1_act_clara_flirt_b",
+          "kind": "action",
+          "important": false,
+          "legacyLabels": [
+            "Encerrar com leveza e seguir o ensaio"
+          ]
+        },
+        {
+          "label": "Encerrar a conversa por hoje",
+          "to": "c1_act_clara_close",
+          "kind": "action",
+          "important": false
+        }
+      ],
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c1_recip_clara",
+            "value": "aberto"
+          },
+          "text": "Clara recebe o elogio com humor e uma expressão de surpresa. O comentário sobre seu jeito, e não sobre o ranking, parece ter despertado curiosidade. Ela rabisca mais uma sugestão de música na folha antes de voltar ao ensaio."
+        },
+        {
+          "equals": {
+            "key": "c1_recip_clara",
+            "value": "neutro"
+          },
+          "text": "Clara entende a intenção, mas deixa claro que prefere a amizade neste momento. Ela não abandona a conversa: vira a folha do repertório e mostra as sugestões que ainda estão em discussão."
+        }
+      ]
+    },
+    "c1_act_luka_flirt": {
+      "time": "Período livre",
+      "stage": "QUADRA",
+      "people": [
+        "luka",
+        "enzo",
+        "marcus"
+      ],
+      "chapterId": "cap1",
+      "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
+      "place": "arena",
+      "id": "c1_act_luka_flirt",
+      "title": "Fora da estratégia · Uma possibilidade",
+      "text": "A brincadeira sobre os filmes dá espaço para {NOME} sinalizar interesse por Luka. Ele percebe a intenção e leva um instante para decidir como responder.",
+      "choices": [
+        {
+          "label": "Falar sobre filmes com reviravoltas",
+          "to": "c1_act_luka_flirt_a",
+          "kind": "action",
+          "important": false,
+          "legacyLabels": [
+            "Voltar ao assunto da sessão de filmes"
+          ]
+        },
+        {
+          "label": "Propor uma atividade recreativa em grupo",
+          "to": "c1_act_luka_flirt_b",
+          "kind": "action",
+          "important": false,
+          "legacyLabels": [
+            "Levar a conversa de volta para a amizade"
+          ]
+        },
+        {
+          "label": "Encerrar a conversa por hoje",
+          "to": "c1_act_luka_close",
+          "kind": "action",
+          "important": false
+        }
+      ],
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c1_recip_luka",
+            "value": "aberto"
+          },
+          "text": "Luka percebe a intenção e reage com bom humor. A aproximação desperta curiosidade nele, mas a sessão de cinema continua sendo um programa do grupo. Ele tira uma das opções de filme da lista e reconsidera a escolha."
+        },
+        {
+          "equals": {
+            "key": "c1_recip_luka",
+            "value": "neutro"
+          },
+          "text": "Luka prefere manter a amizade. Passado o breve momento de surpresa, ele retoma a discussão sobre os filmes; Enzo ainda está tentando decidir se a sessão terá direito a pipoca."
+        }
+      ]
+    },
+    "c1_act_maya_flirt": {
+      "time": "Período livre",
+      "stage": "BIBLIOTECA",
+      "people": [
+        "maya"
+      ],
+      "chapterId": "cap1",
+      "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
+      "place": "library",
+      "id": "c1_act_maya_flirt",
+      "title": "Entre páginas · Uma possibilidade",
+      "text": "O assunto da literatura permite que {NOME} manifeste um interesse afetivo de forma discreta. Maya considera a intenção antes de dar qualquer significado à aproximação.",
+      "choices": [
+        {
+          "label": "Conversar sobre os personagens da coletânea",
+          "to": "c1_act_maya_flirt_a",
+          "kind": "action",
+          "important": false,
+          "legacyLabels": [
+            "Voltar a falar da coletânea"
+          ]
+        },
+        {
+          "label": "Perguntar sobre as leituras do clube",
+          "to": "c1_act_maya_flirt_b",
+          "kind": "action",
+          "important": false,
+          "legacyLabels": [
+            "Descontrair e seguir só na amizade"
+          ]
+        },
+        {
+          "label": "Encerrar a conversa por hoje",
+          "to": "c1_act_maya_close",
+          "kind": "action",
+          "important": false
+        }
+      ],
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c1_recip_maya",
+            "value": "aberto"
+          },
+          "text": "Maya recebe a aproximação com consideração. O interesse despertado não a faz abandonar sua reserva habitual: ela guarda os rascunhos pessoais e continua conversando sobre os livros que pretende ler."
+        },
+        {
+          "equals": {
+            "key": "c1_recip_maya",
+            "value": "neutro"
+          },
+          "text": "Maya reconhece a intenção e prefere manter a amizade. Ela não precisa justificar a escolha; volta a discutir a coletânea e separa uma lista de leituras do clube."
+        }
+      ]
+    },
+    "c1_act_otavio_flirt": {
+      "time": "Período livre",
+      "stage": "ESTÚDIO AUDIOVISUAL",
+      "people": [
+        "otavio"
+      ],
+      "chapterId": "cap1",
+      "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
+      "place": "arcade",
+      "id": "c1_act_otavio_flirt",
+      "title": "Antes dos créditos · Uma possibilidade",
+      "text": "A conversa sobre o projeto abre espaço para {NOME} expressar interesse por Otávio. Ele distingue a aproximação pessoal do apoio ao filme e considera a possibilidade com cuidado.",
+      "choices": [
+        {
+          "label": "Comentar sobre a trilha imaginada para o curta",
+          "to": "c1_act_otavio_flirt_a",
+          "kind": "action",
+          "important": false,
+          "legacyLabels": [
+            "Voltar ao assunto do curta"
+          ]
+        },
+        {
+          "label": "Perguntar sobre a próxima reunião da equipe",
+          "to": "c1_act_otavio_flirt_b",
+          "kind": "action",
+          "important": false,
+          "legacyLabels": [
+            "Encerrar de forma leve e manter a amizade"
+          ]
+        },
+        {
+          "label": "Encerrar a conversa por hoje",
+          "to": "c1_act_otavio_close",
+          "kind": "action",
+          "important": false
+        }
+      ],
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c1_recip_otavio",
+            "value": "aberto"
+          },
+          "text": "Otávio recebe bem a aproximação, sem confundir interesse pessoal com apoio ao curta. A possibilidade de um vínculo diferente fica em aberto. Ele separa os dois cartazes e volta a discutir o projeto."
+        },
+        {
+          "equals": {
+            "key": "c1_recip_otavio",
+            "value": "neutro"
+          },
+          "text": "Otávio agradece a consideração, mas prefere seguir como amigo. A conversa sobre o filme continua: ele guarda a página do roteiro e deixa os esboços sobre a mesa."
+        }
+      ]
+    },
+    "c1_act_clara_topic_a": {
+      "time": "Período livre",
+      "stage": "CLUBE DE MÚSICA",
+      "people": [
+        "clara",
+        "kieran"
+      ],
+      "chapterId": "cap1",
+      "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
+      "place": "arcade",
+      "id": "c1_act_clara_topic_a",
+      "title": "Lado B · Uma conversa a mais",
+      "text": "Clara conta que a primeira apresentação foi num salão emprestado. O microfone falhou antes do refrão, e o público acabou cantando junto.\n\nClara: — Foi um desastre. Um desastre excelente. Depois disso, ninguém mais conseguiu convencer a banda a ensaiar com seriedade.",
+      "choices": [
+        {
+          "label": "[Flerte] Demonstrar interesse por Clara com um elogio discreto",
+          "to": "c1_act_clara_flirt",
+          "kind": "action",
+          "important": false,
+          "effects": {
+            "flags": {
+              "c1_interest_clara": true
+            },
+            "romance": {
+              "clara": 2
+            }
+          },
+          "interest190": "clara",
+          "romanceTarget": "clara",
+          "once": "c1_act_clara_flirt",
+          "legacyLabels": [
+            "[Flerte] Flertar de leve e ver a reação"
+          ]
+        },
+        {
+          "label": "Continuar na amizade",
+          "to": "c1_act_clara_follow",
+          "kind": "action",
+          "important": false
+        },
+        {
+          "label": "Encerrar a conversa por hoje",
+          "to": "c1_act_clara_close",
+          "kind": "action",
+          "important": false
+        }
+      ]
+    },
+    "c1_act_clara_topic_b": {
+      "time": "Período livre",
+      "stage": "CLUBE DE MÚSICA",
+      "people": [
+        "clara",
+        "kieran"
+      ],
+      "chapterId": "cap1",
+      "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
+      "place": "arcade",
+      "id": "c1_act_clara_topic_b",
+      "title": "Lado B · Uma conversa a mais",
+      "text": "Clara pega a caneta e escreve uma música que Kieran tinha vetado.\n\nClara: — Pronto. A ditadura do baterista terminou.\n\nKieran, do outro lado da sala, protesta sem nem saber o que foi escolhido.",
+      "choices": [
+        {
+          "label": "[Flerte] Demonstrar interesse por Clara com um elogio discreto",
+          "to": "c1_act_clara_flirt",
+          "kind": "action",
+          "important": false,
+          "effects": {
+            "flags": {
+              "c1_interest_clara": true
+            },
+            "romance": {
+              "clara": 2
+            }
+          },
+          "interest190": "clara",
+          "romanceTarget": "clara",
+          "once": "c1_act_clara_flirt",
+          "legacyLabels": [
+            "[Flerte] Flertar de leve e ver a reação"
+          ]
+        },
+        {
+          "label": "Continuar na amizade",
+          "to": "c1_act_clara_follow",
+          "kind": "action",
+          "important": false
+        },
+        {
+          "label": "Encerrar a conversa por hoje",
+          "to": "c1_act_clara_close",
+          "kind": "action",
+          "important": false
+        }
+      ]
+    },
+    "c1_act_clara_flirt_a": {
+      "time": "Período livre",
+      "stage": "CLUBE DE MÚSICA",
+      "people": [
+        "clara",
+        "kieran"
+      ],
+      "chapterId": "cap1",
+      "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
+      "place": "arcade",
+      "id": "c1_act_clara_flirt_a",
+      "title": "Lado B · Outro assunto",
+      "text": "Clara explica que quer um repertório com espaço para sugestões de todos.\n\nClara: — O único problema é que, se deixar o Kieran escolher sozinho, a apresentação termina amanhã.\n\nKieran levanta a mão para protestar. A discussão recomeça entre risadas.",
+      "choices": [
+        {
+          "label": "Continuar falando dos planos",
+          "to": "c1_act_clara_follow",
+          "kind": "action",
+          "important": false
+        },
+        {
+          "label": "Encerrar a atividade",
+          "to": "c1_act_clara_close",
+          "kind": "action",
+          "important": false
+        }
+      ]
+    },
+    "c1_act_clara_flirt_b": {
+      "time": "Período livre",
+      "stage": "CLUBE DE MÚSICA",
+      "people": [
+        "clara",
+        "kieran"
+      ],
+      "chapterId": "cap1",
+      "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
+      "place": "arcade",
+      "id": "c1_act_clara_flirt_b",
+      "title": "Lado B · Outro assunto",
+      "text": "Clara conta que conheceu parte dos músicos em atividades da universidade. O que a convenceu a voltar foi a liberdade de experimentar, mesmo quando os ensaios davam errado.\n\nClara: — Ninguém precisa de mais um ranking, principalmente um de guitarristas.",
+      "choices": [
+        {
+          "label": "Continuar falando dos planos",
+          "to": "c1_act_clara_follow",
+          "kind": "action",
+          "important": false
+        },
+        {
+          "label": "Encerrar a atividade",
+          "to": "c1_act_clara_close",
+          "kind": "action",
+          "important": false
+        }
+      ]
+    },
+    "c1_act_luka_topic_a": {
+      "time": "Período livre",
+      "stage": "QUADRA",
+      "people": [
+        "luka",
+        "enzo",
+        "marcus"
+      ],
+      "chapterId": "cap1",
+      "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
+      "place": "arena",
+      "id": "c1_act_luka_topic_a",
+      "title": "Fora da estratégia · Uma conversa a mais",
+      "text": "Luka explica que separou os filmes pelo tipo de suspense. A lista tem mais anotações do que títulos.\n\nLuka: — Eu sei, eu sei. Era pra ser uma sessão de cinema, não um seminário.\n\nEle dobra o papel, rindo da própria organização.",
+      "choices": [
+        {
+          "label": "[Flerte] Indicar interesse por Luka de maneira bem-humorada",
+          "to": "c1_act_luka_flirt",
+          "kind": "action",
+          "important": false,
+          "effects": {
+            "flags": {
+              "c1_interest_luka": true
+            },
+            "romance": {
+              "luka": 2
+            }
+          },
+          "interest190": "luka",
+          "romanceTarget": "luka",
+          "once": "c1_act_luka_flirt",
+          "legacyLabels": [
+            "[Flerte] Flertar de leve e ver a reação"
+          ]
+        },
+        {
+          "label": "Continuar na amizade",
+          "to": "c1_act_luka_follow",
+          "kind": "action",
+          "important": false
+        },
+        {
+          "label": "Encerrar a conversa por hoje",
+          "to": "c1_act_luka_close",
+          "kind": "action",
+          "important": false
+        }
+      ]
+    },
+    "c1_act_luka_topic_b": {
+      "time": "Período livre",
+      "stage": "QUADRA",
+      "people": [
+        "luka",
+        "enzo",
+        "marcus"
+      ],
+      "chapterId": "cap1",
+      "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
+      "place": "arena",
+      "id": "c1_act_luka_topic_b",
+      "title": "Fora da estratégia · Uma conversa a mais",
+      "text": "Luka admite que a revanche vai ser interessante justamente porque ninguém conseguiu prever o resultado da última partida.\n\nLuka: — O melhor foi o Marcus tentando explicar as regras enquanto o Enzo inventava outras.\n\nMarcus pede, de longe, que não o envolvam na discussão.",
+      "choices": [
+        {
+          "label": "[Flerte] Indicar interesse por Luka de maneira bem-humorada",
+          "to": "c1_act_luka_flirt",
+          "kind": "action",
+          "important": false,
+          "effects": {
+            "flags": {
+              "c1_interest_luka": true
+            },
+            "romance": {
+              "luka": 2
+            }
+          },
+          "interest190": "luka",
+          "romanceTarget": "luka",
+          "once": "c1_act_luka_flirt",
+          "legacyLabels": [
+            "[Flerte] Flertar de leve e ver a reação"
+          ]
+        },
+        {
+          "label": "Continuar na amizade",
+          "to": "c1_act_luka_follow",
+          "kind": "action",
+          "important": false
+        },
+        {
+          "label": "Encerrar a conversa por hoje",
+          "to": "c1_act_luka_close",
+          "kind": "action",
+          "important": false
+        }
+      ]
+    },
+    "c1_act_luka_flirt_a": {
+      "time": "Período livre",
+      "stage": "QUADRA",
+      "people": [
+        "luka",
+        "enzo",
+        "marcus"
+      ],
+      "chapterId": "cap1",
+      "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
+      "place": "arena",
+      "id": "c1_act_luka_flirt_a",
+      "title": "Fora da estratégia · Outro assunto",
+      "text": "Luka defende que as melhores reviravoltas são aquelas que fazem sentido quando a história é vista pela segunda vez.\n\nLuka: — Se o final depende de esconder uma informação que todo mundo sabia, eu considero trapaça.\n\nEle marca mais um título na lista.",
+      "choices": [
+        {
+          "label": "Continuar falando dos planos",
+          "to": "c1_act_luka_follow",
+          "kind": "action",
+          "important": false
+        },
+        {
+          "label": "Encerrar a atividade",
+          "to": "c1_act_luka_close",
+          "kind": "action",
+          "important": false
+        }
+      ]
+    },
+    "c1_act_luka_flirt_b": {
+      "time": "Período livre",
+      "stage": "QUADRA",
+      "people": [
+        "luka",
+        "enzo",
+        "marcus"
+      ],
+      "chapterId": "cap1",
+      "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
+      "place": "arena",
+      "id": "c1_act_luka_flirt_b",
+      "title": "Fora da estratégia · Outro assunto",
+      "text": "Luka sugere reservar uma tarde em que ninguém precise competir por nota ou posição.\n\nEnzo: — Desde que não tenha planilha.\n\nLuka: — A planilha não fez nada contra você.\n\nMarcus ri e termina de guardar as bolas.",
+      "choices": [
+        {
+          "label": "Continuar falando dos planos",
+          "to": "c1_act_luka_follow",
+          "kind": "action",
+          "important": false
+        },
+        {
+          "label": "Encerrar a atividade",
+          "to": "c1_act_luka_close",
+          "kind": "action",
+          "important": false
+        }
+      ]
+    },
+    "c1_act_maya_topic_a": {
+      "time": "Período livre",
+      "stage": "BIBLIOTECA",
+      "people": [
+        "maya"
+      ],
+      "chapterId": "cap1",
+      "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
+      "place": "library",
+      "id": "c1_act_maya_topic_a",
+      "title": "Entre páginas · Uma conversa a mais",
+      "text": "Maya conta que a proposta nasceu depois de uma discussão sobre finais de livros. Algumas pessoas queriam histórias felizes; outras defendiam finais em aberto.\n\nMaya: — Eu gosto quando o final pertence aos personagens. Não quando o autor resolve tudo por eles.",
+      "choices": [
+        {
+          "label": "[Flerte] Expressar interesse por Maya com delicadeza",
+          "to": "c1_act_maya_flirt",
+          "kind": "action",
+          "important": false,
+          "effects": {
+            "flags": {
+              "c1_interest_maya": true
+            },
+            "romance": {
+              "maya": 2
+            }
+          },
+          "interest190": "maya",
+          "romanceTarget": "maya",
+          "once": "c1_act_maya_flirt",
+          "legacyLabels": [
+            "[Flerte] Flertar de leve e ver a reação"
+          ]
+        },
+        {
+          "label": "Continuar na amizade",
+          "to": "c1_act_maya_follow",
+          "kind": "action",
+          "important": false
+        },
+        {
+          "label": "Encerrar a conversa por hoje",
+          "to": "c1_act_maya_close",
+          "kind": "action",
+          "important": false
+        }
+      ]
+    },
+    "c1_act_maya_topic_b": {
+      "time": "Período livre",
+      "stage": "BIBLIOTECA",
+      "people": [
+        "maya"
+      ],
+      "chapterId": "cap1",
+      "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
+      "place": "library",
+      "id": "c1_act_maya_topic_b",
+      "title": "Entre páginas · Uma conversa a mais",
+      "text": "Maya comenta que aprecia romances em que os personagens têm interesses além do relacionamento. Ela menciona a diferença entre um conflito bem construído e um mal-entendido que poderia ser resolvido numa conversa.\n\nMaya: — Se o livro precisa de vinte capítulos sem ninguém fazer uma pergunta simples, começo a perder a paciência.",
+      "choices": [
+        {
+          "label": "[Flerte] Expressar interesse por Maya com delicadeza",
+          "to": "c1_act_maya_flirt",
+          "kind": "action",
+          "important": false,
+          "effects": {
+            "flags": {
+              "c1_interest_maya": true
+            },
+            "romance": {
+              "maya": 2
+            }
+          },
+          "interest190": "maya",
+          "romanceTarget": "maya",
+          "once": "c1_act_maya_flirt",
+          "legacyLabels": [
+            "[Flerte] Flertar de leve e ver a reação"
+          ]
+        },
+        {
+          "label": "Continuar na amizade",
+          "to": "c1_act_maya_follow",
+          "kind": "action",
+          "important": false
+        },
+        {
+          "label": "Encerrar a conversa por hoje",
+          "to": "c1_act_maya_close",
+          "kind": "action",
+          "important": false
+        }
+      ]
+    },
+    "c1_act_maya_flirt_a": {
+      "time": "Período livre",
+      "stage": "BIBLIOTECA",
+      "people": [
+        "maya"
+      ],
+      "chapterId": "cap1",
+      "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
+      "place": "library",
+      "id": "c1_act_maya_flirt_a",
+      "title": "Entre páginas · Outro assunto",
+      "text": "Maya mostra apenas o título provisório de um conto. Ela explica que ainda não decidiu como a história termina.\n\nMaya: — Primeiro preciso descobrir o que a personagem quer. O resto vem depois.\n\nEla fecha o caderno, mas deixa o título à vista.",
+      "choices": [
+        {
+          "label": "Continuar falando dos planos",
+          "to": "c1_act_maya_follow",
+          "kind": "action",
+          "important": false
+        },
+        {
+          "label": "Encerrar a atividade",
+          "to": "c1_act_maya_close",
+          "kind": "action",
+          "important": false
+        }
+      ]
+    },
+    "c1_act_maya_flirt_b": {
+      "time": "Período livre",
+      "stage": "BIBLIOTECA",
+      "people": [
+        "maya"
+      ],
+      "chapterId": "cap1",
+      "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
+      "place": "library",
+      "id": "c1_act_maya_flirt_b",
+      "title": "Entre páginas · Outro assunto",
+      "text": "Maya procura na estante uma edição que o clube discutiu na semana anterior.\n\nMaya: — A discussão durou quarenta minutos. A melhor parte foi descobrir que metade das pessoas tinha interpretado a última página de outro jeito.\n\nEla recoloca o livro no lugar.",
+      "choices": [
+        {
+          "label": "Continuar falando dos planos",
+          "to": "c1_act_maya_follow",
+          "kind": "action",
+          "important": false
+        },
+        {
+          "label": "Encerrar a atividade",
+          "to": "c1_act_maya_close",
+          "kind": "action",
+          "important": false
+        }
+      ]
+    },
+    "c1_act_otavio_topic_a": {
+      "time": "Período livre",
+      "stage": "ESTÚDIO AUDIOVISUAL",
+      "people": [
+        "otavio"
+      ],
+      "chapterId": "cap1",
+      "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
+      "place": "arcade",
+      "id": "c1_act_otavio_topic_a",
+      "title": "Antes dos créditos · Uma conversa a mais",
+      "text": "Otávio explica que queria fazer um filme sobre pessoas comuns num mundo que exige espetáculo o tempo inteiro. Ele ainda está decidindo se o protagonista do curta deve mudar de opinião no final.\n\nOtávio: — Às vezes a cena mais difícil é a que não tem nenhum efeito especial.",
+      "choices": [
+        {
+          "label": "[Flerte] Sinalizar interesse por Otávio com uma observação afetuosa",
+          "to": "c1_act_otavio_flirt",
+          "kind": "action",
+          "important": false,
+          "effects": {
+            "flags": {
+              "c1_interest_otavio": true
+            },
+            "romance": {
+              "otavio": 2
+            }
+          },
+          "interest190": "otavio",
+          "romanceTarget": "otavio",
+          "once": "c1_act_otavio_flirt",
+          "legacyLabels": [
+            "[Flerte] Flertar de leve e ver a reação"
+          ]
+        },
+        {
+          "label": "Continuar na amizade",
+          "to": "c1_act_otavio_follow",
+          "kind": "action",
+          "important": false
+        },
+        {
+          "label": "Encerrar a conversa por hoje",
+          "to": "c1_act_otavio_close",
+          "kind": "action",
+          "important": false
+        }
+      ]
+    },
+    "c1_act_otavio_topic_b": {
+      "time": "Período livre",
+      "stage": "ESTÚDIO AUDIOVISUAL",
+      "people": [
+        "otavio"
+      ],
+      "chapterId": "cap1",
+      "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
+      "place": "arcade",
+      "id": "c1_act_otavio_topic_b",
+      "title": "Antes dos créditos · Uma conversa a mais",
+      "text": "Otávio mostra dois esboços: um cartaz cheio de elementos e outro com uma única janela.\n\nOtávio: — O primeiro parece uma campanha de lançamento da Vought. O segundo pelo menos parece um filme.\n\nEle separa as duas versões para apresentar à equipe.",
+      "choices": [
+        {
+          "label": "[Flerte] Sinalizar interesse por Otávio com uma observação afetuosa",
+          "to": "c1_act_otavio_flirt",
+          "kind": "action",
+          "important": false,
+          "effects": {
+            "flags": {
+              "c1_interest_otavio": true
+            },
+            "romance": {
+              "otavio": 2
+            }
+          },
+          "interest190": "otavio",
+          "romanceTarget": "otavio",
+          "once": "c1_act_otavio_flirt",
+          "legacyLabels": [
+            "[Flerte] Flertar de leve e ver a reação"
+          ]
+        },
+        {
+          "label": "Continuar na amizade",
+          "to": "c1_act_otavio_follow",
+          "kind": "action",
+          "important": false
+        },
+        {
+          "label": "Encerrar a conversa por hoje",
+          "to": "c1_act_otavio_close",
+          "kind": "action",
+          "important": false
+        }
+      ]
+    },
+    "c1_act_otavio_flirt_a": {
+      "time": "Período livre",
+      "stage": "ESTÚDIO AUDIOVISUAL",
+      "people": [
+        "otavio"
+      ],
+      "chapterId": "cap1",
+      "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
+      "place": "arcade",
+      "id": "c1_act_otavio_flirt_a",
+      "title": "Antes dos créditos · Outro assunto",
+      "text": "Otávio conta que ainda está escolhendo referências sonoras e que pretende usar o silêncio em uma das cenas.\n\nOtávio: — A Monroe falou que eu não precisava colocar música toda vez que alguém olha pela janela. Foi um momento de humildade.\n\nEle anota a ideia na margem.",
+      "choices": [
+        {
+          "label": "Continuar falando dos planos",
+          "to": "c1_act_otavio_follow",
+          "kind": "action",
+          "important": false
+        },
+        {
+          "label": "Encerrar a atividade",
+          "to": "c1_act_otavio_close",
+          "kind": "action",
+          "important": false
+        }
+      ]
+    },
+    "c1_act_otavio_flirt_b": {
+      "time": "Período livre",
+      "stage": "ESTÚDIO AUDIOVISUAL",
+      "people": [
+        "otavio"
+      ],
+      "chapterId": "cap1",
+      "chapterTitle": "Capítulo I — Bem-vindo ao espetáculo",
+      "place": "arcade",
+      "id": "c1_act_otavio_flirt_b",
+      "title": "Antes dos créditos · Outro assunto",
+      "text": "Otávio diz que a equipe vai se reunir antes da apresentação para decidir o que pode ser filmado com os recursos disponíveis.\n\nOtávio: — O orçamento é uma câmera emprestada, duas extensões e a boa vontade de quatro pessoas. Hollywood que se cuide.\n\nEle recolhe os esboços.",
+      "choices": [
+        {
+          "label": "Continuar falando dos planos",
+          "to": "c1_act_otavio_follow",
+          "kind": "action",
+          "important": false
+        },
+        {
+          "label": "Encerrar a atividade",
+          "to": "c1_act_otavio_close",
+          "kind": "action",
+          "important": false
         }
       ]
     }
