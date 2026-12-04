@@ -24,3 +24,12 @@ Matteo e Zoe acreditam inicialmente nas oportunidades da Vought, sem que isso os
 3. Verificar saves antigos, IDs de mensagens, recompensas únicas e continuidade da retrospectiva. Não alterar decisões já registradas.
 4. Revisar falas e narrações no contexto de origem e destino, sem duplicar texto entre etapas. Testar escolhas de amizade e rotas opcionais sem forçar interesse.
 5. Testar no navegador móvel e cronometrar jogatinas; não declarar duração nem ausência de bugs sem validação real.
+
+
+## Continuidade dentro de uma conversa (V0.20.1)
+
+- Uma mudança de assunto deve nascer da fala anterior ou de um acontecimento visível; não reiniciar o cenário a cada escolha.
+- Em grupo, os NPCs presentes participam uns dos outros, com reações específicas à resposta do jogador. Não fazer uma fila de monólogos individuais.
+- As duas ramificações devem preparar a mesma próxima cena de forma coerente, inclusive em saves retomados no meio da conversa.
+- Nos dormitórios individuais, apresentar cada chegada e manter a presença dos colegas que já entraram na conversa.
+- Antes de publicar, ler caminhos completos em sequência, incluindo falas do jogador, respostas e transições; não apenas revisar cenas isoladas.

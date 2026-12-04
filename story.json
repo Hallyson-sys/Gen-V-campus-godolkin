@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "0.20.0",
+    "version": "0.20.1",
     "chapter": "Prólogo + Capítulos I e II",
     "start": "origem_roteador",
     "chapterId": "prologo",
@@ -21115,7 +21115,7 @@
     "c2_breakfast": {
       "id": "c2_breakfast",
       "title": "Café antes do caos",
-      "text": "No refeitório, Enzo equilibra dois pratos enquanto Sofia tenta descobrir se um estudante pode participar de mais de uma equipe. Luka abre a boca para explicar. Clara aponta a colher para ele.\n\nClara: — Resposta de uma frase.\n\nLuka: — Não.\n\nOtávio: — Estou orgulhoso.",
+      "text": "O grupo encontra espaço numa mesa perto da parede. Sofia e Enzo chegam com as bandejas, e Clara puxa uma cadeira para Maya.\n\nEnzo: — Vocês chegaram na hora. Eu preciso de alguém pra explicar uma coisa.\n\nSofia: — Não é ele. Sou eu. Um aluno pode participar de mais de uma equipe?\n\nLuka abre a boca. Clara aponta a colher para ele.\n\nClara: — Resposta de uma frase.\n\nLuka: — Não.\n\nOtávio: — Estou orgulhoso.\n\nSofia ri e encosta a bandeja na mesa. Ao redor, os telões passam o anúncio da competição outra vez.",
       "choices": [
         {
           "label": "Perguntar o que esperam da competição",
@@ -21142,7 +21142,7 @@
         "sofia"
       ],
       "stage": "REFEITÓRIO",
-      "time": "Seg · 07:45",
+      "time": "Seg · 08:00",
       "place": "food",
       "chapterId": "cap2",
       "chapterTitle": "Capítulo II — O preço de subir"
@@ -21150,7 +21150,7 @@
     "c2_breakfast_amb": {
       "id": "c2_breakfast_amb",
       "title": "À mesa",
-      "text": "Sofia: — Quero terminar uma prova sem ouvir alguém dizer que meu poder é só um escudo.\n\nEnzo: — E eu quero um uniforme que não pareça de uma empresa de internet.\n\nMaya: — Objetivos perfeitamente legítimos.",
+      "text": "Sofia: — Quero terminar uma prova sem ouvir alguém dizer que meu poder é só um escudo.\n\nEnzo: — E eu quero um uniforme que não pareça de uma empresa de internet.\n\nMaya: — Objetivos perfeitamente legítimos.\n\nLuka: — Eu queria ver como eles deram as notas da última edição.\n\nClara: — Daquela do Nicolas?\n\nMaya espera Enzo e Sofia se levantarem para buscar mais café antes de responder.\n\nMaya: — Também pensei nisso durante o fim de semana.",
       "choices": [
         {
           "label": "Continuar",
@@ -21173,7 +21173,7 @@
     "c2_breakfast_fun": {
       "id": "c2_breakfast_fun",
       "title": "À mesa",
-      "text": "Clara: — Finalmente alguém com bom senso.\n\nLuka: — Eu posso fazer um resumo.\n\nOtávio: — Não, Luka. A gente gosta de você.",
+      "text": "Clara: — Finalmente alguém com bom senso.\n\nLuka: — Eu posso fazer um resumo.\n\nOtávio: — Não, Luka. A gente gosta de você.\n\nSofia e Enzo se levantam para pegar mais café. Maya observa o anúncio repetido no telão e encosta a xícara na mesa.\n\nMaya: — Falando em regulamento, será que guardaram os boletins da edição anterior? Queria ver se o Nicolas aparece neles.\n\nLuka: — Acho que dá pra descobrir.",
       "choices": [
         {
           "label": "Continuar",
@@ -21196,7 +21196,7 @@
     "c2_breakfast_myst": {
       "id": "c2_breakfast_myst",
       "title": "À mesa",
-      "text": "Maya afasta a bandeja e baixa a voz.\n\nMaya: — O nome dele não saiu da minha cabeça. Nicolas Avelar. Se a transferência fosse normal, por que ninguém consegue dizer quando ele saiu?\n\nOtávio: — Eu também quero entender. Só não quero que a gente trate o cara como personagem de um filme de suspense. Ele tem família, amigos.\n\nClara: — Tá. Então por onde a gente começa?",
+      "text": "Maya espera Sofia e Enzo se afastarem para buscar café e baixa a voz.\n\nMaya: — O nome dele não saiu da minha cabeça. Nicolas Avelar. Se a transferência fosse normal, por que ninguém consegue dizer quando ele saiu?\n\nOtávio: — Eu também quero entender. Só não quero que a gente trate o cara como personagem de filme de suspense. Ele tem família, amigos.\n\nClara: — Tá. Então por onde a gente começa?\n\nLuka desbloqueia o celular.\n\nLuka: — Pensei numa coisa ontem.",
       "choices": [
         {
           "label": "Continuar",
@@ -22944,7 +22944,7 @@
     "c2_team_coop": {
       "id": "c2_team_coop",
       "title": "Uma conversa sem placar",
-      "text": "A conversa passa dos horários para as expectativas da competição. Quando o sinal do próximo período toca, os pratos já estão vazios. Você guarda o material e segue para o pavilhão.\n\nLuka manda uma mensagem perguntando se você pode encontrá-lo junto ao mural depois das aulas. Você confirma e segue para o pavilhão.",
+      "text": "Quando o almoço começa a chegar ao fim, vocês deixam os assuntos da competição de lado por alguns minutos.",
       "choices": [
         {
           "label": "Continuar",
@@ -22957,7 +22957,38 @@
       "time": "Ter · 13:00",
       "place": "food",
       "chapterId": "cap2",
-      "chapterTitle": "Capítulo II — O preço de subir"
+      "chapterTitle": "Capítulo II — O preço de subir",
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c2_team",
+            "value": "horizonte"
+          },
+          "text": "Clara: — Podemos estabelecer uma regra? Almoço sem falar de nota.\n\nSofia: — Apoio.\n\nLuka: — Tá, eu guardo o caderno. Mas depois quero ouvir a ideia da Sofia."
+        },
+        {
+          "equals": {
+            "key": "c2_team",
+            "value": "prisma"
+          },
+          "text": "Aisha: — Amanhã eu mostro o que imaginei. Hoje preciso terminar esse almoço.\n\nValerie: — Sem objeções.\n\nMaya: — Finalmente uma votação unânime."
+        },
+        {
+          "equals": {
+            "key": "c2_team",
+            "value": "impulso"
+          },
+          "text": "Enzo: — Já que a gente tá aqui, alguém sabe se ainda tem sobremesa?\n\nMarcus: — Você acabou de comer.\n\nOtávio: — Não discute. Ele tem prioridades muito bem definidas."
+        },
+        {
+          "equals": {
+            "key": "c2_team",
+            "value": "vertice"
+          },
+          "text": "Zoe: — Beatriz, depois me mostra aquela ideia com calma?\n\nBeatriz: — Mostro. Só não quero fazer a mesma apresentação que você.\n\nMatteo: — Nem precisa. A gente conversa amanhã."
+        }
+      ],
+      "textAfterDynamic": "O sinal do próximo período toca. Vocês recolhem as bandejas e se despedem. Antes de chegar à sala, você recebe uma mensagem de Luka: ele quer encontrar você e Maya junto ao mural depois das aulas. Você confirma e guarda o celular."
     },
     "c2_archive": {
       "id": "c2_archive",
@@ -23717,7 +23748,7 @@
     "c2_act_clara_c": {
       "id": "c2_act_clara_c",
       "title": "Fora do repertório",
-      "text": "Clara: — Minha mãe guardou a foto. Eu achava que tinha sido um desastre. Hoje acho engraçado.",
+      "text": "Clara: — Minha mãe guardou a foto. Eu achava que tinha sido um desastre. Hoje acho engraçado.\n\nEla coloca a fotografia perto da folha do repertório e observa as duas juntas por um instante.",
       "choices": [
         {
           "label": "Continuar",
@@ -23737,7 +23768,7 @@
     "c2_act_clara_d": {
       "id": "c2_act_clara_d",
       "title": "Fora do repertório",
-      "text": "Clara: — Quero que pareça nosso show, não o show que a Vought espera. Já é um começo.",
+      "text": "Clara: — Quero que pareça nosso show, não o show que a Vought espera. Já é um começo.\n\nEla risca uma anotação no papel e confere quanto tempo falta para terminar o ensaio.",
       "choices": [
         {
           "label": "Continuar",
@@ -23844,7 +23875,7 @@
     "c2_act_clara_friend": {
       "id": "c2_act_clara_friend",
       "title": "Fora do repertório",
-      "text": "Clara: — Eu tenho mais duas músicas pra ouvir antes do ensaio. Se você ficar por aqui, pode me ajudar a escolher.\n\nVocês se despedem e você retorna ao pátio, conferindo quanto tempo ainda resta antes do próximo compromisso.",
+      "text": "Clara: — Eu tenho mais duas músicas pra ouvir antes do ensaio. Se você ficar por aqui, pode me ajudar a escolher.\n\nClara encaixa os fones na mochila e chama Kieran para terminar o ensaio. Você se despede na porta do clube e segue para o pátio.",
       "choices": [
         {
           "label": "Voltar ao pátio",
@@ -23874,7 +23905,7 @@
     "c2_act_clara_close": {
       "id": "c2_act_clara_close",
       "title": "Fora do repertório",
-      "text": "Clara: — Valeu pela ajuda com a lista. Vou voltar pro ensaio.\n\nVocês se despedem e você retorna ao pátio, conferindo quanto tempo ainda resta antes do próximo compromisso.",
+      "text": "Clara: — Valeu pela ajuda com a lista. Vou voltar pro ensaio.\n\nClara encaixa os fones na mochila e chama Kieran para terminar o ensaio. Você se despede na porta do clube e segue para o pátio.",
       "choices": [
         {
           "label": "Voltar ao pátio",
@@ -24037,7 +24068,7 @@
     "c2_act_luka_c": {
       "id": "c2_act_luka_c",
       "title": "O último sobrevivente",
-      "text": "Luka: — Vou colocar na lista. Mas se for ruim, você vai ouvir uma análise de vinte minutos.",
+      "text": "Luka: — Vou colocar na lista. Mas se for ruim, você vai ouvir uma análise de vinte minutos.\n\nEle pega a caneta e anota a sugestão na margem da lista, depois vira o caderno na sua direção.",
       "choices": [
         {
           "label": "Continuar",
@@ -24057,7 +24088,7 @@
     "c2_act_luka_d": {
       "id": "c2_act_luka_d",
       "title": "O último sobrevivente",
-      "text": "Luka: — Já. Acabei planejando tanto que nunca escrevi a primeira página.\n\nEle ri e fecha o caderno.",
+      "text": "Luka: — Já. Acabei planejando tanto que nunca escrevi a primeira página.\n\nEle ri e abre o caderno numa página em branco. Ao lado dela, a lista de filmes está cheia de anotações.",
       "choices": [
         {
           "label": "Continuar",
@@ -24164,7 +24195,7 @@
     "c2_act_luka_friend": {
       "id": "c2_act_luka_friend",
       "title": "O último sobrevivente",
-      "text": "Luka: — Vou mandar a lista depois. Você pode votar, desde que não escolha o filme de quatro horas.\n\nVocês se despedem e você retorna ao pátio, conferindo quanto tempo ainda resta antes do próximo compromisso.",
+      "text": "Luka: — Vou mandar a lista depois. Você pode votar, desde que não escolha o filme de quatro horas.\n\nLuka recolhe as embalagens e leva a tigela até a saída. Vocês se despedem no corredor, e você volta ao pátio para conferir o horário.",
       "choices": [
         {
           "label": "Voltar ao pátio",
@@ -24194,7 +24225,7 @@
     "c2_act_luka_close": {
       "id": "c2_act_luka_close",
       "title": "O último sobrevivente",
-      "text": "Luka: — Valeu por desempatar. Vou terminar de arrumar a sala.\n\nVocês se despedem e você retorna ao pátio, conferindo quanto tempo ainda resta antes do próximo compromisso.",
+      "text": "Luka: — Valeu por desempatar. Vou terminar de arrumar a sala.\n\nLuka recolhe as embalagens e leva a tigela até a saída. Vocês se despedem no corredor, e você volta ao pátio para conferir o horário.",
       "choices": [
         {
           "label": "Voltar ao pátio",
@@ -24357,7 +24388,7 @@
     "c2_act_maya_c": {
       "id": "c2_act_maya_c",
       "title": "Um final alternativo",
-      "text": "Maya: — Sim. Se alguém diz não, isso precisa significar alguma coisa.\n\nEla fecha a caneta.",
+      "text": "Maya: — Sim. Se alguém diz não, isso precisa significar alguma coisa.\n\nEla fecha a caneta e relê o trecho que vocês acabaram de discutir.",
       "choices": [
         {
           "label": "Continuar",
@@ -24377,7 +24408,7 @@
     "c2_act_maya_d": {
       "id": "c2_act_maya_d",
       "title": "Um final alternativo",
-      "text": "Maya: — Talvez ela precisasse de tempo para descobrir. Não de alguém que escrevesse o final por ela.",
+      "text": "Maya: — Talvez ela precisasse de tempo para descobrir. Não de alguém que escrevesse o final por ela.\n\nEla faz uma anotação ao lado do último parágrafo, depois reúne as folhas do conto.",
       "choices": [
         {
           "label": "Continuar",
@@ -24484,7 +24515,7 @@
     "c2_act_maya_friend": {
       "id": "c2_act_maya_friend",
       "title": "Um final alternativo",
-      "text": "Maya: — Quer saber? Vou levar essa versão pro clube e ouvir o que a Mila achou.\n\nVocês se despedem e você retorna ao pátio, conferindo quanto tempo ainda resta antes do próximo compromisso.",
+      "text": "Maya: — Quer saber? Vou levar essa versão pro clube e ouvir o que a Mila achou.\n\nMaya coloca o livro na mochila e leva os exemplares até a mesa do clube. Você se despede antes de sair da biblioteca e segue para o pátio.",
       "choices": [
         {
           "label": "Voltar ao pátio",
@@ -24514,7 +24545,7 @@
     "c2_act_maya_close": {
       "id": "c2_act_maya_close",
       "title": "Um final alternativo",
-      "text": "Maya: — Obrigada por ler o conto. Preciso devolver esses livros.\n\nVocês se despedem e você retorna ao pátio, conferindo quanto tempo ainda resta antes do próximo compromisso.",
+      "text": "Maya: — Obrigada por ler o conto. Preciso devolver esses livros.\n\nMaya coloca o livro na mochila e leva os exemplares até a mesa do clube. Você se despede antes de sair da biblioteca e segue para o pátio.",
       "choices": [
         {
           "label": "Voltar ao pátio",
@@ -24677,7 +24708,7 @@
     "c2_act_otavio_c": {
       "id": "c2_act_otavio_c",
       "title": "Por trás da câmera",
-      "text": "Otávio: — Gosto quando a gente sai de uma sessão pensando em alguém, não só no final.\n\nEle aponta para um desenho.",
+      "text": "Otávio: — Gosto quando a gente sai de uma sessão pensando em alguém, não só no final.\n\nEle aponta para um desenho e aproxima a folha da câmera, comparando o enquadramento. Só depois guarda o material.",
       "choices": [
         {
           "label": "Continuar",
@@ -24697,7 +24728,7 @@
     "c2_act_otavio_d": {
       "id": "c2_act_otavio_d",
       "title": "Por trás da câmera",
-      "text": "Otávio: — Ainda estou organizando tudo. Quarta semana, se ninguém perder os arquivos.\n\nEle olha para a pasta de Enzo com preocupação exagerada.",
+      "text": "Otávio: — Ainda estou organizando tudo. Quarta semana, se ninguém perder os arquivos.\n\nEle olha para a pasta de Enzo com preocupação exagerada e confere se o arquivo foi salvo antes de desligar a câmera.",
       "choices": [
         {
           "label": "Continuar",
@@ -24804,7 +24835,7 @@
     "c2_act_otavio_friend": {
       "id": "c2_act_otavio_friend",
       "title": "Por trás da câmera",
-      "text": "Otávio: — Vou mostrar os dois enquadramentos na reunião. Quero saber se a equipe concorda com a gente.\n\nVocês se despedem e você retorna ao pátio, conferindo quanto tempo ainda resta antes do próximo compromisso.",
+      "text": "Otávio: — Vou mostrar os dois enquadramentos na reunião. Quero saber se a equipe concorda com a gente.\n\nOtávio confere se a câmera ficou guardada e acompanha você até a porta do estúdio. Vocês se despedem no corredor, e você retorna ao pátio.",
       "choices": [
         {
           "label": "Voltar ao pátio",
@@ -24834,7 +24865,7 @@
     "c2_act_otavio_close": {
       "id": "c2_act_otavio_close",
       "title": "Por trás da câmera",
-      "text": "Otávio: — Valeu pela ajuda. Vou guardar a câmera antes que o Enzo volte.\n\nVocês se despedem e você retorna ao pátio, conferindo quanto tempo ainda resta antes do próximo compromisso.",
+      "text": "Otávio: — Valeu pela ajuda. Vou guardar a câmera antes que o Enzo volte.\n\nOtávio confere se a câmera ficou guardada e acompanha você até a porta do estúdio. Vocês se despedem no corredor, e você retorna ao pátio.",
       "choices": [
         {
           "label": "Voltar ao pátio",
@@ -24997,7 +25028,7 @@
     "c2_act_matteo_c": {
       "id": "c2_act_matteo_c",
       "title": "Receita para o desastre",
-      "text": "Matteo: — Quero tentar mais coisas assim. Não significa abandonar o resto.",
+      "text": "Matteo: — Quero tentar mais coisas assim. Não significa abandonar o resto.\n\nEle aponta para a bancada, onde Brenda começa a separar os pratos.",
       "choices": [
         {
           "label": "Continuar",
@@ -25017,7 +25048,7 @@
     "c2_act_matteo_d": {
       "id": "c2_act_matteo_d",
       "title": "Receita para o desastre",
-      "text": "Matteo: — Se a Brenda deixar, volto na semana que vem. Acho que ela não confia mais em mim com os nomes.",
+      "text": "Matteo: — Se a Brenda deixar, volto na semana que vem. Acho que ela não confia mais em mim com os nomes.\n\nBrenda ouve o comentário do outro lado da bancada e avisa que ouviu tudo. Matteo ri.",
       "choices": [
         {
           "label": "Continuar",
@@ -25058,7 +25089,7 @@
     "c2_act_matteo_friend": {
       "id": "c2_act_matteo_friend",
       "title": "Receita para o desastre",
-      "text": "Matteo: — Prova essa antes de sair. Não vou aceitar derrota sem uma segunda opinião.\n\nVocês se despedem e você retorna ao pátio, conferindo quanto tempo ainda resta antes do próximo compromisso.",
+      "text": "Matteo: — Prova essa antes de sair. Não vou aceitar derrota sem uma segunda opinião.\n\nMatteo leva os utensílios até a bancada e chama Brenda para organizar o espaço. Você se despede do pessoal e volta ao pátio.",
       "choices": [
         {
           "label": "Voltar ao pátio",
@@ -25088,7 +25119,7 @@
     "c2_act_matteo_close": {
       "id": "c2_act_matteo_close",
       "title": "Receita para o desastre",
-      "text": "Matteo: — Valeu pela companhia. Preciso ajudar a Brenda com a bancada.\n\nVocês se despedem e você retorna ao pátio, conferindo quanto tempo ainda resta antes do próximo compromisso.",
+      "text": "Matteo: — Valeu pela companhia. Preciso ajudar a Brenda com a bancada.\n\nMatteo leva os utensílios até a bancada e chama Brenda para organizar o espaço. Você se despede do pessoal e volta ao pátio.",
       "choices": [
         {
           "label": "Voltar ao pátio",
@@ -25251,7 +25282,7 @@
     "c2_act_zoe_c": {
       "id": "c2_act_zoe_c",
       "title": "Sem filtro",
-      "text": "Zoe: — Tenho algumas ideias. Preciso decidir quais realmente representam o que quero fazer.",
+      "text": "Zoe: — Tenho algumas ideias. Preciso decidir quais realmente representam o que quero fazer.\n\nEla aproxima duas fotografias e observa como cada uma conta uma história diferente.",
       "choices": [
         {
           "label": "Continuar",
@@ -25271,7 +25302,7 @@
     "c2_act_zoe_d": {
       "id": "c2_act_zoe_d",
       "title": "Sem filtro",
-      "text": "Zoe: — Ela é boa em perceber o que fica fora do enquadramento. A gente discorda bastante, e isso ajuda.",
+      "text": "Zoe: — Ela é boa em perceber o que fica fora do enquadramento. A gente discorda bastante, e isso ajuda.\n\nEla separa uma das imagens que Sienna comentou e a deixa junto das favoritas.",
       "choices": [
         {
           "label": "Continuar",
@@ -25312,7 +25343,7 @@
     "c2_act_zoe_friend": {
       "id": "c2_act_zoe_friend",
       "title": "Sem filtro",
-      "text": "Zoe: — Acho que vou trazer as versões sem edição na próxima reunião. Quero comparar as duas com calma.\n\nVocês se despedem e você retorna ao pátio, conferindo quanto tempo ainda resta antes do próximo compromisso.",
+      "text": "Zoe: — Acho que vou trazer as versões sem edição na próxima reunião. Quero comparar as duas com calma.\n\nZoe guarda a câmera e se despede antes de conferir o restante das fotos. Você sai do estúdio e retorna ao pátio.",
       "choices": [
         {
           "label": "Voltar ao pátio",
@@ -25342,7 +25373,7 @@
     "c2_act_zoe_close": {
       "id": "c2_act_zoe_close",
       "title": "Sem filtro",
-      "text": "Zoe: — Valeu por olhar as fotos. Tenho que devolver a câmera à Sienna.\n\nVocês se despedem e você retorna ao pátio, conferindo quanto tempo ainda resta antes do próximo compromisso.",
+      "text": "Zoe: — Valeu por olhar as fotos. Tenho que devolver a câmera à Sienna.\n\nZoe guarda a câmera e se despede antes de conferir o restante das fotos. Você sai do estúdio e retorna ao pátio.",
       "choices": [
         {
           "label": "Voltar ao pátio",
@@ -25500,7 +25531,7 @@
     "c2_act_dante_c": {
       "id": "c2_act_dante_c",
       "title": "Depois dos aplausos",
-      "text": "Dante: — Acho que ainda estou descobrindo como separar as duas coisas.",
+      "text": "Dante: — Acho que ainda estou descobrindo como separar as duas coisas.\n\nEle dobra o cartaz com cuidado ao perceber que os colegas estão terminando de guardar o material.",
       "choices": [
         {
           "label": "Continuar",
@@ -25561,7 +25592,7 @@
     "c2_act_dante_friend": {
       "id": "c2_act_dante_friend",
       "title": "Depois dos aplausos",
-      "text": "Dante: — Vou levar o cartaz pra reunião. Se o Rafael reclamar, vou dizer que foi uma decisão coletiva.\n\nVocês se despedem e você retorna ao pátio, conferindo quanto tempo ainda resta antes do próximo compromisso.",
+      "text": "Dante: — Vou levar o cartaz pra reunião. Se o Rafael reclamar, vou dizer que foi uma decisão coletiva.\n\nDante confere a agenda e recolhe suas coisas. Vocês se despedem, e você segue para o pátio.",
       "choices": [
         {
           "label": "Voltar ao pátio",
@@ -25591,7 +25622,7 @@
     "c2_act_dante_close": {
       "id": "c2_act_dante_close",
       "title": "Depois dos aplausos",
-      "text": "Dante: — Até mais. Ainda tenho um cartaz pra consertar.\n\nVocês se despedem e você retorna ao pátio, conferindo quanto tempo ainda resta antes do próximo compromisso.",
+      "text": "Dante: — Até mais. Ainda tenho um cartaz pra consertar.\n\nDante confere a agenda e recolhe suas coisas. Vocês se despedem, e você segue para o pátio.",
       "choices": [
         {
           "label": "Voltar ao pátio",
@@ -25749,7 +25780,7 @@
     "c2_act_valerie_c": {
       "id": "c2_act_valerie_c",
       "title": "Um lugar tranquilo",
-      "text": "Valerie: — Gostaria que notas e decisões fossem mais transparentes. Não é pedir tanto.",
+      "text": "Valerie: — Gostaria que notas e decisões fossem mais transparentes. Não é pedir tanto.\n\nValerie marca uma página do caderno enquanto Amara começa a recolher as ferramentas.",
       "choices": [
         {
           "label": "Continuar",
@@ -25810,7 +25841,7 @@
     "c2_act_valerie_friend": {
       "id": "c2_act_valerie_friend",
       "title": "Um lugar tranquilo",
-      "text": "Valerie: — Da próxima vez que vier aqui, olha se essa muda cresceu. Estou curiosa.\n\nVocês se despedem e você retorna ao pátio, conferindo quanto tempo ainda resta antes do próximo compromisso.",
+      "text": "Valerie: — Da próxima vez que vier aqui, olha se essa muda cresceu. Estou curiosa.\n\nValerie retorna aos vasos da estufa enquanto você se despede e pega o caminho de volta ao pátio.",
       "choices": [
         {
           "label": "Voltar ao pátio",
@@ -25840,7 +25871,7 @@
     "c2_act_valerie_close": {
       "id": "c2_act_valerie_close",
       "title": "Um lugar tranquilo",
-      "text": "Valerie: — Obrigada pela companhia. Preciso terminar de organizar a estufa.\n\nVocês se despedem e você retorna ao pátio, conferindo quanto tempo ainda resta antes do próximo compromisso.",
+      "text": "Valerie: — Obrigada pela companhia. Preciso terminar de organizar a estufa.\n\nValerie retorna aos vasos da estufa enquanto você se despede e pega o caminho de volta ao pátio.",
       "choices": [
         {
           "label": "Voltar ao pátio",
@@ -29700,7 +29731,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_m_1_0",
       "title": "Antes do café",
-      "text": "Luka: — História. Eu escrevi duas páginas e o professor pediu uma. Tô tentando descobrir o que cortar.",
+      "text": "Luka: — História. Escrevi duas páginas e o professor pediu uma. Não sei o que cortar.\n\nOtávio: — O começo. Você sempre gasta metade do texto explicando por que vai explicar alguma coisa.\n\nLuka: — Falou o cara que passou o domingo inteiro escrevendo uma cena.\n\nOtávio olha para o roteiro na cama.\n\nOtávio: — Tá. Nesse ponto você me pegou.",
       "choices": [
         {
           "label": "Continuar",
@@ -29709,7 +29740,8 @@
         }
       ],
       "people": [
-        "luka"
+        "luka",
+        "otavio"
       ]
     },
     "c2_dorm_m_1_1": {
@@ -29720,7 +29752,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_m_1_1",
       "title": "Antes do café",
-      "text": "Otávio: — Não dá ideia. A gente vai acordar com uma planilha na porta.\n\nLuka: — Já pensei nisso.",
+      "text": "Otávio: — Não dá ideia. Amanhã a gente acorda com uma planilha na porta.\n\nLuka: — Já pensei nisso. Uma coluna pra cada morador.\n\nOtávio: — Coloca uma pra mim terminar o roteiro antes de me formar.\n\nLuka empurra um caderno para o lado, abrindo espaço para as folhas de Otávio.\n\nLuka: — Sério, conseguiu escrever ontem?",
       "choices": [
         {
           "label": "Continuar",
@@ -29729,6 +29761,7 @@
         }
       ],
       "people": [
+        "luka",
         "otavio"
       ]
     },
@@ -29740,7 +29773,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_m_1",
       "title": "Antes do café",
-      "text": "Luka coloca uma caneca no parapeito, ao lado de três cadernos abertos.\n\nLuka: — Eu fiz uma tabela para organizar os trabalhos. Agora tenho um trabalho atrasado porque fiquei fazendo a tabela.\n\nOtávio: — Isso é o mais Luka que eu já ouvi.",
+      "text": "Luka coloca uma caneca no parapeito, ao lado de três cadernos abertos. Otávio está sentado na cama, tentando dobrar uma camiseta sem fechar o roteiro espalhado sobre o lençol.\n\nLuka: — Fiz uma tabela pra organizar os trabalhos. Agora tenho um trabalho atrasado porque fiquei fazendo a tabela.\n\nOtávio: — Você sabe que pode simplesmente escrever as coisas num papel, né?\n\nLuka: — Isso É papel.\n\nOtávio olha para os três cadernos.\n\nOtávio: — Papel demais. Me ajuda aqui, {NOME}, eu tô perdendo essa discussão.",
       "choices": [
         {
           "label": "Perguntar sobre os trabalhos",
@@ -29768,7 +29801,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_m_2_0",
       "title": "Antes do café",
-      "text": "Otávio: — Duas falas. Uma delas vou apagar. Mas achei o começo da cena, pelo menos.",
+      "text": "Otávio: — Duas falas. Uma delas vou apagar. Mas pelo menos encontrei o começo.\n\nLuka: — Deixa eu adivinhar: você vai ficar mais três dias decidindo qual das duas apagar.\n\nOtávio: — Dois, se o trompete colaborar.\n\nLuka começa a rir, mas o celular vibra perto da caneca. Ele olha a tela e deixa a risada morrer.\n\nOtávio: — Tudo certo?",
       "choices": [
         {
           "label": "Continuar",
@@ -29777,6 +29810,7 @@
         }
       ],
       "people": [
+        "luka",
         "otavio"
       ]
     },
@@ -29788,7 +29822,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_m_2_1",
       "title": "Antes do café",
-      "text": "Otávio: — Participação especial: a pessoa que destruiu meu domingo.\n\nLuka: — Eu assistiria.",
+      "text": "Otávio: — Participação especial: a pessoa que destruiu meu domingo.\n\nLuka: — Eu assistiria. Só não coloca o nome dele antes do seu.\n\nOtávio: — Claro. Imagina perder meu próprio prêmio pro trompete.\n\nO celular de Luka vibra em cima de um caderno. Otávio interrompe a brincadeira ao notar que ele não atende.\n\nOtávio: — Era de casa?",
       "choices": [
         {
           "label": "Continuar",
@@ -29797,6 +29831,7 @@
         }
       ],
       "people": [
+        "luka",
         "otavio"
       ]
     },
@@ -29808,7 +29843,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_m_2",
       "title": "Antes do café",
-      "text": "Otávio enfia uma camiseta amassada na mochila. O roteiro está aberto na cama.\n\nOtávio: — Passei o domingo tentando escrever uma cena. Meu vizinho resolveu praticar trompete. O roteiro agora tem trilha sonora contra a minha vontade.",
+      "text": "Otávio pega as folhas que Luka acabou de afastar e enfia a camiseta amassada na mochila.\n\nOtávio: — Passei o domingo tentando escrever uma cena. O vizinho resolveu praticar trompete. Meu roteiro agora tem trilha sonora contra a minha vontade.\n\nLuka: — Eu ouvi do corredor. Achei que alguém tava tentando tocar o hino da universidade.\n\nOtávio: — Se era, o sujeito odeia a universidade.\n\nEle vira o roteiro para vocês, mostrando uma página cheia de rabiscos.\n\nLuka: — Isso aqui é a cena ou a partitura?",
       "choices": [
         {
           "label": "Perguntar sobre o curta",
@@ -29844,7 +29879,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_m_3_0",
       "title": "Antes do café",
-      "text": "Luka: — É bom ouvir isso. Todo mundo parece ter recebido um manual que eu não recebi.",
+      "text": "Luka: — É bom ouvir isso. Todo mundo parece ter recebido um manual que eu não recebi.\n\nOtávio: — Se existe, ninguém me entregou também. Não precisa contar pra sua família que tá tudo ótimo o tempo inteiro.\n\nLuka: — É. Talvez eu ligue depois do café.\n\nOtávio estende a mão para abrir a janela e vê a equipe pendurando outra faixa no pátio.\n\nOtávio: — Falando em família, a minha já viu a propaganda de sexta.",
       "choices": [
         {
           "label": "Continuar",
@@ -29853,7 +29888,8 @@
         }
       ],
       "people": [
-        "luka"
+        "luka",
+        "otavio"
       ]
     },
     "c2_dorm_m_3_1": {
@@ -29864,7 +29900,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_m_3_1",
       "title": "Antes do café",
-      "text": "Luka: — De algumas coisas. De jogar sem pensar em ranking, principalmente.",
+      "text": "Luka: — De algumas coisas. De jogar vôlei sem pensar em ranking, principalmente. Lá em casa ninguém ficava calculando se eu tinha jogado bem o bastante pra aparecer numa foto.\n\nOtávio: — Aqui até o bandejão deve ter uma nota secreta.\n\nLuka: — Se tiver, tá reprovado.\n\nOtávio abre a janela. Lá fora, outra faixa da competição está sendo pendurada.\n\nOtávio: — Por falar nisso, minha mãe me mandou esse cartaz ontem.",
       "choices": [
         {
           "label": "Continuar",
@@ -29873,7 +29909,8 @@
         }
       ],
       "people": [
-        "luka"
+        "luka",
+        "otavio"
       ]
     },
     "c2_dorm_m_3": {
@@ -29884,7 +29921,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_m_3",
       "title": "Antes do café",
-      "text": "O celular de Luka acende com uma chamada perdida. Ele olha a tela e deixa de lado.\n\nLuka: — Minha família acha que eu já fiz amizade com a universidade inteira. Não sei como explicar que ainda me perco no prédio de aulas.",
+      "text": "Luka vira o celular para baixo. A tela ainda mostra uma chamada perdida.\n\nLuka: — Era. Minha família acha que eu já fiz amizade com a universidade inteira. Não sei como explicar que ainda me perco no prédio de aulas.\n\nOtávio: — Se serve de consolo, eu entrei na sala errada duas vezes no primeiro semestre.\n\nLuka: — Você? Sério?\n\nOtávio: — Fiquei vinte minutos numa aula de contabilidade. Tive vergonha de levantar.\n\nLuka ri baixinho, mas continua olhando para o celular.",
       "choices": [
         {
           "label": "Conversar sobre a adaptação",
@@ -29912,7 +29949,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_m_4_0",
       "title": "Antes do café",
-      "text": "Otávio: — Exatamente. Só queria que isso fosse tão simples de explicar para a minha família.",
+      "text": "Otávio: — É isso. Eu gosto do que faço, mesmo que não seja o que aparece no anúncio.\n\nLuka: — Pelo menos você sabe o que quer. Eu ainda tô tentando descobrir.\n\nOtávio: — Você tem tempo. E, por enquanto, tem um trabalho pra entregar.\n\nLuka fecha o computador ao ouvir o estômago de Otávio roncar.\n\nLuka: — Tá. Acho que encontramos um problema mais urgente.",
       "choices": [
         {
           "label": "Continuar",
@@ -29921,6 +29958,7 @@
         }
       ],
       "people": [
+        "luka",
         "otavio"
       ]
     },
@@ -29932,7 +29970,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_m_4_1",
       "title": "Antes do café",
-      "text": "Luka: — Uma sessão de terror. Sem entrevista antes do filme.",
+      "text": "Luka: — Uma sessão de terror. Sem entrevista antes do filme.\n\nOtávio: — Fechado. Mas dessa vez eu escolho. Ainda tô traumatizado com o último final que você me mostrou.\n\nLuka: — Você não entendeu a proposta.\n\nOtávio: — Eu entendi que perdi duas horas.\n\nEle pega a mochila e olha o relógio.\n\nOtávio: — Vamos continuar essa briga depois de comer?",
       "choices": [
         {
           "label": "Continuar",
@@ -29941,7 +29979,8 @@
         }
       ],
       "people": [
-        "luka"
+        "luka",
+        "otavio"
       ]
     },
     "c2_dorm_m_4": {
@@ -29952,7 +29991,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_m_4",
       "title": "Antes do café",
-      "text": "Otávio abre a janela. No pátio, funcionários penduram mais uma faixa do desafio.\n\nOtávio: — Minha mãe perguntou se eu vou aparecer na televisão. Eu preferia estar do outro lado da câmera.\n\nLuka: — Eu só queria saber se a competição atrapalha o vôlei.",
+      "text": "Otávio fica junto à janela, observando o pessoal terminar de prender a faixa.\n\nOtávio: — Minha mãe perguntou se eu vou aparecer na televisão. Eu preferia estar do outro lado da câmera. Não sei se ela entende muito essa parte.\n\nLuka: — A minha acha que eu vou disputar uma vaga nos Sete na sexta.\n\nOtávio: — E você contou que a maior preocupação da semana é entregar o trabalho de História?\n\nLuka: — Ainda não. Vou decepcionar a torcida nacional.\n\nEle encosta na mesa e olha para você.\n\nLuka: — E aí, como você tá lidando com essa semana?",
       "choices": [
         {
           "label": "Falar das expectativas",
@@ -29988,7 +30027,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_m_5_0",
       "title": "Antes do café",
-      "text": "Otávio: — Finalmente uma decisão sensata nesse quarto.\n\nVocês deixam o corredor para trás e seguem para o refeitório.",
+      "text": "Otávio: — Finalmente uma decisão sensata nesse quarto.\n\nLuka: — Eu vou fingir que não ouvi.\n\nVocês saem juntos. No caminho, Otávio aposta que Clara já está reclamando da fila, e Luka manda uma mensagem perguntando onde o pessoal está sentado. A discussão sobre o regulamento fica para depois.",
       "choices": [
         {
           "label": "Ir tomar café",
@@ -29997,6 +30036,7 @@
         }
       ],
       "people": [
+        "luka",
         "otavio"
       ]
     },
@@ -30008,7 +30048,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_m_5_1",
       "title": "Antes do café",
-      "text": "Luka: — Tá, tá. O regulamento pode esperar dez minutos.\n\nVocês deixam o corredor para trás e seguem para o refeitório.",
+      "text": "Luka: — Tá, tá. O regulamento pode esperar dez minutos.\n\nOtávio: — Olha só, um milagre antes das oito.\n\nVocês fecham a porta e seguem pelo corredor. Luka manda uma mensagem para o grupo perguntando da mesa, enquanto Otávio termina de ajeitar a alça da mochila. Quando chegam ao refeitório, procuram os amigos entre as bandejas.",
       "choices": [
         {
           "label": "Ir tomar café",
@@ -30017,7 +30057,8 @@
         }
       ],
       "people": [
-        "luka"
+        "luka",
+        "otavio"
       ]
     },
     "c2_dorm_m_5": {
@@ -30028,7 +30069,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_m_5",
       "title": "Antes do café",
-      "text": "Luka finalmente fecha o computador. Otávio procura a chave embaixo de uma pilha de papéis.\n\nOtávio: — Café? Antes que ele resolva ler os anexos em voz alta.",
+      "text": "Luka finalmente fecha o computador. Otávio apalpa os bolsos, procura a chave entre as folhas e encontra embaixo da caneca.\n\nLuka: — Você ia levar meu caderno embora junto com o roteiro.\n\nOtávio: — Ia devolver. Provavelmente.\n\nEle segura a porta, enquanto Luka ajeita a mochila no ombro.\n\nOtávio: — Café? Antes que ele resolva ler os anexos em voz alta.",
       "choices": [
         {
           "label": "Aceitar o café",
@@ -30056,7 +30097,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_f_1_0",
       "title": "Antes do café",
-      "text": "Clara: — Mais ou menos. Sonhei que a bateria tinha me seguido até a aula.",
+      "text": "Clara: — Mais ou menos. Sonhei que a bateria tinha me seguido até a aula.\n\nMaya: — Eu ouvi você reclamando até depois que eles pararam.\n\nClara: — E você com a luz acesa até tarde. Não vem.\n\nMaya ergue o livro, tentando esconder um sorriso.\n\nMaya: — Eu tinha dez páginas pra terminar. Ou achava que tinha.",
       "choices": [
         {
           "label": "Continuar",
@@ -30065,7 +30106,8 @@
         }
       ],
       "people": [
-        "clara"
+        "clara",
+        "maya"
       ]
     },
     "c2_dorm_f_1_1": {
@@ -30076,7 +30118,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_f_1_1",
       "title": "Antes do café",
-      "text": "Maya: — Pelo menos pagariam pelo transtorno.\n\nClara: — Gostei da ideia.",
+      "text": "Maya: — Pelo menos pagariam pelo transtorno.\n\nClara: — Gostei. Você vende ingresso, {NOME} cuida da fila e eu faço a crítica musical.\n\nMaya: — Só não me pede pra ficar acordada até duas outra vez.\n\nClara aponta para o livro no colo dela.\n\nClara: — Ah, claro. A pessoa que ficou lendo até eu dormir.",
       "choices": [
         {
           "label": "Continuar",
@@ -30085,6 +30127,7 @@
         }
       ],
       "people": [
+        "clara",
         "maya"
       ]
     },
@@ -30096,7 +30139,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_f_1",
       "title": "Antes do café",
-      "text": "Clara tira um fone do ouvido e aponta para a parede.\n\nClara: — O quarto ao lado decidiu que domingo às duas da manhã era horário de ensaio. Eu respeito a arte, mas pelo amor de Deus.\n\nMaya: — Você bateu na parede com um travesseiro.",
+      "text": "Clara tira um fone do ouvido e aponta para a parede. Maya está encostada na cabeceira, com um livro aberto no colo.\n\nClara: — O quarto ao lado decidiu que domingo às duas da manhã era horário de ensaio. Eu respeito a arte, mas pelo amor de Deus.\n\nMaya: — Você bateu na parede com um travesseiro.\n\nClara: — Era um protesto pacífico.\n\nMaya: — E completamente inaudível.\n\nClara olha para você, esperando apoio.",
       "choices": [
         {
           "label": "Perguntar se conseguiu dormir",
@@ -30124,7 +30167,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_f_2_0",
       "title": "Antes do café",
-      "text": "Maya: — Gostei. Às vezes é divertido ficar irritada com personagens que nem existem.",
+      "text": "Maya: — Gostei. Às vezes é divertido ficar irritada com personagens que nem existem.\n\nClara: — Eu fico irritada com gente de verdade. Bem mais econômico.\n\nMaya: — Inclusive, você viu meu marcador azul?\n\nClara olha para a cadeira coberta de roupas.\n\nClara: — Existe uma chance de ele estar ali. Uma chance pequena.",
       "choices": [
         {
           "label": "Continuar",
@@ -30133,6 +30176,7 @@
         }
       ],
       "people": [
+        "clara",
         "maya"
       ]
     },
@@ -30144,7 +30188,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_f_2_1",
       "title": "Antes do café",
-      "text": "Clara: — Eu ia querer meu domingo de volta.\n\nMaya: — Justo.",
+      "text": "Clara: — Eu ia querer meu domingo de volta.\n\nMaya: — Justo. Mas teve uma cena no final que salvou o livro inteiro.\n\nEla tenta colocar o volume na mochila e percebe que perdeu outro marcador.\n\nMaya: — Clara, você não viu o azul, né?\n\nClara encara a pilha na cadeira.\n\nClara: — Não posso depor contra mim mesma.",
       "choices": [
         {
           "label": "Continuar",
@@ -30153,7 +30197,8 @@
         }
       ],
       "people": [
-        "clara"
+        "clara",
+        "maya"
       ]
     },
     "c2_dorm_f_2": {
@@ -30164,7 +30209,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_f_2",
       "title": "Antes do café",
-      "text": "Maya fecha um livro com um marcador torto.\n\nMaya: — Terminei ontem. A autora levou trezentas páginas para resolver uma coisa que uma conversa teria resolvido.\n\nClara: — Literatura de terror, então.",
+      "text": "Maya fecha o livro com um marcador torto.\n\nMaya: — Terminei ontem. A autora levou trezentas páginas pra resolver uma coisa que uma conversa teria resolvido.\n\nClara: — Literatura de terror, então.\n\nMaya: — Romance. O que não exclui a possibilidade de terror.\n\nClara: — Você ficou brava com eles, mas leu até o fim.\n\nMaya: — É justamente esse o problema.\n\nEla estende a capa para você.",
       "choices": [
         {
           "label": "Perguntar sobre o livro",
@@ -30200,7 +30245,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_f_3_0",
       "title": "Antes do café",
-      "text": "Maya: — Ótimo. Não quero transformar o quarto num tribunal por causa de uma meia.",
+      "text": "Maya: — Ótimo. Não quero transformar o quarto num tribunal por causa de uma meia.\n\nClara: — Tá bom. Minha metade fica longe dos seus livros. Prometo tentar.\n\nMaya: — Já é um começo.\n\nClara começa a recolher as roupas enquanto o celular de Maya acende.\n\nClara: — Mensagem de casa?",
       "choices": [
         {
           "label": "Continuar",
@@ -30209,6 +30254,7 @@
         }
       ],
       "people": [
+        "clara",
         "maya"
       ]
     },
@@ -30220,7 +30266,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_f_3_1",
       "title": "Antes do café",
-      "text": "Clara: — Finalmente uma promoção em Godolkin que eu mereci.",
+      "text": "Clara: — Finalmente uma promoção em Godolkin que eu mereci.\n\nMaya: — Então avisa a nova funcionária que ela tem até hoje à noite pra desocupar o cargo.\n\nClara recolhe duas camisetas, rindo, e entrega o marcador azul que estava embaixo delas.\n\nO celular de Maya acende. Ela olha a notificação e suspira.\n\nClara: — Ih. O que foi?",
       "choices": [
         {
           "label": "Continuar",
@@ -30229,7 +30275,8 @@
         }
       ],
       "people": [
-        "clara"
+        "clara",
+        "maya"
       ]
     },
     "c2_dorm_f_3": {
@@ -30240,7 +30287,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_f_3",
       "title": "Antes do café",
-      "text": "Uma pilha de roupas ocupa a cadeira de Clara. Maya segura uma meia perdida.\n\nMaya: — Isso é seu?\n\nClara: — Se estiver limpa, sim.\n\nMaya: — Eu sinto falta de saber onde estão as minhas coisas.",
+      "text": "Maya se aproxima da cadeira, afasta uma camiseta e encontra uma meia perdida. Clara tira os fones do caminho.\n\nMaya: — Isso é seu?\n\nClara: — Se estiver limpa, sim.\n\nMaya: — Eu sinto falta de saber onde estão minhas coisas. Hoje procurei o carregador na estante de livros.\n\nClara: — Tá, essa foi minha culpa. Eu devolvi no lugar errado.\n\nEla pega o carregador e oferece a Maya.\n\nMaya: — O que a gente faz com essa cadeira, {NOME}?",
       "choices": [
         {
           "label": "Conversar sobre a rotina",
@@ -30268,7 +30315,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_f_4_0",
       "title": "Antes do café",
-      "text": "Maya: — Sim. É estranho como uma pergunta simples pode dar tanto trabalho.",
+      "text": "Maya: — Sim. É estranho como uma pergunta simples pode dar tanto trabalho.\n\nClara: — Se quiser, pode dizer que dividiu quarto com uma pessoa incrível. Não precisa dar detalhes.\n\nMaya: — Eu vou dizer que a pessoa incrível finalmente recolheu as roupas.\n\nClara aponta para o relógio.\n\nClara: — E agora essa pessoa incrível quer café.",
       "choices": [
         {
           "label": "Continuar",
@@ -30277,6 +30324,7 @@
         }
       ],
       "people": [
+        "clara",
         "maya"
       ]
     },
@@ -30288,7 +30336,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_f_4_1",
       "title": "Antes do café",
-      "text": "Clara: — Dormir. Depois talvez música. Nessa ordem.",
+      "text": "Clara: — Dormir. Depois talvez música. Nessa ordem.\n\nMaya: — Eu quero um sábado sem ficar olhando o relógio enquanto leio.\n\nClara: — Tá vendo? Temos sonhos modestos.\n\nMaya dá uma olhada no horário e guarda o celular.\n\nMaya: — Por enquanto, nosso sonho mais próximo é chegar ao café antes da fila.",
       "choices": [
         {
           "label": "Continuar",
@@ -30297,7 +30345,8 @@
         }
       ],
       "people": [
-        "clara"
+        "clara",
+        "maya"
       ]
     },
     "c2_dorm_f_4": {
@@ -30308,7 +30357,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_f_4",
       "title": "Antes do café",
-      "text": "Maya olha pela janela para os cartazes da competição.\n\nMaya: — Minha família pergunta como estão as aulas. Eu nunca sei o que contar sem parecer que estou reclamando.\n\nClara: — A minha mãe recebe a versão resumida. O resto fica comigo.",
+      "text": "Maya pega o celular e se senta na beirada da cama.\n\nMaya: — Minha família pergunta como estão as aulas. Nunca sei o que contar sem parecer que tô reclamando.\n\nClara: — A minha mãe recebe a versão resumida. O resto fica comigo.\n\nMaya: — Você nunca tem vontade de contar tudo?\n\nClara: — Tenho. Aí lembro que ela vai se preocupar e acabo mandando uma foto do almoço.\n\nMaya olha para você.\n\nMaya: — É estranho, né? Parece que a gente tem que estar feliz o tempo todo porque conseguiu entrar aqui.",
       "choices": [
         {
           "label": "Compartilhar a dificuldade",
@@ -30344,7 +30393,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_f_5_0",
       "title": "Antes do café",
-      "text": "Clara: — Muito engraçado. Anda logo.\n\nVocês deixam o corredor para trás e seguem para o refeitório.",
+      "text": "Clara: — Muito engraçado. Anda logo.\n\nMaya: — Vou mandar mensagem pro Luka. Talvez ele já esteja lá.\n\nVocês saem juntos, e Clara se oferece para escolher a mesa mais distante do telão. Maya lembra que precisam encontrar Otávio também. O corredor vai ficando mais movimentado conforme vocês se aproximam do refeitório.",
       "choices": [
         {
           "label": "Ir tomar café",
@@ -30353,7 +30402,8 @@
         }
       ],
       "people": [
-        "clara"
+        "clara",
+        "maya"
       ]
     },
     "c2_dorm_f_5_1": {
@@ -30364,7 +30414,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_f_5_1",
       "title": "Antes do café",
-      "text": "Maya: — Dá sim. E o Luka provavelmente já guardou uma mesa.\n\nVocês deixam o corredor para trás e seguem para o refeitório.",
+      "text": "Maya: — Dá sim. Vou ver se o Luka já guardou lugar.\n\nClara: — Se ele estiver lendo regulamento em voz alta, eu sento em outra mesa.\n\nMaya: — Você fala isso toda vez.\n\nVocês fecham a porta e seguem juntos para o refeitório, procurando os outros amigos.",
       "choices": [
         {
           "label": "Ir tomar café",
@@ -30373,6 +30423,7 @@
         }
       ],
       "people": [
+        "clara",
         "maya"
       ]
     },
@@ -30384,7 +30435,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_f_5",
       "title": "Antes do café",
-      "text": "Clara pega a mochila. Maya confere se guardou o livro.\n\nClara: — Se a gente perder o café por causa de um cartaz da Vought, eu vou ficar insuportável.\n\nMaya: — Mais?",
+      "text": "Clara pega a mochila. Maya confere se guardou o livro e o marcador que recuperou.\n\nClara: — Se a gente perder o café por causa de um cartaz da Vought, eu vou ficar insuportável.\n\nMaya: — Mais?\n\nClara: — Você tá muito engraçada hoje. Vamos, {NOME}?\n\nMaya segura a porta e espera vocês.",
       "choices": [
         {
           "label": "Ir tomar café",
@@ -30412,7 +30463,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_i_1_0",
       "title": "Antes do café",
-      "text": "Luka: — História. Eu escrevo demais, aparentemente.",
+      "text": "Luka: — História. Eu escrevo demais, aparentemente.\n\nVocê o ajuda a equilibrar a caneca enquanto ele guarda o notebook. A porta mais adiante se abre e Otávio aparece com um fichário debaixo do braço.\n\nOtávio: — O que aconteceu? Reunião antes do café?\n\nLuka: — Tô tentando descobrir como escrever menos.\n\nOtávio: — Eu tô tentando escrever alguma coisa. A gente podia trocar de problema.",
       "choices": [
         {
           "label": "Continuar",
@@ -30421,7 +30472,8 @@
         }
       ],
       "people": [
-        "luka"
+        "luka",
+        "otavio"
       ]
     },
     "c2_dorm_i_1_1": {
@@ -30432,7 +30484,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_i_1_1",
       "title": "Antes do café",
-      "text": "Luka: — Não coloca isso na lista, por favor.",
+      "text": "Luka: — Não coloca isso na lista, por favor.\n\nEle dobra a folha, finalmente desistindo de conferir os horários. Otávio aparece no corredor com um fichário.\n\nOtávio: — Vocês tão de saída? Eu preciso comer alguma coisa antes de voltar pro roteiro.\n\nLuka: — Aparentemente o problema dessa universidade é que ninguém sabe parar de trabalhar.",
       "choices": [
         {
           "label": "Continuar",
@@ -30441,7 +30493,8 @@
         }
       ],
       "people": [
-        "luka"
+        "luka",
+        "otavio"
       ]
     },
     "c2_dorm_i_1": {
@@ -30452,7 +30505,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_i_1",
       "title": "Antes do café",
-      "text": "O quarto está silencioso. No corredor, você encontra Luka tentando equilibrar uma caneca e o notebook.\n\nLuka: — Minha lista de tarefas virou uma tarefa.",
+      "text": "Você termina de se arrumar no quarto silencioso e sai para o corredor. Luka tenta equilibrar uma caneca e o notebook enquanto confere uma folha.\n\nLuka: — Minha lista de tarefas virou uma tarefa.\n\nEle encosta no batente, aliviado por encontrar alguém conhecido.\n\nLuka: — Você já se acostumou com essa quantidade de trabalho ou eu que tô fazendo alguma coisa errada?",
       "choices": [
         {
           "label": "Perguntar sobre as aulas",
@@ -30468,10 +30521,7 @@
         }
       ],
       "people": [
-        "clara",
-        "maya",
-        "luka",
-        "otavio"
+        "luka"
       ]
     },
     "c2_dorm_i_2_0": {
@@ -30482,7 +30532,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_i_2_0",
       "title": "Antes do café",
-      "text": "Otávio: — Devagar. Mas achei uma cena que vale a pena manter.",
+      "text": "Otávio: — Devagar. Mas achei uma cena que vale a pena manter.\n\nLuka: — Quando terminar, eu quero ver.\n\nOtávio: — Desde que não venha com uma lista de quarenta correções.\n\nVocês começam a andar e encontram Clara perto dos sofás da área comum, mexendo no fone.\n\nClara: — Eu sabia que era a voz de vocês. Dá pra ouvir a discussão daqui.",
       "choices": [
         {
           "label": "Continuar",
@@ -30491,7 +30541,9 @@
         }
       ],
       "people": [
-        "otavio"
+        "luka",
+        "otavio",
+        "clara"
       ]
     },
     "c2_dorm_i_2_1": {
@@ -30502,7 +30554,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_i_2_1",
       "title": "Antes do café",
-      "text": "Otávio: — Finalmente alguém que entende minhas prioridades.",
+      "text": "Otávio: — Finalmente alguém que entende minhas prioridades.\n\nLuka: — A minha prioridade é não derrubar essa caneca.\n\nVocês seguem até a área comum. Clara tira um fone ao ver os três se aproximarem.\n\nClara: — Vocês tão indo comer ou fundaram um clube de reclamação no corredor?\n\nOtávio: — Os dois, se der tempo.",
       "choices": [
         {
           "label": "Continuar",
@@ -30511,7 +30563,9 @@
         }
       ],
       "people": [
-        "otavio"
+        "luka",
+        "otavio",
+        "clara"
       ]
     },
     "c2_dorm_i_2": {
@@ -30522,7 +30576,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_i_2",
       "title": "Antes do café",
-      "text": "Otávio aparece no corredor com um fichário debaixo do braço.\n\nOtávio: — Esqueci de comer ontem enquanto mexia no roteiro. Hoje a prioridade é café.",
+      "text": "Otávio se junta a vocês e aperta o fichário contra o peito quando Luka tenta ler o título.\n\nOtávio: — Esqueci de comer direito ontem enquanto mexia no roteiro. Hoje a prioridade é café.\n\nLuka: — Você conseguiu resolver aquela cena?\n\nOtávio: — Encontrei um começo. Agora falta o resto.\n\nLuka: — Ah, só o resto.\n\nOtávio olha para você, rindo da própria situação.",
       "choices": [
         {
           "label": "Perguntar sobre o projeto",
@@ -30546,8 +30600,6 @@
         }
       ],
       "people": [
-        "clara",
-        "maya",
         "luka",
         "otavio"
       ]
@@ -30560,7 +30612,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_i_3_0",
       "title": "Antes do café",
-      "text": "Clara: — Exato. Nem o café escapou da propaganda.",
+      "text": "Clara: — Exato. Nem o café escapou da propaganda.\n\nLuka: — Pelo menos ninguém colocou nota na comida ainda.\n\nOtávio: — Não desafia a Vought.\n\nMaya chega à área comum com um livro na mão e percebe o assunto.\n\nMaya: — Já começaram a discutir o ranking? Eu saí do quarto há dois minutos.",
       "choices": [
         {
           "label": "Continuar",
@@ -30569,7 +30621,10 @@
         }
       ],
       "people": [
-        "clara"
+        "luka",
+        "otavio",
+        "clara",
+        "maya"
       ]
     },
     "c2_dorm_i_3_1": {
@@ -30580,7 +30635,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_i_3_1",
       "title": "Antes do café",
-      "text": "Clara: — Consegui ouvir música sem ouvir meu nome no alto-falante. Vitória.",
+      "text": "Clara: — Consegui ouvir música sem ouvir meu nome no alto-falante. Vitória.\n\nOtávio: — Que sorte. Eu passei o domingo com o vizinho tocando trompete.\n\nClara: — Me passa o número do quarto. Tenho críticas.\n\nLuka ri. Maya aparece com um livro na mão, procurando o grupo.\n\nMaya: — O que eu perdi?\n\nClara: — Uma conversa sobre a importância de ter silêncio.",
       "choices": [
         {
           "label": "Continuar",
@@ -30589,7 +30644,10 @@
         }
       ],
       "people": [
-        "clara"
+        "luka",
+        "otavio",
+        "clara",
+        "maya"
       ]
     },
     "c2_dorm_i_3": {
@@ -30600,7 +30658,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_i_3",
       "title": "Antes do café",
-      "text": "Na área comum, Clara está com um fone pendurado no pescoço.\n\nClara: — Se mais alguém perguntar se eu tô preparada pra sexta, vou responder que não tô nem preparada pra segunda.",
+      "text": "Clara ajeita o fone no pescoço e se levanta do sofá. Otávio mostra o fichário como prova do motivo da conversa.\n\nClara: — Se mais alguém perguntar se eu tô preparada pra sexta, vou responder que não tô nem preparada pra segunda.\n\nLuka: — Tecnicamente, a preparação começa hoje.\n\nClara: — Obrigada, folheto ambulante.\n\nOtávio: — Eu ofereço uma solução revolucionária: café e cinco minutos sem falar da competição.",
       "choices": [
         {
           "label": "Comentar sobre a pressão",
@@ -30616,10 +30674,9 @@
         }
       ],
       "people": [
-        "clara",
-        "maya",
         "luka",
-        "otavio"
+        "otavio",
+        "clara"
       ]
     },
     "c2_dorm_i_4_0": {
@@ -30630,7 +30687,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_i_4_0",
       "title": "Antes do café",
-      "text": "Maya: — Um romance. A protagonista é teimosa demais, mas estou gostando.",
+      "text": "Maya: — Um romance. A protagonista é teimosa demais, mas tô gostando.\n\nClara: — Você diz isso de todos os livros que termina.\n\nMaya: — Porque geralmente são teimosas. Não quer dizer que eu não goste delas.\n\nOtávio aponta para o relógio perto da porta.\n\nOtávio: — Antes de discutir o final, vamos garantir que ainda tem café?",
       "choices": [
         {
           "label": "Continuar",
@@ -30639,7 +30696,10 @@
         }
       ],
       "people": [
-        "maya"
+        "clara",
+        "maya",
+        "luka",
+        "otavio"
       ]
     },
     "c2_dorm_i_4_1": {
@@ -30650,7 +30710,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_i_4_1",
       "title": "Antes do café",
-      "text": "Maya: — Tem. Só não conta para metade do campus.",
+      "text": "Maya: — Tem. Só não conta pra metade do campus.\n\nLuka: — Justo. Até eu tô precisando de um lugar pra terminar História.\n\nClara: — O refúgio secreto durou cinco segundos.\n\nMaya: — Vocês podem ir. Só sem falar alto.\n\nOtávio observa o relógio e abre a porta da área comum.\n\nOtávio: — A gente ainda consegue chegar antes da fila.",
       "choices": [
         {
           "label": "Continuar",
@@ -30659,7 +30719,10 @@
         }
       ],
       "people": [
-        "maya"
+        "clara",
+        "maya",
+        "luka",
+        "otavio"
       ]
     },
     "c2_dorm_i_4": {
@@ -30670,7 +30733,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_i_4",
       "title": "Antes do café",
-      "text": "Maya se aproxima com um livro na mão.\n\nMaya: — A biblioteca vai abrir mais cedo. Achei um lugar bom para ler sem o pessoal das câmeras.",
+      "text": "Maya se junta à roda e mostra o livro que carrega.\n\nMaya: — A biblioteca vai abrir mais cedo. Achei um lugar bom pra ler sem o pessoal das câmeras.\n\nOtávio: — Posso ir escrever lá ou preciso apresentar carteirinha do clube de leitura?\n\nMaya: — Pode, se não resolver filmar tudo.\n\nClara: — Um lugar sem câmera e sem trompete. Parece mentira.\n\nLuka olha para a capa, curioso.",
       "choices": [
         {
           "label": "Perguntar sobre a leitura",
@@ -30708,7 +30771,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_i_5_0",
       "title": "Antes do café",
-      "text": "Otávio: — Essa é a atitude.\n\nVocês deixam o corredor para trás e seguem para o refeitório.",
+      "text": "Otávio: — Essa é a atitude.\n\nClara: — Vamos, antes que o Luka faça uma tabela pra escolher a mesa.\n\nLuka: — Eu já guardei a lista!\n\nVocês atravessam o corredor juntos e vão até o refeitório. Mesmo morando em quartos separados, o grupo encontra um jeito de começar a manhã na mesma mesa.",
       "choices": [
         {
           "label": "Ir tomar café",
@@ -30717,6 +30780,9 @@
         }
       ],
       "people": [
+        "clara",
+        "maya",
+        "luka",
         "otavio"
       ]
     },
@@ -30728,7 +30794,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_i_5_1",
       "title": "Antes do café",
-      "text": "Clara: — Uma longe do telão, por favor.\n\nVocês deixam o corredor para trás e seguem para o refeitório.",
+      "text": "Clara: — Uma longe do telão, por favor.\n\nMaya: — Combinado. Vamos ver se os outros chegaram.\n\nLuka manda a mensagem, e Otávio segue com vocês pela saída. O cheiro do café chega antes que consigam ver o refeitório.",
       "choices": [
         {
           "label": "Ir tomar café",
@@ -30737,7 +30803,10 @@
         }
       ],
       "people": [
-        "clara"
+        "clara",
+        "maya",
+        "luka",
+        "otavio"
       ]
     },
     "c2_dorm_i_5": {
@@ -30748,7 +30817,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_dorm_i_5",
       "title": "Antes do café",
-      "text": "O relógio do corredor marca quase oito. Otávio segura a porta.\n\nOtávio: — Vamos? Se a gente continuar aqui, vão servir almoço no lugar do café.",
+      "text": "Otávio segura a porta enquanto Luka guarda a lista e Maya fecha o livro. Clara estica os braços, finalmente pronta para sair.\n\nOtávio: — Vamos? Se continuar aqui, vão servir almoço no lugar do café.\n\nClara: — Só quero uma mesa longe da televisão.\n\nMaya: — E espaço pra cinco pessoas.\n\nLuka: — Eu mando mensagem pra Sofia e Enzo. Talvez estejam lá também.\n\nEles esperam você antes de seguir.",
       "choices": [
         {
           "label": "Ir com os amigos",
@@ -30772,13 +30841,13 @@
     },
     "c2_breakfast_plan": {
       "stage": "REFEITÓRIO",
-      "time": "Seg · 07:45",
+      "time": "Seg · 08:10",
       "place": "food",
       "chapterId": "cap2",
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_breakfast_plan",
       "title": "Antes da apresentação",
-      "text": "Luka vira o celular para Maya.\n\nLuka: — A biblioteca abre às oito. Tem boletins de todos os semestres.\n\nMaya: — A Eleanor trabalha lá desde antes de eu chegar. Talvez ela lembre de alguma coisa.\n\nOtávio: — Temos uma hora até a apresentação. Dá pra passar lá e chegar sem correr.\n\nClara: — Eu guardo lugar na arena. Não me façam explicar isso pro Brinker.",
+      "text": "Luka vira o celular para Maya e aponta o horário de funcionamento da biblioteca.\n\nLuka: — Tem boletins de todos os semestres. Se o Nicolas competiu, pode estar lá.\n\nMaya: — A Eleanor trabalha lá desde antes de eu chegar. Talvez ela lembre de alguma coisa.\n\nOtávio: — Ainda temos um tempinho até a apresentação. Dá pra passar lá e chegar sem correr.\n\nClara: — Eu guardo lugar na arena. Não me façam explicar isso pro Brinker.\n\nMaya: — Então, {NOME}? A gente começa pelos boletins ou pergunta pra Eleanor?",
       "choices": [
         {
           "label": "Concordar em consultar os boletins",
@@ -30805,7 +30874,7 @@
     },
     "c2_breakfast_walk": {
       "stage": "REFEITÓRIO",
-      "time": "Seg · 07:45",
+      "time": "Seg · 08:10",
       "place": "food",
       "chapterId": "cap2",
       "chapterTitle": "Capítulo II — O preço de subir",
@@ -30821,7 +30890,9 @@
       ],
       "people": [
         "luka",
-        "maya"
+        "maya",
+        "clara",
+        "otavio"
       ]
     },
     "c2_maya_debate_a": {
@@ -31247,7 +31318,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_shared_a",
       "title": "Nem tudo é ranking",
-      "text": "Luka: — Exatamente.\n\nMatteo: — Eu não disse que era perfeito. Só que vocês falam como se ninguém aqui pudesse gostar do que faz.\n\nClara: — A gente tem motivos pra desconfiar, Matteo.\n\nMaya: — Talvez dê pra gostar de uma oportunidade e ainda querer que as coisas sejam diferentes.\n\nOtávio passa a cesta de pão para Clara.\n\nOtávio: — Antes que alguém faça um discurso, come.",
+      "text": "Luka: — Exatamente.\n\nMatteo: — Eu não disse que era perfeito. Só que vocês falam como se ninguém aqui pudesse gostar do que faz.\n\nClara: — A gente tem motivos pra desconfiar, Matteo.\n\nMaya: — Acho que dá pra gostar de uma oportunidade e ainda querer que as coisas sejam diferentes.\n\nMatteo: — É isso que eu tô tentando dizer.\n\nClara não responde. Otávio passa a cesta de pão para ela, esperando a tensão diminuir.",
       "choices": [
         {
           "label": "Continuar o almoço",
@@ -31272,7 +31343,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_shared_b",
       "title": "Nem tudo é ranking",
-      "text": "Matteo encosta a bandeja na mesa.\n\nMatteo: — Valeu. Era só isso.\n\nClara: — Não confunde isso com a gente ter esquecido o resto, tá?\n\nLuka: — Os critérios continuam sendo uma questão.\n\nMaya: — Talvez dê pra gostar de uma oportunidade e ainda querer que as coisas sejam diferentes.\n\nOtávio passa a cesta de pão para Clara.\n\nOtávio: — Antes que alguém faça um discurso, come.",
+      "text": "Matteo encosta a bandeja na mesa.\n\nMatteo: — Valeu. Era só isso.\n\nClara: — Não confunde isso com a gente ter esquecido o resto, tá?\n\nLuka: — Os critérios continuam sendo uma questão.\n\nZoe: — Dá pra reconhecer o esforço dele sem concordar com a classificação.\n\nClara: — Eu sei, Zoe.\n\nOtávio percebe que Clara ainda está incomodada e passa a cesta de pão, sem insistir no assunto.",
       "choices": [
         {
           "label": "Continuar o almoço",
@@ -31297,7 +31368,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_shared_c",
       "title": "Nem tudo é ranking",
-      "text": "Zoe: — Algumas, sim. Mas a Vivian só falou de campanha de casal comigo. Eu tenho um portfólio.\n\nMatteo: — Achei que você gostasse da campanha.\n\nZoe: — Eu gosto. Não quero que seja a única coisa que sabem sobre mim.\n\nMaya: — Talvez dê pra gostar de uma oportunidade e ainda querer que as coisas sejam diferentes.\n\nOtávio passa a cesta de pão para Clara.\n\nOtávio: — Antes que alguém faça um discurso, come.",
+      "text": "Zoe: — Algumas, sim. Mas a Vivian só falou de campanha de casal comigo. Eu tenho um portfólio.\n\nMatteo: — Achei que você gostasse da campanha.\n\nZoe: — Eu gosto. Não quero que seja a única coisa que sabem sobre mim.\n\nMaya: — Faz sentido. Tem uma diferença entre gostar da campanha e querer construir algo seu.\n\nMatteo olha para Zoe, pensando na resposta. Clara observa os dois sem comentar. Otávio empurra a cesta de pão para o centro da mesa.",
       "choices": [
         {
           "label": "Continuar o almoço",
@@ -31322,7 +31393,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_shared_end",
       "title": "O resto da tarde",
-      "text": "A conversa muda para os clubes. Matteo reclama que Brenda não deixa ninguém escolher nome de sobremesa. Zoe pergunta a Maya se o clube de literatura aceita projetos de fotografia. Clara continua reservada, mas escuta.\n\nMatteo: — Tenho reunião daqui a pouco. Até sexta.\n\nZoe: — Se alguém quiser ver as fotos, vou estar no estúdio amanhã.\n\nLuka espera os dois se afastarem.\n\nLuka: — Continuo achando ele impossível.\n\nClara: — Bem-vindo ao clube.\n\nMaya: — Pelo menos não jogaram uma bandeja um no outro.\n\nVocês recolhem as coisas e se separam para o período livre.",
+      "text": "Otávio empurra o copo para o lado e olha para Matteo.\n\nOtávio: — Mudando de assunto antes que alguém jogue uma bandeja: como tá o clube de culinária?\n\nMatteo: — A Brenda não deixa eu escolher nem o nome de uma sobremesa.\n\nClara: — Pela primeira vez hoje, concordo com a Brenda.\n\nMatteo: — Você nem ouviu o nome!\n\nZoe ri e pega o celular para mostrar a Maya uma foto do pátio.\n\nZoe: — Vocês aceitam projetos de fotografia no clube de literatura? Tô pensando em misturar texto e imagem.\n\nMaya: — Acho que sim. Posso perguntar pra coordenadora.\n\nLuka continua mexendo na comida, mas olha a foto por cima do ombro de Maya.\n\nLuka: — Essa ficou boa. Onde você tirou?\n\nZoe: — Perto da biblioteca. Sem ninguém da campanha atrás de mim, graças a Deus.\n\nO celular de Matteo vibra. Ele olha o horário e recolhe a bandeja.\n\nMatteo: — Tenho reunião daqui a pouco. Até sexta.\n\nZoe: — Se alguém quiser ver as outras fotos, vou estar no estúdio amanhã.\n\nLuka espera os dois se afastarem.\n\nLuka: — Continuo achando ele impossível.\n\nClara: — Bem-vindo ao clube.\n\nMaya: — Pelo menos a gente conseguiu falar de outra coisa por cinco minutos.\n\nOtávio: — Eu considero uma vitória. Agora, quem tem aula e quem tá livre?\n\nVocês conferem a agenda, recolhem as bandejas e se despedem. Os clubes estarão abertos durante a tarde.",
       "choices": [
         {
           "label": "Sair do refeitório",

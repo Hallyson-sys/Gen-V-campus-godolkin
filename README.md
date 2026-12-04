@@ -1,3 +1,9 @@
+# V0.20.1 — Conversas conectadas
+
+- Reescrita das três rotas de dormitório: cinco escolhas por rota, reações dos colegas e transições causais entre assuntos.
+- Revisão do café, almoço compartilhado, encontros livres e passagens entre inscrições e aulas.
+- IDs, destinos, efeitos e condições das escolhas preservados.
+
 # V0.20.0 — Revisão estrutural do Capítulo II
 
 - 717 cenas totais, 101 novas; 159 cenas anteriores do Capítulo II alteradas. Prólogo e Capítulo I intactos.
