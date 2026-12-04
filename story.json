@@ -20082,7 +20082,7 @@
       "place": "arcade",
       "id": "c1_act_clara_flirt",
       "title": "Lado B · Uma possibilidade",
-      "text": "A aproximação de {NOME} surge durante a conversa sobre música, sem interromper o assunto. Clara percebe que o elogio se refere à sua personalidade, não à posição no ranking.",
+      "text": "Entre um comentário sobre a apresentação e outro sobre a banda, você deixa escapar que a companhia de Clara tem chamado sua atenção de um jeito diferente. Ela para de mexer na folha do repertório e ergue o olhar, percebendo que aquilo já não é só conversa sobre música.",
       "choices": [
         {
           "label": "Comentar sobre o estilo musical da apresentação",
@@ -20115,14 +20115,14 @@
             "key": "c1_recip_clara",
             "value": "aberto"
           },
-          "text": "Clara recebe o elogio com humor e uma expressão de surpresa. O comentário sobre seu jeito, e não sobre o ranking, parece ter despertado curiosidade. Ela rabisca mais uma sugestão de música na folha antes de voltar ao ensaio."
+          "text": "Clara arqueia a sobrancelha, surpresa, mas o canto da boca entrega um sorriso breve.\n\nClara: — Tá... isso eu realmente não esperava. Ainda bem que você falou de mim, e não daquela droga de ranking.\n\nEla apoia a palheta na mesa, menos na defensiva do que antes, e continua a conversa como se testasse até onde pode confiar nesse novo clima."
         },
         {
           "equals": {
             "key": "c1_recip_clara",
             "value": "neutro"
           },
-          "text": "Clara entende a intenção, mas deixa claro que prefere a amizade neste momento. Ela não abandona a conversa: vira a folha do repertório e mostra as sugestões que ainda estão em discussão."
+          "text": "Clara entende a intenção antes mesmo de você terminar. Ela não debocha, nem corta o assunto com frieza; só responde com a honestidade seca que já virou marca dela.\n\nClara: — Você é legal. Só não quero fingir que sinto mais do que sinto agora.\n\nMesmo assim, ela puxa a folha do repertório de volta para o meio entre vocês, deixando claro que a conversa não acabou ali."
         }
       ]
     },
@@ -20139,7 +20139,7 @@
       "place": "arena",
       "id": "c1_act_luka_flirt",
       "title": "Fora da estratégia · Uma possibilidade",
-      "text": "A brincadeira sobre os filmes dá espaço para {NOME} sinalizar interesse por Luka. Ele percebe a intenção e leva um instante para decidir como responder.",
+      "text": "No meio da brincadeira sobre filmes e estratégias, você muda um pouco o tom da conversa e deixa Luka perceber que seu interesse vai além da amizade. Ele pisca, pego de surpresa, e segura o sorriso como quem ainda está decidindo o que fazer com a informação.",
       "choices": [
         {
           "label": "Falar sobre filmes com reviravoltas",
@@ -20172,14 +20172,14 @@
             "key": "c1_recip_luka",
             "value": "aberto"
           },
-          "text": "Luka percebe a intenção e reage com bom humor. A aproximação desperta curiosidade nele, mas a sessão de cinema continua sendo um programa do grupo. Ele tira uma das opções de filme da lista e reconsidera a escolha."
+          "text": "Luka solta um riso curto, mais surpreso do que desconfortável.\n\nLuka: — Então era isso? Confesso que eu estava começando a suspeitar.\n\nEle balança a cabeça, divertido, e volta a encarar a lista de filmes com um cuidado novo, como se a conversa tivesse ganhado outra camada sem deixar de ser leve."
         },
         {
           "equals": {
             "key": "c1_recip_luka",
             "value": "neutro"
           },
-          "text": "Luka prefere manter a amizade. Passado o breve momento de surpresa, ele retoma a discussão sobre os filmes; Enzo ainda está tentando decidir se a sessão terá direito a pipoca."
+          "text": "Luka entende a mudança de clima, mas prefere não empurrar isso para um lugar romântico agora.\n\nLuka: — Eu gosto de conversar com você. Só acho melhor deixar as coisas respirarem antes de complicar tudo.\n\nO jeito dele continua gentil, e a conversa segue por outro caminho, sem constrangimento."
         }
       ]
     },
@@ -20194,7 +20194,7 @@
       "place": "library",
       "id": "c1_act_maya_flirt",
       "title": "Entre páginas · Uma possibilidade",
-      "text": "O assunto da literatura permite que {NOME} manifeste um interesse afetivo de forma discreta. Maya considera a intenção antes de dar qualquer significado à aproximação.",
+      "text": "A conversa sobre livros vai ficando mais íntima sem você perceber. Em algum ponto, o comentário que sai já não fala só de histórias: ele deixa claro que Maya também tem despertado sua curiosidade de um jeito mais pessoal. Ela fecha o livro devagar e pensa antes de responder.",
       "choices": [
         {
           "label": "Conversar sobre os personagens da coletânea",
@@ -20227,14 +20227,14 @@
             "key": "c1_recip_maya",
             "value": "aberto"
           },
-          "text": "Maya recebe a aproximação com consideração. O interesse despertado não a faz abandonar sua reserva habitual: ela guarda os rascunhos pessoais e continua conversando sobre os livros que pretende ler."
+          "text": "Maya observa você por um instante em silêncio, como se pesasse cada palavra antes de deixá-la existir entre vocês.\n\nMaya: — Eu percebi. E... não achei ruim. Só gosto de entender o que estou sentindo antes de transformar isso em alguma coisa.\n\nEla segura o livro contra o peito por um segundo, depois o apoia de novo na mesa e continua a conversa com uma delicadeza mais evidente."
         },
         {
           "equals": {
             "key": "c1_recip_maya",
             "value": "neutro"
           },
-          "text": "Maya reconhece a intenção e prefere manter a amizade. Ela não precisa justificar a escolha; volta a discutir a coletânea e separa uma lista de leituras do clube."
+          "text": "Maya percebe a intenção e a recebe com cuidado, mas não tenta corresponder a algo que ainda não sente da mesma forma.\n\nMaya: — Obrigada por ser sincero. Eu só prefiro não apressar esse tipo de coisa.\n\nA resposta não fecha a porta; apenas devolve a conversa para um terreno mais seguro, onde os dois ainda conseguem permanecer à vontade."
         }
       ]
     },
@@ -20249,7 +20249,7 @@
       "place": "arcade",
       "id": "c1_act_otavio_flirt",
       "title": "Antes dos créditos · Uma possibilidade",
-      "text": "A conversa sobre o projeto abre espaço para {NOME} expressar interesse por Otávio. Ele distingue a aproximação pessoal do apoio ao filme e considera a possibilidade com cuidado.",
+      "text": "Enquanto vocês falam do curta, do cartaz e da sensação de finalmente tirar uma ideia do papel, você deixa a conversa escorregar para algo mais pessoal. Otávio percebe que o que você está oferecendo não é só apoio ao projeto — e leva um segundo antes de responder.",
       "choices": [
         {
           "label": "Comentar sobre a trilha imaginada para o curta",
@@ -20282,14 +20282,14 @@
             "key": "c1_recip_otavio",
             "value": "aberto"
           },
-          "text": "Otávio recebe bem a aproximação, sem confundir interesse pessoal com apoio ao curta. A possibilidade de um vínculo diferente fica em aberto. Ele separa os dois cartazes e volta a discutir o projeto."
+          "text": "Otávio abaixa os cartazes devagar, com um sorriso pequeno surgindo no rosto.\n\nOtávio: — Certo... então eu não estava imaginando coisa.\n\nEle parece lidar bem com a aproximação, sem transformar o momento em algo maior do que precisa ser. Ainda assim, o jeito como volta a falar do projeto já carrega uma proximidade diferente."
         },
         {
           "equals": {
             "key": "c1_recip_otavio",
             "value": "neutro"
           },
-          "text": "Otávio agradece a consideração, mas prefere seguir como amigo. A conversa sobre o filme continua: ele guarda a página do roteiro e deixa os esboços sobre a mesa."
+          "text": "Otávio entende a intenção e acolhe a sinceridade sem alimentar uma expectativa que ainda não consegue sustentar.\n\nOtávio: — Eu gosto da sua companhia. Só acho mais justo deixar isso no tempo certo.\n\nEle ajeita a página do roteiro sobre a mesa e retoma o assunto do curta com naturalidade, preservando o clima bom entre vocês."
         }
       ]
     },

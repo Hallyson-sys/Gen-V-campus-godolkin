@@ -1,4 +1,4 @@
-# V0.19.6 — Conversas e aproximações graduais
+# V0.19.7 — Conversas e aproximações graduais
 
 - Quatro rotas pessoais ampliadas: Clara, Luka, Maya e Otávio. Cada uma possui dois assuntos opcionais antes de uma escolha afetiva sinalizada, reações condicionais e dois novos assuntos após a escolha. Amizade permanece uma alternativa completa.
 - A escolha afetiva é opcional e não presume reciprocidade; o registro de interesse é independente da afinidade. Pode acrescentar 2 pontos uma vez no Capítulo I, mesmo com interesse sinalizado no prólogo. Registros anteriores são preservados; não há bônus retroativo.
