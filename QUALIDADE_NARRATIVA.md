@@ -33,3 +33,11 @@ Matteo e Zoe acreditam inicialmente nas oportunidades da Vought, sem que isso os
 - As duas ramificações devem preparar a mesma próxima cena de forma coerente, inclusive em saves retomados no meio da conversa.
 - Nos dormitórios individuais, apresentar cada chegada e manter a presença dos colegas que já entraram na conversa.
 - Antes de publicar, ler caminhos completos em sequência, incluindo falas do jogador, respostas e transições; não apenas revisar cenas isoladas.
+
+
+## Continuidade semântica (V0.20.2)
+
+- Se um personagem mostra ou menciona um objeto (cartaz, livro, mensagem, roteiro), a cena seguinte precisa mostrar seu conteúdo ou reagir a ele antes de mudar de assunto.
+- Cada escolha de conversa deve receber resposta sobre o assunto específico, seguida de participação natural dos colegas. Evitar repetir a chegada, a pergunta ou o acontecimento que já ocorreu na ramificação anterior.
+- Em convergências, verificar as duas entradas: o objeto, pergunta e situação que chegam precisam ser compatíveis com o texto compartilhado; não depender de um detalhe exclusivo de outra escolha.
+- Ler cada sequência como uma única conversa, incluindo a fala escolhida, a reação, a cena seguinte e o fechamento.

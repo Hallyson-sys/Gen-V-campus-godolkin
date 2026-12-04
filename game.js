@@ -1,4 +1,4 @@
-/* Gen V: Campus Godolkin — Motor Jogável V0.20.1
+/* Gen V: Campus Godolkin — Motor Jogável V0.20.2
  * Inclui:
  * - Ranking Oficial Completo (#1 ao #100) com Elenco Principal, 92 NPCs da Universidade e o Protagonista
  * - Aba "RANKING" no Menu Principal e no Drawer com filtros (Top 10, Perto de Você, Calouros, Todos #1–#100)
@@ -589,7 +589,7 @@
     return `<header class="app-header">
       <button class="brand" data-action="menu" aria-label="Menu principal">${wordmark()}</button>
       <div class="header-right">
-        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC2()?'CAPÍTULO II · V0.20.1':isC1()?'CAPÍTULO I · V0.20.1':'PRÓLOGO · V0.20.1')}</span>
+        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC2()?'CAPÍTULO II · V0.20.2':isC1()?'CAPÍTULO I · V0.20.2':'PRÓLOGO · V0.20.2')}</span>
         <button class="menu-btn" data-action="drawer" aria-expanded="${drawerOpen}">
           <span class="menu-btn-bars">${drawerOpen ? '✕' : '☰'}</span>
           <span>${drawerOpen ? 'FECHAR' : 'MENU'}</span>
@@ -668,7 +668,7 @@
       ${body}
       ${toastsHtml()}
       <footer class="app-footer">
-        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V0.20.1</span>
+        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V0.20.2</span>
         <span class="vought-footer-mark">V7 VOUGHT</span>
       </footer>
     </div>`;
@@ -858,7 +858,7 @@
   function finishCreation() {
     save = {
       game: 'genv-campus-godolkin',
-      version: '0.20.1',
+      version: '0.20.2',
       slot,
       node: DATA.meta.start,
       perfil: {
@@ -1482,7 +1482,7 @@
     </main>`);
   }
 
-  // V0.20.1: directory and compact, independent character dossier tabs.
+  // V0.20.2: directory and compact, independent character dossier tabs.
   let castDetail=false, castTab='profile', castPage=0, castSubpage=0, castGroup='students', castBack='list';
   const castTabs=[['profile','Perfil'],['bond','Seu vínculo'],['archive','Descobertas'],['memories','Memórias'],['peers','Outros alunos']];
   function castDirectory(){castDetail=false;castGroup='students';castPage=0;castBack='list';castView();window.scrollTo(0,0);}

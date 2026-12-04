@@ -1,3 +1,9 @@
+# V0.20.2 — Continuidade de assunto nos dormitórios
+
+- Revisão contextual das 45 cenas nas três rotas: respostas retomam a pergunta e objetos mencionados (cartaz, roteiro, marcador, mensagens). Mudanças de assunto só após desenvolver o anterior.
+- Cinco escolhas por rota, IDs, falas do jogador, efeitos e condições preservados. Sem mudanças nas mecânicas.
+- 96 caminhos estruturais verificados; leitura de cada par de ramificações e destino. Não substitui jogatina no navegador.
+
 # V0.20.1 — Conversas conectadas
 
 - Reescrita das três rotas de dormitório: cinco escolhas por rota, reações dos colegas e transições causais entre assuntos.
