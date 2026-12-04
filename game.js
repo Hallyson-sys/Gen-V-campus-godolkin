@@ -1,4 +1,4 @@
-/* Gen V: Campus Godolkin — Motor Jogável V0.19.7
+/* Gen V: Campus Godolkin — Motor Jogável V0.19.8
  * Inclui:
  * - Ranking Oficial Completo (#1 ao #100) com Elenco Principal, 92 NPCs da Universidade e o Protagonista
  * - Aba "RANKING" no Menu Principal e no Drawer com filtros (Top 10, Perto de Você, Calouros, Todos #1–#100)
@@ -231,7 +231,7 @@
       teaser: 'As marcas do seu passado não desapareceram com a matrícula. Cada decisão atual ainda conversa com a forma como você aprendeu a sobreviver ao próprio poder.',
       steps: [
         { when: f => f.infancia_escondeu || f.infancia_impos || f.infancia_descontrole || f.infancia_maestria, description: 'O despertar do seu poder na infância definiu a primeira forma como você aprendeu a sentir medo, controle ou orgulho de si mesmo.' },
-        { when: f => f.adolescencia_cautela || f.adolescencia_treino || f.adolescencia_investigou, description: 'Na adolescência, você transformou essa cicatriz em cautela, disciplina ou investigação silenciosa.' },
+        { when: f => f.adolescencia_cautela || f.adolescencia_treino || f.adolescencia_investigou || f.adolescencia_investiga, description: 'Na adolescência, você transformou essa cicatriz em cautela, disciplina ou investigação silenciosa.' },
         { when: f => f.motivacao_ambicao || f.motivacao_verdade || f.motivacao_controle || f.motivacao_negociador, description: 'A forma como você se apresentou diante da Reitoria selou o tom da sua entrada em Godolkin.' }
       ]
     },
@@ -366,8 +366,30 @@
   const END_KEYS={'A Estrela da Vought':'estrela','O Inconformado':'inconformado','O Estrategista':'estrategista','O Fantasma':'fantasma','O Pacto':'pacto','A Anomalia':'anomalia'};
   const POWER_SKILLS={hemocinese:['Pulso Carmesim','Chicote Carmesim','Assinatura Vital','Restauração avançada','Ascensão Carmesim'],superforca:['Força ampliada','Controle de intensidade','Resistência ampliada','Adaptação corporal','Potencial titânico'],tecnopatia:['Sensibilidade digital','Interface fictícia','Coordenação de sistemas simulados','Percepção tecnológica','Nexus avançado'],telecinese:['Suspensão','Precisão espacial','Órbita múltipla','Campo espacial','Campo avançado'],troca_corpo:['Alternância de formas','Transição estável','Adaptação das formas','Fluidez avançada','Domínio das formas'],eletrocinese:['Pulso luminoso','Controle energético','Projeções complexas','Percepção energética','Aura avançada'],umbracinese:['Formas sombrias','Projeção estável','Escultura umbral','Energia própria','Domínio umbral'],criocinese:['Cristal básico','Controle térmico','Estrutura cristalina','Adaptação térmica','Domínio glacial'],campos_forca:['Barreira básica','Barreira direcionada','Estruturas simultâneas','Campo adaptável','Égide coletiva'],duplicacao:['Duplicata','Coordenação','Múltiplas cópias','Autonomia limitada','Consciência compartilhada'],ilusionismo:['Miragem','Projeção detalhada','Ilusão multissensorial','Cenário complexo','Domínio perceptivo']};
   function init190(){if(save.season190)return save.season190;const r=reputation(); const rank=save.perfil.ranking_campus; const original=buildFullRankingList();const missing=original.findIndex(r=>r.missing);if(missing>=0&&missing!==5){const swapped=original[5];original[5]={...original[missing],pos:6};original[missing]={...swapped,pos:missing+1};if(swapped.isPlayer)save.perfil.ranking_campus=missing+1;} const a=save.atributos||{};const st=save.season190={stats:{xp:0,dominio:Math.min(18,8+(a.controle||1)*2),academico:50,cooperacao:40,popularidade:r.popularidade,publica:r.aprovacao,credibilidade:r.credibilidade,controversia:r.controversia,comercial:Math.round((r.popularidade+r.aprovacao)/2),midia:35,vought:r.aprovacao,suspeita:r.controversia},level:1,pe:0,free:{tue:0,fri:0},known:CAST.map(c=>c.id),knowledge:[],applied:[],chains:{},notes:{},grades:{},ranking:original.map(row=>({...row,delta:0})),rankBase:rank,baseScore:null,rankDone:false,relationships:{},chapterComplete:false};const a0=st.stats;st.baseScore=.25*a0.dominio+.20*a0.popularidade+.20*a0.publica+.15*a0.comercial+.10*a0.academico+.10*a0.midia;return st;}
-  function start190(){if(save?.node!=='end')return;recordEnding();init190();save.flags['c1_end_'+(END_KEYS[save.prologueEnding[0]]||'pacto')]=true;save.lastUtterance=null;save.node='c1_morning';if(!save.visited.includes(save.node))save.visited.push(save.node);normalizeResources(save);save.recursos.vitalidade=Math.min(100,save.recursos.vitalidade+12);save.recursos.estresse=Math.max(0,save.recursos.estresse-12);if(save.flags.salvou_clara||save.flags.hesitou_arena)chain190('first','O primeiro gesto','Prólogo','A atitude na arena foi registrada.');snapshotAct();store();game();}
-  function chain190(id,title,chapter,text){const st=save.season190;const c=st.chains[id]||={title,updates:[],status:'open'};if(c.updates.some(u=>u.chapter===chapter&&u.text===text))return;const fresh=!c.updates.length;c.updates.push({chapter,text});chainFlash={title,isNew:fresh};}
+  const CHAPTERS_198=[
+    {id:0,title:'Prólogo',start:'origem_roteador',end:'end',published:true},
+    {id:1,title:'Bem-vindo ao espetáculo',start:'c1_morning',end:'c1_end',published:true},
+    {id:2,title:'O preço de subir',start:'c2_start',end:'c2_end',published:false},
+    {id:3,title:'Fora dos holofotes',published:false},{id:4,title:'A imagem perfeita',published:false},
+    {id:5,title:'O que ficou para trás',published:false},{id:6,title:'Linhas de ruptura',published:false},
+    {id:7,title:'O sexto nome',published:false},{id:8,title:'O preço da verdade',published:false},
+    {id:9,title:'A última avaliação',published:false},{id:10,title:'Quem somos quando ninguém está olhando',published:false}
+  ];
+  let recapTab198='overview', readingClock198=null;
+  function chapterAvailable198(c){return !!(c.published&&SCENES[c.start]&&SCENES[c.end]);}
+  function chapterComplete198(c,state=save){return !!(state&&(c.id===0?(state.node==='end'||state.prologueEnding||state.visited?.includes('end')):(state.node===c.end||state.visited?.includes(c.end)||(c.id===1&&state.season190?.chapterComplete))));}
+  function chapterState198(c){if(!chapterAvailable198(c))return 'future';if(chapterComplete198(c))return 'done';if(!save)return c.id===0?'new':'locked';if(c.id===0||save.node?.startsWith('c'+c.id+'_'))return 'current';return chapterComplete198(CHAPTERS_198[c.id-1])?'ready':'locked';}
+  function chapters198(){if(!save)enter();screen='chapters198';drawerOpen=false;const states={future:'EM DESENVOLVIMENTO',done:'CONCLUÍDO',new:'DISPONÍVEL',current:'EM ANDAMENTO',ready:'DISPONÍVEL',locked:'CONCLUA O ANTERIOR'};layout(`<main class="panel-view"><div class="panel"><div class="kicker">TEMPORADA I · ARQUIVO DE EPISÓDIOS</div><h1>Capítulos</h1><p class="fine">${CHAPTERS_198.filter(c=>c.id&&chapterAvailable198(c)).length}/10 capítulos publicados · Prólogo disponível</p><div class="chapter198-list">${CHAPTERS_198.map(c=>{const state=chapterState198(c);const available=state==='current'||state==='new'||state==='ready'||state==='done';const title=c.id===0?'PRÓLOGO':'CAPÍTULO '+String(c.id).padStart(2,'0');return `<button class="chapter198-card ${state}" data-chapter198="${c.id}" ${available?'':'disabled'}><span class="chapter198-number">${c.id===0?'P':String(c.id).padStart(2,'0')}</span><span class="chapter198-text"><small>${state==='future'?states[state]:title+' · '+states[state]}</small><b>${safe(state==='future'?'Capítulo '+String(c.id).padStart(2,'0'):c.title)}</b></span><span>${available?'›':'🔒'}</span></button>`;}).join('')}</div><p class="fine">Capítulos concluídos podem ser consultados. Revisitas usam um slot vazio quando existe um ponto salvo; a partida original permanece intacta.</p><div class="button-row"><button class="secondary" data-action="slots">Partidas e slots</button><button class="primary" data-action="menu">Menu principal</button></div></div></main>`);}
+  function openChapter198(id){const c=CHAPTERS_198.find(x=>x.id===id);if(!c||!chapterAvailable198(c))return;const state=chapterState198(c);if(state==='new'){resetDraft();creator();return;}if(state==='locked'||state==='future')return;if(state==='ready'&&id===1&&save.node==='end'){start190();return;}if(id===1&&state==='done'){recapTab198='overview';chapterEnd190();return;}if(state==='current'){game();return;}if(state==='done'&&id===0){actsView();return;}}
+  function track198(){const now=Date.now(),old=readingClock198;readingClock198=null;if(old&&old.state===save&&old.slot===slot&&save?.season190&&!save.season190.chapterComplete){const dt=Math.max(0,Math.min(120000,now-old.at));save.season190.activeMs198=(save.season190.activeMs198||0)+dt;return dt>0;}return false; }
+  function beginClock198(){if(screen==='game'&&!drawerOpen&&isC1()&&save.node!=='c1_end'&&!save.season190?.chapterComplete&&!document.hidden)readingClock198={at:Date.now(),state:save,slot};}
+  function start190(){if(save?.node!=='end')return;recordEnding();const initial=init190();initial.start198||={rank:save.perfil.ranking_campus,bonds:{...save.bonds},stats:{...initial.stats}};initial.activeMs198??=0;initial.fullClock198=true;save.flags['c1_end_'+(END_KEYS[save.prologueEnding[0]]||'pacto')]=true;save.lastUtterance=null;save.node='c1_morning';if(!save.visited.includes(save.node))save.visited.push(save.node);normalizeResources(save);save.recursos.vitalidade=Math.min(100,save.recursos.vitalidade+12);save.recursos.estresse=Math.max(0,save.recursos.estresse-12);if(save.flags.salvou_clara||save.flags.hesitou_arena)chain190('first','O primeiro gesto','Prólogo',arenaNarrative198());snapshotAct();store();game();}
+  function arenaNarrative198(){const f=save.flags||{};return f.salvou_clara?(f.usou_poder_arena?'Você usou sua mutação para ajudar Clara durante o incidente na arena.':'Você ajudou Clara quando a avaliação saiu do previsto.'):f.hesitou_arena?'Você recuou e deixou a equipe de instrutores conduzir o incidente na arena.':'Você presenciou o incidente durante a avaliação na arena.';}
+  function talentNarrative198(){return ({aceitou:'Você aceitou receber propostas do programa de talentos, sem assinar um contrato.',informacoes:'Você pediu para conhecer as condições do programa de talentos antes de decidir.',independente:'Você preferiu buscar projetos independentes em vez de ingressar no programa de talentos.'})[save.flags.c1_talent]||'Você conversou com Matteo e Zoe sobre as oportunidades do programa de talentos.';}
+  function mutationNarrative198(){const spec=save.flags.c1_specialization;return spec==='Equilibrado'?'Você pediu orientação a Hart e optou por uma avaliação mais leve.':spec?'Durante a avaliação de Hart, você decidiu explorar '+spec.toLocaleLowerCase('pt-BR')+'.':'Você participou da primeira avaliação individual com Hart.';}
+  function chainText198(id,u){const ch=u.chapter;const f=save.flags||{};if(id==='first'&&ch==='Prólogo')return arenaNarrative198();if(id==='first'&&['I','Capítulo I'].includes(ch))return 'Você voltou a almoçar com Clara, Luka, Maya e Otávio na primeira semana de aulas.';if(id==='talent'&&ch==='I'&&f.c1_talent)return talentNarrative198();if(id==='mutation'&&ch==='I'&&f.c1_power_eval)return mutationNarrative198();if(id==='promise'&&ch==='I'&&f.c1_promise)return 'Você confirmou a Otávio que pretende comparecer à apresentação de seu curta na quarta semana.';return u.text;}
+  function legacyText198(id,i,def,f){const choose=(pairs)=>pairs.find(([k])=>f[k])?.[1];const lines={origem_cicatriz:[[['infancia_escondeu','Você decidiu guardar a descoberta da sua mutação por enquanto.'],['infancia_maestria','Você contou à família sobre a manifestação do poder e procurou ajuda.'],['infancia_impos','Você decidiu não esconder a descoberta.'],['infancia_descontrole','Você teve dificuldade de controlar a primeira manifestação.']],[['adolescencia_treino','Na adolescência, você buscou orientação especializada.'],['adolescencia_investiga','Você fez perguntas sobre a origem da sua mutação.'],['adolescencia_investigou','Você procurou compreender a origem da mutação.'],['adolescencia_cautela','Você preferiu agir com cautela durante a adolescência.']],[['motivacao_ambicao','Você declarou sua ambição ao conversar sobre o futuro em Godolkin.'],['motivacao_verdade','Você manifestou interesse pela verdade.'],['motivacao_controle','Você priorizou aprender a controlar sua mutação.'],['motivacao_negociador','Você buscou negociar as condições da sua entrada.']]],olhar_reitoria:[[['t2_dir_ambicioso','Você demonstrou ambição durante a conversa com Caldwell.'],['t2_dir_controle','Você falou a Caldwell sobre seu interesse em controlar sua mutação.'],['t2_dir_questionou','Você questionou Caldwell durante a reunião.'],['t2_dir_diplomatico','Você manteve uma postura diplomática diante de Caldwell.']],[['t4_contou_tudo','Você contou aos colegas o que ouviu na reitoria.'],['t4_resumiu','Você compartilhou apenas um resumo da conversa na reitoria.'],['t4_brincou','Você preferiu tratar o assunto da reitoria com humor.']]],noite_torre_norte:[[['f2_matteo_honesto','Você respondeu com sinceridade a Matteo na Torre Norte.'],['f2_matteo_misterio','Você manteve parte de suas intenções em segredo durante a conversa com Matteo.'],['f2_matteo_desafiou','Você confrontou as opiniões de Matteo na Torre Norte.']],[['f5_usou_poder','Você decidiu manifestar seu poder durante o tumulto da festa.'],['f5_discreto','Você preferiu permanecer discreto durante o tumulto da festa.']],[['pacto_investigacao','Você concordou em investigar o F-01 com os colegas.'],['pacto_duplo','Você optou por manter contato com os dois grupos.'],['pacto_silencio','Você decidiu priorizar a cautela diante do mistério.']]]};if(id==='primeiros_coracoes'){const prefix=i===0?'t5_flerte_':'f6_flerte_';const names=CAST.filter(c=>f[prefix+c.id]).map(c=>c.name.split(' ')[0]);if(names.length)return 'Você sinalizou interesse por '+names.join(' e ')+(i===0?' durante o almoço.':' na Torre Norte.');}return choose(lines[id]?.[i]||[])||def.description;}
+  function chain190(id,title,chapter,text){const st=save.season190;const c=st.chains[id]||={title,updates:[],status:'open'};if(c.updates.some(u=>u.chapter===chapter&&(u.text===text||chainText198(id,u)===text)))return;const fresh=!c.updates.length;c.updates.push({chapter,text});chainFlash={title,isNew:fresh};}
   function ranking190(){const st=save.season190;if(st.rankDone)return;const old=st.ranking;const a=st.stats;const score=.25*a.dominio+.20*a.popularidade+.20*a.publica+.15*a.comercial+.10*a.academico+.10*a.midia;
     // NPCs receive deterministic week-one changes; player score is anchored to the previous placement.
     const baseScore=st.baseScore??score;
@@ -377,7 +399,7 @@
     for(const id of n?.meet190||[])if(!st.known.includes(id))st.known.push(id);
     for(const fact of n?.knowledge190||[])if(!st.knowledge.some(k=>k.fact===fact))st.knowledge.push({fact,source:to,people:['player',...(n.people||[])],kind:'relato'});
     st.grades||={};if(to==='c1_team_result')st.grades.hart=Math.min(10,6+(choice?.stats190?.academico||0)*.6+(st.stats.dominio/100));if(to.startsWith('c1_reed_'))st.grades.reed=Math.min(10,6+(choice?.stats190?.academico||0)*.8);if(to.startsWith('c1_sloane_'))st.grades.sloane=8;if(to.startsWith('c1_media_'))st.grades.blake=Math.min(10,7+(choice?.stats190?.midia||0)*.5);if(to==='c1_hart')st.notes.hart='Aula iniciada';if(to==='c1_team_result')st.notes.hart='Avaliação concluída';if(to.startsWith('c1_reed_'))st.notes.reed='Atividade concluída';if(to.startsWith('c1_sloane_'))st.notes.sloane='Participação registrada';if(to.startsWith('c1_media_'))st.notes.blake='Declaração registrada';
-    if(save.flags.c1_talent)chain190('talent','Uma oportunidade de ouro','I','A escolha sobre o programa de talentos foi registrada: '+save.flags.c1_talent+'.');if(save.flags.c1_power_eval)chain190('mutation','A primeira manifestação','I','A avaliação de Hart registrou a direção escolhida.');if(save.flags.c1_promise)chain190('promise','Uma promessa antiga','I','O compromisso com a apresentação do curta foi assumido.');if(to==='c1_lunch_friends'&&st.chains.first)chain190('first','O primeiro gesto','I','O grupo voltou a se reunir na primeira semana.');if(to==='c1_end')st.chapterComplete=true;if(to==='c1_friday'&&!st.weekRecovery){st.weekRecovery=true;save.recursos.vitalidade=Math.min(100,save.recursos.vitalidade+10);save.recursos.estresse=Math.max(0,save.recursos.estresse-8);}if(to==='c1_elite'&&!st.peerWeek){st.peerWeek=true;save.peerChanges||={};save.peerChanges['matteo:dante']=1;save.peerChanges['zoe:matteo']=1;}
+    if(save.flags.c1_talent)chain190('talent','Uma oportunidade de ouro','I',talentNarrative198());if(save.flags.c1_power_eval)chain190('mutation','A primeira manifestação','I',mutationNarrative198());if(save.flags.c1_promise)chain190('promise','Uma promessa antiga','I','Você confirmou a Otávio que pretende comparecer à apresentação de seu curta na quarta semana.');if(to==='c1_lunch_friends'&&st.chains.first)chain190('first','O primeiro gesto','I','Você voltou a almoçar com Clara, Luka, Maya e Otávio na primeira semana de aulas.');if(to==='c1_end')st.chapterComplete=true;if(to==='c1_friday'&&!st.weekRecovery){st.weekRecovery=true;save.recursos.vitalidade=Math.min(100,save.recursos.vitalidade+10);save.recursos.estresse=Math.max(0,save.recursos.estresse-8);}if(to==='c1_elite'&&!st.peerWeek){st.peerWeek=true;save.peerChanges||={};save.peerChanges['matteo:dante']=1;save.peerChanges['zoe:matteo']=1;}
   }
   function seasonPanel190(){if(!isC1()){game();return;}const st=init190();newPanel('profile190','Perfil e atributos',`<div class="season-intro"><span>CAPÍTULO I · ALUNO</span><strong>#${save.perfil.ranking_campus}</strong><p>${safe(save.perfil.nome)}</p></div><div class="s190-grid">${Object.entries(st.stats).filter(([k])=>k!=='xp').map(([k,v])=>`<div class="s190-stat"><small>${safe(S190_NAMES[k])}</small><b>${v}%</b><div class="meter"><i style="width:${v}%"></i></div></div>`).join('')}</div><div class="button-row"><button data-action="dossier" class="secondary">Ficha de matrícula</button><button data-action="mutation190" class="secondary">Mutação</button></div>`);}
   function mutation190(){if(!isC1()){game();return;}const st=init190(),a=st.stats,pod=PODERES.find(p=>p.id===save.perfil.poder_id),skills=POWER_SKILLS[save.perfil.poder_id]||[];newPanel('mutation190','Minha mutação',`<div class="season-intro"><span>NÍVEL I · MANIFESTAÇÃO</span><h2>${safe(pod.nome)}</h2><p>Direção: ${safe(save.flags.c1_specialization||'Ainda não definida')}</p><strong>${a.xp}/100 XP</strong><div class="meter"><i style="width:${Math.min(100,a.xp)}%"></i></div><p>Domínio: ${a.dominio}% · PE: ${st.pe}</p></div><p class="fine">Níveis avançados dependem de oportunidades narrativas futuras.</p>${skills.map((k,i)=>`<div class="s190-entry"><b>${i===0?'✓':'🔒'} ${safe(k)}</b><small>${i===0?'Manifestação disponível':'Nível '+(i+1)+' · capítulos futuros'}</small></div>`).join('')}`);}
@@ -393,13 +415,15 @@
       return;
     }
     if(!chainSelected || !st.chains[chainSelected]) chainSelected=entries[0][0];
-    const tiles=entries.map(([id,c])=>`<button class="butterfly-tile is-unlocked ${chainSelected===id?'active':''}" data-chain190="${safe(id)}"><b>🧬 ${safe(c.title)}</b><small>${c.status==='open'?'ATIVO':'CONCLUÍDO'} · ESTÁGIO ${c.updates.length}/${Math.max(c.updates.length+1,2)}</small></button>`).join('');
+    const tiles=entries.map(([id,c])=>`<button class="butterfly-tile is-unlocked ${chainSelected===id?'active':''}" data-chain190="${safe(id)}"><b>🧬 ${safe(c.title)}</b><small>${c.status==='open'?'ATIVO':'CONCLUÍDO'} · ${c.updates.length} ${c.updates.length===1?'ETAPA':'ETAPAS'}</small></button>`).join('');
     const sel=st.chains[chainSelected];
-    const detail=sel?`<div class="butterfly-detail"><div class="kicker">EFEITO EM ANDAMENTO</div><h2 style="margin:6px 0;">${safe(sel.title)}</h2><p class="fine">${safe(sel.teaser || 'As consequências ainda não ocorridas permanecem ocultas. Uma cadeia pode ficar aberta por vários capítulos.')}</p><ol>${sel.updates.map(u=>`<li><strong>${safe(u.chapter)}</strong><span>${safe(u.text)}</span></li>`).join('')}<li><strong>Ainda em aberto</strong><span>Os próximos desdobramentos só serão revelados quando suas escolhas voltarem a tocar nesta cadeia.</span></li></ol></div>`:'<p class="fine">Selecione uma cadeia para ver o andamento.</p>';
+    const detail=sel?`<div class="butterfly-detail"><div class="kicker">EFEITO EM ANDAMENTO</div><h2 style="margin:6px 0;">${safe(sel.title)}</h2><p class="fine">${safe(sel.teaser || 'As consequências ainda não ocorridas permanecem ocultas. Uma cadeia pode ficar aberta por vários capítulos.')}</p><ol>${sel.updates.map(u=>`<li><strong>${safe(u.chapter==='I'?'Capítulo I':u.chapter)}</strong><span>${safe(chainText198(chainSelected,u))}</span></li>`).join('')}<li><strong>Ainda em aberto</strong><span>Os próximos desdobramentos só serão revelados quando suas escolhas voltarem a tocar nesta cadeia.</span></li></ol></div>`:'<p class="fine">Selecione uma cadeia para ver o andamento.</p>';
     layout(`<main class="panel-view"><div class="panel"><div class="kicker">SISTEMA DE CONSEQUÊNCIAS</div><h1>Reação em Cadeia</h1><p class="fine">Em Godolkin, nenhuma ação fica isolada. Cada escolha altera reputação, alianças e o rumo da investigação (${entries.length} em andamento).</p><div class="butterfly-grid">${tiles}</div>${detail}<div class="button-row"><button class="secondary" data-action="chainLegacy">Consultar cadeias do prólogo</button><button class="primary" data-action="resume">Voltar à história</button></div></div></main>`);
   }
   function people190(){castView();}
-  function chapterEnd190(){const st=init190();screen='chapterEnd190';drawerOpen=false;layout(`<main class="panel-view"><div class="panel"><div class="kicker">FIM DO CAPÍTULO I</div><h1>Bem-vindo ao espetáculo</h1><p>Seu progresso foi salvo. Capítulo II — O preço de subir ainda não está disponível.</p><div class="s190-grid"><div class="s190-stat"><small>Ranking</small><b>#${save.perfil.ranking_campus}</b></div><div class="s190-stat"><small>XP da mutação</small><b>${st.stats.xp}</b></div><div class="s190-stat"><small>Atividades concluídas</small><b>${st.free.tue+st.free.fri}</b></div><div class="s190-stat"><small>Cadeias em andamento</small><b>${Object.keys(st.chains).length}</b></div></div><h2>Decisões importantes</h2>${importantDecisionsHtml()}<div class="button-row"><button class="primary" data-action="export">EXPORTAR SAVE</button><button class="secondary" data-action="chains190">Reação em Cadeia</button><button class="secondary" data-action="menu">Menu principal</button></div></div></main>`);}
+  function recap198(){const st=init190(), cp=save.checkpoints?.c1_morning, start=st.start198|| (cp?{rank:cp.perfil.ranking_campus,bonds:cp.bonds,stats:cp.season190?.stats}:null),hist=(save.history||[]).filter(h=>h.from?.startsWith('c1_'));const gains=CAST.map(c=>{const current=save.bonds?.[c.id]??0;const base=start?.bonds?.[c.id];const observed=hist.flatMap(h=>h.changes||[]).filter(x=>x.type==='bond'&&x.name===c.name).reduce((a,x)=>a+(Number(x.to)-Number(x.from)),0);return {name:c.name,delta:Number.isFinite(base)?current-base:observed,current};}).sort((a,b)=>Math.abs(b.delta)-Math.abs(a.delta));const activities=[['clara','Lado B'],['luka','Fora da estratégia'],['maya','Entre páginas'],['otavio','Antes dos créditos'],['matteo','Sem roteiro'],['zoe','Além da fotografia perfeita']].filter(([id])=>save.flags['c1_story_'+id]).map(x=>x[1]);if(save.visited.includes('c1_act_train'))activities.push('Treinamento complementar');if(save.visited.includes('c1_act_rest'))activities.push('Descanso');const choices=hist.filter(h=>h.importantDecision||decisionInfo(SCENES[h.from],SCENES[h.from]?.choices?.find(c=>c.label===h.label||c.legacyLabels?.includes(h.label))));return {st,start,gains,activities,choices,sceneCount:save.visited.filter(n=>n.startsWith('c1_')).length};}
+  function chapterEnd190(){if(!save?.season190){chapters198();return;}const {st,start,gains,activities,choices,sceneCount}=recap198();screen='chapterEnd190';drawerOpen=false;const rank=save.perfil.ranking_campus,initial=start?.rank??st.rankBase,delta=Number.isFinite(initial)?initial-rank:null;const metric=(label,value,detail='')=>`<div class="s190-stat"><small>${safe(label)}</small><b>${safe(value)}</b>${detail?`<small>${safe(detail)}</small>`:''}</div>`;const mins=Math.floor((st.activeMs198||0)/60000);const time=st.activeMs198?(mins?mins+' min':'Menos de 1 min'):'Não medido';let body='';if(recapTab198==='overview'){body=`<div class="s190-grid">${metric('Ranking inicial',Number.isFinite(initial)?'#'+initial:'Não registrado')}${metric('Ranking atual','#'+rank,delta===null?'':delta>0?'↑ '+delta+' posições':delta<0?'↓ '+Math.abs(delta)+' posições':'Sem alteração')}${metric('Domínio da mutação',st.stats.dominio+'%')}${metric('Desempenho acadêmico',st.stats.academico+'%')}${metric('XP',st.stats.xp)}${metric('Tempo ativo estimado',time,st.fullClock198?'':'A partir da atualização')}${metric('Cenas visitadas',sceneCount)}${metric('Cadeias em aberto',Object.values(st.chains||{}).filter(c=>c.status==='open').length)}</div><h2>Sua trajetória</h2><p>${safe([st.stats.xp>0?'Você participou do desenvolvimento da sua mutação.':'Você chegou ao fim da primeira semana.',save.flags.c1_talent?talentNarrative198():'',save.flags.c1_promise?'Você combinou de acompanhar a apresentação do curta de Otávio.':'',save.visited.includes('c1_nicolas')?'Você soube que a transferência de Nicolas Avelar ainda não estava concluída.':''].filter(Boolean).join(' '))}</p>`;}else if(recapTab198==='bonds'){body=`<h2>Vínculos nesta semana</h2><p class="fine">${start?'Variação desde o início do capítulo.':'Variações registradas no histórico disponível.'}</p>${gains.map(x=>`<div class="s190-entry"><b>${safe(x.name)}</b><small>${x.current}/100 · <span class="${x.delta>0?'positive':x.delta<0?'negative':''}">${x.delta>0?'+':''}${x.delta} afinidade</span></small></div>`).join('')}`;}else if(recapTab198==='activities'){body=`<h2>Atividades</h2><p>${st.free.tue+st.free.fri} períodos utilizados</p>${activities.map(n=>`<div class="s190-entry"><b>✓ ${safe(n)}</b></div>`).join('')||'<p class="fine">Nenhuma atividade pessoal concluída.</p>'}<h2>Compromissos</h2><p>${save.flags.c1_promise?'Curta de Otávio · Semana 4 · Pendente':'Nenhum compromisso pessoal registrado.'}</p>`;}else{body=`<h2>Decisões importantes</h2>${choices.map(h=>`<div class="s190-entry"><b>${safe(h.importantDecision?.title||SCENES[h.from]?.decisionTitle||SCENES[h.from]?.title)}</b><small>${safe(h.label)}</small></div>`).join('')||'<p class="fine">Nenhuma decisão registrada.</p>'}`;}layout(`<main class="panel-view"><div class="panel"><div class="kicker">CAPÍTULO I · ${st.chapterComplete||save.node==='c1_end'?'CONCLUÍDO':'RETROSPECTIVA'}</div><h1>Bem-vindo ao espetáculo</h1><div class="recap198-tabs">${[['overview','Resumo'],['bonds','Vínculos'],['activities','Atividades'],['choices','Decisões']].map(([id,label])=>`<button class="${recapTab198===id?'primary':'secondary'}" data-recap198="${id}" aria-pressed="${recapTab198===id}">${label}</button>`).join('')}</div>${body}<div class="chapter198-next"><small>A SEGUIR</small><h2>Capítulo II — O preço de subir</h2><p class="fine">Em desenvolvimento. Seu progresso permanece salvo.</p></div><div class="button-row"><button class="primary" data-action="export">EXPORTAR SAVE</button><button class="secondary" data-action="chains190">Reação em Cadeia</button><button class="secondary" data-action="chapters198">Capítulos</button>${save.checkpoints?.c1_morning?'<button class="secondary" data-replay-act="c1_morning">Revisitar em slot vazio</button>':''}<button class="secondary" data-action="menu">Menu principal</button></div></div></main>`);}
+
   function chainStage(def, f) {
     let level = 0;
     for (let i = 0; i < def.steps.length; i++) {
@@ -455,6 +479,7 @@
     }
   }
   function resourceFeedback(){
+    if(!readingPrefs.notices)return '';
     const last=save.history?.at(-1);
     if(last?.to!==save.node)return '';
     const changes=(last.changes||[]).filter(c=>c.type==='resource'||c.type==='attribute');
@@ -463,7 +488,7 @@
   }
 
   function affinityFeedback(){
-    if(!isC1())return '';
+    if(!isC1()||!readingPrefs.notices)return '';
     const last=save.history?.at(-1);
     if(last?.to!==save.node)return '';
     const changes=(last.changes||[]).filter(c=>['bond','romance'].includes(c.type)&&c.from!==c.to);
@@ -533,7 +558,7 @@
     return `<header class="app-header">
       <button class="brand" data-action="menu" aria-label="Menu principal">${wordmark()}</button>
       <div class="header-right">
-        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC1()?'CAPÍTULO I · V0.19.7':'PRÓLOGO · V0.19.7')}</span>
+        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC1()?'CAPÍTULO I · V0.19.8':'PRÓLOGO · V0.19.8')}</span>
         <button class="menu-btn" data-action="drawer" aria-expanded="${drawerOpen}">
           <span class="menu-btn-bars">${drawerOpen ? '✕' : '☰'}</span>
           <span>${drawerOpen ? 'FECHAR' : 'MENU'}</span>
@@ -544,7 +569,7 @@
       ${save?'<button class="drawer-resume" data-action="resume">▶ Retomar história</button>':''}
       ${save?`<details open><summary>Meu aluno</summary><button data-action="${isC1()?'profile190':'dossier'}">Perfil e atributos</button>${isC1()?'<button data-action="mutation190">Mutação</button><button data-action="academic190">Portal acadêmico</button>':''}<button data-action="convictions">Convicções</button></details>`:''}
       <details><summary>Campus</summary>${save?'<button data-action="map">Mapa</button><button data-action="phone">Celular</button>':''}<button data-action="ranking">Ranking oficial</button><button data-action="${isC1()?'people190':'cast'}">Pessoas do campus</button></details>
-      <details><summary>História e consequências</summary>${save?'<button data-action="journal">Diário de escolhas</button><button data-action="dialogues">Histórico de diálogos</button><button data-action="investigation">Arquivo F-01</button><button data-action="acts">Pontos de salvamento</button>':''}<button data-action="${isC1()?'chains190':'chain'}">Reação em Cadeia</button><button data-action="gallery">Galeria de finais</button></details>
+      <details><summary>História e consequências</summary><button data-action="chapters198">Capítulos</button>${save?'<button data-action="journal">Diário de escolhas</button><button data-action="dialogues">Histórico de diálogos</button><button data-action="investigation">Arquivo F-01</button><button data-action="acts">Pontos de salvamento</button>':''}<button data-action="${isC1()?'chains190':'chain'}">Reação em Cadeia</button><button data-action="gallery">Galeria de finais</button></details>
       <details><summary>Partidas e ajustes</summary><button data-action="slots">Partidas e slots</button><button data-action="export">Exportar save</button><button data-action="import">Importar save</button><button data-action="reading">Leitura</button><button data-action="menu">Tela inicial</button></details>
     </nav>` : ''}`;
   }
@@ -603,22 +628,25 @@
   const PARTY_VISITS=['festa_2','festa_zoe','festa_amigos','festa_lounge','festa_salao','festa_pista'];
   function partyCount(){return PARTY_VISITS.filter(id=>save.visited.includes(id)).length;}
   function snapshotAct(){if(!save||!ACTS[save.node])return;save.checkpoints||={};if(save.checkpoints[save.node])return;const {checkpoints, ...state}=save;save.checkpoints[save.node]=JSON.parse(JSON.stringify(state));}
-  function restoreAct(id){if(!save?.checkpoints?.[id])return;const target=[1,2,3].find(n=>!readSlot(n));if(!target){alert('Libere um slot antes de revisitar um ato. A partida atual foi preservada.');return;}const source=save;save=JSON.parse(JSON.stringify(source.checkpoints[id]));save.checkpoints={[id]:JSON.parse(JSON.stringify(save))};save.slot=target;save.version='0.19.4';slot=target;store();game();}
+  function restoreAct(id){if(!save?.checkpoints?.[id])return;const target=[1,2,3].find(n=>!readSlot(n));if(!target){alert('Libere um slot antes de revisitar um ato. A partida atual foi preservada.');return;}const source=save;save=JSON.parse(JSON.stringify(source.checkpoints[id]));save.checkpoints={[id]:JSON.parse(JSON.stringify(save))};save.slot=target;save.version=DATA.meta.version;slot=target;store();game();}
   function recordEnding(){if(!save||save.node!=='end')return null;const result=save.prologueEnding ||= endingResult();const gallery=localRead(GALLERY_KEY,{});gallery[result[0]]=true;localWrite(GALLERY_KEY,gallery);return result;}
   function layout(body) {
+    if(track198())store();
     root.innerHTML = `<div class="layout${screen === 'menu' ? ' layout--home' : ''} reading-${['small','normal','large'].includes(readingPrefs.size)?readingPrefs.size:'normal'} ${readingPrefs.immersive&&screen==='game'?'immersive-play':''}">
       ${header()}
       ${body}
       ${toastsHtml()}
       <footer class="app-footer">
-        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V0.19.7</span>
+        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V0.19.8</span>
         <span class="vought-footer-mark">V7 VOUGHT</span>
       </footer>
     </div>`;
     scheduleToastDismiss();
+    beginClock198();
   }
 
   function menu(keepDrawer = false) {
+    if(track198())store();
     screen = 'menu';
     if (!keepDrawer) drawerOpen = false;
     chainFlash = null;
@@ -641,7 +669,7 @@
         <div class="menu-stack-buttons">
           ${hasSave ? `<button class="primary" data-action="resume">CONTINUAR · ${safe(firstName.toUpperCase())} · ${isC1()?'CAP. I':'PRÓLOGO'} <span>›</span></button>` : ''}
           <button class="${hasSave ? 'secondary' : 'primary'}" data-action="new">${hasSave ? 'NOVO ALUNO (RECOMEÇAR)' : 'CRIAR ALUNO E INICIAR'} <span>›</span></button>
-          <button class="secondary" data-action="slots">PARTIDAS E SLOTS</button>
+          <button class="secondary" data-action="chapters198">CAPÍTULOS · TEMPORADA I <span>›</span></button><button class="secondary" data-action="slots">PARTIDAS E SLOTS</button>
           <div class="home-shortcuts"><button class="secondary" data-action="${isC1()?'people190':'cast'}">PESSOAS</button><button class="secondary" data-action="ranking">RANKING</button><button class="secondary" data-action="${isC1()?'chains190':'chain'}">REAÇÃO EM CADEIA</button><button class="secondary" data-action="reading">AJUSTES</button></div>
           <button class="quiet" data-action="import">IMPORTAR SAVE</button>
         </div>
@@ -799,7 +827,7 @@
   function finishCreation() {
     save = {
       game: 'genv-campus-godolkin',
-      version: '0.19.7',
+      version: '0.19.8',
       slot,
       node: DATA.meta.start,
       perfil: {
@@ -928,6 +956,7 @@
   }
 
   function move(to, choice) {
+    track198();
     if(to==='tarde_6' && save.flags.tablet_concluido) to='tarde_7';
     if (!SCENES[to]) return;
     for(const c of CAST) socialFor(c.id);
@@ -1065,7 +1094,7 @@
     if (!save) { menu(); return; }
     screen = 'game';
     normalizeResources(save);
-    if(save.node==='c1_end'){chapterEnd190();return;}
+    if(save.node==='c1_end'){recapTab198='overview';chapterEnd190();return;}
     const n = SCENES[save.node];
     if (!n) { menu(); return; }
     if(ACTS[save.node]&&!save.checkpoints?.[save.node]){snapshotAct();store();}
@@ -1137,7 +1166,7 @@
           <div class="hud-meters">
             <span class="hud-hp">VITALIDADE: ${save.recursos.vitalidade}%</span>
             <span class="hud-stress">ESTRESSE: ${save.recursos.estresse}%</span>
-            ${resourceFeedback()}
+            
           </div>
         </div>
 
@@ -1151,7 +1180,7 @@
 
         <section class="story-window">
           <div class="story-scroll">${playerLine}${baseTextHtml}${extraTextHtml}${afterDynamicHtml}</div>
-          ${affinityFeedback()}${hub}${choicesHtml}
+          ${resourceFeedback()}${affinityFeedback()}${hub}${choicesHtml}
           <div class="story-bottom">
             <button data-action="dialogues">HISTÓRICO ↗</button><button data-action="reading">LEITURA ↗</button>
             <span>◉ Slot ${slot} · <button data-action="ranking">RANKING #1–#100</button></span>
@@ -1398,9 +1427,9 @@
           <div class="kicker">EFEITO EM ANDAMENTO</div>
           <h2 style="margin:6px 0;">${safe(sel.title)}</h2>
           <p class="fine">${safe(sel.teaser)}</p>
-          <ol>${sel.steps.map(st => `<li>
-            <strong>${st.when(flags) ? '✦ Consequência Registrada' : 'Ainda em aberto'}</strong>
-            <span>${st.when(flags) ? safe(st.description) : 'Suas próximas decisões definirão este desdobramento.'}</span>
+          <ol>${sel.steps.map((st,i) => `<li>
+            <strong>${st.when(flags) ? 'Prólogo' : 'Ainda em aberto'}</strong>
+            <span>${st.when(flags) ? safe(legacyText198(sel.id,i,st,flags)) : 'Suas próximas decisões definirão este desdobramento.'}</span>
           </li>`).join('')}</ol>
         </div>`
       : '<p class="fine">Toque em uma Reação em Cadeia desbloqueada para inspecionar como suas escolhas estão moldando o campus.</p>';
@@ -1419,7 +1448,7 @@
     </main>`);
   }
 
-  // V0.19.7: directory and compact, independent character dossier tabs.
+  // V0.19.8: directory and compact, independent character dossier tabs.
   let castDetail=false, castTab='profile', castPage=0, castSubpage=0, castGroup='students', castBack='list';
   const castTabs=[['profile','Perfil'],['bond','Seu vínculo'],['archive','Descobertas'],['memories','Memórias'],['peers','Outros alunos']];
   function castDirectory(){castDetail=false;castGroup='students';castPage=0;castBack='list';castView();window.scrollTo(0,0);}
@@ -1499,9 +1528,29 @@
     if(v.includes('almoco_saida')||v.includes('tarde_6'))add('lunch','group','Otávio: alguém vai passar no dormitório antes da festa?');
     if(v.includes('festa_7'))add('mystery','group','Maya: precisamos conversar sobre o que descobrimos hoje.');
     if(isC1()){add('c1_calendar','godolkin','O portal publicou a agenda da primeira semana.');if(v.includes('c1_free_intro'))add('c1_clubs','group','Clara: clubes abertos nesta semana. Quem vai aparecer?');if(f.c1_promise)add('c1_promise','otavio','Valeu pelo apoio ao curta! A apresentação será na quarta semana.');if(v.includes('c1_nicolas'))add('c1_nicolas','group','Maya: registrei a inconsistência da transferência. Vamos separar fatos e hipóteses.');}
+    if(isC1()){
+      if(v.includes('c1_hart')&&v.includes('c1_team_result'))add('c1_hart_chat','luka','A Hart conseguiu me fazer anotar mais coisas numa aula do que eu anotei na recepção inteira. Como foi sua avaliação?');
+      if(f.c1_story_clara)add('c1_clara_music','clara','O Kieran colocou outra música de comercial de energético na lista. Minha paciência está em avaliação também.');
+      if(f.c1_story_luka)add('c1_luka_movie','luka','Tô montando a lista de filmes pro próximo fim de semana. Terror com final bom, de preferência.');
+      if(f.c1_story_maya)add('c1_maya_books','maya','Separei dois livros na biblioteca. Um tem um final ótimo; o outro dá vontade de discutir com a autora.');
+      if(f.c1_story_otavio)add('c1_otavio_film','otavio','Consegui organizar mais uma página do roteiro. Agora só faltam umas cinquenta decisões pequenas.');
+      if(f.c1_story_matteo)add('c1_matteo_food','matteo','A Brenda me lembrou de levar as receitas pro clube. Pelo menos na cozinha ninguém pede entrevista.');
+      if(f.c1_story_zoe)add('c1_zoe_photo','zoe','Fiquei pensando no projeto de fotos. Vou selecionar algumas imagens sem edição para a próxima atividade.');
+      if(v.includes('c1_friday'))add('c1_week_group','group','Clara: sobrevivemos à primeira semana. Isso devia valer crédito acadêmico.');
+    }
     return m;
   }
   const phoneReplyOptions={"welcome": ["Valeu! Vou conferir a agenda.", "Onde fica a recepção?", "Vou me organizar por aqui."], "clara1": ["Mais ou menos. Esse campus é enorme.", "Já sim! Valeu por perguntar.", "Ainda estou explorando, depois te conto."], "luka1": ["Sim! Parece que estamos num anúncio.", "Achei interessante, até.", "Só quero saber quando acaba."], "maya1": ["Valeu pela dica. Gosto de lugares tranquilos.", "Talvez eu passe por lá mais tarde.", "Por enquanto vou ficar no pátio."], "otavio1": ["Boa ideia! Podemos almoçar juntos.", "Valeu pelo convite, vou ver meu horário.", "Hoje vou almoçar por conta própria."], "zoe1": ["Até a Torre Norte, então.", "Prefiro que me conheçam aos poucos.", "Ainda não decidi se vou."], "matteo1": ["Estou me adaptando. Obrigado por perguntar.", "Interessante ouvir isso de você.", "Ainda estou formando minha opinião."], "clara2": ["Fico feliz que esteja bem.", "Foi uma decisão de equipe.", "Podemos conversar sobre isso depois."], "clara3": ["Também fiquei pensando nisso.", "Espero que entenda minha decisão.", "Podemos conversar com calma depois."], "lunch": ["Vou passar no quarto antes da festa.", "Ainda tenho algumas coisas para fazer.", "Encontro vocês mais tarde."], "mystery": ["Concordo. Vamos conversar com calma.", "Precisamos separar fatos de rumores.", "Prefiro deixar essa conversa para amanhã."], "c1_calendar": ["Valeu. Vou organizar meus horários.", "Quero ver essa agenda agora.", "Tomara que eu consiga acompanhar tudo."], "c1_clubs": ["Quero passar no clube de música.", "Talvez eu dê uma olhada no clube de cinema.", "Ainda estou decidindo onde aparecer."], "c1_promise": ["Quando chegar o dia, eu apareço.", "Quero ver como esse curta vai ficar.", "Depois me conta se precisar de ajuda."], "c1_nicolas": ["Certo. Vamos separar fatos de hipóteses.", "Se descobrir algo novo, me avisa.", "Isso me deixou ainda mais desconfiado."]};
+  Object.assign(phoneReplyOptions,{
+    c1_hart_chat:['Foi interessante. Ainda tenho muito para aprender.','Também fiz várias anotações.','Depois a gente compara as avaliações.'],
+    c1_clara_music:['A lista precisa de uma intervenção musical.','Quero ouvir o repertório quando estiver pronto.','Boa sorte com o Kieran.'],
+    c1_luka_movie:['Escolhe um que surpreenda no final.','Vou pensar em alguma recomendação.','Podemos decidir com o grupo.'],
+    c1_maya_books:['Agora fiquei curioso sobre os dois.','Quero saber qual é o final bom.','Depois me conta o que achou.'],
+    c1_otavio_film:['Uma página de cada vez.','Depois me conta como ficou.','Boa sorte com o roteiro.'],
+    c1_matteo_food:['Pelo menos o clube tem uma vantagem.','Quero saber quais receitas você escolheu.','Boa sorte na próxima atividade.'],
+    c1_zoe_photo:['Acho legal mostrar o campus de outro jeito.','Quero conhecer o resultado do projeto.','Boa sorte com a seleção.'],
+    c1_week_group:['Finalmente chegou sexta!','Não dá ideia pra reitoria.','Ainda estou tentando entender os horários.']
+  });
   const replyOptions=m=>phoneReplyOptions[m.id]||["Entendi.","Vamos conversar depois."];
   const phoneName=id=>id==='group'?'Grupo Godolkin':id==='godolkin'?'Portal Godolkin':CAST.find(c=>c.id===id)?.name||id;
   const unreadPhone=()=>phoneReady()?phoneMessages().filter(m=>!phoneData().read.includes(m.id)).length:0;
@@ -1614,7 +1663,7 @@
   }
 
   function render() {
-    if(screen==='profile190')seasonPanel190();else if(screen==='mutation190')mutation190();else if(screen==='academic190')academic190();else if(screen==='chains190')chains190();else if(screen==='people190')people190();else if(screen==='chapterEnd190')chapterEnd190();
+    if(screen==='chapters198')chapters198();else if(screen==='profile190')seasonPanel190();else if(screen==='mutation190')mutation190();else if(screen==='academic190')academic190();else if(screen==='chains190')chains190();else if(screen==='people190')people190();else if(screen==='chapterEnd190')chapterEnd190();
     else if (screen === 'creator') creator();
     else if (screen === 'game') game();
     else if (screen === 'phone') phoneView();
@@ -1676,11 +1725,13 @@
     }
     const btn = e.target.closest('button');
     if (!btn) return;
+    if(btn.dataset.chapter198!==undefined){openChapter198(Number(btn.dataset.chapter198));return;}
+    if(btn.dataset.recap198){recapTab198=btn.dataset.recap198;chapterEnd190();return;}
     if(btn.dataset.readingSize){readingPrefs.size=btn.dataset.readingSize;localWrite(PREF_KEY,readingPrefs);readingView();return;}
     if(btn.dataset.readingToggle){const k=btn.dataset.readingToggle;if(['immersive','notices'].includes(k))readingPrefs[k]=!readingPrefs[k];localWrite(PREF_KEY,readingPrefs);readingView();return;}
     if(btn.dataset.replayAct){restoreAct(btn.dataset.replayAct);return;}
 
-    if(phoneReady() && Object.keys(btn.dataset).some(k=>k.startsWith('phone'))){const d=btn.dataset,p=phoneData();if(d.phoneApp){phoneContact='';if(d.phoneApp==='map'){mapSelected=null;mapView();return;}if(d.phoneApp==='ranking'){rankingView();return;}phoneApp=d.phoneApp;}if(d.phoneContact){phoneContact=d.phoneContact;phoneApp='messages';for(const m of phoneMessages().filter(m=>m.who===phoneContact))if(!p.read.includes(m.id))p.read.push(m.id);}if(d.phoneReply){const [id,k]=d.phoneReply.split(':'),m=phoneMessages().find(x=>x.id===id);if(m&&!p.replies.some(x=>x.id===id)){const kind=Number(k),text=replyOptions(m)[kind];if(typeof text!=='string')return;p.replies.push({id,kind,text});if(m.who!=='group'){const a=socialFor(m.who);a.trust=clampSocial(a.trust+(kind===0?1:0));}}}if(d.phoneLike){p.likes=p.likes.includes(d.phoneLike)?p.likes.filter(x=>x!==d.phoneLike):[...p.likes,d.phoneLike];}if(d.phoneFollow){p.following=p.following.includes(d.phoneFollow)?p.following.filter(x=>x!==d.phoneFollow):[...p.following,d.phoneFollow];}if(d.phonePublish){const t=document.getElementById('phone-post')?.value.trim();if(t&&p.posts.length<20){p.posts.push({text:t.slice(0,240),kind:0});if(isC1()&&!save.season190.firstPost){save.season190.firstPost=true;save.season190.stats.popularidade=clampSocial(save.season190.stats.popularidade+1);save.season190.stats.midia=clampSocial(save.season190.stats.midia+1);}}}if(d.phoneComment){const t=document.getElementById('comment-'+d.phoneComment)?.value.trim();const list=p.comments[d.phoneComment]||=[];if(t&&list.length<10)list.push(t.slice(0,120));}store();phoneView();return;}
+    if(phoneReady() && Object.keys(btn.dataset).some(k=>k.startsWith('phone'))){const d=btn.dataset,p=phoneData();if(d.phoneApp){phoneContact='';if(d.phoneApp==='map'){mapSelected=null;mapView();return;}if(d.phoneApp==='ranking'){rankingView();return;}phoneApp=d.phoneApp;}if(d.phoneContact){phoneContact=d.phoneContact;phoneApp='messages';for(const m of phoneMessages().filter(m=>m.who===phoneContact))if(!p.read.includes(m.id))p.read.push(m.id);}if(d.phoneReply){const [id,k]=d.phoneReply.split(':'),m=phoneMessages().find(x=>x.id===id);if(m&&!p.replies.some(x=>x.id===id)){const kind=Number(k),text=replyOptions(m)[kind];if(typeof text!=='string')return;p.replies.push({id,kind,text});if(CAST.some(c=>c.id===m.who)&&!/^c1_(hart_chat|clara_music|luka_movie|maya_books|otavio_film|matteo_food|zoe_photo)$/.test(m.id)){const a=socialFor(m.who);a.trust=clampSocial(a.trust+(kind===0?1:0));}}}if(d.phoneLike){p.likes=p.likes.includes(d.phoneLike)?p.likes.filter(x=>x!==d.phoneLike):[...p.likes,d.phoneLike];}if(d.phoneFollow){p.following=p.following.includes(d.phoneFollow)?p.following.filter(x=>x!==d.phoneFollow):[...p.following,d.phoneFollow];}if(d.phonePublish){const t=document.getElementById('phone-post')?.value.trim();if(t&&p.posts.length<20){p.posts.push({text:t.slice(0,240),kind:0});if(isC1()&&!save.season190.firstPost){save.season190.firstPost=true;save.season190.stats.popularidade=clampSocial(save.season190.stats.popularidade+1);save.season190.stats.midia=clampSocial(save.season190.stats.midia+1);}}}if(d.phoneComment){const t=document.getElementById('comment-'+d.phoneComment)?.value.trim();const list=p.comments[d.phoneComment]||=[];if(t&&list.length<10)list.push(t.slice(0,120));}store();phoneView();return;}
     if (btn.hasAttribute('data-rank-filter')) {
       rankingFilter = btn.dataset.rankFilter;
       rankingView();
@@ -1751,6 +1802,7 @@
     }
 
     switch (btn.dataset.action) {
+      case 'chapters198': chapters198();break;
       case 'start190': start190();break;
       case 'profile190':seasonPanel190();break;
       case 'mutation190':mutation190();break;
@@ -1794,5 +1846,7 @@
     }
   });
 
+  if(document.addEventListener){document.addEventListener('visibilitychange',()=>{if(document.hidden){if(readingClock198){track198();store();}}else beginClock198();});}
+  if(window.addEventListener)window.addEventListener('pagehide',()=>{if(readingClock198){track198();store();}});
   menu();
 })();

@@ -1,3 +1,13 @@
+# V0.19.8 — Encerramento da primeira semana
+
+- Capítulos: prólogo e I publicados; II–X bloqueados até publicação. Sem saltar etapas, preservando o save ativo.
+- Retrospectiva em quatro abas, baseada nos dados da partida e checkpoints. Tempo ativo estimado apenas a partir desta versão; não é possível recuperar tempo anterior.
+- Reação em Cadeia: textos condicionados às decisões reais, inclusive em saves anteriores; etapas futuras ocultas e sem duplicação.
+- Notificações compactas com configuração de leitura respeitada.
+- Oito novas mensagens contextuais de convivência, sem ganhos repetíveis.
+- Metadado e cache atualizados; 392 cenas preservadas, nenhuma alteração no mapa, diálogos existentes ou trilha sonora.
+- Para a próxima versão: publicar o capítulo II no registro CHAPTERS_198 apenas quando início e fim estiverem implementados, criar uma transição que mantenha o estado da temporada e atualizar a retrospectiva por capítulo.
+
 # V0.19.7 — Conversas e aproximações graduais
 
 - Quatro rotas pessoais ampliadas: Clara, Luka, Maya e Otávio. Cada uma possui dois assuntos opcionais antes de uma escolha afetiva sinalizada, reações condicionais e dois novos assuntos após a escolha. Amizade permanece uma alternativa completa.
