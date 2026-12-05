@@ -46,3 +46,8 @@ Matteo e Zoe acreditam inicialmente nas oportunidades da Vought, sem que isso os
 
 - Responder diretamente ao que foi perguntado antes de introduzir nomes ou informações novas. Construir as perguntas seguintes a partir da resposta, sem presumir conhecimento que ainda não foi apresentado.
 - Em momentos de vulnerabilidade, respeitar a voz e as emoções dos personagens; a preocupação dos amigos deve aparecer de forma natural, sem falas meramente expositivas.
+
+## Aproximações e conversas individuais (V0.20.4)
+
+- Toda escolha de conversa precisa de fala contextualizada do jogador e reação falada do NPC, não apenas resumo de intenção ou reação.
+- Diferenciar elogios e convites de convivência; respeitar os limites do personagem e desenvolver o assunto antes do encerramento.

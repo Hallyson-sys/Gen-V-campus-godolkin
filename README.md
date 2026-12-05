@@ -1,3 +1,9 @@
+# V0.20.4 — Diálogos nas aproximações do Capítulo II
+
+- Oito ramificações de Clara, Luka, Maya e Otávio com fala contextualizada do jogador, respostas próprias e continuidade da atividade.
+- Preservados os efeitos, condições e destinos de todas as escolhas.
+- Partidas pausadas nas cenas de aproximação exibem a fala correspondente sem repetir recompensas.
+
 # V0.20.3 — Ajustes na biblioteca e no corredor
 
 - Eleanor responde à pergunta sobre a competição antes de mencionar Nicolas; Luka e Maya fazem perguntas contextualizadas.

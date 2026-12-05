@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "0.20.3",
+    "version": "0.20.4",
     "chapter": "Prólogo + Capítulos I e II",
     "start": "origem_roteador",
     "chapterId": "prologo",
@@ -23793,7 +23793,7 @@
         {
           "label": "Continuar conversando como amigos",
           "to": "c2_act_clara_friend",
-          "speech": "Foi bom conversar. Quero saber como isso vai ficar depois."
+          "speech": "Depois me conta como ficou o repertório."
         },
         {
           "label": "[Flerte] Demonstrar interesse com um elogio discreto",
@@ -23806,7 +23806,8 @@
               "clara": 1
             }
           },
-          "important": false
+          "important": false,
+          "speech": "Você tem um gosto musical muito bom. E consegue fazer até uma discussão sobre repertório ficar divertida."
         },
         {
           "label": "[Flerte] Sinalizar interesse em um encontro futuro",
@@ -23819,7 +23820,8 @@
               "clara": 1
             }
           },
-          "important": false
+          "important": false,
+          "speech": "Se tiver outra apresentação ou uma sessão de música, me avisa? Queria conhecer mais das bandas que você gosta."
         },
         {
           "label": "Encerrar por hoje",
@@ -23839,12 +23841,16 @@
     "c2_act_clara_interest": {
       "id": "c2_act_clara_interest",
       "title": "Fora do repertório",
-      "text": "Clara deixa o repertório sobre o palco e escuta a observação.",
+      "text": "Clara baixa a folha do repertório e bate a ponta da caneta contra a borda do palco.",
       "choices": [
         {
-          "label": "Retomar a atividade",
+          "label": "Responder e concluir a conversa",
           "to": "c2_act_clara_friend",
-          "important": false
+          "important": false,
+          "speech": "Beleza. E qual música vocês vão ensaiar agora?",
+          "legacyLabels": [
+            "Retomar a atividade"
+          ]
         }
       ],
       "people": [
@@ -23861,16 +23867,17 @@
             "key": "c2_recip_clara",
             "value": "aberto"
           },
-          "text": "Clara sorri, surpresa com a observação, e muda o assunto para a apresentação."
+          "text": "Clara: — Finalmente alguém reconhece meu talento para discutir. Vou colocar isso no currículo.\n\nEla solta uma risada e aponta para o título que marcou.\n\nClara: — Essa aqui é a que eu mais quero tocar. Depois me diz se a versão ao vivo ficou boa."
         },
         {
           "equals": {
             "key": "c2_recip_clara",
             "value": "neutro"
           },
-          "text": "Clara deixa claro que prefere manter a amizade neste momento."
+          "text": "Clara: — Valeu. Gosto de poder falar de música sem ter alguém avaliando meu ranking.\n\nEla ajeita a folha.\n\nClara: — Vamos deixar as coisas na amizade por enquanto, beleza?"
         }
-      ]
+      ],
+      "textAfterDynamic": "Clara recolhe a folha do repertório, que quase escorrega do palco."
     },
     "c2_act_clara_friend": {
       "id": "c2_act_clara_friend",
@@ -24113,7 +24120,7 @@
         {
           "label": "Continuar conversando como amigos",
           "to": "c2_act_luka_friend",
-          "speech": "Foi bom conversar. Quero saber como isso vai ficar depois."
+          "speech": "Depois me manda a lista completa de filmes."
         },
         {
           "label": "[Flerte] Demonstrar interesse com um elogio discreto",
@@ -24126,7 +24133,8 @@
               "luka": 1
             }
           },
-          "important": false
+          "important": false,
+          "speech": "É impressionante como você percebe detalhes que ninguém mais nota nos filmes. A discussão fica bem mais divertida assim."
         },
         {
           "label": "[Flerte] Sinalizar interesse em um encontro futuro",
@@ -24139,7 +24147,8 @@
               "luka": 1
             }
           },
-          "important": false
+          "important": false,
+          "speech": "Quando vocês fizerem outra sessão de terror, posso participar? Tenho algumas sugestões que não estão nessa lista."
         },
         {
           "label": "Encerrar por hoje",
@@ -24159,12 +24168,16 @@
     "c2_act_luka_interest": {
       "id": "c2_act_luka_interest",
       "title": "O último sobrevivente",
-      "text": "Luka para de folhear a lista de filmes por um momento.",
+      "text": "Luka encosta a embalagem de pipoca na mesa e olha as anotações do caderno.",
       "choices": [
         {
-          "label": "Retomar a atividade",
+          "label": "Responder e concluir a conversa",
           "to": "c2_act_luka_friend",
-          "important": false
+          "important": false,
+          "speech": "Tranquilo. Depois me manda essa lista completa.",
+          "legacyLabels": [
+            "Retomar a atividade"
+          ]
         }
       ],
       "people": [
@@ -24181,16 +24194,17 @@
             "key": "c2_recip_luka",
             "value": "aberto"
           },
-          "text": "Luka parece contente com o interesse e volta à lista de filmes."
+          "text": "Luka: — Finalmente minha mania de pausar o filme a cada cinco minutos serviu pra alguma coisa.\n\nEle aponta para um título riscado duas vezes.\n\nLuka: — Esse aqui ainda divide opiniões. Quero ver se a próxima sessão resolve a discussão."
         },
         {
           "equals": {
             "key": "c2_recip_luka",
             "value": "neutro"
           },
-          "text": "Luka prefere conhecer melhor o colega antes de considerar outra possibilidade."
+          "text": "Luka: — Valeu. Mas não elogia muito, senão eu vou achar que posso fazer uma apresentação inteira sobre isso.\n\nEle ri e fecha a caneta.\n\nLuka: — Por enquanto, prefiro que a gente continue como amigos."
         }
-      ]
+      ],
+      "textAfterDynamic": "Luka volta à lista de filmes e confere os títulos que ainda faltam."
     },
     "c2_act_luka_friend": {
       "id": "c2_act_luka_friend",
@@ -24433,7 +24447,7 @@
         {
           "label": "Continuar conversando como amigos",
           "to": "c2_act_maya_friend",
-          "speech": "Foi bom conversar. Quero saber como isso vai ficar depois."
+          "speech": "Quero saber o que o clube achou dessa versão."
         },
         {
           "label": "[Flerte] Demonstrar interesse com um elogio discreto",
@@ -24446,7 +24460,8 @@
               "maya": 1
             }
           },
-          "important": false
+          "important": false,
+          "speech": "Gosto do jeito como você fala das histórias. Dá pra perceber que você se importa de verdade com os personagens."
         },
         {
           "label": "[Flerte] Sinalizar interesse em um encontro futuro",
@@ -24459,7 +24474,8 @@
               "maya": 1
             }
           },
-          "important": false
+          "important": false,
+          "speech": "Se o clube fizer outra leitura, posso aparecer? Ainda queria saber o que você acha de alguns livros."
         },
         {
           "label": "Encerrar por hoje",
@@ -24479,12 +24495,16 @@
     "c2_act_maya_interest": {
       "id": "c2_act_maya_interest",
       "title": "Um final alternativo",
-      "text": "Maya fecha o livro e mantém o marcador entre as páginas.",
+      "text": "Maya interrompe a arrumação das folhas e confere a última página do conto.",
       "choices": [
         {
-          "label": "Retomar a atividade",
+          "label": "Responder e concluir a conversa",
           "to": "c2_act_maya_friend",
-          "important": false
+          "important": false,
+          "speech": "Tudo bem. Depois me conta o que o clube achou do conto.",
+          "legacyLabels": [
+            "Retomar a atividade"
+          ]
         }
       ],
       "people": [
@@ -24501,16 +24521,17 @@
             "key": "c2_recip_maya",
             "value": "aberto"
           },
-          "text": "Maya acolhe a observação com um sorriso discreto e volta ao livro."
+          "text": "Maya: — Obrigada. Acho que fico um pouco exigente quando gosto muito de uma história.\n\nEla aponta para uma frase sublinhada.\n\nMaya: — Essa parte ainda me incomoda. Quero ouvir o que a Mila pensa antes de mudar."
         },
         {
           "equals": {
             "key": "c2_recip_maya",
             "value": "neutro"
           },
-          "text": "Maya agradece a sinceridade, mas prefere manter a amizade."
+          "text": "Maya: — Obrigada. É bom ter alguém com quem discutir essas coisas.\n\nEla coloca a página de volta na pasta.\n\nMaya: — Prefiro manter nossa amizade sem apressar nada, tudo bem?"
         }
-      ]
+      ],
+      "textAfterDynamic": "Maya ajeita o conto na pasta e separa o livro que precisa devolver."
     },
     "c2_act_maya_friend": {
       "id": "c2_act_maya_friend",
@@ -24753,7 +24774,7 @@
         {
           "label": "Continuar conversando como amigos",
           "to": "c2_act_otavio_friend",
-          "speech": "Foi bom conversar. Quero saber como isso vai ficar depois."
+          "speech": "Depois me conta o que a equipe achou dos enquadramentos."
         },
         {
           "label": "[Flerte] Demonstrar interesse com um elogio discreto",
@@ -24766,7 +24787,8 @@
               "otavio": 1
             }
           },
-          "important": false
+          "important": false,
+          "speech": "Você tem um jeito muito bom de contar histórias, Otávio. Até explicar um enquadramento fica interessante quando você fala."
         },
         {
           "label": "[Flerte] Sinalizar interesse em um encontro futuro",
@@ -24779,7 +24801,8 @@
               "otavio": 1
             }
           },
-          "important": false
+          "important": false,
+          "speech": "Se tiver outra sessão de cinema no campus, me avisa? Queria ouvir suas opiniões sobre alguns filmes."
         },
         {
           "label": "Encerrar por hoje",
@@ -24799,12 +24822,16 @@
     "c2_act_otavio_interest": {
       "id": "c2_act_otavio_interest",
       "title": "Por trás da câmera",
-      "text": "Otávio pousa o cartaz sobre a mesa.",
+      "text": "Otávio deixa o cartaz sobre a mesa e olha para o desenho do enquadramento.",
       "choices": [
         {
-          "label": "Retomar a atividade",
+          "label": "Responder e concluir a conversa",
           "to": "c2_act_otavio_friend",
-          "important": false
+          "important": false,
+          "speech": "Beleza. Depois me conta o que a equipe achou dos enquadramentos.",
+          "legacyLabels": [
+            "Retomar a atividade"
+          ]
         }
       ],
       "people": [
@@ -24821,16 +24848,17 @@
             "key": "c2_recip_otavio",
             "value": "aberto"
           },
-          "text": "Otávio recebe a observação com bom humor e volta ao roteiro."
+          "text": "Otávio: — Nossa, vou guardar esse elogio pra quando a equipe disser que eu estou explicando demais.\n\nEle ri e pega o roteiro.\n\nOtávio: — Falando nisso, ainda tenho que convencer o Enzo de que uma cena não precisa de três ângulos diferentes."
         },
         {
           "equals": {
             "key": "c2_recip_otavio",
             "value": "neutro"
           },
-          "text": "Otávio prefere que a relação continue como amizade por enquanto."
+          "text": "Otávio: — Valeu, de verdade. É bom saber que o projeto não parece tão confuso de fora.\n\nEle alinha o cartaz com as folhas.\n\nOtávio: — Só prefiro que a gente mantenha as coisas na amizade por enquanto."
         }
-      ]
+      ],
+      "textAfterDynamic": "Otávio reúne os desenhos do projeto antes de guardar o equipamento."
     },
     "c2_act_otavio_friend": {
       "id": "c2_act_otavio_friend",
@@ -29500,12 +29528,16 @@
     "c2_act_clara_interest_alt": {
       "id": "c2_act_clara_interest_alt",
       "title": "Fora do repertório",
-      "text": "Clara termina de dobrar a lista e ouve a sugestão de uma próxima ocasião fora do ensaio.",
+      "text": "Clara confere os nomes anotados na folha antes de guardá-la.",
       "choices": [
         {
-          "label": "Retomar a atividade",
+          "label": "Responder e concluir a conversa",
           "to": "c2_act_clara_friend",
-          "important": false
+          "important": false,
+          "speech": "Beleza. E qual música vocês vão ensaiar agora?",
+          "legacyLabels": [
+            "Retomar a atividade"
+          ]
         }
       ],
       "people": [
@@ -29522,26 +29554,31 @@
             "key": "c2_recip_clara",
             "value": "aberto"
           },
-          "text": "Clara parece interessada na ideia de uma próxima ocasião, mas deixa o dia em aberto."
+          "text": "Clara: — Posso mandar a lista. Mas prepara o psicológico, porque tem umas coisas bem estranhas ali.\n\nEla separa uma anotação do repertório.\n\nClara: — O próximo ensaio ainda não tem horário. Quando acertarem, eu aviso o pessoal."
         },
         {
           "equals": {
             "key": "c2_recip_clara",
             "value": "neutro"
           },
-          "text": "Clara prefere que os encontros continuem sendo entre amigos por enquanto."
+          "text": "Clara: — Posso mandar no grupo. Assim todo mundo dá uma opinião e o Kieran não escolhe tudo sozinho.\n\nEla dobra a lista e guarda no bolso."
         }
-      ]
+      ],
+      "textAfterDynamic": "Clara recolhe a folha do repertório, que quase escorrega do palco."
     },
     "c2_act_luka_interest_alt": {
       "id": "c2_act_luka_interest_alt",
       "title": "O último sobrevivente",
-      "text": "Luka guarda o caderno enquanto considera a possibilidade de outra atividade fora do grupo.",
+      "text": "Luka vira o caderno para conferir o espaço disponível na lista.",
       "choices": [
         {
-          "label": "Retomar a atividade",
+          "label": "Responder e concluir a conversa",
           "to": "c2_act_luka_friend",
-          "important": false
+          "important": false,
+          "speech": "Tranquilo. Depois me manda essa lista completa.",
+          "legacyLabels": [
+            "Retomar a atividade"
+          ]
         }
       ],
       "people": [
@@ -29558,26 +29595,31 @@
             "key": "c2_recip_luka",
             "value": "aberto"
           },
-          "text": "Luka acha a ideia interessante e prefere decidir o horário depois."
+          "text": "Luka: — Manda os títulos. Só não vale escolher pelo cartaz, foi assim que o Enzo nos fez perder duas horas da vida.\n\nEle deixa algumas linhas em branco.\n\nLuka: — Vou combinar a próxima sessão com o pessoal."
         },
         {
           "equals": {
             "key": "c2_recip_luka",
             "value": "neutro"
           },
-          "text": "Luka sugere que a próxima atividade seja com o grupo."
+          "text": "Luka: — Vamos marcar com o grupo. Acho que a discussão fica mais engraçada quando cada um defende uma teoria absurda.\n\nEle anota a ideia na margem do caderno."
         }
-      ]
+      ],
+      "textAfterDynamic": "Luka volta à lista de filmes e confere os títulos que ainda faltam."
     },
     "c2_act_maya_interest_alt": {
       "id": "c2_act_maya_interest_alt",
       "title": "Um final alternativo",
-      "text": "Maya prende o marcador entre as páginas e considera a sugestão de um próximo encontro.",
+      "text": "Maya segura a pasta enquanto pensa na próxima reunião do clube.",
       "choices": [
         {
-          "label": "Retomar a atividade",
+          "label": "Responder e concluir a conversa",
           "to": "c2_act_maya_friend",
-          "important": false
+          "important": false,
+          "speech": "Tudo bem. Depois me conta o que o clube achou do conto.",
+          "legacyLabels": [
+            "Retomar a atividade"
+          ]
         }
       ],
       "people": [
@@ -29594,26 +29636,31 @@
             "key": "c2_recip_maya",
             "value": "aberto"
           },
-          "text": "Maya considera a possibilidade com carinho, sem definir um compromisso."
+          "text": "Maya: — Claro. A Mila sugeriu que cada pessoa levasse uma história diferente.\n\nEla confere o marcador do livro.\n\nMaya: — Vou ver se já decidiram o dia e mando o aviso."
         },
         {
           "equals": {
             "key": "c2_recip_maya",
             "value": "neutro"
           },
-          "text": "Maya prefere manter os encontros no clube de literatura por enquanto."
+          "text": "Maya: — Acho melhor a gente combinar pelo clube, por enquanto. Lá tem bastante gente com sugestões boas.\n\nEla guarda as folhas na ordem certa."
         }
-      ]
+      ],
+      "textAfterDynamic": "Maya ajeita o conto na pasta e separa o livro que precisa devolver."
     },
     "c2_act_otavio_interest_alt": {
       "id": "c2_act_otavio_interest_alt",
       "title": "Por trás da câmera",
-      "text": "Otávio coloca a tampa na lente e pensa na possibilidade de um encontro longe do projeto.",
+      "text": "Otávio confere a agenda rabiscada na última página do roteiro.",
       "choices": [
         {
-          "label": "Retomar a atividade",
+          "label": "Responder e concluir a conversa",
           "to": "c2_act_otavio_friend",
-          "important": false
+          "important": false,
+          "speech": "Beleza. Depois me conta o que a equipe achou dos enquadramentos.",
+          "legacyLabels": [
+            "Retomar a atividade"
+          ]
         }
       ],
       "people": [
@@ -29630,16 +29677,17 @@
             "key": "c2_recip_otavio",
             "value": "aberto"
           },
-          "text": "Otávio gosta da ideia, mas ainda precisa conferir os compromissos do curta."
+          "text": "Otávio: — Boa ideia. Só não me deixa escolher um filme de três horas numa semana de prova.\n\nEle dá uma batida de leve na agenda.\n\nOtávio: — Vou ver quando o pessoal do clube tem horário e aviso."
         },
         {
           "equals": {
             "key": "c2_recip_otavio",
             "value": "neutro"
           },
-          "text": "Otávio prefere manter os encontros como amizade neste momento."
+          "text": "Otávio: — Podemos combinar com o pessoal do audiovisual. A gente sempre acaba discutindo o filme por mais tempo do que dura a sessão.\n\nEle guarda a agenda junto do roteiro."
         }
-      ]
+      ],
+      "textAfterDynamic": "Otávio reúne os desenhos do projeto antes de guardar o equipamento."
     },
     "c2_waiting": {
       "people": [

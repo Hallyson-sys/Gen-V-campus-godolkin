@@ -1,4 +1,4 @@
-/* Gen V: Campus Godolkin — Motor Jogável V0.20.3
+/* Gen V: Campus Godolkin — Motor Jogável V0.20.4
  * Inclui:
  * - Ranking Oficial Completo (#1 ao #100) com Elenco Principal, 92 NPCs da Universidade e o Protagonista
  * - Aba "RANKING" no Menu Principal e no Drawer com filtros (Top 10, Perto de Você, Calouros, Todos #1–#100)
@@ -589,7 +589,7 @@
     return `<header class="app-header">
       <button class="brand" data-action="menu" aria-label="Menu principal">${wordmark()}</button>
       <div class="header-right">
-        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC2()?'CAPÍTULO II · V0.20.3':isC1()?'CAPÍTULO I · V0.20.3':'PRÓLOGO · V0.20.3')}</span>
+        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC2()?'CAPÍTULO II · V0.20.4':isC1()?'CAPÍTULO I · V0.20.4':'PRÓLOGO · V0.20.4')}</span>
         <button class="menu-btn" data-action="drawer" aria-expanded="${drawerOpen}">
           <span class="menu-btn-bars">${drawerOpen ? '✕' : '☰'}</span>
           <span>${drawerOpen ? 'FECHAR' : 'MENU'}</span>
@@ -668,7 +668,7 @@
       ${body}
       ${toastsHtml()}
       <footer class="app-footer">
-        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V0.20.3</span>
+        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V0.20.4</span>
         <span class="vought-footer-mark">V7 VOUGHT</span>
       </footer>
     </div>`;
@@ -858,7 +858,7 @@
   function finishCreation() {
     save = {
       game: 'genv-campus-godolkin',
-      version: '0.20.3',
+      version: '0.20.4',
       slot,
       node: DATA.meta.start,
       perfil: {
@@ -1140,7 +1140,10 @@
       .filter(x => x.evalRes.visible);
 
     const utterance=save.lastUtterance?.to===n.id ? save.lastUtterance : null;
-    const playerLine=utterance&&utterance.kind==='speech'?`<div class="line spoken protagonist-line"><strong>${safe(firstName.toUpperCase())} · VOCÊ</strong><span>— ${safe(utterance.text)}</span></div>`:utterance&&utterance.kind==='thought'?`<div class="player-thought"><b>Pensamento</b><p>${safe(utterance.text)}</p></div>`:'';
+    const legacyInterest=/^c2_act_(clara|luka|maya|otavio)_interest(?:_alt)?$/.exec(n.id);
+    const restoredInterestSpeech=legacyInterest && utterance?.kind!=='speech' ? SCENES['c2_act_'+legacyInterest[1]+'_choice']?.choices.find(c=>c.to===n.id)?.speech : null;
+    const displayUtterance=restoredInterestSpeech?{kind:'speech',text:restoredInterestSpeech}:utterance;
+    const playerLine=displayUtterance&&displayUtterance.kind==='speech'?`<div class="line spoken protagonist-line"><strong>${safe(firstName.toUpperCase())} · VOCÊ</strong><span>— ${safe(displayUtterance.text)}</span></div>`:displayUtterance&&displayUtterance.kind==='thought'?`<div class="player-thought"><b>Pensamento</b><p>${safe(displayUtterance.text)}</p></div>`:'';
     const parts=narrativeParts(n);
     const baseTextHtml=formatNarrative(parts.base);
     const extraTextHtml=parts.extra.map(formatNarrative).join('');
@@ -1482,7 +1485,7 @@
     </main>`);
   }
 
-  // V0.20.3: directory and compact, independent character dossier tabs.
+  // V0.20.4: directory and compact, independent character dossier tabs.
   let castDetail=false, castTab='profile', castPage=0, castSubpage=0, castGroup='students', castBack='list';
   const castTabs=[['profile','Perfil'],['bond','Seu vínculo'],['archive','Descobertas'],['memories','Memórias'],['peers','Outros alunos']];
   function castDirectory(){castDetail=false;castGroup='students';castPage=0;castBack='list';castView();window.scrollTo(0,0);}
