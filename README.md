@@ -1,3 +1,9 @@
+# V0.20.5 — Arena viva e incidente de Beatriz
+
+- Cinco rodadas com cenas de resultado por ação, reações das quatro equipes e recortes das demais equipes. Notas dos adversários calculadas a partir da mesma base da classificação final.
+- Falha de equipamento fictício da Vought, Beatriz ferida sem descrição gráfica, resgate com Dante, Matteo, Zoe e as onze mutações do jogador.
+- Decisões posteriores, afinidade de Zoe e ranking preservados. Partidas já concluídas não são alteradas retroativamente.
+
 # V0.20.4 — Diálogos nas aproximações do Capítulo II
 
 - Oito ramificações de Clara, Luka, Maya e Otávio com fala contextualizada do jogador, respostas próprias e continuidade da atividade.

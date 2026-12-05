@@ -51,3 +51,7 @@ Matteo e Zoe acreditam inicialmente nas oportunidades da Vought, sem que isso os
 
 - Toda escolha de conversa precisa de fala contextualizada do jogador e reação falada do NPC, não apenas resumo de intenção ou reação.
 - Diferenciar elogios e convites de convivência; respeitar os limites do personagem e desenvolver o assunto antes do encerramento.
+
+
+## Competições — V0.20.5
+Cada rodada deve apresentar o contexto, mostrar o resultado da ação escolhida, reações dos colegas e participação das outras equipes antes de avançar. Separar a avaliação de um incidente real dentro da ficção. Consequências pessoais e institucionais devem continuar após a prova; não reduzir a cena a um aviso ou placar.

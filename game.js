@@ -1,4 +1,4 @@
-/* Gen V: Campus Godolkin — Motor Jogável V0.20.4
+/* Gen V: Campus Godolkin — Motor Jogável V0.20.5
  * Inclui:
  * - Ranking Oficial Completo (#1 ao #100) com Elenco Principal, 92 NPCs da Universidade e o Protagonista
  * - Aba "RANKING" no Menu Principal e no Drawer com filtros (Top 10, Perto de Você, Calouros, Todos #1–#100)
@@ -400,11 +400,14 @@
     if(to.startsWith('c2_talent_')){const t=save.flags.c2_talent;chain199('talent','Uma oportunidade de ouro',({tecnologia:'Você pediu para conhecer as oportunidades de pesquisa e tecnologia da Vought.',studios:'Você pediu informações sobre os projetos criativos da Vought Studios.',independente:'Você optou por buscar projetos independentes.',adiado:'Você preferiu adiar a decisão sobre oportunidades comerciais.'})[t]||'Você conversou com os representantes do programa de talentos.');}
     if(to.startsWith('c2_attention_'))chain199('investigation','Perguntas sem resposta',({formal:'Você pediu esclarecimentos pelos canais acadêmicos após Audrey perguntar sobre as consultas.',grupo:'Você conversou com os amigos depois que Audrey mencionou as consultas aos registros.',pausa:'Você decidiu adiar as perguntas após a conversa com Audrey.'})[save.flags.c2_attention]);
     if(to==='c2_hart'&&save.flags.c2_maya_ethics)chain199('maya_limits','O limite de uma escolha',({autonomia:'Você defendeu a autonomia durante a discussão sobre a mutação de Maya.',pergunta:'Você questionou os critérios da universidade para distinguir ajuda de interferência.',observou:'Você ouviu Caldwell e Sloane discutirem a responsabilidade de ajudar outras pessoas.'})[save.flags.c2_maya_ethics]);
+    if(to==='c2_rescue_decision'&&save.flags.c2_rescued_beatriz)chain199('victory','O peso da vitória','Você ajudou Dante e Matteo a proteger Beatriz após a falha do equipamento da Vought.');
     if(to.startsWith('c2_incident_'))chain199('victory','O peso da vitória',({apoio:'Você apoiou a interrupção da competição para preservar o bem-estar de Beatriz.',revisão:'Você pediu que os avaliadores revisassem a nota de Beatriz.',aguardou:'Você aguardou a decisão de Brinker após o incidente com Beatriz.'})[save.flags.c2_incident]);
     if(to.startsWith('c2_nicolas_'))chain199('secret','O peso de um segredo',({grupo:'Você compartilhou com os amigos o registro do convite oferecido a Nicolas.',reservado:'Você preferiu guardar o registro para uma conversa reservada.',cautela:'Você pediu ao grupo que não tirasse conclusões sobre o convite de Nicolas.'})[save.flags.c2_secret]);
     if(c?.c2_finish){finish199();if(save.flags.c2_team==='horizonte'&&st.chains.first)chain199('first','O primeiro gesto','Você integrou a equipe Horizonte ao lado de Clara, Luka e Sofia durante a Ascensão.');}if(to==='c2_end')q.complete=true;
   }
   function finish199(){const st=init190(),q=state199();if(q.rankDone)return;const key=save.flags.c2_team||'horizonte';const scores=q.scores;const prior=st.ranking;const byName=new Map(prior.map(r=>[r.name,r]));q.results=teams199().map((t,i)=>{const vals=t.members.map(n=>{if(t.id===key&&n===save.perfil.nome)return scores.individual||65;const rank=byName.get(n)?.pos||55;return Math.max(50,Math.min(94,86-rank*.32+((rank*13+i)%7)-3));});const individual=vals.reduce((a,b)=>a+b,0)/4;const collective=t.id===key?scores.collective||65:Math.round(individual+((i*7)%9)-4);const final=t.id===key?scores.final||65:Math.round(individual+((i*11)%11)-5);return {...t,individual:Math.round(individual*10)/10,collective,final,total:Math.round((individual*.3+collective*.35+final*.35)*10)/10};}).sort((a,b)=>b.total-a.total||b.collective-a.collective||a.id.localeCompare(b.id));q.placement=q.results.findIndex(t=>t.id===key)+1;const a=st.stats; a.academico=clampSocial(a.academico+Math.round((scores.individual||65)/20));a.popularidade=clampSocial(a.popularidade+(7-q.placement));a.midia=clampSocial(a.midia+2);a.xp+=18;st.grades.hart2=Math.round((scores.individual||65))/10;if(q.hart&&st.level<2&&a.xp>=100&&a.dominio>=20){st.level=2;st.pe++;save.flags.c2_levelup=true;chain199('mutation','A primeira manifestação','Você alcançou o Nível II após a avaliação da segunda semana.');}const score=x=>.25*x.dominio+.20*x.popularidade+.20*x.publica+.15*x.comercial+.10*x.academico+.10*x.midia;const diff=score(a)-score(q.start.stats);const reserved=prior.find(r=>r.missing);const npcTeam=new Map(q.results.flatMap((t,i)=>t.members.map(n=>[n,i])));const sorted=prior.filter(r=>!r.missing).map(r=>({...r,oldPos:r.pos,score:100-r.pos+(r.isPlayer?diff*1.5+3-q.placement:(npcTeam.has(r.name)?(2.5-npcTeam.get(r.name))*.9:((r.pos*19)%7-3)*.45))})).sort((a,b)=>b.score-a.score||a.oldPos-b.oldPos);st.ranking=[];for(let pos=1;pos<=100;pos++){if(pos===6&&reserved){st.ranking.push({...reserved,pos,delta:0});continue;}const row=sorted.shift();if(row)st.ranking.push({...row,pos,delta:row.oldPos-pos,tag:getRankTier(pos)});}const player=st.ranking.find(r=>r.isPlayer);if(player){save.perfil.ranking_campus=player.pos;save.lastRankDelta=player.delta;if(player.delta)rankFlash={from:player.oldPos,to:player.pos,diff:player.delta};}save.flags.c2_invited=(scores.individual||0)>=75||a.dominio>=25;q.rankDone=true;}
+  function rivalRound205(round){const q=state199(),key=save.flags.c2_team||'horizonte';const prior=new Map(init190().ranking.map(r=>[r.name,r]));const delta=[-3,2,-1,4,-2][round-1]||0;return teams199().map((t,i)=>{const avg=t.members.reduce((sum,name)=>{const rank=prior.get(name)?.pos||55;return sum+Math.max(50,Math.min(94,86-rank*.32+((rank*13+i)%7)-3));},0)/4;return {id:t.id,name:t.name,score:Math.round(avg+((i*11)%11)-5)+delta};}).filter(t=>t.id!==key);}
+  function roundBoard205(n){const q=state199(),turn=q.turns[n.round205-1];if(!turn)return '';return `<details class="round205-board"><summary>Notas da rodada ${n.round205} · sua equipe ${turn.score}/100</summary>${rivalRound205(n.round205).map(t=>`<div><span>${safe(t.name)}</span><b>${t.score}/100</b></div>`).join('')}</details>`;}
   function arena199(n){const q=state199(),st=init190();if(n.id==='c2_free')return `<div class="explore-status">Atividades disponíveis: ${Math.max(0,3-q.free)} / 3</div>`;if(!n.arena199)return '';if(n.arena199==='results')return result199();const team=TEAMS199[save.flags.c2_team]?.[0]||'Equipe';return `<div class="arena199-panel"><div class="kicker">DESAFIO DE ASCENSÃO</div><div class="arena199-head"><b>${safe(team)}</b><strong>${n.arena199==='final'?`${q.turns.length}/5 rodadas` : n.arena199==='individual'?'Etapa I':'Etapa II'}</strong></div><div class="arena199-meters"><span>Domínio ${st.stats.dominio}%</span><span>Cooperação ${st.stats.cooperacao}%</span><span>Nível ${st.level}</span></div>${q.turns.length?`<p class="fine">Última rodada: ${q.turns.at(-1).score}/100 · média ${q.scores.final}/100</p>`:''}<button class="secondary" data-action="competition199">Minha equipe e notas</button></div>`;}
   function result199(){const q=state199();return q.results?`<div class="arena199-panel"><h2>Classificação da Ascensão</h2>${q.results.map((t,i)=>`<div class="s190-entry"><b>${i+1}º · ${safe(t.name)}${t.id===save.flags.c2_team?' · Sua equipe':''}</b><small>${t.total.toFixed(1).replace('.',',')}/100 · Individual ${t.individual} · Coletivo ${t.collective} · Final ${t.final}</small></div>`).join('')}<p class="fine">Sua nota individual: ${q.scores.individual}/100</p></div>`:'<p class="fine">Resultados ainda não publicados.</p>';}
   function competition199(){if(!isC2()){game();return;}const q=state199();const key=save.flags.c2_team;const team=key?teams199().find(t=>t.id===key):null;newPanel('competition199','Desafio de Ascensão',`<div class="season-intro"><span>SEMANA 2</span><h2>${safe(team?.name||'Inscrições')}</h2>${team?team.members.map(n=>`<p>${safe(n)}</p>`).join(''):'<p>Escolha a equipe durante as inscrições.</p>'}</div>${[['individual','Domínio individual'],['collective','Desafio coletivo'],['final','Confronto simulado']].map(([id,label])=>`<div class="s190-entry"><b>${label}</b><small>${q.scores[id]===undefined?'Pendente':q.scores[id]+'/100'}</small></div>`).join('')}${result199()}`);}
@@ -589,7 +592,7 @@
     return `<header class="app-header">
       <button class="brand" data-action="menu" aria-label="Menu principal">${wordmark()}</button>
       <div class="header-right">
-        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC2()?'CAPÍTULO II · V0.20.4':isC1()?'CAPÍTULO I · V0.20.4':'PRÓLOGO · V0.20.4')}</span>
+        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC2()?'CAPÍTULO II · V0.20.5':isC1()?'CAPÍTULO I · V0.20.5':'PRÓLOGO · V0.20.5')}</span>
         <button class="menu-btn" data-action="drawer" aria-expanded="${drawerOpen}">
           <span class="menu-btn-bars">${drawerOpen ? '✕' : '☰'}</span>
           <span>${drawerOpen ? 'FECHAR' : 'MENU'}</span>
@@ -668,7 +671,7 @@
       ${body}
       ${toastsHtml()}
       <footer class="app-footer">
-        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V0.20.4</span>
+        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V0.20.5</span>
         <span class="vought-footer-mark">V7 VOUGHT</span>
       </footer>
     </div>`;
@@ -858,7 +861,7 @@
   function finishCreation() {
     save = {
       game: 'genv-campus-godolkin',
-      version: '0.20.4',
+      version: '0.20.5',
       slot,
       node: DATA.meta.start,
       perfil: {
@@ -1217,7 +1220,7 @@
 
         <section class="story-window">
           <div class="story-scroll">${playerLine}${baseTextHtml}${extraTextHtml}${afterDynamicHtml}</div>
-          ${resourceFeedback()}${affinityFeedback()}${isC2()?arena199(n):''}${hub}${choicesHtml}
+          ${resourceFeedback()}${affinityFeedback()}${isC2()?arena199(n)+(n.round205?roundBoard205(n):''):''}${hub}${choicesHtml}
           <div class="story-bottom">
             <button data-action="dialogues">HISTÓRICO ↗</button><button data-action="reading">LEITURA ↗</button>
             <span>◉ Slot ${slot} · <button data-action="ranking">RANKING #1–#100</button></span>
@@ -1485,7 +1488,7 @@
     </main>`);
   }
 
-  // V0.20.4: directory and compact, independent character dossier tabs.
+  // V0.20.5: directory and compact, independent character dossier tabs.
   let castDetail=false, castTab='profile', castPage=0, castSubpage=0, castGroup='students', castBack='list';
   const castTabs=[['profile','Perfil'],['bond','Seu vínculo'],['archive','Descobertas'],['memories','Memórias'],['peers','Outros alunos']];
   function castDirectory(){castDetail=false;castGroup='students';castPage=0;castBack='list';castView();window.scrollTo(0,0);}
