@@ -55,3 +55,8 @@ Matteo e Zoe acreditam inicialmente nas oportunidades da Vought, sem que isso os
 
 ## Competições — V0.20.5
 Cada rodada deve apresentar o contexto, mostrar o resultado da ação escolhida, reações dos colegas e participação das outras equipes antes de avançar. Separar a avaliação de um incidente real dentro da ficção. Consequências pessoais e institucionais devem continuar após a prova; não reduzir a cena a um aviso ou placar.
+
+## Encerramento e continuidade entre capítulos
+- Congelar as retrospectivas no final de cada capítulo, incluindo ranking, vínculos, progressão, decisões e resultados da competição. Não recalcular notas históricas usando o ranking atual.
+- Mostrar repercussões de acontecimentos importantes por meio de conversas contextualizadas, notícias e mensagens individuais. Preservar divergências entre os seis colegas, sem impor amizade.
+- Saves concluídos não voltam a cenas novas automaticamente; nunca conceder escolhas ou pontos retroativamente.

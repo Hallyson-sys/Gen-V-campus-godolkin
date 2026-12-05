@@ -122,3 +122,8 @@ Abra `index.html` em um navegador ou publique os oito arquivos na raiz do reposi
 - Interações com alguns colegas secundários e conversas no almoço, corredor e aula também podem render +1. Confiança, respeito e proximidade continuam separados.
 - Feedback compacto no resultado da escolha, com nome e variação da afinidade. Histórico e dossiê continuam mostrando os valores. Mantém proteção contra repetir uma escolha, limites de atividade e chave do save. Não concede pontos retroativos.
 - Sem mudanças de diálogos, cenas, destinos, mapa ou música. Valores sujeitos a balanceamento em partidas reais.
+
+## V0.20.6 — Ecos da Ascensão
+- Nova reunião após o Desafio, repercussão no feed, mensagens pós-competição por equipe.
+- Resultados das rodadas congelados por partida; retrospectiva II congelada ao concluir. Saves concluídos antigos conservam os atributos disponíveis na migração, sem reconstruir eventos não vividos.
+- Capítulo III permanece bloqueado. Prólogo e I preservados.

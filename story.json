@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "0.20.5",
+    "version": "0.20.6",
     "chapter": "Prólogo + Capítulos I e II",
     "start": "origem_roteador",
     "chapterId": "prologo",
@@ -28990,12 +28990,15 @@
     "c2_after_acad": {
       "id": "c2_after_acad",
       "title": "A última conversa",
-      "text": "Zoe: — Queria que a reportagem mostrasse as notas completas. Talvez um dia.\n\nMatteo: — Eu também queria que a entrevista fosse mais curta.\n\nSeu celular vibra com uma mensagem de Luka: ele encontrou o boletim completo e estará na biblioteca às sete. Você se despede e segue para o dormitório antes do encontro.",
+      "text": "Zoe: — Queria que a reportagem mostrasse as notas completas. Talvez um dia.\n\nMatteo: — Eu também queria que a entrevista fosse mais curta.\n\nOtávio acena perto das mesas do pátio. Clara, Maya e Luka estão com ele. Zoe olha na direção dos quatro.\n\nZoe: — Vou passar lá antes de voltar pro quarto. Vocês vêm?\n\nMatteo: — Vou. Preciso comer alguma coisa.",
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c2_nicolas",
-          "important": false
+          "label": "Encontrar os outros no pátio",
+          "to": "c2_echo_meet",
+          "important": false,
+          "legacyLabels": [
+            "Continuar"
+          ]
         }
       ],
       "people": [
@@ -29011,12 +29014,15 @@
     "c2_after_bea": {
       "id": "c2_after_bea",
       "title": "A última conversa",
-      "text": "Zoe: — Hart disse que ela está bem e quer ficar um pouco sozinha. Vamos respeitar isso.\n\nMatteo: — Amanhã eu mando uma mensagem.\n\nSeu celular vibra com uma mensagem de Luka: ele encontrou o boletim completo e estará na biblioteca às sete. Você se despede e segue para o dormitório antes do encontro.",
+      "text": "Zoe: — Hart disse que ela está bem e quer ficar um pouco sozinha. Vamos respeitar isso.\n\nMatteo: — Amanhã eu mando uma mensagem.\n\nOtávio acena perto das mesas do pátio. Clara, Maya e Luka estão com ele. Zoe olha na direção dos quatro.\n\nZoe: — Vou passar lá antes de voltar pro quarto. Vocês vêm?\n\nMatteo: — Vou. Preciso comer alguma coisa.",
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c2_nicolas",
-          "important": false
+          "label": "Encontrar os outros no pátio",
+          "to": "c2_echo_meet",
+          "important": false,
+          "legacyLabels": [
+            "Continuar"
+          ]
         }
       ],
       "people": [
@@ -29032,12 +29038,15 @@
     "c2_after_leave": {
       "id": "c2_after_leave",
       "title": "A última conversa",
-      "text": "Você se despede dos dois. O campus começa a recuperar o movimento habitual.\n\nSeu celular vibra com uma mensagem de Luka: ele encontrou o boletim completo e estará na biblioteca às sete. Você se despede e segue para o dormitório antes do encontro.",
+      "text": "Você se despede dos dois e atravessa o pátio. Otávio acena de uma mesa, onde Clara, Maya e Luka dividem um pacote de biscoitos. Você se senta. Pouco depois, Zoe e Matteo aparecem com duas garrafas de água.\n\nOtávio: — Tem cadeira sobrando. Só não prometo biscoito.",
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c2_nicolas",
-          "important": false
+          "label": "Encontrar os outros no pátio",
+          "to": "c2_echo_meet",
+          "important": false,
+          "legacyLabels": [
+            "Continuar"
+          ]
         }
       ],
       "people": [
@@ -29053,7 +29062,7 @@
     "c2_nicolas": {
       "id": "c2_nicolas",
       "title": "Uma oportunidade semelhante",
-      "text": "No fim da tarde, você encontra Luka, Maya e Clara na biblioteca para reunir as informações da semana. A coleção de boletins tem uma página que não estava na primeira edição consultada: Nicolas recebeu um convite para acompanhamento especializado depois da competição anterior.\n\nLuka: — A data coincide com a fotografia do mural.\n\nMaya: — E a transferência veio depois.\n\nOtávio, que chegou para devolver um livro, para ao ouvir o nome do programa.\n\nOtávio: — Essas propostas existiam no semestre passado.\n\nClara: — Você sabia?\n\nOtávio: — Sabia que existiam. Não sei o que aconteceu com ele.",
+      "text": "Às sete, depois de passar pelo dormitório, você encontra Luka, Maya e Clara na biblioteca para reunir as informações da semana. A coleção de boletins tem uma página que não estava na primeira edição consultada: Nicolas recebeu um convite para acompanhamento especializado depois da competição anterior.\n\nLuka: — A data coincide com a fotografia do mural.\n\nMaya: — E a transferência veio depois.\n\nOtávio, que chegou para devolver um livro, para ao ouvir o nome do programa.\n\nOtávio: — Essas propostas existiam no semestre passado.\n\nClara: — Você sabia?\n\nOtávio: — Sabia que existiam. Não sei o que aconteceu com ele.",
       "choices": [
         {
           "label": "Compartilhar as informações com o grupo",
@@ -29179,7 +29188,7 @@
     "c2_invite": {
       "id": "c2_invite",
       "title": "O mesmo símbolo",
-      "text": "O celular vibra. Uma comunicação do portal anuncia novas oportunidades de acompanhamento especializado. O símbolo é o mesmo da fotografia de Nicolas.\n\nMaya: — Isso não pode ser só coincidência.\n\nLuka: — Pode. Mas agora temos um motivo para perguntar.\n\nOtávio fecha a mochila devagar.\n\nDo lado de fora, o campus está iluminado para as comemorações da competição.",
+      "text": "O celular vibra. Uma comunicação do portal anuncia novas oportunidades de acompanhamento especializado. O símbolo é o mesmo da fotografia de Nicolas.\n\nMaya: — Isso não pode ser só coincidência.\n\nLuka: — Pode. Mas agora temos um motivo para perguntar.\n\nOtávio fecha a mochila devagar.\n\nDo lado de fora, o campus está iluminado para as comemorações da competição.\n\nClara: — Amanhã a gente conversa direito. Hoje eu preciso dormir.\n\nMaya guarda os boletins. Vocês devolvem os materiais à Eleanor e saem juntos da biblioteca. O convite fica no celular, ainda sem resposta.",
       "choices": [
         {
           "label": "Concluir o capítulo",
@@ -29189,7 +29198,8 @@
       "people": [
         "maya",
         "luka",
-        "otavio"
+        "otavio",
+        "clara"
       ],
       "stage": "BIBLIOTECA",
       "time": "Sex · 19:30",
@@ -38842,6 +38852,271 @@
       "stage": "ARENA",
       "time": "Sex · 13:45",
       "place": "arena",
+      "chapterId": "cap2",
+      "chapterTitle": "Capítulo II — O preço de subir"
+    },
+    "c2_echo_meet": {
+      "id": "c2_echo_meet",
+      "title": "Depois dos aplausos",
+      "text": "Clara empurra uma cadeira com o pé. Zoe se senta, mas fica de olho no celular. Matteo abre a embalagem de um sanduíche.\n\nClara: — Olha só. A área VIP perdeu o serviço de buffet?\n\nMatteo: — Eu também como pão, Clara.\n\nOtávio: — Uma revelação exclusiva. Alguém avisa a Vought+.\n\nMaya: — Zoe, teve notícia da Bea?\n\nZoe: — Tá sendo acompanhada. Ela pediu silêncio por enquanto.\n\nLuka: — Que bom que ela tá com gente cuidando dela.\n\nZoe: — É. Só queria que tivessem escutado a Hart antes.\n\nEla mostra o comunicado oficial no celular. O texto chama o ocorrido de uma intercorrência durante as avaliações.",
+      "choices": [
+        {
+          "label": "Questionar o comunicado",
+          "to": "c2_echo_press",
+          "effects": {
+            "flags": {
+              "c2_echo_view": "critica"
+            },
+            "bonds": {
+              "zoe": 1
+            }
+          },
+          "stats190": {
+            "credibilidade": 1
+          },
+          "speech": "Intercorrência? Parece que estão falando de uma lâmpada que queimou."
+        },
+        {
+          "label": "Ouvir o que Matteo pensa",
+          "to": "c2_echo_matteo",
+          "effects": {
+            "flags": {
+              "c2_echo_view": "escuta"
+            },
+            "bonds": {
+              "matteo": 1
+            }
+          },
+          "speech": "Matteo, você acha justo eles escreverem isso?"
+        },
+        {
+          "label": "Priorizar o descanso de Beatriz",
+          "to": "c2_echo_care",
+          "effects": {
+            "flags": {
+              "c2_echo_view": "cuidado"
+            },
+            "bonds": {
+              "maya": 1
+            }
+          },
+          "speech": "A Bea não merece ter que lidar com essa discussão toda hoje."
+        }
+      ],
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "Sex · 17:40",
+      "place": "patio",
+      "chapterId": "cap2",
+      "chapterTitle": "Capítulo II — O preço de subir"
+    },
+    "c2_echo_press": {
+      "id": "c2_echo_press",
+      "title": "Uma palavra pequena",
+      "text": "Zoe: — Exatamente. Se alguém lê isso sem ter visto a prova, nem imagina que uma pessoa se machucou.\n\nMatteo: — Eu concordo que tá mal escrito. Mas a assessoria não é a mesma coisa que a equipe da arena.\n\nClara: — Continua sendo o nome da mesma empresa na tela.\n\nMatteo: — Eu sei ler, Clara.\n\nMaya: — Dá pra reconhecer a falha sem decidir agora o que cada pessoa sabia.\n\nClara cruza os braços, mas não responde. Zoe fecha a publicação.",
+      "choices": [
+        {
+          "label": "Continuar a conversa",
+          "to": "c2_echo_scores"
+        }
+      ],
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "Sex · 17:40",
+      "place": "patio",
+      "chapterId": "cap2",
+      "chapterTitle": "Capítulo II — O preço de subir"
+    },
+    "c2_echo_matteo": {
+      "id": "c2_echo_matteo",
+      "title": "Uma palavra pequena",
+      "text": "Matteo demora a responder.\n\nMatteo: — Justo? Não. Acho que quiseram evitar uma conclusão antes do relatório. Mas ficou parecendo que a Bea nem existia.\n\nLuka: — E por que não escrever isso? Que ela se machucou e estão apurando?\n\nMatteo: — Eu não escrevi o comunicado, Luka.\n\nZoe: — Ele tem razão numa coisa. A gente pode falar da nota sem inventar desculpa pra ninguém.\n\nMatteo olha para ela e assente. Zoe fecha a publicação.",
+      "choices": [
+        {
+          "label": "Continuar a conversa",
+          "to": "c2_echo_scores"
+        }
+      ],
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "Sex · 17:40",
+      "place": "patio",
+      "chapterId": "cap2",
+      "chapterTitle": "Capítulo II — O preço de subir"
+    },
+    "c2_echo_care": {
+      "id": "c2_echo_care",
+      "title": "Uma palavra pequena",
+      "text": "Maya: — Concordo. Eu odiaria ter cinquenta pessoas me perguntando a mesma coisa.\n\nZoe: — É por isso que eu não respondi a assessoria. A Bea pode escolher quando quiser conversar.\n\nClara: — Tomara que eles lembrem disso antes de pedir uma foto.\n\nMatteo: — Eu vou falar com o meu contato. Pelo menos posso pedir que deixem ela em paz.\n\nLuka: — Pedir já é alguma coisa.\n\nZoe guarda o telefone.",
+      "choices": [
+        {
+          "label": "Continuar a conversa",
+          "to": "c2_echo_scores"
+        }
+      ],
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "Sex · 17:40",
+      "place": "patio",
+      "chapterId": "cap2",
+      "chapterTitle": "Capítulo II — O preço de subir"
+    },
+    "c2_echo_scores": {
+      "id": "c2_echo_scores",
+      "title": "Dois placares",
+      "text": "Luka abre a página das notas no próprio celular.\n\nLuka: — Tem uma coisa que eu não entendi. Aqui aparece uma nota; na Vought+ aparece uma lista de destaques totalmente diferente.\n\nOtávio: — Uma câmera boa faz até um sanduíche parecer protagonista.\n\nMatteo: — Vocês falam como se aparecer fosse fácil. Tem gente que treina muito e ainda precisa aprender a lidar com entrevista, patrocinador, tudo.\n\nClara: — E tem gente que treina muito sem ganhar a chance de aparecer.\n\nZoe: — As duas coisas podem ser verdade.\n\nMaya: — Eu queria que a gente pudesse sair daqui sabendo o que aprendeu. Não só quem ficou na frente.",
+      "choices": [
+        {
+          "label": "Reconhecer o esforço dos estudantes",
+          "to": "c2_echo_effort",
+          "speech": "Todo mundo passou a semana treinando. A nota não conta tudo."
+        },
+        {
+          "label": "Comentar a diferença entre fama e mérito",
+          "to": "c2_echo_merit",
+          "speech": "Eu queria saber o que vale mais: a avaliação da Hart ou um vídeo com muita gente assistindo."
+        },
+        {
+          "label": "Tirar a competição da conversa por um momento",
+          "to": "c2_echo_break",
+          "speech": "A gente já passou o dia inteiro olhando placar. Podemos falar de outra coisa?"
+        }
+      ],
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "Sex · 17:50",
+      "place": "patio",
+      "chapterId": "cap2",
+      "chapterTitle": "Capítulo II — O preço de subir"
+    },
+    "c2_echo_effort": {
+      "id": "c2_echo_effort",
+      "title": "Sem troféu na mesa",
+      "text": "Matteo: — Obrigado. Eu precisava ouvir isso depois de uma semana dessas.\n\nClara: — Não se acostuma.\n\nMatteo ri pelo nariz.\n\nLuka: — Se serve de consolo, eu tô mais preocupado com o trabalho de História agora.\n\nOtávio: — Aí sim uma competição em que ninguém quer participar.",
+      "choices": [
+        {
+          "label": "Acompanhar a conversa",
+          "to": "c2_echo_close"
+        }
+      ],
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "Sex · 17:55",
+      "place": "patio",
+      "chapterId": "cap2",
+      "chapterTitle": "Capítulo II — O preço de subir"
+    },
+    "c2_echo_merit": {
+      "id": "c2_echo_merit",
+      "title": "Sem troféu na mesa",
+      "text": "Luka: — Essa é a pergunta. Queria ver os critérios da lista de destaques.\n\nZoe: — Na próxima aula de comunicação eu vou perguntar. Quero saber o que acontece com as nossas imagens depois que a gente entrega.\n\nMatteo: — Só não espera uma resposta rápida da Blake. Ela consegue falar dez minutos sobre uma vírgula.\n\nOtávio: — Finalmente alguém que respeita o meu método de escrever roteiro.",
+      "choices": [
+        {
+          "label": "Acompanhar a conversa",
+          "to": "c2_echo_close"
+        }
+      ],
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "Sex · 17:55",
+      "place": "patio",
+      "chapterId": "cap2",
+      "chapterTitle": "Capítulo II — O preço de subir"
+    },
+    "c2_echo_break": {
+      "id": "c2_echo_break",
+      "title": "Sem troféu na mesa",
+      "text": "Clara: — Por favor. Se eu ouvir a palavra desempenho mais uma vez, eu vou começar a avaliar o gosto desse biscoito.\n\nOtávio: — Nota baixa. Eu comprei.\n\nMatteo: — Aí vocês precisam conhecer a sobremesa do clube.\n\nLuka: — Tem que passar por uma avaliação oficial?\n\nMatteo: — Tem. A da Brenda. É pior que a Hart.\n\nZoe ri, e Maya finalmente abre a embalagem de biscoitos.",
+      "choices": [
+        {
+          "label": "Acompanhar a conversa",
+          "to": "c2_echo_close"
+        }
+      ],
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "Sex · 17:55",
+      "place": "patio",
+      "chapterId": "cap2",
+      "chapterTitle": "Capítulo II — O preço de subir"
+    },
+    "c2_echo_close": {
+      "id": "c2_echo_close",
+      "title": "Antes de anoitecer",
+      "text": "O assunto acaba chegando aos planos do fim de semana. Otávio comenta que precisa devolver um livro de pesquisa, e Maya pergunta qual é.\n\nOtávio: — Um sobre montagem. A Eleanor já me mandou um lembrete.\n\nLuka: — Vou passar na biblioteca às sete. A cópia completa daquele boletim do semestre passado tá disponível.\n\nMaya: — Eu vou com você. Quero comparar as datas.\n\nClara: — Me espera. Preciso trocar de roupa antes.\n\nZoe olha o horário.\n\nZoe: — Vou ver se a Bea quer companhia amanhã. Depois me contem se encontrarem alguma coisa interessante.\n\nMatteo: — Eu tenho que responder umas mensagens. Até mais.\n\nClara responde com um aceno, ainda sem a familiaridade de antes. Os dois se afastam. Luka combina o encontro na biblioteca e vocês se despedem para trocar de roupa e descansar um pouco.",
+      "choices": [
+        {
+          "label": "Encontrar o grupo na biblioteca às sete",
+          "to": "c2_nicolas"
+        }
+      ],
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "Sex · 18:00",
+      "place": "patio",
       "chapterId": "cap2",
       "chapterTitle": "Capítulo II — O preço de subir"
     }
