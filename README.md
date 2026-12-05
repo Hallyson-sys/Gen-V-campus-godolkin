@@ -1,3 +1,29 @@
+# GEN V: Campus Godolkin — V1.0.0
+
+## Capítulo III — Fora dos holofotes
+
+Versão jogável sobre a V0.20.6. Abra `index.html` em um navegador ou publique os arquivos da raiz no seu serviço estático. Exporte seu save antes da atualização. A chave original do armazenamento local e os IDs das 859 cenas anteriores permanecem preservados. Ao concluir o Capítulo II, escolha **Iniciar Capítulo III**. O menu Capítulos libera III e mantém IV–X bloqueados.
+
+- 375 novas cenas e ramificações, 1.234 cenas no total; oito atos nas semanas 3 e 4.
+- Cinco escolhas em cada abertura dos dormitórios. Conversas encadeadas, nove atividades pessoais e festival com seis locais.
+- Investigação deliberada de Nicolas: perguntas a Eleanor, veteranos e secretaria, revisão de datas, visita autorizada à exposição histórica e reação da administração. Não revela o paradeiro nem o propósito completo do F-01.
+- Arcos dos seis colegas: legado de Augusto Valença (Inferno), passado de Clara e Matteo, fotografias de Zoe, inseguranças de Luka, influência institucional sobre Maya, mostra e conflito de Otávio. A reportagem varia conforme a trajetória pública. Participação promocional fictícia do Profundo.
+- 13 escolhas de aproximação afetiva, com respostas condicionais e convites de convivência; amizade permanece independente, sem namoro automático.
+- 45 escolhas especiais condicionadas a atributos, arquétipos, características ou histórico. Os cinco atributos e os sete arquétipos têm opções próprias; um ponto de atributo disponível ao concluir III, limite de quatro por atributo.
+- Aulas e treinamentos complementares das onze mutações, XP/domínio, Nível II e progressão preservados. Níveis III–V ainda bloqueados.
+- Conquistas: 16 entradas disponíveis, filtros por capítulo, conquistas secretas e capítulos futuros sem detalhes. Coleção compartilhada no armazenamento local, exportada com o save. Recuperação a partir de flags/histórico verificáveis.
+- Novas mensagens e posts, agenda, registro de investigação, Reações em Cadeia, ranking reservado #6 e retrospectiva congelada de III. Promessa a Otávio reconhecida conforme o histórico. Nenhuma trilha sonora adicionada.
+
+## Verificação desta edição
+
+Foram simulados 132 percursos do Capítulo III no motor JavaScript, incluindo 11 mutações, 3 alojamentos e 4 estratégias de escolha. Os caminhos medidos incluíram 118–125 escolhas/transições. Validados: destinos, sincronização de story.js e story.json, 859 cenas anteriores idênticas, ranking de 100 posições com #6 reservado, limite de atividades, retrospectiva anterior e nova congeladas, mensagens sem IDs duplicados e catálogo com capítulos futuros bloqueados. Estes testes não cobrem todas as combinações possíveis de escolhas nem substituem uma jogatina manual. A meta de 45–50 minutos e o visual no Safari/iPhone/Render permanecem a validar.
+
+## Limites e continuidade
+
+O Capítulo III é jogável; IV–X permanecem apenas planejados. O suspense da ala de pesquisa foi adaptado para acesso autorizado à exposição e consulta pública. Ações e manifestações são fictícias, sem gore explícito. As aproximações são apresentadas como possibilidades narrativas de convivência, com limites e reciprocidade, não como romance obrigatório. A V1.0.0 não representa o fim da temporada.
+
+---
+
 # V0.20.5 — Arena viva e incidente de Beatriz
 
 - Cinco rodadas com cenas de resultado por ação, reações das quatro equipes e recortes das demais equipes. Notas dos adversários calculadas a partir da mesma base da classificação final.

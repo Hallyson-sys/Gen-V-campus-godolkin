@@ -60,3 +60,12 @@ Cada rodada deve apresentar o contexto, mostrar o resultado da ação escolhida,
 - Congelar as retrospectivas no final de cada capítulo, incluindo ranking, vínculos, progressão, decisões e resultados da competição. Não recalcular notas históricas usando o ranking atual.
 - Mostrar repercussões de acontecimentos importantes por meio de conversas contextualizadas, notícias e mensagens individuais. Preservar divergências entre os seis colegas, sem impor amizade.
 - Saves concluídos não voltam a cenas novas automaticamente; nunca conceder escolhas ou pontos retroativamente.
+
+
+## V1.0.0 — Capítulo III e continuidade
+
+- Aplicar escolhas de Potência, Controle, Intelecto, Carisma e Vigor, os sete arquétipos e características/histórico sem impedir a conclusão por uma combinação diferente.
+- Augusto Valença (Inferno), pai de Matteo, é um super veterano da Vought que nunca integrou os Sete. O vínculo deve mostrar admiração, ambição e pressão, não uma caricatura. A aparição promocional do Profundo antecede participações futuras dos heróis.
+- Os doze arcos atravessam a temporada; não resolver Clara/Matteo, Maya/Caldwell, Otávio/Sloane ou Nicolas no capítulo III. A fotografia e as escolhas já vividas podem retornar no arco das memórias.
+- Conquistas não concedem XP/afinidade e são separadas das cadeias. Ocultar nome e critério de conquistas secretas até desbloqueio, e informações de capítulos não publicados. Exportação inclui coleção, migração usa evidências existentes.
+- Congelar a retrospectiva antes de avançar; não recalcular resultados históricos. O ponto de atributo de III deve ser gasto apenas uma vez. Preservar os saves anteriores e testar escolhas condicionais, hubs e mensagens.
