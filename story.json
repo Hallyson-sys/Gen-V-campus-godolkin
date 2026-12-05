@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "0.20.2",
+    "version": "0.20.3",
     "chapter": "Prólogo + Capítulos I e II",
     "start": "origem_roteador",
     "chapterId": "prologo",
@@ -21291,7 +21291,7 @@
     "c2_records_ask": {
       "id": "c2_records_ask",
       "title": "Uma lembrança",
-      "text": "Eleanor ajeita os óculos.\n\nEleanor: — Nicolas? Vinha consultar revistas de astronomia. Lembro que comentou sobre a competição. Não sei mais do que isso.\n\nMaya: — Obrigada.\n\nVocê percebe que a bibliotecária lembra de uma pessoa, não de um número.\n\nMaya olha o relógio da biblioteca.\n\nMaya: — A apresentação vai começar. Guardamos isso e voltamos depois.\n\nVocês agradecem a Eleanor e seguem para a arena, onde Clara já está esperando.",
+      "text": "Eleanor deixa o livro que estava conferindo sobre o balcão e ajeita os óculos.\n\nEleanor: — Lembro, sim. A biblioteca ficou cheia naquela semana. Tinha aluno estudando até a hora de fechar. O Nicolas Avelar, por exemplo, passou por aqui na véspera da competição.\n\nLuka troca um olhar com Maya.\n\nLuka: — Nicolas Avelar? A senhora conhecia ele?\n\nEleanor: — Conhecia de vista. Ele vinha buscar revistas de astronomia. Às vezes ficava tanto tempo lendo que eu precisava avisar que a biblioteca ia fechar.\n\nMaya: — Ele chegou a comentar alguma coisa sobre a competição com a senhora?\n\nEleanor: — Comentou que ia participar. Mas não acompanhei as avaliações. Não saberia dizer o que aconteceu depois.\n\nLuka: — Entendi. Obrigado, Eleanor.\n\nMaya: — Obrigada mesmo.\n\nEleanor volta a conferir os livros. Maya anota o que acabou de ouvir e mostra a tela a você e Luka.\n\nMaya: — Pelo menos agora temos alguém que lembra dele fora do ranking.\n\nLuka: — E sabemos que ele frequentava a biblioteca. Podemos voltar aos boletins com mais calma depois.\n\nMaya confere o horário no celular.\n\nMaya: — Falta pouco pra apresentação. A Clara deve estar guardando os nossos lugares.\n\nVocês se despedem de Eleanor e seguem para a arena.",
       "choices": [
         {
           "label": "Continuar",
@@ -30969,7 +30969,7 @@
       "chapterTitle": "Capítulo II — O preço de subir",
       "id": "c2_maya_corridor",
       "title": "Depois da aula",
-      "text": "No corredor, Maya aperta os livros contra o peito.\n\nMaya: — {NOME}, tá tudo bem. Eu me viro, tá? Eu só não gosto quando todo mundo fica olhando pra mim como se eu fosse um problema.\n\nLuka: — Não é isso. Eu fiquei pensando no que o Caldwell disse.\n\nClara: — Eu também. E não foi você que me incomodou.",
+      "text": "No corredor, Maya aperta os livros contra o peito.\n\nMaya: — {NOME}, tá tudo bem. Eu me viro, tá? Eu só não gosto quando todo mundo fica olhando pra mim como se eu fosse um problema.\n\nLuka: — Calma, Maya. A gente tá preocupado com você, só isso. Eu fiquei pensando no que o Caldwell falou lá na sala.\n\nClara: — É. O que me incomodou foi ele falar como se soubesse o que é melhor pra todo mundo. Não você.\n\nMaya olha para os dois e afrouxa um pouco os braços em torno dos livros.\n\nMaya: — Eu sei que vocês estão tentando ajudar. Só não quero que isso vire mais uma discussão sobre o que eu devo ou não fazer.",
       "choices": [
         {
           "label": "Perguntar o que preocupa Maya",

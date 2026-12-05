@@ -41,3 +41,8 @@ Matteo e Zoe acreditam inicialmente nas oportunidades da Vought, sem que isso os
 - Cada escolha de conversa deve receber resposta sobre o assunto específico, seguida de participação natural dos colegas. Evitar repetir a chegada, a pergunta ou o acontecimento que já ocorreu na ramificação anterior.
 - Em convergências, verificar as duas entradas: o objeto, pergunta e situação que chegam precisam ser compatíveis com o texto compartilhado; não depender de um detalhe exclusivo de outra escolha.
 - Ler cada sequência como uma única conversa, incluindo a fala escolhida, a reação, a cena seguinte e o fechamento.
+
+## Respostas contextualizadas (V0.20.3)
+
+- Responder diretamente ao que foi perguntado antes de introduzir nomes ou informações novas. Construir as perguntas seguintes a partir da resposta, sem presumir conhecimento que ainda não foi apresentado.
+- Em momentos de vulnerabilidade, respeitar a voz e as emoções dos personagens; a preocupação dos amigos deve aparecer de forma natural, sem falas meramente expositivas.

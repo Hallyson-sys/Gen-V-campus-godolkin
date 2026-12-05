@@ -1,3 +1,9 @@
+# V0.20.3 — Ajustes na biblioteca e no corredor
+
+- Eleanor responde à pergunta sobre a competição antes de mencionar Nicolas; Luka e Maya fazem perguntas contextualizadas.
+- Luka demonstra preocupação com Maya antes de questionar a postura de Caldwell.
+- Duas cenas revisadas, sem alterações em escolhas, efeitos, pistas ou identificadores.
+
 # V0.20.2 — Continuidade de assunto nos dormitórios
 
 - Revisão contextual das 45 cenas nas três rotas: respostas retomam a pergunta e objetos mencionados (cartaz, roteiro, marcador, mensagens). Mudanças de assunto só após desenvolver o anterior.
