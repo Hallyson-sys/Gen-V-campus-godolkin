@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "chapter": "Prólogo + Capítulos I, II e III",
     "start": "origem_roteador",
     "chapterId": "prologo",
@@ -41876,7 +41876,7 @@
     "c3_act_clara_friend": {
       "id": "c3_act_clara_friend",
       "title": "Uma música que ficou",
-      "text": "Clara: — Combinado.\n\nClara volta ao amplificador. Kieran pergunta se a lista está fechada e ela responde que, se ele mudar mais uma música, vai cantar sozinho. Você volta ao pátio.",
+      "text": "Clara: — Vou mandar a playlist pro grupo. Quero ver quem aguenta as sete faixas sem reclamar.\n\nKieran protesta, e ela ri antes de voltar para a mesa de som.",
       "choices": [
         {
           "label": "Voltar ao período livre",
@@ -41897,7 +41897,7 @@
     "c3_act_clara_close": {
       "id": "c3_act_clara_close",
       "title": "Uma música que ficou",
-      "text": "Clara volta ao amplificador. Kieran pergunta se a lista está fechada e ela responde que, se ele mudar mais uma música, vai cantar sozinho. Você se despede e volta ao pátio.",
+      "text": "Clara entrega a lista a Kieran e pega a mochila.\n\nClara: — Se ele acrescentar mais uma música, vai ensaiar sozinho.\n\nO próximo ensaio começa a ser discutido enquanto você se despede.",
       "choices": [
         {
           "label": "Voltar ao período livre",
@@ -41918,15 +41918,17 @@
     "c3_act_clara_interest": {
       "id": "c3_act_clara_interest",
       "title": "Uma música que ficou",
-      "text": "Clara retira a folha do suporte. Kieran testa o microfone, mas ela pede um minuto antes de guardar a lista.\n\nClara: — O nome da banda tá aqui. Não vou aceitar reclamação se você achar a primeira faixa esquisita.",
+      "text": "Clara olha para a folha onde anotou as duas faixas. Kieran guarda o microfone enquanto ela termina de falar.\n\nClara: — É bom ter alguém que escuta a música antes de decidir se gosta da banda.",
       "choices": [
         {
-          "label": "Tudo bem, podemos decidir depois.",
+          "label": "Vou procurar a versão ao vivo.",
           "to": "c3_act_clara_close",
           "legacyLabels": [
-            "Respeitar a resposta e encerrar"
+            "Respeitar a resposta e encerrar",
+            "Tudo bem, podemos decidir depois.",
+            "Me avisa quando souber da programação."
           ],
-          "speech": "Tudo bem, podemos decidir depois."
+          "speech": "Vou procurar a versão ao vivo."
         },
         {
           "label": "Podemos chamar o pessoal também.",
@@ -41953,29 +41955,31 @@
             "key": "c3_recip_clara",
             "value": "aberto"
           },
-          "text": "Clara confere a data e pensa um instante.\n\nClara: — Pode ser. A gente conversa depois, sem pressa. Vou mandar o nome da banda."
+          "text": "Clara destaca o nome da segunda faixa.\n\nClara: — Depois me conta o que achou da versão ao vivo. Quero saber se a gente concorda nessa também."
         },
         {
           "equals": {
             "key": "c3_recip_clara",
             "value": "neutro"
           },
-          "text": "Clara guarda a folha na mochila.\n\nClara: — Por enquanto, prefiro deixar as saídas com o pessoal. A banda é boa de qualquer jeito."
+          "text": "Clara entrega a lista a Kieran.\n\nClara: — No próximo ensaio a gente continua a discussão com todo mundo."
         }
       ]
     },
     "c3_act_clara_invite": {
       "id": "c3_act_clara_invite",
       "title": "Uma música que ficou",
-      "text": "Clara mostra o calendário de apresentações no verso da folha e aponta um sábado sem ensaio.\n\nClara: — Essa aqui é independente. Pelo menos não tem discurso de patrocinador antes do show.",
+      "text": "Clara vira a folha e encontra o calendário de apresentações.\n\nClara: — Tem um show pequeno na semana que vem. O lugar é conhecido por deixar as bandas escolherem o repertório.",
       "choices": [
         {
-          "label": "Tudo bem, podemos decidir depois.",
+          "label": "Me avisa se confirmar o horário.",
           "to": "c3_act_clara_close",
           "legacyLabels": [
-            "Respeitar a resposta e encerrar"
+            "Respeitar a resposta e encerrar",
+            "Tudo bem, podemos decidir depois.",
+            "Me avisa quando souber da programação."
           ],
-          "speech": "Tudo bem, podemos decidir depois."
+          "speech": "Me avisa se confirmar o horário."
         },
         {
           "label": "Podemos chamar o pessoal também.",
@@ -42002,14 +42006,14 @@
             "key": "c3_recip_clara",
             "value": "aberto"
           },
-          "text": "Clara confere a data e pensa um instante.\n\nClara: — Pode ser. A gente conversa depois, sem pressa. Vou mandar o nome da banda."
+          "text": "Clara confere a data antes de dobrar o papel.\n\nClara: — Vou ver se consigo liberar a noite. Ainda não sei quando o Kieran vai marcar o próximo ensaio."
         },
         {
           "equals": {
             "key": "c3_recip_clara",
             "value": "neutro"
           },
-          "text": "Clara guarda a folha na mochila.\n\nClara: — Por enquanto, prefiro deixar as saídas com o pessoal. A banda é boa de qualquer jeito."
+          "text": "Clara aponta para o aviso aberto a todos os alunos.\n\nClara: — Prefiro ir com a turma por enquanto. Se a banda for boa, a gente tem assunto pro mês inteiro."
         }
       ]
     },
@@ -42300,7 +42304,7 @@
     "c3_act_luka_friend": {
       "id": "c3_act_luka_friend",
       "title": "Muito além do placar",
-      "text": "Luka: — Combinado.\n\nLuka guarda a garrafa e chama Enzo para devolver a bola. Marcus se despede com um aceno. Você volta ao pátio.",
+      "text": "Luka: — Vou pedir ao Marcus pra marcar outra partida. Sem tabela de classificação dessa vez.\n\nMarcus ouve e comemora a proposta. A rede já está dobrada.",
       "choices": [
         {
           "label": "Voltar ao período livre",
@@ -42322,7 +42326,7 @@
     "c3_act_luka_close": {
       "id": "c3_act_luka_close",
       "title": "Muito além do placar",
-      "text": "Luka guarda a garrafa e chama Enzo para devolver a bola. Marcus se despede com um aceno. Você se despede e volta ao pátio.",
+      "text": "Luka pega a mochila e devolve a bola a Marcus.\n\nLuka: — Na próxima eu tento lembrar que é recreativo.\n\nEnzo responde que vai cobrar essa promessa; você se despede dos três.",
       "choices": [
         {
           "label": "Voltar ao período livre",
@@ -42344,15 +42348,17 @@
     "c3_act_luka_interest": {
       "id": "c3_act_luka_interest",
       "title": "Muito além do placar",
-      "text": "Marcus e Enzo terminam de guardar a rede. Luka pega a garrafa e mostra uma lista de filmes no celular.\n\nLuka: — Tem três aqui que eu ainda não vi. O Enzo jura que um deles tem o pior final do mundo.",
+      "text": "Marcus chama Enzo para ajudar com a rede. Luka fica no banco, recuperando o fôlego depois da partida.\n\nLuka: — Valeu por não transformar tudo numa disputa. Às vezes eu mesmo esqueço que é só um jogo.",
       "choices": [
         {
-          "label": "Tudo bem, podemos decidir depois.",
+          "label": "Fechado. Nada de placar na próxima conversa.",
           "to": "c3_act_luka_close",
           "legacyLabels": [
-            "Respeitar a resposta e encerrar"
+            "Respeitar a resposta e encerrar",
+            "Tudo bem, podemos decidir depois.",
+            "Tudo bem. A gente vê isso quando der."
           ],
-          "speech": "Tudo bem, podemos decidir depois."
+          "speech": "Fechado. Nada de placar na próxima conversa."
         },
         {
           "label": "Podemos chamar o pessoal também.",
@@ -42380,29 +42386,31 @@
             "key": "c3_recip_luka",
             "value": "aberto"
           },
-          "text": "Luka lê a sinopse de novo, guarda o celular e dá uma risada breve.\n\nLuka: — Podemos combinar outro dia. Quero ir com calma. Antes eu preciso descobrir quando acabam os trabalhos da semana."
+          "text": "Ele guarda a garrafa e volta a falar de seus interesses fora da quadra.\n\nLuka: — Na próxima conversa, podemos falar de qualquer coisa que não tenha placar."
         },
         {
           "equals": {
             "key": "c3_recip_luka",
             "value": "neutro"
           },
-          "text": "Luka inclina a cabeça, considerando o convite.\n\nLuka: — Por enquanto, prefiro assistir com o pessoal. Espero que tudo bem."
+          "text": "Luka se levanta para buscar a mochila.\n\nLuka: — É bom conversar com os amigos fora da competição. Espero que a gente continue fazendo isso."
         }
       ]
     },
     "c3_act_luka_invite": {
       "id": "c3_act_luka_invite",
       "title": "Muito além do placar",
-      "text": "Luka passa a lista de filmes até encontrar um cartaz que reconhece.\n\nLuka: — Esse voltou pro catálogo. Eu tava esperando desde o mês passado.",
+      "text": "Luka abre a lista de filmes que salvou durante a semana.\n\nLuka: — Tem um suspense que o Enzo diz ser impossível de prever. Estou desconfiado dessa propaganda.",
       "choices": [
         {
-          "label": "Tudo bem, podemos decidir depois.",
+          "label": "Tudo bem. Primeiro termina o trabalho de quinta.",
           "to": "c3_act_luka_close",
           "legacyLabels": [
-            "Respeitar a resposta e encerrar"
+            "Respeitar a resposta e encerrar",
+            "Tudo bem, podemos decidir depois.",
+            "Tudo bem. A gente vê isso quando der."
           ],
-          "speech": "Tudo bem, podemos decidir depois."
+          "speech": "Tudo bem. Primeiro termina o trabalho de quinta."
         },
         {
           "label": "Podemos chamar o pessoal também.",
@@ -42430,14 +42438,14 @@
             "key": "c3_recip_luka",
             "value": "aberto"
           },
-          "text": "Luka lê a sinopse de novo, guarda o celular e dá uma risada breve.\n\nLuka: — Podemos combinar outro dia. Quero ir com calma. Antes eu preciso descobrir quando acabam os trabalhos da semana."
+          "text": "Ele encontra a capa do filme.\n\nLuka: — Vou conferir os horários depois que terminar o trabalho de quinta. Não quero começar e ter de sair no meio."
         },
         {
           "equals": {
             "key": "c3_recip_luka",
             "value": "neutro"
           },
-          "text": "Luka inclina a cabeça, considerando o convite.\n\nLuka: — Por enquanto, prefiro assistir com o pessoal. Espero que tudo bem."
+          "text": "Luka desliza até o título e mostra a sinopse.\n\nLuka: — Prefiro organizar uma sessão com a turma por enquanto. O Enzo pode defender a recomendação dele."
         }
       ]
     },
@@ -42675,7 +42683,7 @@
     "c3_act_maya_friend": {
       "id": "c3_act_maya_friend",
       "title": "Entre as linhas",
-      "text": "Maya: — Combinado.\n\nMaya recolhe o conto e volta à estante para devolver o livro. Você volta ao pátio.",
+      "text": "Maya: — Vou levar o próximo texto pro clube. A Mila sempre percebe alguma coisa que eu deixei escapar.\n\nEla fecha a pasta e se junta à colega no balcão.",
       "choices": [
         {
           "label": "Voltar ao período livre",
@@ -42696,7 +42704,7 @@
     "c3_act_maya_close": {
       "id": "c3_act_maya_close",
       "title": "Entre as linhas",
-      "text": "Maya recolhe o conto e volta à estante para devolver o livro. Você se despede e volta ao pátio.",
+      "text": "Maya confere se o marcador está no lugar certo antes de devolver o livro.\n\nMaya: — Ainda vou pensar nesse final.\n\nMila espera perto do balcão; você se despede antes de voltar ao pátio.",
       "choices": [
         {
           "label": "Voltar ao período livre",
@@ -42717,15 +42725,17 @@
     "c3_act_maya_interest": {
       "id": "c3_act_maya_interest",
       "title": "Entre as linhas",
-      "text": "Mila termina de guardar os livros. Maya separa uma edição fina e mostra a capa ilustrada.\n\nMaya: — Esse aqui tem uma personagem que muda de opinião na última página. Eu reli duas vezes pra entender.",
+      "text": "Mila leva os livros emprestados ao balcão. Maya relê uma anotação do próprio conto.\n\nMaya: — Nem sempre eu sei explicar por que escolhi uma frase. Hoje foi bom poder discutir isso.",
       "choices": [
         {
-          "label": "Tudo bem, podemos decidir depois.",
+          "label": "Vou querer saber como ficou o novo final.",
           "to": "c3_act_maya_close",
           "legacyLabels": [
-            "Respeitar a resposta e encerrar"
+            "Respeitar a resposta e encerrar",
+            "Tudo bem, podemos decidir depois.",
+            "Sem pressa. Depois conversamos sobre isso."
           ],
-          "speech": "Tudo bem, podemos decidir depois."
+          "speech": "Vou querer saber como ficou o novo final."
         },
         {
           "label": "Podemos chamar o pessoal também.",
@@ -42752,29 +42762,31 @@
             "key": "c3_recip_maya",
             "value": "aberto"
           },
-          "text": "Maya fecha o livro com cuidado e mantém o marcador no lugar.\n\nMaya: — Podemos combinar uma leitura outro dia. Prefiro deixar as coisas acontecerem com calma."
+          "text": "Ela aponta para a última linha do texto.\n\nMaya: — Vou testar uma versão diferente desse final. Se ficar pronta, trago para a próxima conversa."
         },
         {
           "equals": {
             "key": "c3_recip_maya",
             "value": "neutro"
           },
-          "text": "Maya pensa antes de responder.\n\nMaya: — Gosto das nossas conversas, mas prefiro manter a amizade por enquanto. Podemos continuar discutindo os livros no clube."
+          "text": "Maya guarda o caderno.\n\nMaya: — Gosto de conversar sobre essas coisas com os amigos. Quero continuar assim por enquanto."
         }
       ]
     },
     "c3_act_maya_invite": {
       "id": "c3_act_maya_invite",
       "title": "Entre as linhas",
-      "text": "Maya abre o livro na página marcada e mostra a primeira frase do conto.\n\nMaya: — É curto. Dá pra ler num intervalo e conversar depois.",
+      "text": "Maya escolhe um volume fino na estante.\n\nMaya: — Esse conto trata do mesmo assunto por outro ponto de vista. Acho que daria uma boa discussão.",
       "choices": [
         {
-          "label": "Tudo bem, podemos decidir depois.",
+          "label": "Pode ser, vê quando tiver tempo.",
           "to": "c3_act_maya_close",
           "legacyLabels": [
-            "Respeitar a resposta e encerrar"
+            "Respeitar a resposta e encerrar",
+            "Tudo bem, podemos decidir depois.",
+            "Sem pressa. Depois conversamos sobre isso."
           ],
-          "speech": "Tudo bem, podemos decidir depois."
+          "speech": "Pode ser, vê quando tiver tempo."
         },
         {
           "label": "Podemos chamar o pessoal também.",
@@ -42801,14 +42813,14 @@
             "key": "c3_recip_maya",
             "value": "aberto"
           },
-          "text": "Maya fecha o livro com cuidado e mantém o marcador no lugar.\n\nMaya: — Podemos combinar uma leitura outro dia. Prefiro deixar as coisas acontecerem com calma."
+          "text": "Ela confere a data de devolução.\n\nMaya: — Vou reservar um intervalo depois da aula. Assim dá pra ler sem pressa."
         },
         {
           "equals": {
             "key": "c3_recip_maya",
             "value": "neutro"
           },
-          "text": "Maya pensa antes de responder.\n\nMaya: — Gosto das nossas conversas, mas prefiro manter a amizade por enquanto. Podemos continuar discutindo os livros no clube."
+          "text": "Maya indica a lista do clube junto ao balcão.\n\nMaya: — Prefiro conversar sobre ele com a turma. Posso incluir na próxima reunião."
         }
       ]
     },
@@ -43039,7 +43051,7 @@
     "c3_act_otavio_friend": {
       "id": "c3_act_otavio_friend",
       "title": "Uma história para contar",
-      "text": "Otávio: — Combinado.\n\nOtávio salva o arquivo e apaga a luz do estúdio. Você volta ao pátio.",
+      "text": "Otávio: — Vou mandar o horário da mostra no grupo. Quem puder aparecer, vai ser bem-vindo.\n\nEle guarda o cartaz na pasta e começa a organizar os arquivos da equipe.",
       "choices": [
         {
           "label": "Voltar ao período livre",
@@ -43059,7 +43071,7 @@
     "c3_act_otavio_close": {
       "id": "c3_act_otavio_close",
       "title": "Uma história para contar",
-      "text": "Otávio salva o arquivo e apaga a luz do estúdio. Você se despede e volta ao pátio.",
+      "text": "Otávio salva o arquivo e desliga o monitor.\n\nOtávio: — Por hoje chega de rever a mesma cena.\n\nEle pega a mochila e acompanha você até a porta do estúdio.",
       "choices": [
         {
           "label": "Voltar ao período livre",
@@ -43079,15 +43091,17 @@
     "c3_act_otavio_interest": {
       "id": "c3_act_otavio_interest",
       "title": "Uma história para contar",
-      "text": "Otávio fecha o programa de edição e empurra a cadeira para trás. Ele mostra um cartaz de outra mostra no celular.\n\nOtávio: — Queria assistir a um filme inteiro sem ficar procurando corte errado. Acho que essa mostra é uma boa desculpa.",
+      "text": "Otávio fecha o arquivo de edição. O cartaz da cadeira vazia ainda está na parede do estúdio.\n\nOtávio: — É estranho mostrar um trabalho antes de estar pronto. Valeu por levar a ideia a sério.",
       "choices": [
         {
-          "label": "Tudo bem, podemos decidir depois.",
+          "label": "Quando terminar a montagem, quero saber como ficou.",
           "to": "c3_act_otavio_close",
           "legacyLabels": [
-            "Respeitar a resposta e encerrar"
+            "Respeitar a resposta e encerrar",
+            "Tudo bem, podemos decidir depois.",
+            "Claro. Termina o seu trabalho primeiro."
           ],
-          "speech": "Tudo bem, podemos decidir depois."
+          "speech": "Quando terminar a montagem, quero saber como ficou."
         },
         {
           "label": "Podemos chamar o pessoal também.",
@@ -43113,29 +43127,31 @@
             "key": "c3_recip_otavio",
             "value": "aberto"
           },
-          "text": "Otávio confere a programação e deixa o celular na mesa.\n\nOtávio: — Dá pra combinar depois da mostra. Quero ter tempo de verdade, sem correr entre os trabalhos."
+          "text": "Ele abre o arquivo com as anotações da equipe.\n\nOtávio: — Quando eu terminar a montagem, quero saber se o final funciona mesmo sem explicar tudo."
         },
         {
           "equals": {
             "key": "c3_recip_otavio",
             "value": "neutro"
           },
-          "text": "Otávio pensa um pouco antes de falar.\n\nOtávio: — Acho melhor deixar como programa de amigos por enquanto. A mostra já tá ocupando quase todos os meus horários."
+          "text": "Otávio salva a versão do filme.\n\nOtávio: — É bom ter amigos que gostam de conversar sobre isso. Quero manter essa troca."
         }
       ]
     },
     "c3_act_otavio_invite": {
       "id": "c3_act_otavio_invite",
       "title": "Uma história para contar",
-      "text": "Otávio abre a programação e passa por alguns títulos.\n\nOtávio: — Esse diretor faz uns finais que ninguém consegue explicar. Parece divertido.",
+      "text": "Otávio mostra a programação de uma pequena mostra de curtas que salvou no celular.\n\nOtávio: — Tem uma sessão experimental que parece bem diferente do que a gente faz aqui.",
       "choices": [
         {
-          "label": "Tudo bem, podemos decidir depois.",
+          "label": "Claro. Termina a apresentação primeiro.",
           "to": "c3_act_otavio_close",
           "legacyLabels": [
-            "Respeitar a resposta e encerrar"
+            "Respeitar a resposta e encerrar",
+            "Tudo bem, podemos decidir depois.",
+            "Claro. Termina o seu trabalho primeiro."
           ],
-          "speech": "Tudo bem, podemos decidir depois."
+          "speech": "Claro. Termina a apresentação primeiro."
         },
         {
           "label": "Podemos chamar o pessoal também.",
@@ -43161,14 +43177,14 @@
             "key": "c3_recip_otavio",
             "value": "aberto"
           },
-          "text": "Otávio confere a programação e deixa o celular na mesa.\n\nOtávio: — Dá pra combinar depois da mostra. Quero ter tempo de verdade, sem correr entre os trabalhos."
+          "text": "Ele verifica quando termina a entrega do filme.\n\nOtávio: — Depois que passar a apresentação, vou ter tempo de assistir sem ficar pensando na edição."
         },
         {
           "equals": {
             "key": "c3_recip_otavio",
             "value": "neutro"
           },
-          "text": "Otávio pensa um pouco antes de falar.\n\nOtávio: — Acho melhor deixar como programa de amigos por enquanto. A mostra já tá ocupando quase todos os meus horários."
+          "text": "Otávio aponta a programação aberta ao público.\n\nOtávio: — Por enquanto prefiro combinar com o pessoal. A gente pode discutir os filmes depois."
         }
       ]
     },
@@ -46377,14 +46393,15 @@
       "text": "Kieran começa a recolher os cabos. Clara fecha a lista de músicas e olha para o pátio, onde as próximas atrações já estão começando.",
       "choices": [
         {
-          "label": "[Flerte] Que tal ouvir a banda que você comentou em outro dia?",
+          "label": "[Flerte] Que tal conhecer outro show fora do festival?",
           "to": "c3_fest_music_affect",
           "c3_interest": "clara",
           "important": true,
           "legacyLabels": [
-            "[Flerte] Considerar um próximo encontro individual"
+            "[Flerte] Considerar um próximo encontro individual",
+            "[Flerte] Que tal ouvir a banda que você comentou em outro dia?"
           ],
-          "speech": "Que tal ouvir a banda que você comentou em outro dia?"
+          "speech": "Que tal conhecer outro show fora do festival?"
         },
         {
           "label": "Voltar ao festival",
@@ -46404,15 +46421,17 @@
     "c3_fest_music_affect": {
       "id": "c3_fest_music_affect",
       "title": "Palco musical",
-      "text": "Clara desliga o amplificador. Kieran leva os cabos até a mesa de som e ela aponta para o cartaz da próxima banda.\n\nClara: — Essa banda toca na semana que vem. O baixista é bom, apesar daquele nome horrível.",
+      "text": "Kieran leva os últimos cabos para a mesa de som. Clara se afasta do palco, onde outra banda já está afinando os instrumentos.\n\nClara: — Finalmente acabou meu turno. Que diferença poder ouvir sem me preocupar com o próximo acorde.",
       "choices": [
         {
-          "label": "Tudo bem, podemos decidir depois.",
+          "label": "Depois me manda o nome do lugar.",
           "to": "c3_fest_music_affect_end101",
           "legacyLabels": [
-            "Respeitar a resposta"
+            "Respeitar a resposta",
+            "Tudo bem, podemos decidir depois.",
+            "Me avisa quando souber da programação."
           ],
-          "speech": "Tudo bem, podemos decidir depois."
+          "speech": "Depois me manda o nome do lugar."
         },
         {
           "label": "Podemos chamar o pessoal também.",
@@ -46439,14 +46458,14 @@
             "key": "c3_recip_clara",
             "value": "aberto"
           },
-          "text": "Clara confere a data e pensa um instante.\n\nClara: — Pode ser. A gente conversa depois, sem pressa. Vou mandar o nome da banda."
+          "text": "Ela comenta que quer descobrir um lugar com apresentações menores.\n\nClara: — Tem uma casa de música com palco baixinho, sem aquela placa gigante da Vought. Vou procurar a programação."
         },
         {
           "equals": {
             "key": "c3_recip_clara",
             "value": "neutro"
           },
-          "text": "Clara guarda a folha na mochila.\n\nClara: — Por enquanto, prefiro deixar as saídas com o pessoal. A banda é boa de qualquer jeito."
+          "text": "Clara diz que prefere uma saída com os colegas.\n\nClara: — O pessoal também ia gostar de conhecer outras bandas. Posso jogar a sugestão no grupo."
         }
       ]
     },
@@ -46546,14 +46565,15 @@
       "text": "Enzo recolhe os copos vazios. Luka e Otávio ainda discutem o final, mas o projetor já anuncia a sessão seguinte.",
       "choices": [
         {
-          "label": "[Flerte] Que tal ver aquele filme que ficou na lista em outro dia?",
+          "label": "[Flerte] Que tal escolher o próximo suspense com mais cuidado?",
           "to": "c3_fest_cinema_affect",
           "c3_interest": "luka",
           "important": true,
           "legacyLabels": [
-            "[Flerte] Considerar um próximo encontro individual"
+            "[Flerte] Considerar um próximo encontro individual",
+            "[Flerte] Que tal ver aquele filme que ficou na lista em outro dia?"
           ],
-          "speech": "Que tal ver aquele filme que ficou na lista em outro dia?"
+          "speech": "Que tal escolher o próximo suspense com mais cuidado?"
         },
         {
           "label": "Voltar ao festival",
@@ -46574,15 +46594,17 @@
     "c3_fest_cinema_affect": {
       "id": "c3_fest_cinema_affect",
       "title": "Cinema ao ar livre",
-      "text": "Enzo e Otávio vão devolver os copos. Luka fica para conferir o cartaz da próxima sessão e comenta o final que acabaram de assistir.\n\nLuka: — Se o roteiro tivesse cortado aqueles cinco minutos, eu teria dado uma nota muito melhor.",
+      "text": "Otávio e Enzo levam os copos vazios à coleta. Luka fica perto da tela, onde os créditos finalmente terminam.\n\nLuka: — Depois desse final, minha próxima escolha vai precisar de um pouco mais de critério.",
       "choices": [
         {
-          "label": "Tudo bem, podemos decidir depois.",
+          "label": "Vamos conferir a programação quando sair.",
           "to": "c3_fest_cinema_affect_end101",
           "legacyLabels": [
-            "Respeitar a resposta"
+            "Respeitar a resposta",
+            "Tudo bem, podemos decidir depois.",
+            "Tudo bem. A gente vê isso quando der."
           ],
-          "speech": "Tudo bem, podemos decidir depois."
+          "speech": "Vamos conferir a programação quando sair."
         },
         {
           "label": "Podemos chamar o pessoal também.",
@@ -46610,14 +46632,14 @@
             "key": "c3_recip_luka",
             "value": "aberto"
           },
-          "text": "Luka lê a sinopse de novo, guarda o celular e dá uma risada breve.\n\nLuka: — Podemos combinar outro dia. Quero ir com calma. Antes eu preciso descobrir quando acabam os trabalhos da semana."
+          "text": "Luka aponta a programação da sessão seguinte.\n\nLuka: — Tem um suspense antigo passando semana que vem. Vou checar se é o corte original, não aquele cheio de cenas extras."
         },
         {
           "equals": {
             "key": "c3_recip_luka",
             "value": "neutro"
           },
-          "text": "Luka inclina a cabeça, considerando o convite.\n\nLuka: — Por enquanto, prefiro assistir com o pessoal. Espero que tudo bem."
+          "text": "Ele guarda o programa dobrado.\n\nLuka: — Por enquanto eu prefiro que seja uma sessão com os amigos. A discussão de hoje foi boa."
         }
       ]
     },
@@ -46964,14 +46986,15 @@
       "text": "Sienna prende uma moldura que ficou torta. Zoe olha para as fotografias e Maya recolhe os exemplares do conto que sobraram.",
       "choices": [
         {
-          "label": "[Flerte] Que tal conversar sobre aquele outro conto em outro dia?",
+          "label": "[Flerte] Que tal discutir outra história depois da exposição?",
           "to": "c3_fest_art_affect",
           "c3_interest": "maya",
           "important": true,
           "legacyLabels": [
-            "[Flerte] Considerar um próximo encontro individual"
+            "[Flerte] Considerar um próximo encontro individual",
+            "[Flerte] Que tal conversar sobre aquele outro conto em outro dia?"
           ],
-          "speech": "Que tal conversar sobre aquele outro conto em outro dia?"
+          "speech": "Que tal discutir outra história depois da exposição?"
         },
         {
           "label": "Voltar ao festival",
@@ -46992,15 +47015,17 @@
     "c3_fest_art_affect": {
       "id": "c3_fest_art_affect",
       "title": "Exposição de arte",
-      "text": "Zoe e Sienna ajustam a última moldura. Maya separa um exemplar do conto e comenta a margem cheia de anotações.\n\nMaya: — Engraçado ver tantas interpretações da mesma história. Uma pessoa achou o final otimista. Outra achou o contrário.",
+      "text": "Zoe termina de conferir as legendas das fotos. Maya recolhe um cartão deixado por uma visitante da exposição.\n\nMaya: — Ela escreveu que não tinha percebido o significado da carta até a segunda leitura. Gostei de saber disso.",
       "choices": [
         {
-          "label": "Tudo bem, podemos decidir depois.",
+          "label": "Depois me conta qual é o título.",
           "to": "c3_fest_art_affect_end101",
           "legacyLabels": [
-            "Respeitar a resposta"
+            "Respeitar a resposta",
+            "Tudo bem, podemos decidir depois.",
+            "Sem pressa. Depois conversamos sobre isso."
           ],
-          "speech": "Tudo bem, podemos decidir depois."
+          "speech": "Depois me conta qual é o título."
         },
         {
           "label": "Podemos chamar o pessoal também.",
@@ -47028,14 +47053,14 @@
             "key": "c3_recip_maya",
             "value": "aberto"
           },
-          "text": "Maya fecha o livro com cuidado e mantém o marcador no lugar.\n\nMaya: — Podemos combinar uma leitura outro dia. Prefiro deixar as coisas acontecerem com calma."
+          "text": "Maya guarda o cartão dentro do exemplar.\n\nMaya: — Tem outro texto que quero trazer, um que trabalha com duas versões da mesma lembrança. Acho que dá uma conversa interessante."
         },
         {
           "equals": {
             "key": "c3_recip_maya",
             "value": "neutro"
           },
-          "text": "Maya pensa antes de responder.\n\nMaya: — Gosto das nossas conversas, mas prefiro manter a amizade por enquanto. Podemos continuar discutindo os livros no clube."
+          "text": "Maya diz que prefere discutir outras leituras nas reuniões do clube.\n\nMaya: — Assim cada pessoa traz uma interpretação. Foi a parte de que mais gostei hoje."
         }
       ]
     },
@@ -47061,7 +47086,7 @@
     "c3_fest_garden_r2": {
       "id": "c3_fest_garden_r2",
       "title": "Jardins e estúdio",
-      "text": "O grupo continua comentando a atividade. Otávio: — É. Fazia falta uma noite assim.",
+      "text": "Otávio olha para o público que passa pelos jardins.\n\nOtávio: — É. Até quem tava brigando por nota ontem conseguiu rir um pouco hoje. Fazia falta uma noite dessas.",
       "choices": [
         {
           "label": "Continuar",
@@ -47129,14 +47154,15 @@
       "text": "Otávio guarda a lista de horários. O projetor já está sendo desligado e as luzes do jardim começam a diminuir.",
       "choices": [
         {
-          "label": "[Flerte] Que tal assistir a outro curta em outro dia?",
+          "label": "[Flerte] Você conseguiu aproveitar algum dos filmes hoje? Podemos escolher outra sessão depois.",
           "to": "c3_fest_garden_affect",
           "c3_interest": "otavio",
           "important": true,
           "legacyLabels": [
-            "[Flerte] Considerar um próximo encontro individual"
+            "[Flerte] Considerar um próximo encontro individual",
+            "[Flerte] Que tal assistir a outro curta em outro dia?"
           ],
-          "speech": "Que tal assistir a outro curta em outro dia?"
+          "speech": "Você conseguiu aproveitar algum dos filmes hoje? Podemos escolher outra sessão depois."
         },
         {
           "label": "Voltar ao festival",
@@ -47155,15 +47181,17 @@
     "c3_fest_garden_affect": {
       "id": "c3_fest_garden_affect",
       "title": "Jardins e estúdio",
-      "text": "Otávio dobra a lista de horários e confere se o projetor foi desligado. Ele aponta para o cartaz de uma mostra de curtas do mês seguinte.\n\nOtávio: — Quero assistir a essa sem ser responsável por ligar o projetor. Ser espectador uma vez na vida.",
+      "text": "Nos jardins, a última sessão termina e a equipe do festival começa a fechar os estandes. Otávio para de conferir os horários e observa o público saindo.\n\nOtávio: — A melhor parte da noite foi ver gente ficando até os créditos. Normalmente todo mundo levanta quando aparece o primeiro nome.",
       "choices": [
         {
-          "label": "Tudo bem, podemos decidir depois.",
+          "label": "Depois me manda o nome da diretora.",
           "to": "c3_fest_garden_affect_end101",
           "legacyLabels": [
-            "Respeitar a resposta"
+            "Respeitar a resposta",
+            "Tudo bem, podemos decidir depois.",
+            "Claro. Termina o seu trabalho primeiro."
           ],
-          "speech": "Tudo bem, podemos decidir depois."
+          "speech": "Depois me manda o nome da diretora."
         },
         {
           "label": "Podemos chamar o pessoal também.",
@@ -47189,14 +47217,14 @@
             "key": "c3_recip_otavio",
             "value": "aberto"
           },
-          "text": "Otávio confere a programação e deixa o celular na mesa.\n\nOtávio: — Dá pra combinar depois da mostra. Quero ter tempo de verdade, sem correr entre os trabalhos."
+          "text": "Ele menciona um curta de animação que ficou de fora do festival.\n\nOtávio: — A diretora vai exibir em outra sessão. Quero procurar a programação depois. O estilo dela é bem diferente do meu."
         },
         {
           "equals": {
             "key": "c3_recip_otavio",
             "value": "neutro"
           },
-          "text": "Otávio pensa um pouco antes de falar.\n\nOtávio: — Acho melhor deixar como programa de amigos por enquanto. A mostra já tá ocupando quase todos os meus horários."
+          "text": "Otávio pensa na sugestão e responde com clareza.\n\nOtávio: — Por enquanto, prefiro organizar com os amigos. O Luka e a Maya também gostam de descobrir filmes novos."
         }
       ]
     },
@@ -48473,21 +48501,25 @@
     "c3_film_after_r3": {
       "id": "c3_film_after_r3",
       "title": "Depois dos créditos",
-      "text": "Otávio guarda o envelope com o programa da mostra e abre a página dos próximos filmes. Luka vai ajudar a equipe a recolher os cartazes.\n\nOtávio: — Tem um curta de ficção científica no próximo mês. Dessa vez eu quero conseguir assistir até o final.",
+      "text": "Luka vai ajudar a equipe a recolher os cartazes. Otávio pega o programa da mostra, onde seu nome aparece entre os realizadores.\n\nOtávio: — Obrigado por ter vindo mesmo. Eu tava tão nervoso que quase não consegui assistir ao final. Quando vi o pessoal aplaudindo, percebi que a história tinha chegado onde eu queria.\n\nEle mostra uma anotação feita por uma professora sobre a última cena.",
       "choices": [
         {
-          "label": "Tudo bem, a gente vê um dia que funcione.",
-          "speech": "Tudo bem, a gente vê um dia que funcione.",
+          "label": "Parabéns, de verdade. Você fez um trabalho muito bom.",
+          "speech": "Parabéns, de verdade. Você fez um trabalho muito bom.",
           "to": "c3_film_interest_end101",
           "legacyLabels": [
-            "Continuar"
+            "Continuar",
+            "Tudo bem, a gente vê um dia que funcione."
           ]
         },
         {
-          "label": "Podemos combinar com os outros também.",
-          "speech": "Podemos combinar com os outros também.",
+          "label": "Vamos mostrar a programação pro pessoal também.",
+          "speech": "Vamos mostrar a programação pro pessoal também.",
           "to": "c3_film_interest_group101",
-          "c3_groupPreference": "otavio"
+          "c3_groupPreference": "otavio",
+          "legacyLabels": [
+            "Podemos combinar com os outros também."
+          ]
         }
       ],
       "people": [
@@ -48507,14 +48539,21 @@
             "key": "c3_recip_otavio",
             "value": "aberto"
           },
-          "text": "Otávio confere a programação e deixa o celular na mesa.\n\nOtávio: — Dá pra combinar depois da mostra. Quero ter tempo de verdade, sem correr entre os trabalhos."
+          "text": "Otávio guarda o programa com cuidado.\n\nOtávio: — Agora que acabou, quero tirar um dia pra assistir ao trabalho de outras pessoas. Sem precisar ficar pensando em prazo."
         },
         {
           "equals": {
             "key": "c3_recip_otavio",
             "value": "neutro"
           },
-          "text": "Otávio pensa um pouco antes de falar.\n\nOtávio: — Acho melhor deixar como programa de amigos por enquanto. A mostra já tá ocupando quase todos os meus horários."
+          "text": "Otávio olha para o restante da equipe.\n\nOtávio: — Fico feliz que a gente possa conversar sobre os filmes como amigos. Vou guardar esse comentário sobre a cadeira."
+        },
+        {
+          "equals": {
+            "key": "c3_invite_otavio",
+            "value": "aceitou"
+          },
+          "text": "Otávio lembra da sessão de animação que ficou combinada no festival.\n\nOtávio: — Agora já posso conferir aquele horário que deixei pendente."
         }
       ]
     },
@@ -48550,7 +48589,7 @@
           }
         },
         {
-          "label": "[Flerte] Que tal assistir a outro curta quando a mostra terminar?",
+          "label": "[Flerte] Foi muito bom assistir ao filme pronto. A cena da cadeira ficou na minha cabeça.",
           "to": "c3_film_after_r3",
           "c3_interest": "otavio",
           "effects": {
@@ -48560,9 +48599,11 @@
           },
           "important": true,
           "legacyLabels": [
-            "[Flerte] Considerar um convite individual depois da mostra"
+            "[Flerte] Considerar um convite individual depois da mostra",
+            "[Flerte] Que tal assistir a outro curta quando a mostra terminar?",
+            "[Flerte] Valorizar a apresentação e registrar interesse"
           ],
-          "speech": "Que tal assistir a outro curta quando a mostra terminar?"
+          "speech": "Foi muito bom assistir ao filme pronto. A cena da cadeira ficou na minha cabeça."
         }
       ],
       "people": [
@@ -49862,10 +49903,10 @@
     "c3_invite_clara": {
       "id": "c3_invite_clara",
       "title": "Um convite",
-      "text": "Clara encontra o protagonista perto do mural e mostra a agenda do clube.\n\nClara: — A banda que eu falei vai tocar de novo. Ainda tô vendo qual dia consigo ir.",
+      "text": "Clara encosta no mural de avisos, onde o próximo evento musical já tem cartaz.\n\nClara: — Antes que você vá: tem um show acústico no sábado que vem. Quer ir conferir comigo? Não vou estar trabalhando dessa vez.",
       "choices": [
         {
-          "label": "Pode ser. A gente marca no dia que for melhor.",
+          "label": "Topo. Me avisa quando tiver certeza do ensaio.",
           "to": "c3_invite_clara_yes",
           "effects": {
             "flags": {
@@ -49874,9 +49915,22 @@
           },
           "important": true,
           "legacyLabels": [
-            "Aceitar o convite individual"
+            "Aceitar o convite individual",
+            "Pode ser. A gente marca no dia que for melhor."
           ],
-          "speech": "Pode ser. A gente marca no dia que for melhor."
+          "speech": "Topo. Me avisa quando tiver certeza do ensaio."
+        },
+        {
+          "label": "[Interesse] Aceitar o convite e registrar interesse",
+          "to": "c3_invite_clara_confirm102",
+          "effects": {
+            "flags": {
+              "c3_invite_clara": "aceitou"
+            }
+          },
+          "important": true,
+          "kind": "action",
+          "c3_confirmInterest": "clara"
         },
         {
           "label": "Que tal chamar o pessoal também?",
@@ -49914,12 +49968,20 @@
       "time": "S3 · Sáb · 22:40",
       "place": "patio",
       "chapterId": "cap3",
-      "chapterTitle": "Capítulo III — Fora dos holofotes"
+      "chapterTitle": "Capítulo III — Fora dos holofotes",
+      "dynamic": [
+        {
+          "visitedAny": [
+            "c3_fest_music_affect"
+          ],
+          "text": "Clara aponta para o cartaz.\n\nClara: — É naquela casa com palco pequeno que eu comentei. Acabei de achar o horário."
+        }
+      ]
     },
     "c3_invite_clara_yes": {
       "id": "c3_invite_clara_yes",
       "title": "Um convite",
-      "text": "Clara abre a agenda no celular e confere os ensaios.\n\nClara: — Quinta eu tenho ensaio. Vou ver o sábado e te mando a programação.\n\nEla guarda o celular e se despede antes de ajudar Kieran com os instrumentos.",
+      "text": "Clara salva a data no celular.\n\nClara: — Fechou. Vou conferir se não tenho ensaio e te aviso. Finalmente um programa em que não sou responsável pelo som.\n\nKieran chama do outro lado do pátio. Clara se despede e vai devolver a chave do clube.",
       "choices": [
         {
           "label": "Encerrar a noite",
@@ -49938,7 +50000,7 @@
     "c3_invite_clara_group": {
       "id": "c3_invite_clara_group",
       "title": "Um convite",
-      "text": "Clara: — Chama a Maya também. Ela vai reclamar do volume, mas conhece umas bandas ótimas.\n\nClara volta para a mesa de som para ajudar Kieran.",
+      "text": "Clara: — Boa. Vou perguntar à Maya se ela conhece a banda.\n\nEla fotografa o cartaz para enviar ao grupo e volta ao palco para ajudar Kieran.",
       "choices": [
         {
           "label": "Encerrar a noite",
@@ -49957,7 +50019,7 @@
     "c3_invite_clara_no": {
       "id": "c3_invite_clara_no",
       "title": "Um convite",
-      "text": "Clara: — Tranquilo. Vou mandar a playlist no grupo mesmo assim.\n\nEla se despede e volta para a equipe do palco.",
+      "text": "Clara: — Tranquilo. Se eu for, depois conto se valeu a pena.\n\nEla ajeita a alça da mochila e segue para a saída.",
       "choices": [
         {
           "label": "Encerrar a noite",
@@ -49976,10 +50038,10 @@
     "c3_invite_luka": {
       "id": "c3_invite_luka",
       "title": "Um convite",
-      "text": "Luka para junto ao mural de programação e abre a lista de filmes.\n\nLuka: — Achei aquele filme de suspense. Tem sessão na semana que vem, mas ainda não olhei os horários.",
+      "text": "Luka para perto do mural antes de procurar Enzo.\n\nLuka: — Achei uma sessão de suspense clássico na semana que vem. Quer assistir comigo? Prometo não fazer uma palestra sobre o roteiro durante o filme.",
       "choices": [
         {
-          "label": "Pode ser. A gente marca no dia que for melhor.",
+          "label": "Topo. Mas dessa vez vamos escolher um filme bom.",
           "to": "c3_invite_luka_yes",
           "effects": {
             "flags": {
@@ -49988,9 +50050,22 @@
           },
           "important": true,
           "legacyLabels": [
-            "Aceitar o convite individual"
+            "Aceitar o convite individual",
+            "Pode ser. A gente marca no dia que for melhor."
           ],
-          "speech": "Pode ser. A gente marca no dia que for melhor."
+          "speech": "Topo. Mas dessa vez vamos escolher um filme bom."
+        },
+        {
+          "label": "[Interesse] Aceitar o convite e registrar interesse",
+          "to": "c3_invite_luka_confirm102",
+          "effects": {
+            "flags": {
+              "c3_invite_luka": "aceitou"
+            }
+          },
+          "important": true,
+          "kind": "action",
+          "c3_confirmInterest": "luka"
         },
         {
           "label": "Que tal chamar o pessoal também?",
@@ -50028,12 +50103,20 @@
       "time": "S3 · Sáb · 22:40",
       "place": "patio",
       "chapterId": "cap3",
-      "chapterTitle": "Capítulo III — Fora dos holofotes"
+      "chapterTitle": "Capítulo III — Fora dos holofotes",
+      "dynamic": [
+        {
+          "visitedAny": [
+            "c3_fest_cinema_affect"
+          ],
+          "text": "Ele mostra o horário que encontrou.\n\nLuka: — Conferi a versão que vão passar. É o corte original, como eu queria."
+        }
+      ]
     },
     "c3_invite_luka_yes": {
       "id": "c3_invite_luka_yes",
       "title": "Um convite",
-      "text": "Luka: — Fechado. Vou conferir as sessões e os trabalhos de quinta.\n\nEle anota o nome do filme. Enzo acena do outro lado do pátio, e Luka se despede para encontrar o colega.",
+      "text": "Luka registra o título na agenda.\n\nLuka: — Fechado. Vou lembrar de comprar pipoca antes, porque a fila daqui é uma desgraça.\n\nEnzo acena do outro lado do pátio; Luka se despede para encontrá-lo.",
       "choices": [
         {
           "label": "Encerrar a noite",
@@ -50052,7 +50135,7 @@
     "c3_invite_luka_group": {
       "id": "c3_invite_luka_group",
       "title": "Um convite",
-      "text": "Luka: — Boa. Só avisa o Enzo que ele não pode dar spoiler antes de começar.\n\nEle salva o título na lista do grupo.",
+      "text": "Luka: — Vou avisar o Enzo, mas ele fica proibido de ler resenha antes.\n\nEle salva o título para compartilhar com a turma.",
       "choices": [
         {
           "label": "Encerrar a noite",
@@ -50071,7 +50154,7 @@
     "c3_invite_luka_no": {
       "id": "c3_invite_luka_no",
       "title": "Um convite",
-      "text": "Luka: — Beleza. Fica a recomendação, então.\n\nEle guarda o celular e vai encontrar Enzo.",
+      "text": "Luka: — Beleza. Pelo menos agora tenho uma alternativa praquele filme horrível de hoje.\n\nEle guarda o telefone e vai procurar Enzo.",
       "choices": [
         {
           "label": "Encerrar a noite",
@@ -50090,10 +50173,10 @@
     "c3_invite_maya": {
       "id": "c3_invite_maya",
       "title": "Um convite",
-      "text": "Maya se aproxima com o livro emprestado pela biblioteca.\n\nMaya: — Encontrei o conto que comentei. Pensei em reservar um intervalo para discutir o final.",
+      "text": "Maya volta do estande de literatura com um pequeno marcador que ganhou na feira.\n\nMaya: — A biblioteca vai ter uma tarde de leitura na semana que vem. Quer escolher um conto comigo antes do evento?",
       "choices": [
         {
-          "label": "Pode ser. A gente marca no dia que for melhor.",
+          "label": "Pode ser. Depois me manda os títulos.",
           "to": "c3_invite_maya_yes",
           "effects": {
             "flags": {
@@ -50102,9 +50185,22 @@
           },
           "important": true,
           "legacyLabels": [
-            "Aceitar o convite individual"
+            "Aceitar o convite individual",
+            "Pode ser. A gente marca no dia que for melhor."
           ],
-          "speech": "Pode ser. A gente marca no dia que for melhor."
+          "speech": "Pode ser. Depois me manda os títulos."
+        },
+        {
+          "label": "[Interesse] Aceitar o convite e registrar interesse",
+          "to": "c3_invite_maya_confirm102",
+          "effects": {
+            "flags": {
+              "c3_invite_maya": "aceitou"
+            }
+          },
+          "important": true,
+          "kind": "action",
+          "c3_confirmInterest": "maya"
         },
         {
           "label": "Que tal chamar o pessoal também?",
@@ -50142,12 +50238,20 @@
       "time": "S3 · Sáb · 22:40",
       "place": "patio",
       "chapterId": "cap3",
-      "chapterTitle": "Capítulo III — Fora dos holofotes"
+      "chapterTitle": "Capítulo III — Fora dos holofotes",
+      "dynamic": [
+        {
+          "visitedAny": [
+            "c3_fest_art_affect"
+          ],
+          "text": "Ela mostra o aviso da biblioteca.\n\nMaya: — Posso levar aquele texto sobre lembranças que mencionei na exposição."
+        }
+      ]
     },
     "c3_invite_maya_yes": {
       "id": "c3_invite_maya_yes",
       "title": "Um convite",
-      "text": "Maya: — Vou conferir quando preciso devolver o livro. Depois a gente vê um horário.\n\nEla marca o título na agenda e se despede para ajudar a guardar os exemplares.",
+      "text": "Maya anota o compromisso junto à data de devolução dos livros.\n\nMaya: — Vou separar dois contos pra gente escolher. Obrigada por se interessar pelo trabalho do clube.\n\nMila a chama para devolver os exemplares que sobraram.",
       "choices": [
         {
           "label": "Encerrar a noite",
@@ -50166,7 +50270,7 @@
     "c3_invite_maya_group": {
       "id": "c3_invite_maya_group",
       "title": "Um convite",
-      "text": "Maya: — Claro. A Mila também tinha interesse nesse autor. Podemos perguntar quando ela está livre.\n\nMaya guarda a edição na bolsa.",
+      "text": "Maya: — Podemos chamar a Mila. Ela estava procurando algo novo para o próximo encontro.\n\nMaya guarda a lista na bolsa para consultar depois.",
       "choices": [
         {
           "label": "Encerrar a noite",
@@ -50185,7 +50289,7 @@
     "c3_invite_maya_no": {
       "id": "c3_invite_maya_no",
       "title": "Um convite",
-      "text": "Maya: — Tudo bem. Se quiser ler em algum momento, o título está na lista do clube.\n\nEla se despede e volta à exposição.",
+      "text": "Maya: — Tudo bem. Vou deixar os títulos na lista do clube, caso você queira ler depois.\n\nEla se despede e segue para a mesa dos exemplares.",
       "choices": [
         {
           "label": "Encerrar a noite",
@@ -50204,10 +50308,10 @@
     "c3_invite_otavio": {
       "id": "c3_invite_otavio",
       "title": "Um convite",
-      "text": "Otávio encontra o protagonista perto do mural, com o cartaz da próxima mostra aberto no celular.\n\nOtávio: — Tem uns curtas novos na programação. Depois que eu terminar o meu, quero ir assistir com calma.",
+      "text": "Otávio encontra você perto do mural. A equipe está recolhendo a programação da noite.\n\nOtávio: — Valeu pela companhia hoje. Tem uma sessão de animação anunciada aqui. Quer ir comigo depois da minha apresentação? Dessa vez eu não tenho nenhuma função na equipe.",
       "choices": [
         {
-          "label": "Pode ser. A gente marca no dia que for melhor.",
+          "label": "Topo. Me avisa quando souber o horário.",
           "to": "c3_invite_otavio_yes",
           "effects": {
             "flags": {
@@ -50216,9 +50320,22 @@
           },
           "important": true,
           "legacyLabels": [
-            "Aceitar o convite individual"
+            "Aceitar o convite individual",
+            "Pode ser. A gente marca no dia que for melhor."
           ],
-          "speech": "Pode ser. A gente marca no dia que for melhor."
+          "speech": "Topo. Me avisa quando souber o horário."
+        },
+        {
+          "label": "[Interesse] Aceitar o convite e registrar interesse",
+          "to": "c3_invite_otavio_confirm102",
+          "effects": {
+            "flags": {
+              "c3_invite_otavio": "aceitou"
+            }
+          },
+          "important": true,
+          "kind": "action",
+          "c3_confirmInterest": "otavio"
         },
         {
           "label": "Que tal chamar o pessoal também?",
@@ -50256,12 +50373,20 @@
       "time": "S3 · Sáb · 22:40",
       "place": "patio",
       "chapterId": "cap3",
-      "chapterTitle": "Capítulo III — Fora dos holofotes"
+      "chapterTitle": "Capítulo III — Fora dos holofotes",
+      "dynamic": [
+        {
+          "visitedAny": [
+            "c3_fest_garden_affect"
+          ],
+          "text": "Otávio aponta a data no anúncio.\n\nOtávio: — É da diretora que comentei nos jardins. Saiu o horário da sessão."
+        }
+      ]
     },
     "c3_invite_otavio_yes": {
       "id": "c3_invite_otavio_yes",
       "title": "Um convite",
-      "text": "Otávio confere o calendário da mostra.\n\nOtávio: — Vou terminar a entrega do curta e olhar os horários. Depois mando a programação.\n\nEle guarda o celular, agradece pela companhia e vai ajudar a equipe a recolher o último cartaz.",
+      "text": "Otávio guarda o horário na agenda.\n\nOtávio: — Fechou. Vai ser bom assistir a um filme sem ter de entregar relatório depois. Obrigado por ter separado um tempo pra conversar hoje.\n\nA equipe chama para recolher o último cartaz, e ele se despede.",
       "choices": [
         {
           "label": "Encerrar a noite",
@@ -50280,7 +50405,7 @@
     "c3_invite_otavio_group": {
       "id": "c3_invite_otavio_group",
       "title": "Um convite",
-      "text": "Otávio: — Boa ideia. O Luka vai ter que prometer que não vai comentar o final antes da hora.\n\nEle salva a programação para enviar aos colegas.",
+      "text": "Otávio: — Boa. A Maya gosta de animação, vou mandar a programação pra ela também.\n\nEle anota a sugestão e volta à mesa da equipe.",
       "choices": [
         {
           "label": "Encerrar a noite",
@@ -50299,7 +50424,7 @@
     "c3_invite_otavio_no": {
       "id": "c3_invite_otavio_no",
       "title": "Um convite",
-      "text": "Otávio: — Tranquilo. Se a mostra for boa, eu conto depois.\n\nEle se despede e retorna para a equipe.",
+      "text": "Otávio: — Tranquilo. A programação ainda vai ficar disponível por um tempo.\n\nEle agradece pela conversa e retorna para ajudar os colegas.",
       "choices": [
         {
           "label": "Encerrar a noite",
@@ -50327,7 +50452,7 @@
       "chapterId": "cap3",
       "chapterTitle": "Capítulo III — Fora dos holofotes",
       "id": "c3_fest_music_affect_end101",
-      "text": "Clara aponta para a folha que Kieran está enrolando junto com os cabos.\n\nClara: — Ei, a lista não vai dentro da caixa do amplificador.\n\nEla agradece pela companhia e volta ao palco.",
+      "text": "Clara dá uma última olhada no palco.\n\nClara: — O melhor de não estar tocando é poder ir embora quando quiser.\n\nKieran já terminou de guardar os instrumentos. Ela vai buscar a mochila antes de voltar ao pátio.",
       "choices": [
         {
           "label": "Voltar ao festival",
@@ -50347,7 +50472,7 @@
       "chapterId": "cap3",
       "chapterTitle": "Capítulo III — Fora dos holofotes",
       "id": "c3_fest_music_affect_group101",
-      "text": "Clara: — A Maya conhece umas bandas ótimas. Vou mandar o cartaz no grupo.\n\nKieran pede ajuda com os cabos e Clara se despede para voltar ao palco.",
+      "text": "Clara: — Vou mandar a programação no grupo. A Maya pode escolher uma banda também.\n\nKieran pede ajuda para guardar a lista de equipamentos.",
       "choices": [
         {
           "label": "Voltar ao festival",
@@ -50368,7 +50493,7 @@
       "chapterId": "cap3",
       "chapterTitle": "Capítulo III — Fora dos holofotes",
       "id": "c3_fest_cinema_affect_end101",
-      "text": "Luka salva o título do filme.\n\nLuka: — Pelo menos esse não tem o mesmo roteirista do de hoje.\n\nEnzo retorna com Otávio, e os três se despedem antes de procurar o restante do grupo.",
+      "text": "Luka observa o pessoal recolhendo as cadeiras.\n\nLuka: — Vou ajudar antes que o Enzo invente outra teoria sobre o zelador.\n\nOtávio volta com ele, e a conversa termina entre comentários sobre o filme.",
       "choices": [
         {
           "label": "Voltar ao festival",
@@ -50389,7 +50514,7 @@
       "chapterId": "cap3",
       "chapterTitle": "Capítulo III — Fora dos holofotes",
       "id": "c3_fest_cinema_affect_group101",
-      "text": "Luka: — Fechado. Só não deixem o Enzo ler a sinopse inteira.\n\nEnzo volta com os copos vazios e pergunta por que todo mundo está falando dele.",
+      "text": "Luka: — Fechado. O Enzo escolheu o de hoje, então na próxima é a vez de outra pessoa.\n\nEnzo volta e protesta ao ouvir a última frase.",
       "choices": [
         {
           "label": "Voltar ao festival",
@@ -50410,7 +50535,7 @@
       "chapterId": "cap3",
       "chapterTitle": "Capítulo III — Fora dos holofotes",
       "id": "c3_fest_art_affect_end101",
-      "text": "Maya guarda os exemplares restantes numa caixa.\n\nMaya: — Vou deixar um na biblioteca, assim quem não veio hoje pode ler.\n\nZoe ajuda a levar a caixa até a mesa de organização.",
+      "text": "Maya fecha o exemplar e oferece o cartão a Zoe para o arquivo da exposição.\n\nMaya: — Guarda junto dos comentários dos visitantes, pode ser? Quero reler depois.\n\nZoe concorda e as duas levam os materiais à organização.",
       "choices": [
         {
           "label": "Voltar ao festival",
@@ -50431,7 +50556,7 @@
       "chapterId": "cap3",
       "chapterTitle": "Capítulo III — Fora dos holofotes",
       "id": "c3_fest_art_affect_group101",
-      "text": "Maya: — A Mila queria discutir esse autor também. Vou perguntar quando ela está livre.\n\nSienna termina de recolher as etiquetas da exposição, e Maya se despede.",
+      "text": "Maya: — Vou levar o conto pra reunião de quarta. Assim quem não veio à exposição também pode participar.\n\nEla reúne as folhas e ajuda Sienna a recolher as etiquetas.",
       "choices": [
         {
           "label": "Voltar ao festival",
@@ -50450,7 +50575,7 @@
       "chapterId": "cap3",
       "chapterTitle": "Capítulo III — Fora dos holofotes",
       "id": "c3_fest_garden_affect_end101",
-      "text": "Otávio confere a última linha do cronograma.\n\nOtávio: — Pronto. Sem mais projeções por hoje.\n\nEle dobra a folha, agradece pela conversa e vai levar o material à equipe.",
+      "text": "Otávio recolhe os programas esquecidos perto do banco.\n\nOtávio: — Vou entregar isso antes que alguém ache que virou lembrancinha.\n\nEle leva os papéis à organização. Você volta ao festival.",
       "choices": [
         {
           "label": "Voltar ao festival",
@@ -50469,7 +50594,7 @@
       "chapterId": "cap3",
       "chapterTitle": "Capítulo III — Fora dos holofotes",
       "id": "c3_fest_garden_affect_group101",
-      "text": "Otávio: — Boa. Vou mandar o cartaz no grupo depois.\n\nEle confere se os materiais estão guardados antes de deixar os jardins.",
+      "text": "Otávio: — Vou perguntar no grupo quem gosta de animação.\n\nEle devolve a lista de horários e se despede para levar os programas que sobraram à equipe.",
       "choices": [
         {
           "label": "Voltar ao festival",
@@ -50491,7 +50616,7 @@
       "chapterId": "cap3",
       "chapterTitle": "Capítulo III — Fora dos holofotes",
       "id": "c3_film_interest_end101",
-      "text": "Otávio salva o título no celular.\n\nOtávio: — Vou guardar a programação. Agora deixa eu terminar de ajudar a equipe.\n\nEle volta para junto dos colegas, que já estão empilhando os últimos cartazes.",
+      "text": "Otávio: — Valeu. Vou guardar esse programa. É a primeira vez que meu nome aparece nos créditos de um filme exibido aqui.\n\nEle coloca o envelope na mochila e ajuda a equipe a fechar a caixa dos cartazes.",
       "choices": [
         {
           "label": "Continuar",
@@ -50513,7 +50638,7 @@
       "chapterId": "cap3",
       "chapterTitle": "Capítulo III — Fora dos holofotes",
       "id": "c3_film_interest_group101",
-      "text": "Otávio: — Combinado. Vou mandar a programação no grupo.\n\nEle recolhe o envelope e chama Luka para conferir a sala antes de sair.",
+      "text": "Otávio: — Vou mandar quando sair a programação completa. Hoje, sinceramente, só quero terminar de arrumar tudo e comer.\n\nEle chama Luka para conferir a sala antes de sair.",
       "choices": [
         {
           "label": "Continuar",
@@ -50681,6 +50806,82 @@
           "to": "c3_fest_garden_close"
         }
       ]
+    },
+    "c3_invite_clara_confirm102": {
+      "id": "c3_invite_clara_confirm102",
+      "title": "Um convite",
+      "text": "Clara anota o horário no calendário.\n\nClara: — Beleza, vou deixar o sábado separado até confirmar o ensaio. Obrigada pela companhia hoje.\n\nEla chama Kieran para terminar de organizar a saída do clube.",
+      "choices": [
+        {
+          "label": "Encerrar a noite",
+          "to": "c3_week4"
+        }
+      ],
+      "people": [
+        "clara"
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S3 · Sáb · 22:45",
+      "place": "patio",
+      "chapterId": "cap3",
+      "chapterTitle": "Capítulo III — Fora dos holofotes"
+    },
+    "c3_invite_luka_confirm102": {
+      "id": "c3_invite_luka_confirm102",
+      "title": "Um convite",
+      "text": "Luka confere a duração da sessão.\n\nLuka: — Ótimo. Depois te aviso quando confirmarem a programação. Valeu por topar.\n\nEle guarda a agenda e se despede, porque Enzo está esperando perto da saída.",
+      "choices": [
+        {
+          "label": "Encerrar a noite",
+          "to": "c3_week4"
+        }
+      ],
+      "people": [
+        "luka"
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S3 · Sáb · 22:45",
+      "place": "patio",
+      "chapterId": "cap3",
+      "chapterTitle": "Capítulo III — Fora dos holofotes"
+    },
+    "c3_invite_maya_confirm102": {
+      "id": "c3_invite_maya_confirm102",
+      "title": "Um convite",
+      "text": "Maya confere a agenda da biblioteca e separa a anotação que fez durante a exposição.\n\nMaya: — Combinado. Depois mando as duas sugestões. Foi muito bom discutir meu texto hoje.\n\nEla se despede para ajudar Mila com a caixa dos livros.",
+      "choices": [
+        {
+          "label": "Encerrar a noite",
+          "to": "c3_week4"
+        }
+      ],
+      "people": [
+        "maya"
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S3 · Sáb · 22:45",
+      "place": "patio",
+      "chapterId": "cap3",
+      "chapterTitle": "Capítulo III — Fora dos holofotes"
+    },
+    "c3_invite_otavio_confirm102": {
+      "id": "c3_invite_otavio_confirm102",
+      "title": "Um convite",
+      "text": "Otávio anota o título e o horário que pretende conferir depois da entrega do curta.\n\nOtávio: — Combinado. Obrigado por ter vindo mesmo. Hoje eu consegui conversar sobre cinema sem pensar só nas tarefas.\n\nEle se despede quando a equipe chama para guardar o último cartaz.",
+      "choices": [
+        {
+          "label": "Encerrar a noite",
+          "to": "c3_week4"
+        }
+      ],
+      "people": [
+        "otavio"
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S3 · Sáb · 22:45",
+      "place": "patio",
+      "chapterId": "cap3",
+      "chapterTitle": "Capítulo III — Fora dos holofotes"
     }
   }
 }

@@ -75,3 +75,8 @@ Cada rodada deve apresentar o contexto, mostrar o resultado da ação escolhida,
 - Opções de interesse em conversas cotidianas devem ser claramente identificadas, ter uma alternativa de amizade e responder ao assunto em curso, com diálogo específico e encerramento contextualizado. Não transformar cenas inteiras em simples notificações de pontos.
 - Convites possuem resposta própria e alternativas respeitosas de atividade em grupo ou recusa; evitar o mesmo texto para todos os estudantes. Preservar o histórico, não premiar repetição, não inventar retroativamente acontecimentos.
 - Continuidade a partir do capítulo IV: manter as métricas, expandir as escolhas contextuais e respeitar a autonomia dos personagens, sem converter pontos em relacionamento automático.
+
+### V1.0.2 — Continuidade das interações
+- Cada diálogo em atividade, festival, convite e desfecho precisa responder ao contexto concreto, sem reaproveitar respostas de outro local. Quando houver convite anterior, retomar o compromisso e avançar a conversa.
+- Interesse optativo e afinidade seguem independentes; uma confirmação explícita pode conceder um ponto único, sem converter uma amizade ou um convite em compromisso. Respostas respeitam a abertura e a preferência registradas.
+- Usar segunda pessoa para o personagem jogável; manter referências a protagonistas de contos ou filmes quando pertinentes.
