@@ -1,4 +1,4 @@
-/* Gen V: Campus Godolkin — Motor Jogável V1.0.0
+/* Gen V: Campus Godolkin — Motor Jogável V1.0.1
  * Inclui:
  * - Ranking Oficial Completo (#1 ao #100) com Elenco Principal, 92 NPCs da Universidade e o Protagonista
  * - Aba "RANKING" no Menu Principal e no Drawer com filtros (Top 10, Perto de Você, Calouros, Todos #1–#100)
@@ -374,7 +374,10 @@
   function apply100(c,to,repeated,changes){const st=init190(),q=state100(),f=save.flags;if(repeated)return;
     if(c?.c3_pick){q.counts[c.c3_pick]=(q.counts[c.c3_pick]||0)+1;if(c.c3_pick.startsWith('free')||c.c3_pick==='festival'){q.returnHub='c3_'+c.c3_pick;q.activities.push({id:to,title:SCENES[to].title,period:c.c3_pick});}}
     for(const [k,d] of Object.entries(c?.stats190||{})){if(!(k in st.stats))continue;const from=st.stats[k];st.stats[k]=k==='xp'?Math.max(0,from+d):clampSocial(from+d);if(st.stats[k]!==from)changes.push({name:S190_NAMES[k],from,to:st.stats[k],type:'attribute'});}
-    if(c?.c3_interest){const id=c.c3_interest,a=socialFor(id);const from=save.romance[id]||0;save.romance[id]=clampSocial(from+1);const open=a.trust>=32&&a.respect>=30&&(save.bonds[id]||28)>=32;const response=open?'aberto':'neutro';f['c3_recip_'+id]=response;q.affective[id]={response,interest:true,invitation:open};st.relationships[id]={interest:true,response};if(save.romance[id]!==from)changes.push({name:(CAST.find(x=>x.id===id)?.name||id)+' (Interesse sinalizado)',from,to:save.romance[id],type:'romance'});}
+    if(c?.c3_interest||c?.c3_casual){const id=c.c3_interest||c.c3_casual;if(romanceAvailable(id)&&SCENES[save.node]?.people?.includes(id)){const a=socialFor(id),from=romanceScore101(id);save.romance[id]=clampSocial(from+1);if(c.c3_interest){const open=a.trust>=32&&a.respect>=30&&(save.bonds[id]||28)>=32;const response=open?'aberto':'neutro';f['c3_recip_'+id]=response;q.affective[id]={...q.affective[id],response,interest:true,invitation:open};st.relationships[id]={...st.relationships[id],interest:true,response};}else{q.affective[id]={...q.affective[id],interest:true};st.relationships[id]={...st.relationships[id],interest:true};}if(save.romance[id]!==from)changes.push({name:CAST.find(x=>x.id===id)?.name||id,from,to:save.romance[id],type:'romance'});}}
+    // A new explicit group preference or decline does not create a romantic commitment.
+    if(c?.c3_groupPreference){const id=c.c3_groupPreference;if(q.affective[id]){q.affective[id].invitation=false;}}
+
     if(c?.c3_evolve){if(st.level<2&&st.stats.xp>=100&&st.stats.dominio>=20){st.level=2;st.pe=(st.pe||0)+1;f.c3_levelup=true;changes.push({name:'Nível II — Controle',from:1,to:2,type:'level'});chain100('mutation','A primeira manifestação','Você conquistou o Nível II após um novo exercício supervisionado de Hart.');}}
     if(save.node==='c3_news')chain100('victory','O peso da vitória',({coletivo:'Você defendeu o reconhecimento de todos que participaram do resgate.',imagem:'Você reconheceu o valor da atenção pública, mas criticou a cobertura incompleta.',questionou:'Você questionou a cobertura do resgate.',equilibrio:'Você propôs reconhecer os acertos sem ocultar a falha.'})[f.c3_news]);
     if(save.node==='c3_program')chain100('talent','Uma oportunidade de ouro',({aceitou:'Você aceitou conversar sobre o programa especializado, sem assumir compromisso.',informacoes:'Você pediu informações sobre os objetivos do programa especializado.',recusou:'Você optou por permanecer nas aulas regulares.'})[f.c3_program]);
@@ -567,7 +570,7 @@
     if(last?.to!==save.node)return '';
     const changes=(last.changes||[]).filter(c=>['bond','romance'].includes(c.type)&&c.from!==c.to);
     if(!changes.length)return '';
-    return `<div class="affinity-feedback" role="status"><span class="affinity-feedback-label">VÍNCULOS</span>${changes.map(c=>`<span class="affinity-change ${c.to>c.from?'positive':'negative'}">${safe(c.name)} · ${c.to>c.from?'+':''}${c.to-c.from} ${c.type==='romance'?'interesse':'afinidade'}</span>`).join('')}</div>`;
+    return `<div class="affinity-feedback" role="status"><span class="affinity-feedback-label">VÍNCULOS</span>${changes.map(c=>`<span class="affinity-change ${c.to>c.from?'positive':'negative'}">${safe(c.name)} · ${c.to>c.from?'+':''}${c.to-c.from} ${c.type==='romance'?'romance':'afinidade'}</span>`).join('')}</div>`;
   }
 
   function readSlot(n) {
@@ -634,7 +637,7 @@
     return `<header class="app-header">
       <button class="brand" data-action="menu" aria-label="Menu principal">${wordmark()}</button>
       <div class="header-right">
-        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC3()?'CAPÍTULO III · V1.0.0':isC2()?'CAPÍTULO II · V1.0.0':isC1()?'CAPÍTULO I · V1.0.0':'PRÓLOGO · V1.0.0')}</span>
+        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC3()?'CAPÍTULO III · V1.0.1':isC2()?'CAPÍTULO II · V1.0.1':isC1()?'CAPÍTULO I · V1.0.1':'PRÓLOGO · V1.0.1')}</span>
         <button class="menu-btn" data-action="drawer" aria-expanded="${drawerOpen}">
           <span class="menu-btn-bars">${drawerOpen ? '✕' : '☰'}</span>
           <span>${drawerOpen ? 'FECHAR' : 'MENU'}</span>
@@ -715,7 +718,7 @@
       ${body}
       ${toastsHtml()}
       <footer class="app-footer">
-        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V1.0.0</span>
+        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V1.0.1</span>
         <span class="vought-footer-mark">V7 VOUGHT</span>
       </footer>
     </div>`;
@@ -905,7 +908,7 @@
   function finishCreation() {
     save = {
       game: 'genv-campus-godolkin',
-      version: '1.0.0',
+      version: '1.0.1',
       slot,
       node: DATA.meta.start,
       perfil: {
@@ -968,6 +971,10 @@
     const changes=[...(choice?.peerChanges||[])];
     for(const [a,b,d] of changes){const k=a+':'+b;save.peerChanges[k]=(save.peerChanges[k]||0)+d;}
   }
+  // V1.0.1: romance measures the protagonist's explicitly selected interest, not consent or a relationship.
+  function romanceScore101(id,state=save){const v=Number(state?.romance?.[id]??0);return Number.isFinite(v)?Math.max(0,Math.min(100,Math.round(v))):0;}
+  function romanceStatus101(id){const a=save?.season190?.c3?.affective?.[id],response=a?.response;return response==='aberto'?(a.invitation===false?'Convite não confirmado':'Abertura para conversar'):response==='neutro'?'Prefere amizade por enquanto':romanceScore101(id)>0?'Interesse sinalizado · reciprocidade não definida':'Nenhum interesse sinalizado';}
+  function romanceMeter101(id){const v=romanceScore101(id);return `<div class="bond romance-sub"><label>♥ Romance</label><div class="meter romance-meter" role="meter" aria-label="Interesse afetivo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${v}"><i style="width:${v}%"></i></div><b>${v}/100</b></div><div class="bond-note101">${safe(romanceStatus101(id))}</div>`;}
   function romanceAvailable(id){const npc=CAST.find(x=>x.id===id);return !!(npc?.romanceable && /^Solteir[oa]/i.test(npc.relationshipStatus||''));}
   function knownStudent(id){
     const v=save?.visited||[], f=save?.flags||{};
@@ -987,7 +994,7 @@
     return entry('cotidiano_'+id,'Cotidiano e interesses',!!save&&knownStudent(id),'Conheça o estudante primeiro')+entry('pessoal_'+id,npc.depth.title,!blocked,blocked)+`<div class="depth-entry"><b>🔒 Confidências profundas</b><p>Capítulos futuros · confiança 55–85, memórias e acontecimentos específicos. Não basta acumular pontos.</p></div>`;
   }
   function evaluateChoice(c) {
-    if(isC3()){const q=state100();if(c.c3_npcInvite&&!(q.affective[c.c3_npcInvite]?.response==='aberto'&&socialFor(c.c3_npcInvite).trust>=32))return {visible:false};if(c.c3_pick&&q.counts[c.c3_pick]>=C3_LIMIT[c.c3_pick])return {visible:false};if(c.c3_min&&(q.counts[c.c3_min.key]||0)<c.c3_min.min)return {visible:false};if(c.c3_notFlag&&save.flags[c.c3_notFlag])return {visible:false};if(c.c3_suspicion&&init190().stats.suspeita<c.c3_suspicion)return {visible:false};if(c.c3_maxSuspicion!==undefined&&init190().stats.suspeita>c.c3_maxSuspicion)return {visible:false};if(c.c3_interest&&!romanceAvailable(c.c3_interest))return {visible:false};}
+    if(isC3()){const q=state100();if(c.c3_npcInvite&&!(q.affective[c.c3_npcInvite]?.response==='aberto'&&q.affective[c.c3_npcInvite]?.invitation!==false&&socialFor(c.c3_npcInvite).trust>=32))return {visible:false};if(c.c3_pick&&q.counts[c.c3_pick]>=C3_LIMIT[c.c3_pick])return {visible:false};if(c.c3_min&&(q.counts[c.c3_min.key]||0)<c.c3_min.min)return {visible:false};if(c.c3_notFlag&&save.flags[c.c3_notFlag])return {visible:false};if(c.c3_suspicion&&init190().stats.suspeita<c.c3_suspicion)return {visible:false};if(c.c3_maxSuspicion!==undefined&&init190().stats.suspeita>c.c3_maxSuspicion)return {visible:false};if((c.c3_interest||c.c3_casual)&&!romanceAvailable(c.c3_interest||c.c3_casual))return {visible:false};}
     if(c.c200_noDorm&&(save.flags.dorm_m||save.flags.dorm_f||save.flags.dorm_ind))return {visible:false};
     if(isC2()){const q=state199();if(c.c2_free&&q.free>=3)return {visible:false};if(c.c2_specOffer&&(!init190().pe||q.specialization))return {visible:false};if(c.c2_spec&&(!init190().pe||q.specialization))return {visible:false};if(c.c2_level&&init190().level<c.c2_level)return {visible:false};}
     if(inSeason()){const st=init190();if(c.free190&&st.free[c.free190]>=(c.free190==='tue'?2:1))return {visible:false};if(c.requireVital190&&save.recursos.vitalidade<c.requireVital190)return {visible:true,enabled:false,lockText:'Vitalidade insuficiente'};if(c.cost?.vitalidade<0&&save.recursos.vitalidade<-c.cost.vitalidade)return {visible:true,enabled:false,lockText:'Vitalidade insuficiente'};}
@@ -1193,7 +1200,8 @@
     const utterance=save.lastUtterance?.to===n.id ? save.lastUtterance : null;
     const legacyInterest=/^c2_act_(clara|luka|maya|otavio)_interest(?:_alt)?$/.exec(n.id);
     const restoredInterestSpeech=legacyInterest && utterance?.kind!=='speech' ? SCENES['c2_act_'+legacyInterest[1]+'_choice']?.choices.find(c=>c.to===n.id)?.speech : null;
-    const displayUtterance=restoredInterestSpeech?{kind:'speech',text:restoredInterestSpeech}:utterance;
+    const prev=save.history?.at(-1);const restored100Speech=isC3()&&utterance?.kind!=='speech'&&prev?.to===n.id?SCENES[prev.from]?.choices.find(c=>c.to===n.id&&(c.label===prev.label||c.legacyLabels?.includes(prev.label)))?.speech:null;
+    const displayUtterance=(restoredInterestSpeech||restored100Speech)?{kind:'speech',text:restoredInterestSpeech||restored100Speech}:utterance;
     const playerLine=displayUtterance&&displayUtterance.kind==='speech'?`<div class="line spoken protagonist-line"><strong>${safe(firstName.toUpperCase())} · VOCÊ</strong><span>— ${safe(displayUtterance.text)}</span></div>`:displayUtterance&&displayUtterance.kind==='thought'?`<div class="player-thought"><b>Pensamento</b><p>${safe(displayUtterance.text)}</p></div>`:'';
     const parts=narrativeParts(n);
     const baseTextHtml=formatNarrative(parts.base);
@@ -1213,7 +1221,10 @@
 
           let labelText = c.label;
           let badge = '';
-          if (labelText.startsWith('[Flerte]')) {
+          if (c.c3_casual) {
+            labelText = labelText.replace(/^\[Flerte\]\s*/i, '');
+            badge = '<span class="choice-tag romance">♥ INTERESSE</span>';
+          } else if (labelText.startsWith('[Flerte]')) {
             labelText = labelText.replace(/^\[Flerte\]\s*/i, '');
             badge = '<span class="choice-tag flirt">♥ FLERTE</span>';
           } else if (labelText.startsWith('[Interesse]')) {
@@ -1465,7 +1476,7 @@
         <h1>Diário de Consequências</h1>
         <div class="dashboard">
           <section>
-            <h2>Afinidade e vínculos no campus</h2>
+            <h2>Afinidade e vínculos no campus</h2><p class="fine">Romance mede o interesse demonstrado pelo protagonista (0–100), não a reciprocidade nem o status de namoro. A amizade continua independente.</p>
             ${CAST.map(c => {
               const val = save.bonds[c.id] ?? BASE_BONDS[c.id] ?? 28;
               const rom = c.romanceable ? (save.romance?.[c.id] ?? 0) : 0;
@@ -1475,7 +1486,7 @@
                   <div class="meter"><i style="width:${val}%"></i></div>
                   <b>${val}</b>
                 </div>
-                ${c.romanceable && rom > 0 ? `<div class="bond-note romance-sub">♥ Interesse sinalizado${save.season190?.c3?.affective?.[c.id]?.response==='aberto'?' · Abertura para conversar':save.season190?.c3?.affective?.[c.id]?.response==='neutro'?' · Prefere amizade por enquanto':''}</div>` : ''}
+                ${romanceAvailable(c.id)?romanceMeter101(c.id):''}
               </div>`;
             }).join('')}
           </section>
@@ -1536,7 +1547,7 @@
     </main>`);
   }
 
-  // V1.0.0: directory and compact, independent character dossier tabs.
+  // V1.0.1: directory and compact, independent character dossier tabs.
   let castDetail=false, castTab='profile', castPage=0, castSubpage=0, castGroup='students', castBack='list';
   const castTabs=[['profile','Perfil'],['bond','Seu vínculo'],['archive','Descobertas'],['memories','Memórias'],['peers','Outros alunos']];
   function castDirectory(){castDetail=false;castGroup='students';castPage=0;castBack='list';castView();window.scrollTo(0,0);}
@@ -1563,7 +1574,7 @@
     const peers=sel.relations||[];
     let body='';
     if(castTab==='profile')body=`<div class="cp-content"><p><b>Poder</b> ${safe(sel.powerDesc)}</p><p><b>Personalidade</b> ${safe(sel.personality)}</p><p class="fine">${safe(sel.bio)}</p><details class="cp-disclosure"><summary>Rotina habitual</summary><p>${Object.entries(sel.depth.routine||{}).map(([t,l])=>safe(({morning:'Manhã',afternoon:'Tarde',night:'Noite'})[t])+': '+safe(MAP_PLACES.find(p=>p[0]===l)?.[1]||'Em descoberta')).join(' · ')}</p></details></div>`;
-    if(castTab==='bond')body=`<div class="cp-content"><div class="cp-bond-head"><strong>${safe(first)} · ${safe(getRelationshipStatus(bond,rom).label)}</strong><p class="fine">${save?(social.trust>=55?'Confiança desenvolvida.':social.trust>=36?'Vínculo em desenvolvimento.':'Confiança inicial, em construção.'):'Inicie uma partida para criar vínculos.'}</p></div><div class="cp-metrics">${[['Afinidade',bond],['Confiança',social.trust],['Respeito',social.respect],['Rivalidade',social.rivalry],['Proximidade',social.closeness]].map(([n,v])=>`<div><span>${n}</span><b>${v}/100</b><div class="meter"><i style="width:${v}%"></i></div></div>`).join('')}</div><p class="fine">${romanceAvailable(sel.id)?(rom>0||save?.season190?.relationships?.[sel.id]?'♥ Interesse sinalizado':'Amizade · interesse opcional'):'Status: '+safe(sel.relationshipStatus||'Em descoberta')}</p></div>`;
+    if(castTab==='bond')body=`<div class="cp-content"><div class="cp-bond-head"><strong>${safe(first)} · ${safe(getRelationshipStatus(bond,rom).label)}</strong><p class="fine">${save?(social.trust>=55?'Confiança desenvolvida.':social.trust>=36?'Vínculo em desenvolvimento.':'Confiança inicial, em construção.'):'Inicie uma partida para criar vínculos.'}</p></div><div class="cp-metrics">${[['Afinidade',bond],['Confiança',social.trust],['Respeito',social.respect],['Rivalidade',social.rivalry],['Proximidade',social.closeness]].map(([n,v])=>`<div><span>${n}</span><b>${v}/100</b><div class="meter"><i style="width:${v}%"></i></div></div>`).join('')}</div>${romanceAvailable(sel.id)?romanceMeter101(sel.id):''}<p class="fine">${romanceAvailable(sel.id)?'Romance registra o interesse demonstrado, não confirma um relacionamento.':'Status: '+safe(sel.relationshipStatus||'Em descoberta')}</p></div>`;
     if(castTab==='archive')body=`<div class="cp-content"><p><b>História pessoal</b> ${safe(sel.depth.title)}</p>${flags['c1_story_'+sel.id]?'<p class="fine">✓ Atividade pessoal concluída.</p>':''}<details class="cp-disclosure"><summary>Conversas e atividades</summary>${main?personalArchive(sel):'<p class="fine">Novas conversas serão reveladas durante a campanha.</p>'}</details><details class="cp-disclosure"><summary>Gostos e hábitos</summary><p>${flags['gostos_'+sel.id]||flags['revelado_'+sel.id]?safe(sel.depth.hobbies.join(' · ')):'🔒 Descubra conversando no campus.'}</p></details><details class="cp-disclosure"><summary>Convicções e dilemas</summary><p>${flags['valores_'+sel.id]?safe(sel.depth.conviction+' '+sel.depth.dilemma):'🔒 Conheça suas opiniões ao longo da história.'}</p></details><details class="cp-disclosure"><summary>Arquivo reservado · 4 tópicos</summary><p>🔒 Histórico, maior medo, contradição e confidência: revelações reservadas aos próximos capítulos.</p></details></div>`;
     if(castTab==='memories'){const total=Math.max(1,Math.ceil(memories.length/4));castSubpage=Math.min(Math.max(castSubpage,0),total-1);body=`<div class="cp-content"><p class="fine">${memories.length} memória(s) registrada(s)</p>${memories.slice(castSubpage*4,castSubpage*4+4).map(m=>`<div class="cp-memory">${safe(m.label)}</div>`).join('')||'<p>Nenhuma memória registrada.</p>'}${castPager(castSubpage,total,'cast-subpage')}</div>`;}
     if(castTab==='peers'){const total=Math.max(1,Math.ceil(peers.length/3));castSubpage=Math.min(Math.max(castSubpage,0),total-1);body=`<div class="cp-content">${peers.slice(castSubpage*3,castSubpage*3+3).map(r=>{const v=peerScore(sel.id,r);return `<details class="cp-disclosure cp-peer"><summary><strong>${safe(r.target)}</strong><small>${safe(r.label)}${v!==(r.affinity??50)?' · '+(v>(r.affinity??50)?'aproximação':'atrito'):''} · ${v}/100</small><div class="meter"><i style="width:${v}%"></i></div></summary><p>${safe(r.desc)}</p></details>`;}).join('')||'<p class="fine">Relações ainda em descoberta.</p>'}${castPager(castSubpage,total,'cast-subpage')}</div>`;}

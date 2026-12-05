@@ -153,3 +153,11 @@ Abra `index.html` em um navegador ou publique os oito arquivos na raiz do reposi
 - Nova reunião após o Desafio, repercussão no feed, mensagens pós-competição por equipe.
 - Resultados das rodadas congelados por partida; retrospectiva II congelada ao concluir. Saves concluídos antigos conservam os atributos disponíveis na migração, sem reconstruir eventos não vividos.
 - Capítulo III permanece bloqueado. Prólogo e I preservados.
+
+## V1.0.1 — Vínculos e diálogos do Capítulo III
+
+- Diário & Vínculos e dossiê / Seu vínculo: barra Romance (0–100) rosa, independente da afinidade, visível inclusive quando zerada para Clara, Luka, Maya e Otávio. O valor é o interesse selecionado pelo protagonista, não uma probabilidade de reciprocidade nem um estado de namoro.
+- Oito escolhas opcionais em conversas cotidianas (quatro atividades pessoais e quatro atividades do festival) concedem +1 de romance e +1 de afinidade. A amizade não concede romance automaticamente. As treze escolhas explícitas anteriores mantêm +1 de romance; as respostas dependem do contexto de confiança e afinidade. Uma opção cotidiana não cria reciprocidade automaticamente.
+- Convites e desfechos revisados com falas, assuntos concretos, reações e alternativas de convivência em grupo. Não há penalidade de romance por recusar um convite. Preferir uma atividade em grupo ou recusar um convite impede a sugestão automática daquele convite até nova escolha explícita.
+- 18 novos nós, 47 nós anteriores revisados, 1.252 no total. Identificadores anteriores preservados; 859 cenas fora do Capítulo III inalteradas. Rótulos anteriores registrados para evitar repetir recompensas; saves antigos mantêm valores, conquistas e retrospectivas. Cenas já concluídas não ganham pontos retroativos. A V1.0.1 não contém o Capítulo IV.
+- Validação: 42 combinações de escolhas de interesse com afinidade baixa/alta em Node com DOM simulado; ganhos únicos, preservação dos pontos antigos, barras do Diário e dossiê, convite em grupo e rótulos legados. Todos os destinos existentes, equivalência dos dois arquivos de história e sintaxe JS conferidos. Não foi feita jogatina completa no Safari nem teste real de deploy.

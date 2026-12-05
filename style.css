@@ -1473,3 +1473,11 @@ p { line-height: 1.6; }
 
 /* V1.0.0 — catálogo de conquistas, compacto e alinhado ao dossiê */
 .trophy100-chapters{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;margin:10px 0}.trophy100-chapters button{padding:7px 4px;min-width:0;font-size:11px}.trophy100{display:flex;gap:12px;align-items:center;margin:8px 0;padding:12px;background:#1c1c20;border:1px solid #46423b;border-left:3px solid #65615b}.trophy100.unlocked{background:#2b2519;border-color:#a98935;border-left:3px solid #eab308}.trophy100>span{font-size:24px;flex:0 0 35px;text-align:center}.trophy100>div{min-width:0}.trophy100 small{display:block;color:#a8a29e;font-size:10px;letter-spacing:.08em}.trophy100 b{display:block;font-size:15px;margin:3px 0}.trophy100.unlocked b{color:#e9ba24}.trophy100 p{margin:3px 0;color:#ccc;font-size:12px}.achievement100-toast{position:fixed;z-index:70;bottom:24px;left:50%;transform:translateX(-50%);width:min(350px,calc(100% - 24px));display:flex;gap:12px;padding:12px;background:#292318;border:1px solid #bda039;color:#e9ba24;box-shadow:0 5px 20px #0009;font-size:18px;pointer-events:none}.achievement100-toast b,.achievement100-toast small{display:block;font-size:11px}.achievement100-toast small{color:#eee;margin-top:3px;font-size:13px}
+
+/* V1.0.1 — independent romance progress, compact and readable on mobile */
+.bond.romance-sub{grid-template-columns:115px minmax(0,1fr) 52px;gap:8px;margin-top:7px;color:#f9a8d4;}
+.bond.romance-sub b{font-variant-numeric:tabular-nums;text-align:right;font-size:11px;}
+.bond.romance-sub .romance-meter{height:8px;border-radius:2px;}
+.bond-note101{color:#c6b7c0;font-size:11px;line-height:1.45;margin:5px 0 12px;}
+.cp-content .bond.romance-sub{background:#242027;border:1px solid #533547;padding:10px;margin-top:12px;grid-template-columns:78px minmax(0,1fr) 50px;}
+@media(max-width:390px){.bond.romance-sub{grid-template-columns:86px minmax(0,1fr) 45px;gap:5px;}.bond.romance-sub label{font-size:11px;}}

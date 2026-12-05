@@ -69,3 +69,9 @@ Cada rodada deve apresentar o contexto, mostrar o resultado da ação escolhida,
 - Os doze arcos atravessam a temporada; não resolver Clara/Matteo, Maya/Caldwell, Otávio/Sloane ou Nicolas no capítulo III. A fotografia e as escolhas já vividas podem retornar no arco das memórias.
 - Conquistas não concedem XP/afinidade e são separadas das cadeias. Ocultar nome e critério de conquistas secretas até desbloqueio, e informações de capítulos não publicados. Exportação inclui coleção, migração usa evidências existentes.
 - Congelar a retrospectiva antes de avançar; não recalcular resultados históricos. O ponto de atributo de III deve ser gasto apenas uma vez. Preservar os saves anteriores e testar escolhas condicionais, hubs e mensagens.
+
+### V1.0.1 — Vínculos afetivos e convivência
+- Afinidade e Romance são variáveis independentes. Romance registra somente o interesse optativo do protagonista; reciprocidade, convites e status são distintos. Um gesto amistoso não cria interesse automaticamente, e nenhuma pontuação representa consentimento.
+- Opções de interesse em conversas cotidianas devem ser claramente identificadas, ter uma alternativa de amizade e responder ao assunto em curso, com diálogo específico e encerramento contextualizado. Não transformar cenas inteiras em simples notificações de pontos.
+- Convites possuem resposta própria e alternativas respeitosas de atividade em grupo ou recusa; evitar o mesmo texto para todos os estudantes. Preservar o histórico, não premiar repetição, não inventar retroativamente acontecimentos.
+- Continuidade a partir do capítulo IV: manter as métricas, expandir as escolhas contextuais e respeitar a autonomia dos personagens, sem converter pontos em relacionamento automático.
