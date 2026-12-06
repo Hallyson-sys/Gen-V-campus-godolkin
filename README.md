@@ -187,3 +187,6 @@ Abra `index.html` em um navegador ou publique os oito arquivos na raiz do reposi
 - Quatro confirmações opcionais de interesse (+1 Romance, uma vez por personagem), sem bônus automático por aceitar convite comum. Amizade, recusa e preferência pelo grupo preservadas. A cena após o curta valoriza a presença e o trabalho de Otávio, com retomada do compromisso anterior quando existente.
 - Mantidos identificadores, rótulos legados, saves, conquistas e retrospectivas. Sem reabrir cenas concluídas ou conceder pontos retroativos. Sem música nova.
 - Validação V1.0.2: 54 verificações direcionadas do motor em Node (reciprocidade baixa/alta, confirmação única, escolhas comuns, grupo/recusa, histórico e retomada pós-filme), 859 cenas anteriores ao Capítulo III preservadas, 26 respostas condicionais sem duplicatas, equivalência story.js/story.json, destinos válidos e sintaxe JS. Não foi feita jogatina completa nem teste no Safari/Render.
+
+## V1.1.1 — Identificação das atividades
+- 12 opções nos dois períodos livres do Capítulo IV receberam nomes dos personagens no padrão `Atividade · Personagem(ns)`. Rótulos legados preservados; sem mudanças nos destinos, efeitos, limites ou saves.

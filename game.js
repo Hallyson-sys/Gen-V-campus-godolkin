@@ -1,4 +1,4 @@
-/* Gen V: Campus Godolkin — Motor Jogável V1.1.0
+/* Gen V: Campus Godolkin — Motor Jogável V1.1.1
  * Inclui:
  * - Ranking Oficial Completo (#1 ao #100) com Elenco Principal, 92 NPCs da Universidade e o Protagonista
  * - Aba "RANKING" no Menu Principal e no Drawer com filtros (Top 10, Perto de Você, Calouros, Todos #1–#100)
@@ -406,7 +406,7 @@
   function academic100(){const st=init190(),q=state100();newPanel('academic190','Portal acadêmico',`<div class="season-intro"><span>SEMANAS 3 E 4</span><h2>Agenda de Godolkin</h2><p>Desempenho ${st.stats.academico}%</p></div><div class="s190-entry"><b>Semana 3</b><small>Segunda: retorno às aulas · Terça: programa especializado · Qua/Qui: clubes e treinamento · Sexta: preparativos · Sábado: Campus After Hours</small></div><div class="s190-entry"><b>Semana 4</b><small>Segunda: aula de ética · Quarta: exposição histórica · Sexta: mostra de cinema</small></div><div class="s190-entry"><b>Curta de Otávio</b><small>${save.visited.includes('c3_film_after')?'Compareceu':save.visited.includes('c3_film_absent')?'Não compareceu':save.flags.c1_promise?'Compromisso pendente · Sexta-feira, 17h':'Mostra aberta aos estudantes · Sexta-feira, 17h'}</small></div>`);}
   function end100(){const q=state100();snapshot100();const f=q.final;if(!f){game();return;}screen='end100';drawerOpen=false;let body='';if(recapTab198==='overview'){body=`<div class="s190-grid">${[['Ranking inicial','#'+q.start.rank],['Ranking final','#'+f.rank],['Mutação','Nível '+f.level],['XP',f.stats.xp],['Domínio',f.stats.dominio+'%'],['Acadêmico',f.stats.academico+'%'],['Tempo ativo',f.activeMs?Math.max(1,Math.round(f.activeMs/60000))+' min':'Não medido']].map(([k,v])=>`<div class="s190-stat"><small>${safe(k)}</small><b>${safe(v)}</b></div>`).join('')}</div><h2>Ponto de atributo</h2>${q.attributePoint&&save.node==='c3_end'?`<p class="fine">Distribua um ponto, até o limite de quatro por atributo.</p>${ATRIBUTOS_INFO.map(a=>`<button class="secondary" data-attribute100="${a.id}" ${save.atributos[a.id]>=4?'disabled':''}>${safe(a.nome)} · ${save.atributos[a.id]}/4 +</button>`).join('')}`:'<p>Distribuição registrada.</p>'}<h2>Acontecimentos</h2><p>${f.flags.c3_film_attended?'Você compareceu à mostra.':'Você não compareceu à mostra.'} ${f.flags.c3_ala_evidence?'O grupo encontrou uma referência da antiga ala.':''}</p>`;}else if(recapTab198==='bonds'){body=ALL_CAST.filter(c=>f.bonds[c.id]!==undefined).map(c=>{const d=f.bonds[c.id]-(q.start.bonds[c.id]??28);return `<div class="s190-entry"><b>${safe(c.name)}</b><small>${d>=0?'+':''}${d} afinidade${C4_IDS.includes(c.id)?' · Romance final '+(f.romance?.[c.id]||0)+'/100'+((q.start.romance||save.checkpoints?.c3_start?.romance)?' · variação '+((f.romance?.[c.id]||0)-((q.start.romance||save.checkpoints.c3_start.romance)[c.id]||0)):''):''}${f.affective[c.id]?' · Interesse sinalizado':''}</small></div>`}).join('');}else if(recapTab198==='activities'){body=f.activities.map(a=>`<div class="s190-entry"><b>${safe(a.title)}</b><small>${safe(a.period==='festival'?'Festival':'Período livre')}</small></div>`).join('')||'<p>Nenhuma atividade opcional.</p>';}else body=f.decisions.map(h=>`<div class="s190-entry"><b>${safe(h.importantDecision.title)}</b><small>${safe(h.label)}</small></div>`).join('');layout(`<main class="panel-view"><div class="panel"><div class="kicker">CAPÍTULO III · CONCLUÍDO</div><h1>Fora dos holofotes</h1>${achievementFlash100.length?`<div class="trophy100 unlocked"><span>🏆</span><div><b>Conquista desbloqueada</b><p>${achievementFlash100.map(safe).join(" · ")}</p></div></div>`:""}<div class="recap198-tabs">${[['overview','Resumo'],['bonds','Vínculos'],['activities','Atividades'],['choices','Decisões']].map(([id,l])=>`<button class="${recapTab198===id?'primary':'secondary'}" data-recap198="${id}">${l}</button>`).join('')}</div>${body}<div class="chapter198-next"><small>A SEGUIR</small><h2>Capítulo IV — A imagem perfeita</h2>${save.node==='c3_end'?'<button class="primary" data-action="start110">INICIAR CAPÍTULO IV ›</button>':'<button class="secondary" data-action="resume">Retomar partida atual</button>'}</div><div class="button-row"><button class="primary" data-action="achievements100">Conquistas</button><button class="secondary" data-action="export">Exportar save</button><button class="secondary" data-action="chains190">Reação em Cadeia</button><button class="secondary" data-action="chapters198">Capítulos</button>${save.checkpoints?.c3_start?'<button class="secondary" data-replay-act="c3_start">Revisitar em slot vazio</button>':''}<button class="secondary" data-action="menu">Menu principal</button></div></div></main>`);}
 
-  // V1.1.0 — independent fourth chapter, commitments and immutable recap.
+  // V1.1.1 — independent fourth chapter, commitments and immutable recap.
   const isC4=()=>!!save?.node?.startsWith('c4_');
   const C4_IDS=['clara','luka','maya','otavio'];
   const C4_LIMIT={free1:2,free2:2,gala:2};
@@ -683,7 +683,7 @@
     return `<header class="app-header">
       <button class="brand" data-action="menu" aria-label="Menu principal">${wordmark()}</button>
       <div class="header-right">
-        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC4()?'CAPÍTULO IV · V1.1.0':isC3()?'CAPÍTULO III · V1.1.0':isC2()?'CAPÍTULO II · V1.1.0':isC1()?'CAPÍTULO I · V1.1.0':'PRÓLOGO · V1.1.0')}</span>
+        <span class="header-status">${screen === 'menu' ? 'VOUGHT // DOSSIÊ' : (isC4()?'CAPÍTULO IV · V1.1.1':isC3()?'CAPÍTULO III · V1.1.1':isC2()?'CAPÍTULO II · V1.1.1':isC1()?'CAPÍTULO I · V1.1.1':'PRÓLOGO · V1.1.1')}</span>
         <button class="menu-btn" data-action="drawer" aria-expanded="${drawerOpen}">
           <span class="menu-btn-bars">${drawerOpen ? '✕' : '☰'}</span>
           <span>${drawerOpen ? 'FECHAR' : 'MENU'}</span>
@@ -764,7 +764,7 @@
       ${body}
       ${toastsHtml()}
       <footer class="app-footer">
-        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V1.1.0</span>
+        <span>GEN V: CAMPUS GODOLKIN · TEMPORADA I · V1.1.1</span>
         <span class="vought-footer-mark">V7 VOUGHT</span>
       </footer>
     </div>`;
@@ -954,7 +954,7 @@
   function finishCreation() {
     save = {
       game: 'genv-campus-godolkin',
-      version: '1.1.0',
+      version: '1.1.1',
       slot,
       node: DATA.meta.start,
       perfil: {
@@ -1017,7 +1017,7 @@
     const changes=[...(choice?.peerChanges||[])];
     for(const [a,b,d] of changes){const k=a+':'+b;save.peerChanges[k]=(save.peerChanges[k]||0)+d;}
   }
-  // V1.1.0: romance measures the protagonist's explicitly selected interest, not consent or a relationship.
+  // V1.1.1: romance measures the protagonist's explicitly selected interest, not consent or a relationship.
   function romanceScore101(id,state=save){const v=Number(state?.romance?.[id]??0);return Number.isFinite(v)?Math.max(0,Math.min(100,Math.round(v))):0;}
   function romanceStatus101(id){const r=save?.season190?.c4?.relationship?.[id];if(r==='compromisso')return 'Compromisso mútuo registrado';if(r==='amizade')return 'Amizade';const a=save?.season190?.c3?.affective?.[id],response=a?.response;return response==='aberto'?(a.invitation===false?'Convite não confirmado':'Abertura para conversar'):response==='neutro'?'Prefere amizade por enquanto':romanceScore101(id)>0?'Interesse sinalizado · reciprocidade não definida':'Nenhum interesse sinalizado';}
   function romanceMeter101(id){const v=romanceScore101(id);return `<div class="bond romance-sub"><label>♥ Romance</label><div class="meter romance-meter" role="meter" aria-label="Interesse afetivo" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${v}"><i style="width:${v}%"></i></div><b>${v}/100</b></div><div class="bond-note101">${safe(romanceStatus101(id))}</div>`;}
@@ -1595,7 +1595,7 @@
     </main>`);
   }
 
-  // V1.1.0: directory and compact, independent character dossier tabs.
+  // V1.1.1: directory and compact, independent character dossier tabs.
   let castDetail=false, castTab='profile', castPage=0, castSubpage=0, castGroup='students', castBack='list';
   const castTabs=[['profile','Perfil'],['bond','Seu vínculo'],['archive','Descobertas'],['memories','Memórias'],['peers','Outros alunos']];
   function castDirectory(){castDetail=false;castGroup='students';castPage=0;castBack='list';castView();window.scrollTo(0,0);}

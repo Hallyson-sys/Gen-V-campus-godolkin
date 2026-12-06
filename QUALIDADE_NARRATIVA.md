@@ -88,3 +88,6 @@ Cada rodada deve apresentar o contexto, mostrar o resultado da ação escolhida,
 - Beatriz: acidente em II, recuperação em III, queda na Zona de Corte, convocação, ausência e transferência informada em IV. Zoe continua preocupada. Não confirmar paradeiro ou ligação clandestina antes das revelações planejadas. Distinguir evidência, depoimento e hipótese.
 - As aparições dos Sete têm função narrativa e não resolvem a investigação. Gala em etapas, conversas específicas por mesa e escolhas comerciais com efeitos persistentes.
 - Preservar as 1.256 cenas anteriores; congelar resultados por capítulo, não reconstruir valores ausentes, impedir ganhos duplicados e ocultar conquistas futuras. Usar os cinco atributos, sete arquétipos e demais características em oportunidades distintas sem impedir a conclusão do capítulo.
+
+## Identificação de atividades (V1.1.1)
+- Nos menus de tempo livre, identificar os participantes principais de cada atividade no formato `Título · Personagem(ns)`, sem antecipar acontecimentos. Atividades de descanso e encerramento não precisam de nomes. Ao renomear escolhas existentes, preservar `legacyLabels` para compatibilidade do histórico.

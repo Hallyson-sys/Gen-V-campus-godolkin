@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "chapter": "Prólogo + Capítulos I, II, III e IV",
     "start": "origem_roteador",
     "chapterId": "prologo",
@@ -55689,40 +55689,58 @@
       "people": [],
       "choices": [
         {
-          "label": "Fora do repertório",
+          "label": "Fora do repertório · Clara",
           "to": "c4_act_clara",
           "c4_pick": "free1",
-          "once": "c4_act_clara"
+          "once": "c4_act_clara",
+          "legacyLabels": [
+            "Fora do repertório"
+          ]
         },
         {
-          "label": "Do outro lado da tela",
+          "label": "Do outro lado da tela · Otávio",
           "to": "c4_act_otavio",
           "c4_pick": "free1",
-          "once": "c4_act_otavio"
+          "once": "c4_act_otavio",
+          "legacyLabels": [
+            "Do outro lado da tela"
+          ]
         },
         {
-          "label": "Vôlei recreativo",
+          "label": "Vôlei recreativo · Luka, Enzo e Marcus",
           "to": "c4_sports",
           "c4_pick": "free1",
-          "once": "c4_sports"
+          "once": "c4_sports",
+          "legacyLabels": [
+            "Vôlei recreativo"
+          ]
         },
         {
-          "label": "Oficina de fotografia",
+          "label": "Oficina de fotografia · Zoe e Sienna",
           "to": "c4_zoe_work",
           "c4_pick": "free1",
-          "once": "c4_zoe_work"
+          "once": "c4_zoe_work",
+          "legacyLabels": [
+            "Oficina de fotografia"
+          ]
         },
         {
-          "label": "Estudos na biblioteca",
+          "label": "Estudos na biblioteca · Valerie",
           "to": "c4_study",
           "c4_pick": "free1",
-          "once": "c4_study"
+          "once": "c4_study",
+          "legacyLabels": [
+            "Estudos na biblioteca"
+          ]
         },
         {
-          "label": "Treinamento complementar",
+          "label": "Treinamento complementar · Prof. Hart",
           "to": "c4_train_opt",
           "c4_pick": "free1",
-          "once": "c4_train_opt"
+          "once": "c4_train_opt",
+          "legacyLabels": [
+            "Treinamento complementar"
+          ]
         },
         {
           "label": "Descansar",
@@ -55749,40 +55767,58 @@
       "people": [],
       "choices": [
         {
-          "label": "Sem spoilers",
+          "label": "Sem spoilers · Luka",
           "to": "c4_act_luka",
           "c4_pick": "free2",
-          "once": "c4_act_luka"
+          "once": "c4_act_luka",
+          "legacyLabels": [
+            "Sem spoilers"
+          ]
         },
         {
-          "label": "Páginas compartilhadas",
+          "label": "Páginas compartilhadas · Maya",
           "to": "c4_act_maya",
           "c4_pick": "free2",
-          "once": "c4_act_maya"
+          "once": "c4_act_maya",
+          "legacyLabels": [
+            "Páginas compartilhadas"
+          ]
         },
         {
-          "label": "Vôlei recreativo",
+          "label": "Vôlei recreativo · Luka, Enzo e Marcus",
           "to": "c4_sports",
           "c4_pick": "free2",
-          "once": "c4_sports"
+          "once": "c4_sports",
+          "legacyLabels": [
+            "Vôlei recreativo"
+          ]
         },
         {
-          "label": "Oficina de fotografia",
+          "label": "Oficina de fotografia · Zoe e Sienna",
           "to": "c4_zoe_work",
           "c4_pick": "free2",
-          "once": "c4_zoe_work"
+          "once": "c4_zoe_work",
+          "legacyLabels": [
+            "Oficina de fotografia"
+          ]
         },
         {
-          "label": "Estudos na biblioteca",
+          "label": "Estudos na biblioteca · Valerie",
           "to": "c4_study",
           "c4_pick": "free2",
-          "once": "c4_study"
+          "once": "c4_study",
+          "legacyLabels": [
+            "Estudos na biblioteca"
+          ]
         },
         {
-          "label": "Treinamento complementar",
+          "label": "Treinamento complementar · Prof. Hart",
           "to": "c4_train_opt",
           "c4_pick": "free2",
-          "once": "c4_train_opt"
+          "once": "c4_train_opt",
+          "legacyLabels": [
+            "Treinamento complementar"
+          ]
         },
         {
           "label": "Descansar",
