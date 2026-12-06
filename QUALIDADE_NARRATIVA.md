@@ -80,3 +80,11 @@ Cada rodada deve apresentar o contexto, mostrar o resultado da ação escolhida,
 - Cada diálogo em atividade, festival, convite e desfecho precisa responder ao contexto concreto, sem reaproveitar respostas de outro local. Quando houver convite anterior, retomar o compromisso e avançar a conversa.
 - Interesse optativo e afinidade seguem independentes; uma confirmação explícita pode conceder um ponto único, sem converter uma amizade ou um convite em compromisso. Respostas respeitam a abertura e a preferência registradas.
 - Usar segunda pessoa para o personagem jogável; manter referências a protagonistas de contos ou filmes quando pertinentes.
+
+
+### V1.1.0 — Continuidade de IV
+- Retomar convites e compromissos anteriores conforme o histórico; não pressupor convite aceito ou presença em evento não visitado. Registrar interesse optativo separado da afinidade e da reciprocidade; não converter números em consentimento. Preservar caminhos de amizade e escolhas de recusa.
+- Vínculos entre NPCs devem existir independentemente do personagem jogável: Matteo e Zoe demonstram companheirismo, carinho e divergências sem transformar cada interação em conflito.
+- Beatriz: acidente em II, recuperação em III, queda na Zona de Corte, convocação, ausência e transferência informada em IV. Zoe continua preocupada. Não confirmar paradeiro ou ligação clandestina antes das revelações planejadas. Distinguir evidência, depoimento e hipótese.
+- As aparições dos Sete têm função narrativa e não resolvem a investigação. Gala em etapas, conversas específicas por mesa e escolhas comerciais com efeitos persistentes.
+- Preservar as 1.256 cenas anteriores; congelar resultados por capítulo, não reconstruir valores ausentes, impedir ganhos duplicados e ocultar conquistas futuras. Usar os cinco atributos, sete arquétipos e demais características em oportunidades distintas sem impedir a conclusão do capítulo.

@@ -1,4 +1,24 @@
-# GEN V: Campus Godolkin — V1.0.0
+# GEN V: Campus Godolkin — V1.1.0
+
+## Capítulo IV — A imagem perfeita
+
+Versão completa sobre a V1.0.2. Exporte o save antes de substituir os arquivos da raiz no GitHub/Render. Abra `index.html` no navegador. Ao concluir III, escolha Iniciar Capítulo IV. A chave de armazenamento anterior e todas as 1.256 cenas anteriores foram preservadas.
+
+- 513 novas cenas e ramificações, 1.769 no total; oito atos nas semanas 5 e 6. Três alojamentos, cinco momentos de escolha em cada abertura.
+- Semana dos Patrocinadores, três propostas preliminares com negociação ou recusa, entrevistas e participação especial de Trem-Bala. A gala inclui preparativos, entrada, recepção, jantar, breve aparição de Capitão Pátria, campanha, convivência e encerramento.
+- Beatriz: convocação, queda para a posição #100, ausência, pertences retirados do dormitório compartilhado com Zoe e registro oficial de transferência. O destino real não é revelado. Elias Monroe e novas evidências de avaliação confidencial de Nicolas. Rank #6 permanece reservado.
+- Continuidade de Clara e Matteo, pressão de Augusto, autonomia criativa de Zoe, amizade de Luka e Otávio, acompanhamento de Maya. Matteo e Zoe têm momentos cotidianos de carinho e apoio como casal.
+- Quatro atividades retomam os convites de III conforme o histórico, também acessíveis a quem não recebeu convite. São atividades em ambientes públicos. 31 escolhas opcionais de registro de interesse (+1 a +3 Romance); bônus de +4 condicionado a compromisso anterior confirmado e realizado. Afinidade independente, sem relacionamento automático. Registro opcional de compromisso mútuo quando há abertura anterior e condições narrativas; sem cenas imersivas de intimidade com o personagem jogável.
+- 107 escolhas com requisitos de atributo, arquétipo, característica, origem ou motivação, além de rotas por mutação. Exercícios para as onze mutações, com progressão até o Nível II. Preservação do ponto de atributo concedido em III.
+- Agenda e compromissos, mensagens e feed, nove conquistas novas (25 disponíveis), filtros IV–X com proteção de capítulos futuros, Reações em Cadeia, Arquivo F-01 e retrospectiva congelada de IV. III registra Romance final e variação quando o valor inicial está disponível, sem inventar dados de saves antigos. Sem trilha sonora nova.
+
+### Validação
+
+132 percursos simulados no motor JavaScript com DOM e armazenamento simulados, iniciados em estados de conclusão de III: 11 mutações × 3 alojamentos × 4 perfis de teste. Todos chegaram a IV concluído (101–156 transições). Ranking com 100 posições únicas, #6 reservado e transferência de Beatriz, limites de atividades, retrospectivas II/III/IV, leitura do save gravado, agenda, investigação, IDs de mensagens e ocultação de conquistas futuras conferidos. As 513 novas cenas são alcançáveis no grafo estático; todos os destinos existem. Sintaxe JavaScript e equivalência dos arquivos de história conferidas. Não houve teste manual no Safari, Render ou com o save pessoal do jogador. Duração de 50–60 minutos permanece meta não validada.
+
+---
+
+# Histórico — V1.0.0
 
 ## Capítulo III — Fora dos holofotes
 
