@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "1.1.2",
+    "version": "1.1.3",
     "chapter": "Prólogo + Capítulos I, II, III e IV",
     "start": "origem_roteador",
     "chapterId": "prologo",
@@ -53193,7 +53193,7 @@
     "c4_act_clara": {
       "id": "c4_act_clara",
       "title": "Fora do repertório",
-      "text": "O encontro está na programação do campus. O palco acústico já recebe os primeiros músicos.",
+      "text": "Você encontra Clara perto do palco acústico, enquanto os músicos acertam o volume dos instrumentos.\n\nClara: — Finalmente um show em que ninguém precisa fazer pose pra câmera. A gente consegue ouvir daqui.",
       "people": [
         "clara"
       ],
@@ -53214,21 +53214,21 @@
             "key": "c3_invite_clara",
             "value": "aceitou"
           },
-          "text": "Clara comenta que encontrou a data do show mencionado no festival e trouxe a programação."
+          "text": "Clara: — É aquele show que eu tinha comentado no festival. Achei a data no mural ontem."
         },
         {
           "equals": {
             "key": "c3_invite_clara",
             "value": "grupo"
           },
-          "text": "Kieran e Clara reservaram lugares para o grupo, conforme o combinado."
+          "text": "Clara: — O Kieran guardou uns lugares pro pessoal."
         },
         {
           "equals": {
             "key": "c3_invite_clara",
             "value": "recusou"
           },
-          "text": "O evento continua aberto aos estudantes, independentemente do convite anterior."
+          "text": "Clara: — A entrada é aberta, fica à vontade pra acompanhar."
         }
       ]
     },
@@ -53273,7 +53273,7 @@
     "c4_act_clara_1_r3": {
       "id": "c4_act_clara_1_r3",
       "title": "A passagem de som",
-      "text": "Clara comenta que começou a tocar por causa de um álbum que ouviu com os amigos. Kieran acrescenta o título à lista de recomendações da banda.",
+      "text": "Clara folheia o programa até encontrar uma referência da dupla.\n\nClara: — Eu comecei a tocar depois de ouvir um disco desses com uns amigos. Tinha um baixo absurdo na última faixa.\n\nKieran: — Me passa o nome depois. Vou colocar na lista do ensaio.\n\nClara: — Só não vai inventar de tocar tudo no mesmo dia.",
       "people": [
         "clara"
       ],
@@ -53292,7 +53292,7 @@
     "c4_act_clara_1": {
       "id": "c4_act_clara_1",
       "title": "A passagem de som",
-      "text": "Clara chega com a programação do show. A dupla do terceiro ano testa uma música instrumental. Kieran apresenta os músicos e comenta que a letra da última faixa ainda não ficou pronta.",
+      "text": "Clara abre a programação. Kieran aponta a dupla que está no palco.\n\nKieran: — São do terceiro ano. A última música ainda tá sem letra, então vão tocar só a base.\n\nClara: — Melhor. Dá pra prestar atenção no que cada instrumento tá fazendo.",
       "people": [
         "clara"
       ],
@@ -53331,7 +53331,8 @@
               "clara": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Gosto desse tipo de música. O que te fez começar a tocar?"
         }
       ],
       "stage": "PALCO ACÚSTICO",
@@ -53381,7 +53382,7 @@
     "c4_act_clara_2_r3": {
       "id": "c4_act_clara_2_r3",
       "title": "O repertório",
-      "text": "Clara explica que quer testar uma pausa parecida no próximo ensaio. Ela anota a referência no verso do programa.",
+      "text": "Clara acompanha o ritmo batendo os dedos no joelho.\n\nClara: — Reparou na pausa antes do refrão? A volta parece muito maior porque eles deixam o som sumir por um instante.\n\nEla vira o programa e anota a ideia.\n\nClara: — Quero experimentar isso com a nossa música. Se ficar uma porcaria, a gente volta pro arranjo antigo.",
       "people": [
         "clara"
       ],
@@ -53439,7 +53440,8 @@
               "clara": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "A pausa antes do refrão ficou muito boa."
         }
       ],
       "stage": "PALCO ACÚSTICO",
@@ -53489,7 +53491,7 @@
     "c4_act_clara_3_r3": {
       "id": "c4_act_clara_3_r3",
       "title": "Um projeto independente",
-      "text": "Clara prefere mostrar a composição quando terminar a letra. Kieran sugere que ela apresente uma primeira versão no ensaio fechado.",
+      "text": "Clara dobra a folha com as anotações.\n\nClara: — A letra ainda tá meio crua. Quero terminar antes de mostrar, senão vou ficar explicando cada verso.\n\nKieran: — A gente pode ouvir no ensaio fechado. Sem gravar nada.\n\nClara: — Aí eu topo. Me deixa acabar essa parte primeiro.",
       "people": [
         "clara"
       ],
@@ -53508,7 +53510,7 @@
     "c4_act_clara_3_r4": {
       "id": "c4_act_clara_3_r4",
       "title": "Um projeto independente",
-      "text": "Clara explica que precisa terminar o segundo verso antes de escolher a tonalidade. Kieran se oferece para ouvir o ensaio.",
+      "text": "Clara aponta duas linhas riscadas no verso do programa.\n\nClara: — Falta o segundo verso. Dependendo de como ele ficar, vou mudar a tonalidade.\n\nKieran: — Posso ouvir quando estiver pronto.\n\nClara: — Fechado. Mas se eu errar, você não vem com aquele discurso de professor.",
       "people": [
         "clara"
       ],
@@ -53566,7 +53568,8 @@
               "clara": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Quero saber mais sobre a sua composição quando estiver pronta."
         },
         {
           "label": "Quero entender melhor o que você pretende fazer.",
@@ -53628,7 +53631,7 @@
     "c4_act_clara_4_r3": {
       "id": "c4_act_clara_4_r3",
       "title": "Fim do show",
-      "text": "Clara confirma a data do próximo ensaio no mural do clube. O encontro de hoje fica registrado no Diário.",
+      "text": "Clara consulta o mural do clube.\n\nClara: — O próximo ensaio tá marcado pra semana que vem. Vou levar a lista e testar aquela pausa.\n\nKieran: — E a composição nova?\n\nClara: — Se estiver pronta. Sem promessa de obra-prima, pelo amor de Deus.\n\nEla guarda a data junto das outras anotações.",
       "people": [
         "clara"
       ],
@@ -53647,7 +53650,7 @@
     "c4_act_clara_4": {
       "id": "c4_act_clara_4",
       "title": "Fim do show",
-      "text": "Os músicos agradecem o público. Clara guarda a programação no bolso do casaco e comenta que o evento trouxe ideias para o próximo ensaio.",
+      "text": "Os músicos agradecem ao público. Clara guarda a programação, mas deixa à vista as anotações que fez.\n\nClara: — Saí daqui com umas três ideias pro ensaio. E nenhuma delas tava no meu planejamento de hoje.",
       "people": [
         "clara"
       ],
@@ -53686,7 +53689,8 @@
               "clara": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Quero conhecer o repertório que você vai levar pro ensaio."
         }
       ],
       "stage": "PALCO ACÚSTICO",
@@ -53698,7 +53702,7 @@
     "c4_act_clara_end": {
       "id": "c4_act_clara_end",
       "title": "Compromisso registrado",
-      "text": "A dupla termina de desmontar os instrumentos. Clara e Kieran seguem para o próximo ensaio.",
+      "text": "A dupla começa a desmontar o palco. Kieran recolhe a programação que sobrou.\n\nKieran: — Clara, vamos levar isso pra sala do clube?\n\nClara: — Bora. Antes que alguém confunda com panfleto de patrocinador.\n\nVocê se despede dos dois e volta ao pátio.",
       "people": [
         "clara"
       ],
@@ -53719,7 +53723,7 @@
     "c4_act_luka": {
       "id": "c4_act_luka",
       "title": "Sem spoilers",
-      "text": "O encontro está na programação do campus. O suspense anunciado na programação está prestes a começar.",
+      "text": "Você encontra Luka perto da bilheteria. O cartaz anuncia um suspense ambientado em um hotel.\n\nLuka: — Cheguei cedo pra pegar um lugar decente. E não, não procurei o final na internet.",
       "people": [
         "luka"
       ],
@@ -53740,21 +53744,21 @@
             "key": "c3_invite_luka",
             "value": "aceitou"
           },
-          "text": "Luka lembra que a sessão de suspense foi a atividade que havia combinado no festival."
+          "text": "Luka: — Essa é a sessão que eu tinha comentado no festival."
         },
         {
           "equals": {
             "key": "c3_invite_luka",
             "value": "grupo"
           },
-          "text": "Enzo e Luka encontram os colegas perto da bilheteria. O programa coletivo está confirmado."
+          "text": "Luka: — O Enzo já encontrou o pessoal na bilheteria."
         },
         {
           "equals": {
             "key": "c3_invite_luka",
             "value": "recusou"
           },
-          "text": "O evento continua aberto aos estudantes, independentemente do convite anterior."
+          "text": "Luka: — A sessão é aberta pra todo mundo do campus."
         }
       ]
     },
@@ -53799,7 +53803,7 @@
     "c4_act_luka_1_r3": {
       "id": "c4_act_luka_1_r3",
       "title": "O filme da quinta",
-      "text": "Luka mostra no folheto o nome do diretor e explica por que prefere os filmes mais antigos dele. Enzo anota uma recomendação.",
+      "text": "Luka aponta o nome do diretor no folheto.\n\nLuka: — Os filmes antigos dele têm menos explicação. Você percebe uma coisa estranha e só entende vinte minutos depois.\n\nEnzo: — Qual você recomenda?\n\nLuka: — O da estação vazia. Anota aí, mas não lê a sinopse inteira.",
       "people": [
         "luka"
       ],
@@ -53818,7 +53822,7 @@
     "c4_act_luka_1": {
       "id": "c4_act_luka_1",
       "title": "O filme da quinta",
-      "text": "Luka confere a programação do suspense. O filme conta a história de hóspedes que recebem cartas com informações contraditórias sobre um hotel. Enzo aparece perto da bilheteria.",
+      "text": "Luka mostra o folheto, com a imagem de um hotel cercado de neblina. Enzo chega com o ingresso.\n\nLuka: — Os hóspedes recebem cartas que se contradizem. Parece que ninguém sabe direito o que aconteceu naquela noite.\n\nEnzo: — Já tô vendo você tentando resolver tudo antes dos créditos.",
       "people": [
         "luka"
       ],
@@ -53857,7 +53861,8 @@
               "luka": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Gosto de suspense assim. Qual outro filme desse diretor vale a pena?"
         }
       ],
       "stage": "CINEMA DO CAMPUS",
@@ -53907,7 +53912,7 @@
     "c4_act_luka_2_r3": {
       "id": "c4_act_luka_2_r3",
       "title": "A primeira hipótese",
-      "text": "Luka sugere que o grupo compare as duas cenas do relógio numa próxima sessão. Enzo comenta que tinha prestado atenção em outro detalhe.",
+      "text": "Luka recupera o folheto e desenha dois círculos no verso.\n\nLuka: — Quero comparar as cenas do relógio depois. Na primeira, a rua tava barulhenta; na outra, não.\n\nEnzo: — E a mala do gerente? Eu jurava que tinha mudado de lugar.\n\nLuka: — Tá vendo? A gente prestou atenção em coisas completamente diferentes.",
       "people": [
         "luka"
       ],
@@ -53926,7 +53931,7 @@
     "c4_act_luka_2": {
       "id": "c4_act_luka_2",
       "title": "A primeira hipótese",
-      "text": "Na metade da sessão, as cenas mostram a mesma sala com relógios diferentes. Depois da exibição, Luka comenta a escolha do diretor.",
+      "text": "Na metade do filme, a mesma sala aparece com relógios marcando horas diferentes. Quando as luzes acendem, Luka aponta para a tela.\n\nLuka: — Aquela sala voltou três vezes. O relógio não tava lá por acaso.\n\nEnzo: — Eu tava prestando atenção no gerente. Agora quero ver de novo.",
       "people": [
         "luka"
       ],
@@ -53965,7 +53970,8 @@
               "luka": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Queria rever aquelas cenas do relógio com a explicação do final em mente."
         }
       ],
       "stage": "CINEMA DO CAMPUS",
@@ -54015,7 +54021,7 @@
     "c4_act_luka_3_r3": {
       "id": "c4_act_luka_3_r3",
       "title": "A vontade de acertar",
-      "text": "Luka reconhece que consegue apreciar o filme sem resolver cada mistério. Ele sugere anotar a crítica apenas depois de conversar com Enzo.",
+      "text": "Luka ri ao olhar as anotações que fez antes da sessão.\n\nLuka: — Eu tava tão convencido da minha teoria que nem reparei na fotografia. Acho que dá pra curtir o filme sem acertar tudo.\n\nEnzo: — Finalmente posso falar sem receber uma correção?\n\nLuka: — Hoje pode. Vamos escrever a crítica depois de discutir o resto.",
       "people": [
         "luka"
       ],
@@ -54034,7 +54040,7 @@
     "c4_act_luka_3_r4": {
       "id": "c4_act_luka_3_r4",
       "title": "A vontade de acertar",
-      "text": "Luka explica que quer experimentar assistir ao próximo suspense sem anotar hipóteses. Enzo sugere uma sessão coletiva.",
+      "text": "Luka dobra o folheto, escondendo as hipóteses que rabiscou.\n\nLuka: — No próximo, vou tentar assistir sem fazer uma lista de suspeitos. Só pra ver se consigo.\n\nEnzo: — A gente devia marcar uma sessão com todo mundo.\n\nLuka: — Desde que você não grite o palpite no meio da sala.",
       "people": [
         "luka"
       ],
@@ -54092,7 +54098,8 @@
               "luka": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "É bom poder assistir a um filme sem precisar acertar tudo."
         },
         {
           "label": "Quero entender melhor o que você pretende fazer.",
@@ -54154,7 +54161,7 @@
     "c4_act_luka_4_r3": {
       "id": "c4_act_luka_4_r3",
       "title": "A crítica",
-      "text": "Luka acrescenta à crítica a recomendação de assistir ao filme duas vezes. A sessão termina e a agenda do cinema fica disponível.",
+      "text": "Luka escreve no cartão e o mostra a Enzo.\n\nLuka: — Coloquei que vale assistir duas vezes. Na segunda dá pra perceber coisas que passam batido.\n\nEnzo: — Isso não é um spoiler, né?\n\nLuka: — Não. Pela primeira vez eu consegui escrever uma crítica sem entregar o final.\n\nEle prende o cartão no mural.",
       "people": [
         "luka"
       ],
@@ -54173,7 +54180,7 @@
     "c4_act_luka_4": {
       "id": "c4_act_luka_4",
       "title": "A crítica",
-      "text": "O grupo encontra um mural para deixar uma avaliação do filme. Luka pensa no que escrever.",
+      "text": "O grupo para diante do mural de avaliações do cinema. Luka pega um cartão em branco.\n\nLuka: — Como é que eu recomendo esse filme sem contar justamente a parte que faz ele funcionar?",
       "people": [
         "luka"
       ],
@@ -54212,7 +54219,8 @@
               "luka": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Acho que vale recomendar o filme pra quem gosta de rever os detalhes."
         }
       ],
       "stage": "CINEMA DO CAMPUS",
@@ -54224,7 +54232,7 @@
     "c4_act_luka_end": {
       "id": "c4_act_luka_end",
       "title": "Compromisso registrado",
-      "text": "A equipe do cinema recolhe os cartões de avaliação. Luka e Enzo guardam a programação da próxima semana.",
+      "text": "A equipe do cinema recolhe os cartões de avaliação.\n\nEnzo: — Vou conferir a programação da semana que vem.\n\nLuka: — Me manda só o título. A sinopse eu vejo lá.\n\nOs dois guardam os folhetos e você retorna ao pátio.",
       "people": [
         "luka"
       ],
@@ -54245,7 +54253,7 @@
     "c4_act_maya": {
       "id": "c4_act_maya",
       "title": "Páginas compartilhadas",
-      "text": "O encontro está na programação do campus. O clube de literatura preparou uma mesa para discutir o conto.",
+      "text": "Você encontra Maya na mesa do clube de literatura. Ela separa a edição do conto e abre na primeira página.\n\nMaya: — A edição que trouxeram hoje tem umas ilustrações que eu ainda não tinha visto.",
       "people": [
         "maya"
       ],
@@ -54266,21 +54274,21 @@
             "key": "c3_invite_maya",
             "value": "aceitou"
           },
-          "text": "Maya traz a edição do conto que havia reservado para a tarde de leitura."
+          "text": "Maya: — Trouxe a edição que tinha separado para a leitura."
         },
         {
           "equals": {
             "key": "c3_invite_maya",
             "value": "grupo"
           },
-          "text": "Mila e Maya organizaram a mesa com lugares para os colegas que quiserem participar."
+          "text": "Maya: — A Mila deixou espaço na mesa pra quem combinou de vir."
         },
         {
           "equals": {
             "key": "c3_invite_maya",
             "value": "recusou"
           },
-          "text": "O evento continua aberto aos estudantes, independentemente do convite anterior."
+          "text": "Maya: — Hoje o clube tá recebendo qualquer estudante que queira participar."
         }
       ]
     },
@@ -54325,7 +54333,7 @@
     "c4_act_maya_1_r3": {
       "id": "c4_act_maya_1_r3",
       "title": "Uma cidade sem relógios",
-      "text": "Maya indica outro conto da coletânea em que os moradores discutem os horários de uma praça. Mila lembra que a biblioteca tem um exemplar.",
+      "text": "Maya vira algumas páginas até encontrar outro título da coletânea.\n\nMaya: — Tem um segundo conto sobre uma praça que só abre quando os moradores chegam a um acordo. Acho interessante como o autor muda as regras da cidade.\n\nMila: — Vi um exemplar na biblioteca.\n\nMaya: — Então dá pra trazer na próxima reunião.",
       "people": [
         "maya"
       ],
@@ -54344,7 +54352,7 @@
     "c4_act_maya_1": {
       "id": "c4_act_maya_1",
       "title": "Uma cidade sem relógios",
-      "text": "Maya abre um conto sobre uma cidade em que os moradores precisam negociar horários em vez de consultar relógios. Mila traz uma edição com ilustrações.",
+      "text": "Maya abre um conto sobre uma cidade em que os moradores negociam seus horários em vez de consultar relógios. Mila coloca uma edição ilustrada sobre a mesa.\n\nMaya: — O mais estranho é que ninguém pode decidir a hora dos outros. Imagina organizar uma aula assim.\n\nMila: — Ia ter gente chegando quando o professor já estivesse em casa.",
       "people": [
         "maya"
       ],
@@ -54383,7 +54391,8 @@
               "maya": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Gosto dessa ideia da cidade. Tem outro conto da coletânea que você recomenda?"
         }
       ],
       "stage": "BIBLIOTECA",
@@ -54433,7 +54442,7 @@
     "c4_act_maya_2_r3": {
       "id": "c4_act_maya_2_r3",
       "title": "Uma interpretação",
-      "text": "Maya explica que gosta das perguntas que a história deixa abertas. Mila acrescenta uma interpretação diferente e o clube continua discutindo.",
+      "text": "Maya passa o dedo pela última frase do trecho.\n\nMaya: — Gosto que o autor não diz se ela fez a coisa certa. Dá pra entender por que ela saiu e por que os outros ficaram chateados.\n\nMila: — Eu teria avisado antes de ir embora.\n\nMaya: — Também. Mas isso mudaria bastante o conflito da história.",
       "people": [
         "maya"
       ],
@@ -54452,7 +54461,7 @@
     "c4_act_maya_2": {
       "id": "c4_act_maya_2",
       "title": "Uma interpretação",
-      "text": "Mila lê um trecho em que uma personagem decide abandonar uma reunião para cuidar do jardim. Maya pergunta se a decisão parece egoísta.",
+      "text": "Mila lê o trecho em que uma personagem abandona uma reunião para cuidar do jardim. Maya deixa um marcador entre as páginas.\n\nMaya: — Ela prometeu ir à reunião, mas também precisava de um tempo. Vocês acham que foi egoísmo sair?",
       "people": [
         "maya"
       ],
@@ -54491,7 +54500,8 @@
               "maya": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Acho interessante que o conto não dê uma resposta pronta."
         }
       ],
       "stage": "BIBLIOTECA",
@@ -54541,7 +54551,7 @@
     "c4_act_maya_3_r3": {
       "id": "c4_act_maya_3_r3",
       "title": "O texto da Maya",
-      "text": "Maya guarda a versão que apresentou ao clube. Ela pretende revisar o texto antes de compartilhar a parte seguinte.",
+      "text": "Maya confere o parágrafo mais uma vez antes de guardá-lo.\n\nMaya: — Ainda vou mexer no diálogo da personagem que chega atrasada. Ela tá explicando demais o que sente.\n\nMila: — A versão que você leu já dá pra entender.\n\nMaya: — Então vou tentar tirar as explicações e deixar a cena falar por si.",
       "people": [
         "maya"
       ],
@@ -54560,7 +54570,7 @@
     "c4_act_maya_3_r4": {
       "id": "c4_act_maya_3_r4",
       "title": "O texto da Maya",
-      "text": "Maya comenta que ainda quer decidir como a praça muda quando os moradores discordam. Mila sugere duas possibilidades de final.",
+      "text": "Maya aponta o desenho da praça na margem do caderno.\n\nMaya: — Tô em dúvida se ela muda inteira ou se cada visitante vê uma forma diferente.\n\nMila: — A segunda ideia deixa os moradores discordarem sem que um esteja necessariamente errado.\n\nMaya: — Boa. Vou testar as duas versões antes de decidir.",
       "people": [
         "maya"
       ],
@@ -54579,7 +54589,7 @@
     "c4_act_maya_3": {
       "id": "c4_act_maya_3",
       "title": "O texto da Maya",
-      "text": "Maya mostra ao clube um parágrafo de seu próprio conto, sobre uma praça que muda de formato conforme as escolhas dos visitantes.",
+      "text": "Maya tira do caderno um parágrafo do próprio conto. Ela descreve uma praça que muda de formato conforme as decisões dos visitantes.\n\nMaya: — Ainda tô trabalhando nessa parte. Quero que a praça pareça um lugar de verdade, não só uma metáfora.",
       "people": [
         "maya"
       ],
@@ -54618,7 +54628,8 @@
               "maya": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Quero entender como você tá desenvolvendo o seu conto."
         },
         {
           "label": "Quero entender melhor o que você pretende fazer.",
@@ -54680,7 +54691,7 @@
     "c4_act_maya_4_r3": {
       "id": "c4_act_maya_4_r3",
       "title": "A próxima leitura",
-      "text": "Maya registra a sugestão da coletânea e combina de levar a lista ao clube. A tarde de leitura chega ao fim.",
+      "text": "Maya escreve a sugestão da coletânea na folha do clube.\n\nMaya: — A gente podia escolher histórias bem diferentes e comparar como cada autor imagina o futuro.\n\nMila: — Eu fico com a tarefa de procurar os exemplares.\n\nMaya: — E eu levo uma lista de títulos na próxima reunião.",
       "people": [
         "maya"
       ],
@@ -54699,7 +54710,7 @@
     "c4_act_maya_4": {
       "id": "c4_act_maya_4",
       "title": "A próxima leitura",
-      "text": "O clube organiza a lista do próximo mês. Maya sugere histórias curtas e Mila propõe uma coletânea de ficção científica.",
+      "text": "O clube organiza a lista de leituras do próximo mês.\n\nMaya: — Acho que contos curtos seriam legais. Todo mundo consegue trazer uma interpretação.\n\nMila: — E se fosse uma coletânea de ficção científica?",
       "people": [
         "maya"
       ],
@@ -54738,7 +54749,8 @@
               "maya": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "A coletânea seria uma boa forma de conhecer outros autores."
         }
       ],
       "stage": "BIBLIOTECA",
@@ -54750,7 +54762,7 @@
     "c4_act_maya_end": {
       "id": "c4_act_maya_end",
       "title": "Compromisso registrado",
-      "text": "Mila devolve os livros ao balcão. Maya deixa a lista de leitura com a organização do clube.",
+      "text": "Mila devolve os livros ao balcão.\n\nMaya: — Vou deixar a lista com a organização antes de ir. Essa discussão me deu umas ideias pro conto.\n\nMila: — Não esquece de trazer a próxima versão!\n\nMaya guarda o caderno e você retorna ao pátio.",
       "people": [
         "maya"
       ],
@@ -54771,7 +54783,7 @@
     "c4_act_otavio": {
       "id": "c4_act_otavio",
       "title": "Do outro lado da tela",
-      "text": "O encontro está na programação do campus. A sessão de animação está anunciada no cinema comunitário.",
+      "text": "Você encontra Otávio no cinema comunitário, perto do cartaz da sessão de animação.\n\nOtávio: — Hoje eu tô oficialmente fora da equipe de produção. Quero assistir ao filme inteiro sem alguém me chamar pra resolver alguma coisa.",
       "people": [
         "otavio"
       ],
@@ -54792,21 +54804,21 @@
             "key": "c3_invite_otavio",
             "value": "aceitou"
           },
-          "text": "Otávio confere a sessão de animação que havia comentado depois do festival."
+          "text": "Otávio: — É a animação que eu tinha comentado depois do festival."
         },
         {
           "equals": {
             "key": "c3_invite_otavio",
             "value": "grupo"
           },
-          "text": "Marcus e Otávio reuniram os colegas que combinaram assistir à sessão em grupo."
+          "text": "Otávio: — O Marcus reuniu o pessoal pra sessão."
         },
         {
           "equals": {
             "key": "c3_invite_otavio",
             "value": "recusou"
           },
-          "text": "O evento continua aberto aos estudantes, independentemente do convite anterior."
+          "text": "Otávio: — O cinema abriu a sessão pra todos os estudantes."
         }
       ]
     },
@@ -54851,7 +54863,7 @@
     "c4_act_otavio_1_r3": {
       "id": "c4_act_otavio_1_r3",
       "title": "A sessão de animação",
-      "text": "Otávio indica uma segunda produção realizada com papel recortado. Marcus comenta que o clube pode organizar uma mostra de técnicas diferentes.",
+      "text": "Otávio aponta para uma segunda produção anunciada no folheto.\n\nOtávio: — Essa também foi feita com recortes, mas usa sombras em vez de pintar o fundo. Queria ver as duas pra comparar.\n\nMarcus: — O clube podia montar uma mostra de técnicas diferentes.\n\nOtávio: — Boa. Uma sessão curta de cada técnica já daria assunto pra semana inteira.",
       "people": [
         "otavio"
       ],
@@ -54870,7 +54882,7 @@
     "c4_act_otavio_1": {
       "id": "c4_act_otavio_1",
       "title": "A sessão de animação",
-      "text": "Otávio consulta o folheto da sessão. A animação usa figuras de papel para representar uma cidade que muda de lugar durante a noite. Marcus ajuda a distribuir a programação.",
+      "text": "Otávio abre o folheto da sessão. A animação usa figuras de papel para mostrar uma cidade que muda de lugar durante a noite. Marcus distribui os últimos programas.\n\nOtávio: — Olha essa imagem. Até os prédios são feitos de papel recortado. Tô curioso pra ver como eles fizeram a cidade se mexer.\n\nMarcus: — Só espero que o projetor colabore.",
       "people": [
         "otavio"
       ],
@@ -54909,7 +54921,8 @@
               "otavio": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Quero conhecer outras animações feitas desse jeito."
         }
       ],
       "stage": "CINEMA DO CAMPUS",
@@ -54959,7 +54972,7 @@
     "c4_act_otavio_2_r3": {
       "id": "c4_act_otavio_2_r3",
       "title": "O cenário de papel",
-      "text": "Otávio lembra que as janelas da cidade mudavam antes da iluminação. A conversa passa para o trabalho dos artistas responsáveis pelo cenário.",
+      "text": "Otávio vira o folheto na direção da luz e aponta a ilustração da cidade.\n\nOtávio: — Você reparou que as janelas mudavam de lugar antes da iluminação? Quando ela voltava pra mesma rua, parecia outro bairro.\n\nMarcus: — Eu só fui perceber quando a praça sumiu.\n\nOtávio: — Pois é. Quem fez o cenário teve que pensar em cada detalhe. Não foi só o diretor que contou aquela história.\n\nEle procura o nome da equipe de arte nos créditos impressos.\n\nOtávio: — Aqui, ó. Quero procurar outros trabalhos deles.",
       "people": [
         "otavio"
       ],
@@ -54978,7 +54991,7 @@
     "c4_act_otavio_2": {
       "id": "c4_act_otavio_2",
       "title": "O cenário de papel",
-      "text": "Depois da sessão, Otávio comenta a sequência em que os prédios mudam de posição e a protagonista procura a praça.",
+      "text": "Depois da sessão, os créditos terminam e as luzes acendem. Otávio aponta a imagem da praça no folheto.\n\nOtávio: — Lembra daquela parte em que ela procura a praça e os prédios trocam de lugar? O cenário conta praticamente tudo antes de ela dizer uma palavra.",
       "people": [
         "otavio"
       ],
@@ -55017,7 +55030,8 @@
               "otavio": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Gosto de como você analisa os filmes. O que você achou do cenário?"
         }
       ],
       "stage": "CINEMA DO CAMPUS",
@@ -55067,7 +55081,7 @@
     "c4_act_otavio_3_r3": {
       "id": "c4_act_otavio_3_r3",
       "title": "Depois de O que fica",
-      "text": "Otávio explica que a comédia que imagina teria humor baseado nos erros dos personagens. Marcus sugere que ele apresente a ideia na oficina.",
+      "text": "Otávio abre as anotações no celular.\n\nOtávio: — Pensei numa comédia de dois amigos tentando fazer um documentário. Eles querem uma coisa séria, mas nada sai como planejaram.\n\nMarcus: — Já tem título?\n\nOtávio: — Ainda não. Vou levar a ideia pra oficina e ver se consigo desenvolver os personagens.",
       "people": [
         "otavio"
       ],
@@ -55086,7 +55100,7 @@
     "c4_act_otavio_3_r4": {
       "id": "c4_act_otavio_3_r4",
       "title": "Depois de O que fica",
-      "text": "Otávio explica que a comédia deve ser curta, com dois cenários. Marcus lembra que o estúdio oferece uma oficina de roteiro.",
+      "text": "Otávio conta nos dedos os lugares que imaginou.\n\nOtávio: — Dois cenários, no máximo. Uma sala de entrevistas e a rua onde os personagens tentam gravar o documentário. Quero que a graça venha deles, não de um monte de efeitos.\n\nMarcus: — A oficina de roteiro pode ajudar com isso.\n\nOtávio: — É, principalmente com o ritmo das cenas.",
       "people": [
         "otavio"
       ],
@@ -55144,7 +55158,8 @@
               "otavio": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Acho interessante você tentar um gênero diferente. Como seria a comédia?"
         },
         {
           "label": "Quero entender melhor o que você pretende fazer.",
@@ -55206,7 +55221,7 @@
     "c4_act_otavio_4_r3": {
       "id": "c4_act_otavio_4_r3",
       "title": "Um intervalo merecido",
-      "text": "Otávio anota a data de inscrição da oficina. A sessão termina com uma lista de referências para o clube audiovisual.",
+      "text": "Otávio confere a data de inscrição no folheto.\n\nOtávio: — As inscrições vão até semana que vem. Quero ver se dá pra encaixar com as aulas.\n\nMarcus: — Me manda as informações quando tiver lido.\n\nOtávio: — Mando. Também vou separar aqueles curtas pra mostrar pro clube.",
       "people": [
         "otavio"
       ],
@@ -55225,7 +55240,7 @@
     "c4_act_otavio_4": {
       "id": "c4_act_otavio_4",
       "title": "Um intervalo merecido",
-      "text": "A equipe do cinema começa a recolher as cadeiras. Otávio guarda o folheto e avisa que precisa responder à mensagem da mãe sobre a oficina.",
+      "text": "A equipe começa a recolher as cadeiras. Otávio recebe uma mensagem da mãe e guarda o folheto.\n\nOtávio: — Ela quer saber se vou fazer a oficina de roteiro. Ainda preciso ler a programação antes de responder.",
       "people": [
         "otavio"
       ],
@@ -55264,7 +55279,8 @@
               "otavio": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Quero saber mais sobre a oficina e as referências que você encontrou."
         }
       ],
       "stage": "CINEMA DO CAMPUS",
@@ -55276,7 +55292,7 @@
     "c4_act_otavio_end": {
       "id": "c4_act_otavio_end",
       "title": "Compromisso registrado",
-      "text": "A última sessão termina. Marcus entrega o material restante ao funcionário do cinema e Otávio confirma o horário da oficina.",
+      "text": "Marcus entrega os folhetos restantes ao funcionário. Otávio confirma o horário da oficina no celular.\n\nOtávio: — Valeu por acompanhar a sessão. Foi bom assistir a um filme sem ter que ficar pensando no meu.\n\nMarcus: — E sem precisar arrumar a projeção!\n\nOtávio ri e guarda o celular. Você retorna ao pátio.",
       "people": [
         "otavio"
       ],
@@ -55297,7 +55313,7 @@
     "c4_sports_r1": {
       "id": "c4_sports_r1",
       "title": "O placar não é tudo",
-      "text": "O jogo termina com uma disputa equilibrada. Enzo comemora um ponto improvável e Luka admite que a equipe adversária jogou bem.",
+      "text": "A bola cai do outro lado da rede depois de um lance inesperado. Enzo comemora o ponto.\n\nEnzo: — Vocês viram isso? Nem eu sei como acertei!\n\nLuka: — Tá bom, ponto merecido. Vocês jogaram bem pra caramba.\n\nMarcus: — Guarda essa frase. Foi a primeira vez que ele admitiu isso sem olhar o placar.",
       "people": [
         "luka",
         "enzo",
@@ -55318,7 +55334,7 @@
     "c4_sports_r2": {
       "id": "c4_sports_r2",
       "title": "O placar não é tudo",
-      "text": "Marcus aceita a divisão e o jogo fica mais disputado. Luka elogia a organização.",
+      "text": "Marcus divide os times conforme sua sugestão. Os dois lados conseguem manter a bola em jogo por mais tempo.\n\nMarcus: — Agora sim, ficou disputado.\n\nLuka: — Boa divisão. Deu pra todo mundo jogar, não só os mesmos dois.\n\nEnzo: — E eu finalmente consegui sacar sem alguém reclamar.",
       "people": [
         "luka",
         "enzo",
@@ -55339,7 +55355,7 @@
     "c4_sports_r3": {
       "id": "c4_sports_r3",
       "title": "O placar não é tudo",
-      "text": "Enzo aproveita a pausa para trocar jogadores. Luka aceita ficar no banco na última rodada.",
+      "text": "Depois da primeira rodada, Enzo chama os colegas que ainda não jogaram. Você permanece na quadra enquanto Luka se senta no banco.\n\nEnzo: — Vamos trocar um pouco? Tem gente aqui esperando desde o começo.\n\nLuka: — Vai lá. Eu descanso nessa.\n\nMarcus: — Milagre. O Luka descobriu que o banco não morde.",
       "people": [
         "luka",
         "enzo",
@@ -55418,7 +55434,7 @@
     "c4_sports_end": {
       "id": "c4_sports_end",
       "title": "Intervalo na quadra",
-      "text": "Marcus recolhe a bola. Enzo propõe outra partida na semana seguinte. Luka lembra que ainda tem aula.",
+      "text": "Marcus recolhe a bola enquanto Enzo procura a garrafa de água.\n\nEnzo: — Outra partida semana que vem?\n\nLuka: — Se for fora do horário da aula, eu topo. Hoje ainda tenho coisa pra fazer.\n\nOs três se despedem e você volta ao período livre.",
       "people": [
         "luka",
         "enzo",
@@ -55550,7 +55566,7 @@
     "c4_zoe_work_end": {
       "id": "c4_zoe_work_end",
       "title": "As impressões",
-      "text": "Zoe coloca as fotografias numa pasta e leva o restante para a sala do clube.",
+      "text": "Zoe coloca as fotografias numa pasta e Sienna reúne as impressões restantes.\n\nSienna: — Levo essas pro clube?\n\nZoe: — Sim. Só deixa as da Bea comigo, por favor. Quero guardar as originais.\n\nSienna entrega o envelope a Zoe. Você se despede das duas.",
       "people": [
         "zoe"
       ],
@@ -55570,7 +55586,7 @@
     "c4_study_r1": {
       "id": "c4_study_r1",
       "title": "Um intervalo de estudos",
-      "text": "Os critérios são claros para os exercícios acadêmicos, mas não explicam a parcela comercial do ranking.",
+      "text": "Você e Valerie colocam as rubricas dos exercícios lado a lado.\n\nValerie: — Aqui, ó. A nota de laboratório tem critérios claros: execução e apresentação. Mas isso não explica o peso da publicidade no ranking.\n\nEleanor: — São documentos diferentes. A rubrica da disciplina não descreve a classificação geral.\n\nValerie: — Então já sabemos pelo menos onde a explicação termina.\n\nEla anota a diferença no caderno.",
       "people": [
         "valerie"
       ],
@@ -55643,7 +55659,7 @@
     "c4_study_end": {
       "id": "c4_study_end",
       "title": "A revisão",
-      "text": "Eleanor recolhe os livros e Valerie retorna à sala de aula.",
+      "text": "Eleanor começa a recolher os livros deixados na mesa.\n\nValerie: — Vou guardar essas anotações. Depois quero comparar com o resultado da próxima avaliação.\n\nEleanor: — Devolvam os exemplares aqui quando terminarem.\n\nValerie fecha o caderno e se despede antes de voltar à aula.",
       "people": [
         "valerie"
       ],
@@ -57806,7 +57822,7 @@
     "c4_train_opt": {
       "id": "c4_train_opt",
       "title": "Treinamento complementar",
-      "text": "Hart explica que os exercícios são simulações supervisionadas. O objetivo é avaliar controle e criatividade, não competir por um recorde.",
+      "text": "Hart prepara o simulador e confere o registro acadêmico.\n\nHart: — Hoje não é competição. Quero observar o que você consegue manter com estabilidade e criatividade, não um recorde. Vamos começar pelo exercício da sua mutação.",
       "people": [],
       "choices": [
         {
@@ -59326,7 +59342,7 @@
     "c4_train_opt_end": {
       "id": "c4_train_opt_end",
       "title": "Relatório de Hart",
-      "text": "Hart libera a avaliação e lembra que evolução acadêmica não depende de competir com os outros estudantes. O relatório registra os ganhos desta sessão.",
+      "text": "Hart encerra a avaliação e disponibiliza o relatório da sessão.\n\nHart: — Compare com o seu resultado anterior, não com o do colega. É assim que vamos saber o que melhorou. Por hoje, está liberado.\n\nVocê recolhe o material e volta ao período livre.",
       "people": [],
       "choices": [
         {
@@ -62708,7 +62724,7 @@
     "c4_gala_clara_1_r2": {
       "id": "c4_gala_clara_1_r2",
       "title": "Música fora do roteiro",
-      "text": "Clara separa o nome de uma banda do campus para recomendar ao clube. Kieran reconhece o grupo e comenta um show anterior.",
+      "text": "Clara aponta o nome de uma banda do campus na lista de referências.\n\nClara: — Essa aqui tocou no pátio mês passado. Tem uma vocalista que manda muito.\n\nKieran: — Lembro! Eles terminaram o show com aquela música de sete minutos.\n\nClara: — Exatamente. Essa é a que eu colocaria no programa.",
       "people": [
         "clara"
       ],
@@ -62727,7 +62743,7 @@
     "c4_gala_clara_1": {
       "id": "c4_gala_clara_1",
       "title": "Música fora do roteiro",
-      "text": "Clara ouve a banda convidada tocar uma versão instrumental. Kieran comenta a seleção do repertório.",
+      "text": "Clara acompanha a banda convidada tocar uma versão instrumental. Kieran consulta o repertório.\n\nKieran: — Metade dessas músicas tá nas campanhas do semestre.\n\nClara: — Pois é. Queria ouvir uma banda daqui que ainda não tenha virado jingle.",
       "people": [
         "clara"
       ],
@@ -62755,7 +62771,8 @@
               "clara": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Tem alguma banda do campus que você colocaria no repertório?"
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -62786,7 +62803,7 @@
     "c4_gala_clara_2_r2": {
       "id": "c4_gala_clara_2_r2",
       "title": "Música fora do roteiro",
-      "text": "Clara comenta como o baixo sustenta o novo arranjo e aponta a mudança de ritmo na parte final.",
+      "text": "Clara acompanha a última mudança de ritmo.\n\nClara: — Escuta o baixo agora. Ele segura a melodia enquanto a guitarra muda completamente.\n\nKieran: — Aí na volta eles entram juntos de novo.\n\nClara: — Isso. É um arranjo bem mais interessante do que tocar a música igual à gravação.",
       "people": [
         "clara"
       ],
@@ -62805,7 +62822,7 @@
     "c4_gala_clara_2": {
       "id": "c4_gala_clara_2",
       "title": "Música fora do roteiro",
-      "text": "A banda muda o ritmo e o público acompanha. Clara comenta que a música parece diferente sem letra.",
+      "text": "A banda altera o ritmo e o público acompanha.\n\nClara: — Sem a letra, dá pra ouvir coisa que ficava escondida na versão original. O baixo tá fazendo quase todo o trabalho nessa parte.",
       "people": [
         "clara"
       ],
@@ -62833,7 +62850,8 @@
               "clara": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "O baixo ficou bem mais evidente nessa versão, né?"
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -62864,7 +62882,7 @@
     "c4_gala_clara_3_r2": {
       "id": "c4_gala_clara_3_r2",
       "title": "Música fora do roteiro",
-      "text": "Clara inclui a faixa instrumental numa lista de referências para o ensaio. A apresentação termina com os aplausos do público.",
+      "text": "Clara inclui a faixa instrumental numa lista no celular.\n\nClara: — Vou colocar essa nas referências do ensaio. Não pra copiar, só pra entender o arranjo.\n\nKieran: — Manda pra mim também.\n\nO público aplaude o fim da apresentação.",
       "people": [
         "clara"
       ],
@@ -62883,7 +62901,7 @@
     "c4_gala_clara_3": {
       "id": "c4_gala_clara_3",
       "title": "Música fora do roteiro",
-      "text": "Clara guarda a lista de músicas para procurar depois.",
+      "text": "Clara fotografa a lista de músicas antes que o funcionário retire o suporte.\n\nClara: — Vou procurar essas versões depois. Algumas nem parecem a mesma música.",
       "people": [
         "clara"
       ],
@@ -62911,7 +62929,8 @@
               "clara": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Essa versão merece entrar na lista do ensaio."
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -62923,7 +62942,7 @@
     "c4_gala_clara_end": {
       "id": "c4_gala_clara_end",
       "title": "Música fora do roteiro",
-      "text": "A atividade termina e os demais estudantes voltam a circular pelo salão. O registro do encontro fica na agenda.",
+      "text": "Kieran indica o salão, onde os convidados voltam a circular.\n\nClara: — Vou procurar uma água antes que inventem mais um discurso.\n\nKieran: — Te encontro perto do palco depois.\n\nVocê retorna ao salão.",
       "people": [
         "clara"
       ],
@@ -62961,7 +62980,7 @@
     "c4_gala_luka_1_r2": {
       "id": "c4_gala_luka_1_r2",
       "title": "Sem cronômetro",
-      "text": "Luka reconhece que a pergunta tinha duas respostas parecidas. Enzo lê a explicação do cartão para encerrar a dúvida.",
+      "text": "Luka olha as duas respostas impressas no cartão.\n\nLuka: — Pô, os títulos são quase iguais. Agora faz sentido eu ter confundido.\n\nEnzo: — Aqui explica: um é do mesmo diretor, mas a história se passa numa cidade diferente.\n\nLuka: — Tá, essa eu aceito. Próxima.",
       "people": [
         "luka"
       ],
@@ -62980,7 +62999,7 @@
     "c4_gala_luka_1": {
       "id": "c4_gala_luka_1",
       "title": "Sem cronômetro",
-      "text": "Luka encontra uma mesa com um jogo de perguntas sobre cinema. Enzo organiza as equipes.",
+      "text": "Luka encontra uma mesa de perguntas sobre cinema. Enzo separa os cartões.\n\nEnzo: — Nada de celular. E quem souber a resposta deixa os outros pensarem.\n\nLuka: — Tá me olhando por quê? Eu nem comecei.",
       "people": [
         "luka"
       ],
@@ -63008,7 +63027,8 @@
               "luka": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Essa pergunta foi meio traiçoeira, não foi?"
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -63039,7 +63059,7 @@
     "c4_gala_luka_2_r2": {
       "id": "c4_gala_luka_2_r2",
       "title": "Sem cronômetro",
-      "text": "Luka devolve os cartões e comenta que foi bom jogar sem ter de conferir a classificação. Enzo sugere outra rodada em outro dia.",
+      "text": "Luka devolve os cartões à mesa.\n\nLuka: — Foi bom jogar sem ter que conferir uma classificação depois.\n\nEnzo: — Então outra rodada na semana que vem?\n\nLuka: — Desde que você não escolha só pergunta sobre filme que assistiu ontem.",
       "people": [
         "luka"
       ],
@@ -63058,7 +63078,7 @@
     "c4_gala_luka_2": {
       "id": "c4_gala_luka_2",
       "title": "Sem cronômetro",
-      "text": "A rodada termina e Enzo comemora a vitória da outra equipe. Luka ri do próprio palpite.",
+      "text": "A rodada termina e Enzo comemora a vitória da outra equipe.\n\nEnzo: — Perdeu, Lancelloti! Sem pedido de revisão.\n\nLuka: — Relaxa, cara. Eu sobrevivo a uma derrota no quiz de filme.",
       "people": [
         "luka"
       ],
@@ -63086,7 +63106,8 @@
               "luka": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Foi legal jogar sem ter que pensar no ranking."
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -63117,7 +63138,7 @@
     "c4_gala_luka_3_r2": {
       "id": "c4_gala_luka_3_r2",
       "title": "Sem cronômetro",
-      "text": "Luka salva o título do próximo suspense no calendário. O grupo terá a oportunidade de decidir outra sessão mais adiante.",
+      "text": "Luka salva o título na agenda.\n\nLuka: — Esse parece bom pra comparar com os outros suspenses do diretor.\n\nEnzo: — Me manda o título, mas sem vídeo explicando o final.\n\nLuka: — Só o título, prometo.",
       "people": [
         "luka"
       ],
@@ -63136,7 +63157,7 @@
     "c4_gala_luka_3": {
       "id": "c4_gala_luka_3",
       "title": "Sem cronômetro",
-      "text": "Luka comenta a programação da próxima sessão de cinema.",
+      "text": "Luka abre a programação do cinema no celular.\n\nLuka: — Olha, tem um suspense num trem na próxima sessão. Parece que o filme inteiro acontece durante a viagem.",
       "people": [
         "luka"
       ],
@@ -63164,7 +63185,8 @@
               "luka": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Esse suspense do trem parece interessante."
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -63176,7 +63198,7 @@
     "c4_gala_luka_end": {
       "id": "c4_gala_luka_end",
       "title": "Sem cronômetro",
-      "text": "A atividade termina e os demais estudantes voltam a circular pelo salão. O registro do encontro fica na agenda.",
+      "text": "Enzo entrega os cartões ao monitor.\n\nLuka: — Vou circular um pouco. Já deu de responder pergunta por hoje.\n\nEnzo: — Até que enfim!\n\nVocê volta ao salão.",
       "people": [
         "luka"
       ],
@@ -63214,7 +63236,7 @@
     "c4_gala_maya_1_r2": {
       "id": "c4_gala_maya_1_r2",
       "title": "Uma exposição de histórias",
-      "text": "Maya explica que a ilustração da praça foi feita por uma aluna do clube. Mila aponta o nome da autora no cartão.",
+      "text": "Maya aponta a ilustração da praça, com sombras em direções diferentes.\n\nMaya: — A autora conseguiu mostrar várias perspectivas na mesma imagem.\n\nMila: — Foi uma aluna do clube. O nome dela tá aqui embaixo.\n\nMaya: — Vou procurar o resto do trabalho dela depois.",
       "people": [
         "maya"
       ],
@@ -63233,7 +63255,7 @@
     "c4_gala_maya_1": {
       "id": "c4_gala_maya_1",
       "title": "Uma exposição de histórias",
-      "text": "Maya observa um painel de ilustrações. Mila explica que os trabalhos foram inspirados em contos do clube.",
+      "text": "Maya observa um painel de ilustrações enquanto Mila mostra os cartões dos autores.\n\nMila: — Cada trabalho foi inspirado num conto que o clube leu.\n\nMaya: — Gosto que algumas imagens mostram coisas que nem aparecem literalmente nos textos.",
       "people": [
         "maya"
       ],
@@ -63261,7 +63283,8 @@
               "maya": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "A ilustração da praça me chamou a atenção. Quem fez?"
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -63292,7 +63315,7 @@
     "c4_gala_maya_2_r2": {
       "id": "c4_gala_maya_2_r2",
       "title": "Uma exposição de histórias",
-      "text": "Maya comenta que quer experimentar finais diferentes antes de decidir qual versão publicar.",
+      "text": "Maya observa as duas ilustrações por mais alguns instantes.\n\nMaya: — Vou escrever finais diferentes antes de escolher um. Talvez um deles mude até a forma como eu começo a história.\n\nMila: — Depois traz as versões pro clube, se quiser mostrar.\n\nMaya: — Vou terminar primeiro e decidir o que faz mais sentido.",
       "people": [
         "maya"
       ],
@@ -63311,7 +63334,7 @@
     "c4_gala_maya_2": {
       "id": "c4_gala_maya_2",
       "title": "Uma exposição de histórias",
-      "text": "A conversa passa para uma história sobre escolhas diferentes. Maya comenta que gostaria de escrever um final mais aberto.",
+      "text": "Maya para diante de dois desenhos feitos a partir da mesma história.\n\nMaya: — É curioso. Os dois leram o mesmo final e imaginaram cenas completamente diferentes. Quero tentar algo assim no próximo conto.",
       "people": [
         "maya"
       ],
@@ -63339,7 +63362,8 @@
               "maya": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Acho interessante experimentar mais de um final."
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -63370,7 +63394,7 @@
     "c4_gala_maya_3_r2": {
       "id": "c4_gala_maya_3_r2",
       "title": "Uma exposição de histórias",
-      "text": "Maya guarda o título da coletânea no caderno. A equipe da exposição começa a recolher o material.",
+      "text": "Maya copia o título inteiro para não esquecer.\n\nMaya: — Quero ler o conto que inspirou aquele desenho das sombras. Ainda não conheço.\n\nMila: — Vou perguntar se tem um exemplar disponível.\n\nA equipe da exposição começa a recolher os cartões.",
       "people": [
         "maya"
       ],
@@ -63389,7 +63413,7 @@
     "c4_gala_maya_3": {
       "id": "c4_gala_maya_3",
       "title": "Uma exposição de histórias",
-      "text": "Mila recolhe os cartões dos autores e Maya anota o título de uma coletânea.",
+      "text": "Mila recolhe os cartões dos autores. Maya anota o título de uma coletânea.\n\nMaya: — Essa aqui reúne os contos que inspiraram vários dos desenhos. Dá pra procurar na biblioteca.",
       "people": [
         "maya"
       ],
@@ -63417,7 +63441,8 @@
               "maya": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Quero conhecer o conto que inspirou os desenhos."
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -63429,7 +63454,7 @@
     "c4_gala_maya_end": {
       "id": "c4_gala_maya_end",
       "title": "Uma exposição de histórias",
-      "text": "A atividade termina e os demais estudantes voltam a circular pelo salão. O registro do encontro fica na agenda.",
+      "text": "Mila ajuda a fechar o painel de exposição.\n\nMaya: — Vou devolver o material do clube antes de sair.\n\nMila: — Deixa os cartões comigo.\n\nVocê se despede e volta ao salão.",
       "people": [
         "maya"
       ],
@@ -63467,7 +63492,7 @@
     "c4_gala_otavio_1_r2": {
       "id": "c4_gala_otavio_1_r2",
       "title": "O olhar de quem filma",
-      "text": "Otávio aponta a diferença entre o ritmo do vídeo estudantil e a montagem do anúncio oficial. Marcus identifica a equipe responsável.",
+      "text": "Otávio aponta a última sequência do vídeo.\n\nOtávio: — No anúncio oficial, cortam a imagem antes de a gente entender o lugar. Aqui eles deixam a cena terminar.\n\nMarcus: — Foi a equipe do segundo ano que montou.\n\nOtávio: — Quero perguntar quanto tempo eles levaram pra editar isso.",
       "people": [
         "otavio"
       ],
@@ -63486,7 +63511,7 @@
     "c4_gala_otavio_1": {
       "id": "c4_gala_otavio_1",
       "title": "O olhar de quem filma",
-      "text": "Otávio observa a montagem de um vídeo artístico, separado da campanha oficial. Marcus comenta o trabalho dos estudantes responsáveis.",
+      "text": "Otávio acompanha um vídeo artístico feito por estudantes, separado das campanhas da gala. Marcus indica os nomes na programação.\n\nMarcus: — Esse é do pessoal do segundo ano.\n\nOtávio: — Interessante. Eles deixam cada imagem ficar na tela o tempo que precisa, sem tentar vender nada.",
       "people": [
         "otavio"
       ],
@@ -63514,7 +63539,8 @@
               "otavio": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Gostei da diferença entre esse vídeo e os anúncios."
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -63545,7 +63571,7 @@
     "c4_gala_otavio_2_r2": {
       "id": "c4_gala_otavio_2_r2",
       "title": "O olhar de quem filma",
-      "text": "Otávio comenta que o silêncio da cena também valorizou a escolha de enquadramento. A projeção termina e os estudantes discutem as referências.",
+      "text": "Otávio indica a posição da personagem na última imagem.\n\nOtávio: — Ela tá bem no canto do quadro, com o resto do espaço vazio. Se tivesse música dramática, talvez a gente nem reparasse nisso.\n\nMarcus: — O silêncio fez parecer que o salão inteiro parou.\n\nOtávio: — É exatamente esse efeito que eu gostei.",
       "people": [
         "otavio"
       ],
@@ -63564,7 +63590,7 @@
     "c4_gala_otavio_2": {
       "id": "c4_gala_otavio_2",
       "title": "O olhar de quem filma",
-      "text": "A exibição termina e Otávio comenta a escolha de uma cena sem música.",
+      "text": "A exibição termina com uma cena sem música. Otávio continua olhando para a tela por um instante.\n\nOtávio: — Essa última imagem não precisava de trilha. Só o enquadramento já dizia bastante.",
       "people": [
         "otavio"
       ],
@@ -63592,7 +63618,8 @@
               "otavio": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Acho que o silêncio deixou aquela imagem mais interessante."
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -63623,7 +63650,7 @@
     "c4_gala_otavio_3_r2": {
       "id": "c4_gala_otavio_3_r2",
       "title": "O olhar de quem filma",
-      "text": "Otávio registra o nome de um curta para pesquisar depois. O setor encerra a exibição e os convidados voltam ao salão.",
+      "text": "Otávio encontra na programação o título de um dos curtas da equipe.\n\nOtávio: — Vou colocar esse na lista do clube. A descrição fala de um filme feito num único plano.\n\nMarcus: — Esse eu ainda não vi.\n\nOtávio: — Então a gente pode levar como referência pra oficina.",
       "people": [
         "otavio"
       ],
@@ -63642,7 +63669,7 @@
     "c4_gala_otavio_3": {
       "id": "c4_gala_otavio_3",
       "title": "O olhar de quem filma",
-      "text": "Otávio anota os nomes dos realizadores no folheto da gala.",
+      "text": "Otávio anota os nomes dos realizadores no folheto da gala.\n\nOtávio: — Vou procurar os trabalhos anteriores dessa equipe. Quero saber se eles sempre montaram desse jeito.",
       "people": [
         "otavio"
       ],
@@ -63670,7 +63697,8 @@
               "otavio": 1
             },
             "flags": {}
-          }
+          },
+          "speech": "Seria legal conhecer outros trabalhos dessa equipe."
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -63682,7 +63710,7 @@
     "c4_gala_otavio_end": {
       "id": "c4_gala_otavio_end",
       "title": "O olhar de quem filma",
-      "text": "A atividade termina e os demais estudantes voltam a circular pelo salão. O registro do encontro fica na agenda.",
+      "text": "Marcus ajuda a recolher os folhetos da exibição.\n\nOtávio: — Gostei de ver algo que não parecia propaganda. Vou voltar pro salão antes do encerramento.\n\nVocê acompanha a saída dos convidados.",
       "people": [
         "otavio"
       ],

@@ -96,3 +96,8 @@ Cada rodada deve apresentar o contexto, mostrar o resultado da ação escolhida,
 - Registrar uma cópia completa e independente ao entrar em cada capítulo publicado; não substituir a cópia inicial durante o capítulo. Não reconstruir estados ausentes a partir de estimativas.
 - Reiniciar restaura ficha, recursos, vínculos, histórico, cadeias, ranking, agenda, mensagens, evidências e resultados anteriores; descarta decisões e checkpoints posteriores. A coleção de conquistas e a galeria de finais continuam compartilhadas. Exigir confirmação e oferecer backup em slot vazio ou exportação.
 - Verificar integridade do checkpoint e continuidade do histórico, preservar checkpoints anteriores, não sobrescrever slots ocupados. Testar reinício, repetição de escolhas, reentrada, importação legada e falha de armazenamento.
+
+## V1.1.3 — Respostas em cena
+- Quando uma escolha inicia uma conversa, o resultado deve incluir a fala concreta do NPC, com conteúdo específico que responde ao assunto. Não resumir a conversa como substituição do diálogo.
+- Nos períodos livres e na gala, introduções, ramificações e despedidas devem manter a participação dos personagens presentes. Descanso individual e menus podem permanecer narrativos.
+- Preservar identificadores, rótulos históricos, requisitos, efeitos e destinos nas correções de texto.

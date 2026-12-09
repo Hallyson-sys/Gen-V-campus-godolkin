@@ -1,4 +1,8 @@
-# GEN V: Campus Godolkin — V1.1.2
+# GEN V: Campus Godolkin — V1.1.3
+
+Correção de diálogos nos períodos livres e na gala. Consulte o histórico de alterações abaixo.
+
+## Histórico da V1.1.2
 
 ## Recomeçar capítulo
 
@@ -203,3 +207,9 @@ Abra `index.html` em um navegador ou publique os oito arquivos na raiz do reposi
 
 ## V1.1.1 — Identificação das atividades
 - 12 opções nos dois períodos livres do Capítulo IV receberam nomes dos personagens no padrão `Atividade · Personagem(ns)`. Rótulos legados preservados; sem mudanças nos destinos, efeitos, limites ou saves.
+
+## V1.1.3 — Conversas de verdade
+- 81 cenas revisadas (texto, falas condicionais ou escolhas com fala), nos períodos livres e na convivência da gala.
+- 28 escolhas recebem fala contextualizada, sem alterar rótulos históricos, efeitos ou destinos.
+- 1.769 cenas preservadas. Reinício de capítulos e armazenamento V1.1.2 mantidos.
+- Testes desta revisão: 187 cenas renderizadas com blocos de fala; 28 falas recuperadas em estados de save antigo; ganho de +1 afinidade/+2 romance na escolha do cenário de papel e proteção contra repetição verificados no motor simulado. Sem teste manual no Safari ou no Render.
