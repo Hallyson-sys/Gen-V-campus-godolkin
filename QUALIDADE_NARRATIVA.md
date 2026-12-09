@@ -91,3 +91,8 @@ Cada rodada deve apresentar o contexto, mostrar o resultado da ação escolhida,
 
 ## Identificação de atividades (V1.1.1)
 - Nos menus de tempo livre, identificar os participantes principais de cada atividade no formato `Título · Personagem(ns)`, sem antecipar acontecimentos. Atividades de descanso e encerramento não precisam de nomes. Ao renomear escolhas existentes, preservar `legacyLabels` para compatibilidade do histórico.
+
+## V1.1.2 — Linhas do tempo e reinício de capítulo
+- Registrar uma cópia completa e independente ao entrar em cada capítulo publicado; não substituir a cópia inicial durante o capítulo. Não reconstruir estados ausentes a partir de estimativas.
+- Reiniciar restaura ficha, recursos, vínculos, histórico, cadeias, ranking, agenda, mensagens, evidências e resultados anteriores; descarta decisões e checkpoints posteriores. A coleção de conquistas e a galeria de finais continuam compartilhadas. Exigir confirmação e oferecer backup em slot vazio ou exportação.
+- Verificar integridade do checkpoint e continuidade do histórico, preservar checkpoints anteriores, não sobrescrever slots ocupados. Testar reinício, repetição de escolhas, reentrada, importação legada e falha de armazenamento.

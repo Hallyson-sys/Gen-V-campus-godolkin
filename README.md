@@ -1,3 +1,16 @@
+# GEN V: Campus Godolkin — V1.1.2
+
+## Recomeçar capítulo
+
+- Menu Capítulos: botão de reinício no prólogo e capítulos I–IV já iniciados quando existe um checkpoint inicial íntegro e compatível com o histórico. Capítulos futuros ou não iniciados permanecem sem botão. No menu durante a história, o atalho reinicia o capítulo atual.
+- A confirmação restaura a cópia completa do início no slot ativo, inclusive ficha, atributos, recursos, ranking, vínculos, mensagens, evidências, agenda, histórico, retrospectivas e cadeias. O progresso posterior e seus checkpoints são descartados. Os pontos anteriores são preservados. Conquistas compartilhadas e galeria de finais permanecem.
+- Antes do reinício, exporte um JSON ou escolha um slot vazio para guardar uma cópia da partida. A ação pede confirmação; não sobrescreve outro slot ocupado, nem reinicia se a gravação falhar. Saves sem checkpoint inicial não são reconstruídos artificialmente.
+- Os checkpoints já existentes são reaproveitados; novos capítulos publicados terão captura inicial quando o motor registrar a entrada. A revisita de atos em outro slot também preserva os checkpoints anteriores disponíveis.
+- Armazenamento local compactado sem perda usando deduplicação de estruturas JSON e Pako (licença incluída no game.js). Saves antigos em JSON continuam legíveis; exportação/importação continuam em JSON normal. A versão antiga do motor não lê o novo formato interno: exporte antes de voltar a uma versão anterior. A chave do slot não mudou. O jogo avisa se não conseguir gravar.
+- Validação: percurso de 539 transições gerado na V1.1.1 até o fim de IV, 27 checkpoints; restauração dos cinco inícios, comparação dos dados restaurados, cópia em slot vazio, cancelamento, slot ocupado/inválido, falhas simuladas de gravação, retomada de ato, oito transições após reiniciar IV e novo reinício. O save completo de teste caiu de aproximadamente 9,3 milhões para 308 mil caracteres de armazenamento (cerca de 97% de redução no exemplo). A jogatina completa após restauração não foi concluída no teste; Safari/Render e desempenho real ainda não validados. As 1.769 cenas e o elenco permanecem idênticos; sem mudanças narrativas ou de música.
+
+---
+
 # GEN V: Campus Godolkin — V1.1.0
 
 ## Capítulo IV — A imagem perfeita

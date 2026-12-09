@@ -1481,3 +1481,6 @@ p { line-height: 1.6; }
 .bond-note101{color:#c6b7c0;font-size:11px;line-height:1.45;margin:5px 0 12px;}
 .cp-content .bond.romance-sub{background:#242027;border:1px solid #533547;padding:10px;margin-top:12px;grid-template-columns:78px minmax(0,1fr) 50px;}
 @media(max-width:390px){.bond.romance-sub{grid-template-columns:86px minmax(0,1fr) 45px;gap:5px;}.bond.romance-sub label{font-size:11px;}}
+
+/* V1.1.2 — Chapter cards with separate restart actions. */
+.chapter112-entry{display:flex;flex-direction:column;gap:6px;min-width:0}.chapter112-entry .chapter198-card{width:100%;flex:1}.restart112-button{width:100%;min-height:40px;margin:0;font-size:12px;letter-spacing:0;text-align:center}.restart112-note{margin:0 4px 5px;font-size:11px}.drawer button:disabled{opacity:.45;cursor:not-allowed}@media(max-width:520px){.chapter112-entry:not(.future){grid-column:1/-1}.chapter112-entry .chapter198-card{grid-column:auto}.chapter112-entry.future .chapter198-card{height:100%}}
