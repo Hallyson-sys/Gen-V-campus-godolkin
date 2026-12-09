@@ -1,4 +1,4 @@
-# GEN V: Campus Godolkin — V1.1.5
+# GEN V: Campus Godolkin — V1.1.6
 
 Correção de diálogos nos períodos livres e na gala. Consulte o histórico de alterações abaixo.
 
@@ -221,3 +221,7 @@ Novo encontro de Clara no período livre de quinta-feira (S5), com três escolha
 
 ## V1.1.5 — Sem entender o que aconteceu
 Após a cena do quarto vazio de Beatriz, conversa inédita com Zoe na área comum. Dois momentos de escolha, até +3 afinidade, sem alterar romance, atividades livres ou revelações. Retorna ao encontro com Matteo e à manhã de sexta.
+
+
+## V1.1.6 — Opiniões em choque
+Discussão de Zoe e Clara durante o vídeo da gala, com Matteo e Luka defendendo suas perspectivas e Maya e Otávio tentando conter a discussão. Respostas públicas e encaminhamento do relatório com falas próprias. A tensão permanece no encerramento. Nenhuma alteração em escolhas, efeitos, IDs ou pontuações.

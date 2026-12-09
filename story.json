@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "1.1.5",
+    "version": "1.1.6",
     "chapter": "Prólogo + Capítulos I, II, III e IV",
     "start": "origem_roteador",
     "chapterId": "prologo",
@@ -62490,7 +62490,7 @@
     "c4_promo_r1": {
       "id": "c4_promo_r1",
       "title": "A versão exibida",
-      "text": "Cassandra registra o comentário. Dante e Valerie concordam que o vídeo não representou toda a equipe.",
+      "text": "Cassandra aproxima o microfone e registra seu comentário.\n\nCassandra: — Entendo. Vou encaminhar a observação à equipe responsável pelo vídeo.\n\nDante, que acompanha a sessão de comentários, concorda.\n\nDante: — Tinha bastante gente ajudando. Não foi trabalho de uma pessoa só.\n\nValerie: — E reconhecer isso não diminui o mérito de ninguém.\n\nClara concorda com a cabeça. Zoe mantém os olhos no palco, esperando que o assunto de Beatriz seja mencionado.",
       "people": [
         "clara",
         "luka",
@@ -62514,7 +62514,7 @@
     "c4_promo_r2": {
       "id": "c4_promo_r2",
       "title": "A versão exibida",
-      "text": "A equipe anota a observação. Zoe agradece por seu nome ter sido mencionado. O apresentador segue para o próximo projeto.",
+      "text": "Cassandra pede que a equipe anote o nome de Beatriz.\n\nCassandra: — Vamos encaminhar esse comentário junto das solicitações sobre a competição.\n\nZoe fala baixo, ao seu lado.\n\nZoe: — Obrigada por falar da Bea. Eu só queria que lembrassem que ela existe.\n\nClara olha na direção de Zoe, mas não interrompe. O apresentador anuncia o próximo projeto.",
       "people": [
         "clara",
         "luka",
@@ -62538,7 +62538,7 @@
     "c4_promo_r3": {
       "id": "c4_promo_r3",
       "title": "A versão exibida",
-      "text": "A sessão continua. Zoe decide procurar Vivian após o evento.",
+      "text": "Otávio concorda discretamente.\n\nOtávio: — Melhor. Aqui ninguém vai conseguir conversar direito com esse microfone passando de mão em mão.\n\nZoe: — Eu vou procurar a Vivian depois. Quero saber se alguém recebeu o meu pedido.\n\nMatteo: — Tá. Eu vou com você.\n\nClara volta a olhar para o palco. A sessão continua, mas o desconforto entre ela e Zoe permanece.",
       "people": [
         "clara",
         "luka",
@@ -62562,7 +62562,7 @@
     "c4_promo_r4": {
       "id": "c4_promo_r4",
       "title": "A versão exibida",
-      "text": "Matteo reconhece o interesse profissional. Zoe lembra que ainda precisa de uma resposta sobre a colega.",
+      "text": "Matteo acompanha a reação da equipe de patrocinadores.\n\nMatteo: — Tem projeto interessante aí. Seria bom conhecer as condições antes de decidir.\n\nZoe: — Sim, mas isso não responde nada sobre a Bea.\n\nMatteo: — Eu sei, amor. Uma coisa não precisa excluir a outra.\n\nClara permanece em silêncio. A apresentação segue para o próximo projeto.",
       "people": [
         "clara",
         "luka",
@@ -62586,7 +62586,7 @@
     "c4_promo_r5": {
       "id": "c4_promo_r5",
       "title": "A versão exibida",
-      "text": "Cassandra registra a distinção e informa que as solicitações oficiais serão encaminhadas à secretaria.",
+      "text": "Cassandra registra seu comentário antes de devolver o microfone ao apresentador.\n\nCassandra: — São documentos de naturezas diferentes. As solicitações de informações acadêmicas serão encaminhadas à secretaria.\n\nLuka: — É disso que a gente tá falando. O vídeo não explica o que aconteceu.\n\nZoe: — Então eu quero saber quando vou receber a resposta da secretaria.\n\nMaya: — Vamos registrar essa pergunta também.",
       "people": [
         "clara",
         "luka",
@@ -62610,7 +62610,7 @@
     "c4_promo": {
       "id": "c4_promo",
       "title": "A versão exibida",
-      "text": "O vídeo institucional começa com imagens da Ascensão, elogiando os estudantes e a organização. A montagem menciona o incidente como uma intercorrência resolvida. Não mostra a interrupção da atividade nem o trabalho de todos que participaram do resgate. Zoe abaixa a taça.\n\nZoe: — Nem falaram o nome da Bea.\n\nClara: — Claro. Não combina com a campanha.\n\nMatteo: — A gente pode perguntar sobre a edição depois.\n\nCassandra abre um momento de comentários para os estudantes.",
+      "text": "O vídeo institucional começa com imagens da Ascensão, elogiando os estudantes e a organização. A montagem menciona o incidente como uma intercorrência resolvida. Não mostra a interrupção da atividade nem o trabalho de todos que participaram do resgate. Zoe abaixa a taça.\n\nZoe: — Nem falaram o nome da Bea.\n\nClara: — Claro. Não combina com a campanha.\n\nZoe vira o rosto para Clara.\n\nZoe: — Como é que é? A Bea ficou ferida, desapareceu do meu quarto e você acha que ela não combina com a campanha?\n\nClara: — Não foi isso que eu disse, Zoe. Tô falando da Vought.\n\nZoe: — Então fala da Vought, porra. Eu tô cansada de ouvir gracinha toda vez que toco nesse assunto.\n\nMatteo se inclina na direção das duas e baixa a voz.\n\nMatteo: — Amor, calma. Clara, ela tá passando por isso há dias. Não precisava falar desse jeito.\n\nClara: — Eu sei que ela tá preocupada! Também acho uma merda o que fizeram com a Bea. Só não vou aplaudir esse vídeo como se estivesse tudo bem.\n\nLuka: — Ô, Matteo, a Clara tá criticando a edição. Ela não tá debochando da Beatriz.\n\nMatteo: — Eu entendi, Luka. Mas a Zoe tem motivo pra ficar chateada.\n\nLuka: — E a Clara tem motivo pra reclamar. Não precisa transformar tudo em ataque pessoal.\n\nZoe: — Fácil falar quando não é a sua colega de quarto que sumiu.\n\nMaya olha para os quatro, inquieta com o aumento do tom de voz.\n\nMaya: — Gente, para. A Zoe quer uma resposta e a Clara tá questionando a mesma coisa. Não é hora de descontar isso uns nos outros.\n\nOtávio: — E olha onde a gente tá. Tem gente da imprensa em todas as mesas. Vamos deixar essa discussão pra depois, pelo menos.\n\nClara respira fundo e olha de volta para o palco.\n\nClara: — Tá. Só não quero que fique parecendo que eu não me importo com ela.\n\nZoe: — Depois a gente conversa, Clara. Agora eu quero que alguém fale da Bea.\n\nMatteo oferece um copo de água a Zoe. Luka cruza os braços, ainda contrariado. Você ouve Cassandra anunciar que os estudantes poderão comentar a apresentação.",
       "people": [
         "clara",
         "luka",
@@ -64254,7 +64254,7 @@
     "c4_gala_close": {
       "id": "c4_gala_close",
       "title": "Longe das câmeras",
-      "text": "A música diminui e os convidados começam a deixar o salão. Zoe observa a entrada, onde a lista de estudantes ativos foi atualizada. Matteo volta com o casaco dela.\n\nMatteo: — Amor, vamos embora?\n\nZoe: — Daqui a pouco. Eu queria que a Bea estivesse aqui.\n\nMatteo: — Eu também queria saber o que aconteceu. Amanhã a gente conversa de novo.\n\nClara e Maya se aproximam, enquanto Luka e Otávio recolhem a programação.",
+      "text": "A música diminui e os convidados começam a deixar o salão. Zoe observa a entrada, onde a lista de estudantes ativos foi atualizada. Matteo volta com o casaco dela.\n\nMatteo: — Amor, vamos embora?\n\nZoe: — Daqui a pouco. Eu queria que a Bea estivesse aqui.\n\nMatteo: — Eu também queria saber o que aconteceu. Amanhã a gente conversa de novo.\n\nClara e Maya se aproximam, enquanto Luka e Otávio recolhem a programação.\n\nClara: — Zoe, se tiver alguma novidade sobre a Bea, fala com a gente.\n\nZoe: — Tá. Obrigada.\n\nLuka olha para Clara, mas não volta à discussão do palco. Maya se aproxima de Zoe para ouvir o que ela tem a dizer. O clima está mais calmo, embora o desentendimento não tenha sido resolvido.",
       "people": [
         "clara",
         "luka",
@@ -64740,7 +64740,7 @@
       "chapterTitle": "Capítulo IV — A imagem perfeita",
       "id": "c4_promo_after",
       "title": "A matéria e o relatório",
-      "text": "Enquanto o palco anuncia os próximos projetos, Cassandra mostra aos estudantes o formulário de comentários. A gravação promocional está encerrada, mas os pedidos de esclarecimento podem ser encaminhados separadamente.\n\nZoe: — Eu quero que a minha pergunta sobre a Bea apareça na ata, não só numa conversa.\n\nMatteo: — Vou confirmar com a Vivian se o pedido foi recebido.\n\nClara: — E eu quero que a versão da competição não seja a única disponível.\n\nOtávio: — A gente pode guardar o relatório que pedimos, se receber.\n\nMaya: — Vamos separar as duas coisas: o acidente e a transferência.\n\nLuka: — Certo. Não sabemos se uma coisa explica a outra.",
+      "text": "Enquanto o palco anuncia os próximos projetos, Cassandra mostra aos estudantes o formulário de comentários. A gravação promocional está encerrada, mas os pedidos de esclarecimento podem ser encaminhados separadamente.\n\nZoe: — Eu quero que a minha pergunta sobre a Bea apareça na ata, não só numa conversa.\n\nMatteo: — Vou confirmar com a Vivian se o pedido foi recebido.\n\nClara hesita antes de falar, dessa vez sem ironia.\n\nClara: — E eu quero que a versão da competição não seja a única disponível. Zoe, quando falei da campanha, era disso que eu tava falando.\n\nZoe: — Eu entendi. Só não tô com cabeça pra discutir isso agora.\n\nClara: — Beleza. Depois.\n\nLuka começa a responder, mas Otávio indica o formulário.\n\nOtávio: — Vamos terminar isso aqui primeiro. Se chegar o relatório que pedimos, a gente guarda.\n\nMaya: — Isso. Vamos separar as duas coisas: o acidente e a transferência.\n\nLuka: — Certo. Não sabemos se uma coisa explica a outra.\n\nVocê acompanha o preenchimento do pedido. O grupo consegue retomar o assunto de Beatriz, embora Clara e Zoe ainda estejam distantes.",
       "people": [
         "zoe",
         "matteo",
@@ -64790,7 +64790,7 @@
       "chapterTitle": "Capítulo IV — A imagem perfeita",
       "id": "c4_promo_after_1",
       "title": "A matéria e o relatório",
-      "text": "Cassandra confirma que a solicitação ficará registrada. Zoe guarda o número do protocolo e decide continuar a noite sem discutir o assunto diante das câmeras.",
+      "text": "Cassandra: — A solicitação ficou registrada. Aqui está o protocolo.\n\nZoe confere o número e guarda o celular.\n\nZoe: — Valeu. Agora pelo menos tenho alguma coisa pra cobrar depois.\n\nMatteo: — Quer dar uma volta pelo salão?\n\nZoe: — Quero. Preciso mudar de assunto um pouco.\n\nClara se afasta com Luka, enquanto Maya e Otávio observam a programação da noite.",
       "people": [
         "zoe",
         "matteo",
@@ -64814,7 +64814,7 @@
       "chapterTitle": "Capítulo IV — A imagem perfeita",
       "id": "c4_promo_after_2",
       "title": "A matéria e o relatório",
-      "text": "Otávio concorda que a campanha não substitui um relatório. Matteo lembra que ainda há oficinas abertas e o grupo decide circular pelo salão.",
+      "text": "Otávio: — Concordo. Uma campanha não substitui um relatório.\n\nZoe: — Desde que não fique por isso mesmo. Já esperei demais.\n\nMatteo: — A gente acompanha o pedido amanhã. Por enquanto, ainda tem algumas oficinas abertas.\n\nMaya sugere que todos circulem pelo salão. Clara e Zoe seguem em direções diferentes, sem retomar a discussão.",
       "people": [
         "zoe",
         "matteo",
@@ -64838,7 +64838,7 @@
       "chapterTitle": "Capítulo IV — A imagem perfeita",
       "id": "c4_promo_after_3",
       "title": "A matéria e o relatório",
-      "text": "Luka anota a data da solicitação. Maya acrescenta que a resposta pode ser incompleta e que será necessário comparar os documentos.",
+      "text": "Luka anota a data da solicitação.\n\nLuka: — Se a ata sair amanhã, dá pra comparar o que ficou registrado com o vídeo.\n\nMaya: — Só lembra que uma resposta incompleta não prova uma hipótese. A gente precisa separar as informações.\n\nZoe: — Tá. Me avisem quando tiverem a ata.\n\nClara: — Aviso.\n\nAs duas não voltam ao assunto da discussão. Os amigos começam a circular pelo salão.",
       "people": [
         "zoe",
         "matteo",

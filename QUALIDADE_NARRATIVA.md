@@ -109,3 +109,7 @@ Revisar a distribuição de encontros por personagem e por dia; oferecer alterna
 
 ### Consequências pessoais (V1.1.5)
 Após cenas de NPCs sozinhos, considerar conversas contextualizadas com o jogador; desenvolver as preocupações dos personagens, preservar a incerteza e evitar antecipar revelações.
+
+
+### Conflitos entre amigos (V1.1.6)
+Discordâncias entre NPCs devem possuir motivos reconhecíveis, falas individuais e reações dos demais presentes. Uma interrupção ou mudança de assunto não equivale a reconciliação. Preservar a continuidade do conflito em cenas seguintes sem transformar todos os participantes em antagonistas.
