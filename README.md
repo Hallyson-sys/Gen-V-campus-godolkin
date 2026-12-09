@@ -1,4 +1,4 @@
-# GEN V: Campus Godolkin — V1.1.4
+# GEN V: Campus Godolkin — V1.1.5
 
 Correção de diálogos nos períodos livres e na gala. Consulte o histórico de alterações abaixo.
 
@@ -217,3 +217,7 @@ Abra `index.html` em um navegador ou publique os oito arquivos na raiz do reposi
 
 ## V1.1.4 — Capas que contam histórias
 Novo encontro de Clara no período livre de quinta-feira (S5), com três escolhas, respostas próprias e retorno ao mesmo período. Mantém o show de quarta-feira, o vôlei e o limite de duas atividades. Não substitui nem marca como cumprido o compromisso do show.
+
+
+## V1.1.5 — Sem entender o que aconteceu
+Após a cena do quarto vazio de Beatriz, conversa inédita com Zoe na área comum. Dois momentos de escolha, até +3 afinidade, sem alterar romance, atividades livres ou revelações. Retorna ao encontro com Matteo e à manhã de sexta.

@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "1.1.4",
+    "version": "1.1.5",
     "chapter": "Prólogo + Capítulos I, II, III e IV",
     "start": "origem_roteador",
     "chapterId": "prologo",
@@ -64543,21 +64543,21 @@
       "chapterTitle": "Capítulo IV — A imagem perfeita"
     },
     "c4_bea_room": {
-      "stage": "ÁREA DE CONVIVÊNCIA",
+      "stage": "DORMITÓRIO DE ZOE E BEATRIZ",
       "time": "S5 · Qui · 18:30",
       "place": "single",
       "chapterId": "cap4",
       "chapterTitle": "Capítulo IV — A imagem perfeita",
       "id": "c4_bea_room",
       "title": "O lado vazio do quarto",
-      "text": "No dormitório de Zoe e Beatriz, a luminária amarela continua acesa. Zoe observa a escrivaninha da colega: o caderno de eletrônica não está mais lá, nem a caixinha que guardava os broches. A fotografia das duas ainda está presa ao mural. Ela abre a conversa com Beatriz e verifica que a mensagem de quarta permanece sem resposta.\n\nZoe: — Você tinha dito que ia voltar.\n\nZoe coloca a foto sobre a própria mesa e decide procurar a secretaria pela manhã. Não encontra uma explicação para a ausência dos objetos.",
+      "text": "No dormitório de Zoe e Beatriz, a luminária amarela continua acesa. Zoe observa a escrivaninha da colega: o caderno de eletrônica não está mais lá, nem a caixinha que guardava os broches. A fotografia das duas ainda está presa ao mural. Ela abre a conversa com Beatriz e verifica que a mensagem de quarta permanece sem resposta.\n\nZoe: — Você tinha dito que ia voltar.\n\nZoe tira a fotografia do mural, guarda o celular no bolso e sai do quarto com a foto na mão. Ela decide procurar a secretaria pela manhã.",
       "people": [
         "zoe"
       ],
       "choices": [
         {
           "label": "Voltar à área de convivência",
-          "to": "c4_bea_room_after"
+          "to": "c4_zoe_room_talk"
         }
       ]
     },
@@ -64569,7 +64569,7 @@
       "chapterTitle": "Capítulo IV — A imagem perfeita",
       "id": "c4_bea_room_after",
       "title": "A primeira dúvida",
-      "text": "Zoe encontra Matteo na saída da área comum. Ele percebe que ela voltou com a fotografia.\n\nZoe: — O caderno dela e os broches sumiram. A Bea não voltou pro quarto.\n\nMatteo: — Amor, quer que eu espere com você?\n\nZoe: — Quero. Amanhã eu vou perguntar de novo.\n\nMatteo: — A gente vai junto.",
+      "text": "Perto da saída da área comum, Matteo se aproxima de Zoe. Ela tira a fotografia da bolsa e mostra a ele.\n\nZoe: — O caderno dela e os broches sumiram. A Bea não voltou pro quarto.\n\nMatteo: — Amor, quer que eu espere com você?\n\nZoe: — Quero. Amanhã eu vou perguntar de novo.\n\nMatteo: — A gente vai junto.",
       "people": [
         "zoe",
         "matteo"
@@ -65186,6 +65186,180 @@
       "stage": "CLUBE DE MÚSICA",
       "time": "S5 · Qui · Período livre",
       "place": "patio",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_zoe_room_talk": {
+      "id": "c4_zoe_room_talk",
+      "title": "Sem entender o que aconteceu",
+      "text": "Na área de convivência, você vê Zoe se sentar na ponta de um sofá. Ela está com uma fotografia nas mãos. Ao perceber sua chegada, afasta a bolsa para abrir espaço.\n\nZoe: — Olha isso. A Bea escolheu essa foto depois do festival. A gente ia colocar outras no mural quando ela voltasse da avaliação.\n\nEla mostra a imagem: as duas ao lado de uma bancada de acessórios luminosos.\n\nZoe: — Fui olhar o quarto agora. O caderno dela sumiu, a caixinha dos broches também. E ela não me respondeu até agora. Não entendo, sério. Se ela resolveu ir embora, por que não me avisou?",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Vocês tinham planos para esta semana. É estranho mesmo ela não dar notícias.",
+          "speech": "Vocês tinham planos para esta semana. É estranho mesmo ela não dar notícias.",
+          "to": "c4_zoe_room_talk_listen",
+          "effects": {
+            "bonds": {
+              "zoe": 2
+            },
+            "flags": {}
+          }
+        },
+        {
+          "label": "Você chegou a receber algum aviso sobre os pertences dela?",
+          "speech": "Você chegou a receber algum aviso sobre os pertences dela?",
+          "to": "c4_zoe_room_talk_notice",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            },
+            "flags": {}
+          }
+        },
+        {
+          "label": "Como você está lidando com tudo isso?",
+          "speech": "Como você está lidando com tudo isso?",
+          "to": "c4_zoe_room_talk_feel",
+          "effects": {
+            "bonds": {
+              "zoe": 2
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S5 · Qui · 18:35",
+      "place": "single",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_zoe_room_talk_listen": {
+      "id": "c4_zoe_room_talk_listen",
+      "title": "Sem entender o que aconteceu",
+      "text": "Zoe balança a cabeça, olhando de novo para a fotografia.\n\nZoe: — Pois é. Ontem mesmo eu fiquei esperando ela voltar. A gente nem tinha decidido onde ia colocar o broche amarelo que ela fez pra exposição.\n\nEla passa o dedo pela borda da foto.\n\nZoe: — O que me incomoda é que todo mundo fala como se fosse normal ela desaparecer assim. Obrigada por entender.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c4_zoe_room_talk_next"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S5 · Qui · 18:35",
+      "place": "single",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_zoe_room_talk_notice": {
+      "id": "c4_zoe_room_talk_notice",
+      "title": "Sem entender o que aconteceu",
+      "text": "Zoe abre o portal acadêmico no celular e mostra a última notificação.\n\nZoe: — Só apareceu o comunicado da avaliação. Nada sobre mudança de quarto ou saída da universidade. Também perguntei na recepção hoje, mas disseram que não tinham informações.\n\nEla fecha o portal.\n\nZoe: — Eu não sei mais nem pra quem perguntar.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c4_zoe_room_talk_next"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S5 · Qui · 18:35",
+      "place": "single",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_zoe_room_talk_feel": {
+      "id": "c4_zoe_room_talk_feel",
+      "title": "Sem entender o que aconteceu",
+      "text": "Zoe apoia a fotografia no colo e solta um suspiro.\n\nZoe: — Tô preocupada. E irritada, pra falar a verdade. Passei o dia tentando prestar atenção nas aulas, mas toda vez que o celular vibra eu acho que é ela.\n\nEla olha a tela apagada.\n\nZoe: — Até agora, nada. Valeu por perguntar. Eu precisava falar disso com alguém.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c4_zoe_room_talk_next"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S5 · Qui · 18:35",
+      "place": "single",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_zoe_room_talk_next": {
+      "id": "c4_zoe_room_talk_next",
+      "title": "Sem entender o que aconteceu",
+      "text": "Zoe coloca a fotografia sobre a bolsa. Alguns alunos passam pela área comum discutindo as entrevistas da semana. Ela espera que se afastem.\n\nZoe: — Ela tava tão preocupada com o ranking. Mas queria terminar aquele projeto de eletrônica. Não parecia alguém que tinha decidido desistir de tudo.\n\nEla recolhe a bolsa.\n\nZoe: — Amanhã vou perguntar na secretaria de novo. Só queria que alguém me desse uma resposta de verdade.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Se você quiser conversar depois, pode me procurar. Espero que a secretaria esclareça isso.",
+          "speech": "Se você quiser conversar depois, pode me procurar. Espero que a secretaria esclareça isso.",
+          "to": "c4_zoe_room_talk_support",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            },
+            "flags": {}
+          }
+        },
+        {
+          "label": "Faz sentido esperar uma resposta antes de tirar conclusões.",
+          "speech": "Faz sentido esperar uma resposta antes de tirar conclusões.",
+          "to": "c4_zoe_room_talk_wait"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S5 · Qui · 18:35",
+      "place": "single",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_zoe_room_talk_support": {
+      "id": "c4_zoe_room_talk_support",
+      "title": "Sem entender o que aconteceu",
+      "text": "Zoe guarda a fotografia com cuidado, deixando a ponta aparecer entre os cadernos.\n\nZoe: — Obrigada. De verdade. Não quero sair acusando ninguém, só quero saber se a Bea tá bem.\n\nEla verifica o celular mais uma vez e se levanta.\n\nZoe: — O Matteo deve estar chegando. Vou contar pra ele o que encontrei.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Acompanhar Zoe",
+          "to": "c4_bea_room_after"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S5 · Qui · 18:35",
+      "place": "single",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_zoe_room_talk_wait": {
+      "id": "c4_zoe_room_talk_wait",
+      "title": "Sem entender o que aconteceu",
+      "text": "Zoe concorda, embora continue inquieta.\n\nZoe: — É. Eu não tenho como saber o que aconteceu só olhando pro quarto vazio. Mas não vou fingir que isso não me preocupa.\n\nEla guarda a foto na bolsa e se levanta.\n\nZoe: — Vou falar com o Matteo. Talvez ele tenha recebido alguma notícia.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Acompanhar Zoe",
+          "to": "c4_bea_room_after"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S5 · Qui · 18:35",
+      "place": "single",
       "chapterId": "cap4",
       "chapterTitle": "Capítulo IV — A imagem perfeita"
     }

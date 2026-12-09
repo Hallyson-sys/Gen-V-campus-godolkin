@@ -105,3 +105,7 @@ Cada rodada deve apresentar o contexto, mostrar o resultado da ação escolhida,
 
 ### Distribuição das atividades (V1.1.4)
 Revisar a distribuição de encontros por personagem e por dia; oferecer alternativas distintas sem reutilizar diálogos nem atribuir conclusão a compromissos diferentes. Manter identificação “atividade · personagem”.
+
+
+### Consequências pessoais (V1.1.5)
+Após cenas de NPCs sozinhos, considerar conversas contextualizadas com o jogador; desenvolver as preocupações dos personagens, preservar a incerteza e evitar antecipar revelações.
