@@ -1,4 +1,4 @@
-# GEN V: Campus Godolkin — V1.1.3
+# GEN V: Campus Godolkin — V1.1.4
 
 Correção de diálogos nos períodos livres e na gala. Consulte o histórico de alterações abaixo.
 
@@ -213,3 +213,7 @@ Abra `index.html` em um navegador ou publique os oito arquivos na raiz do reposi
 - 28 escolhas recebem fala contextualizada, sem alterar rótulos históricos, efeitos ou destinos.
 - 1.769 cenas preservadas. Reinício de capítulos e armazenamento V1.1.2 mantidos.
 - Testes desta revisão: 187 cenas renderizadas com blocos de fala; 28 falas recuperadas em estados de save antigo; ganho de +1 afinidade/+2 romance na escolha do cenário de papel e proteção contra repetição verificados no motor simulado. Sem teste manual no Safari ou no Render.
+
+
+## V1.1.4 — Capas que contam histórias
+Novo encontro de Clara no período livre de quinta-feira (S5), com três escolhas, respostas próprias e retorno ao mesmo período. Mantém o show de quarta-feira, o vôlei e o limite de duas atividades. Não substitui nem marca como cumprido o compromisso do show.

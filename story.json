@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "1.1.3",
+    "version": "1.1.4",
     "chapter": "Prólogo + Capítulos I, II, III e IV",
     "start": "origem_roteador",
     "chapterId": "prologo",
@@ -55801,6 +55801,12 @@
           ]
         },
         {
+          "label": "Capas que contam histórias · Clara",
+          "to": "c4_clara_covers",
+          "c4_pick": "free2",
+          "once": "c4_clara_covers"
+        },
+        {
           "label": "Vôlei recreativo · Luka, Enzo e Marcus",
           "to": "c4_sports",
           "c4_pick": "free2",
@@ -64847,6 +64853,341 @@
           "to": "c4_gala_free"
         }
       ]
+    },
+    "c4_clara_covers": {
+      "id": "c4_clara_covers",
+      "title": "Capas que contam histórias",
+      "text": "No espaço do clube de música, Clara separa algumas capas antigas de discos sobre uma bancada. Uma cartolina escura está ao lado de uma pilha de fotografias.\n\nClara: — O clube vai montar um mural com os discos que os alunos recomendam. Pedi pra fazer a parte das capas. Tem umas aqui que merecem ser penduradas mesmo sem você ouvir o álbum.\n\nEla mostra duas imagens: uma rua deserta em preto e branco e uma ilustração com janelas de cores diferentes.\n\nClara: — Qual delas você escolheria?",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "A foto da rua. Parece que tem uma história por trás.",
+          "speech": "A foto da rua. Parece que tem uma história por trás.",
+          "to": "c4_clara_covers_street",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          }
+        },
+        {
+          "label": "A das janelas. Gosto do contraste das cores.",
+          "speech": "A das janelas. Gosto do contraste das cores.",
+          "to": "c4_clara_covers_windows",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          }
+        },
+        {
+          "label": "Antes de escolher, qual é a sua favorita?",
+          "speech": "Antes de escolher, qual é a sua favorita?",
+          "to": "c4_clara_covers_favorite",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "CLUBE DE MÚSICA",
+      "time": "S5 · Qui · Período livre",
+      "place": "patio",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_clara_covers_street": {
+      "id": "c4_clara_covers_street",
+      "title": "Capas que contam histórias",
+      "text": "Clara aproxima a fotografia da cartolina.\n\nClara: — Também fiquei olhando pra essa. Parece uma cidade vazia, mas tem uma luz acesa lá no fundo. Dá vontade de saber quem ainda tá acordado.\n\nEla prende a foto provisoriamente no canto do mural.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c4_clara_covers_photo"
+        }
+      ],
+      "stage": "CLUBE DE MÚSICA",
+      "time": "S5 · Qui · Período livre",
+      "place": "patio",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_clara_covers_windows": {
+      "id": "c4_clara_covers_windows",
+      "title": "Capas que contam histórias",
+      "text": "Clara coloca a ilustração sobre a cartolina.\n\nClara: — Repara que nenhuma janela é igual à outra. Curto quando a capa tem um monte de detalhes e você só percebe alguns depois.\n\nEla muda a posição do papel até encontrar um espaço para a ilustração.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c4_clara_covers_photo"
+        }
+      ],
+      "stage": "CLUBE DE MÚSICA",
+      "time": "S5 · Qui · Período livre",
+      "place": "patio",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_clara_covers_favorite": {
+      "id": "c4_clara_covers_favorite",
+      "title": "Capas que contam histórias",
+      "text": "Clara aponta para a fotografia da rua.\n\nClara: — Essa. Tem um ar de filme antigo, sabe? Mas a outra é bem mais divertida. Vou tentar colocar as duas sem deixar o mural parecendo um catálogo de tinta.\n\nEla afasta uma pilha de folhetos para abrir espaço.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c4_clara_covers_photo"
+        }
+      ],
+      "stage": "CLUBE DE MÚSICA",
+      "time": "S5 · Qui · Período livre",
+      "place": "patio",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_clara_covers_photo": {
+      "id": "c4_clara_covers_photo",
+      "title": "Capas que contam histórias",
+      "text": "Entre os recortes, Clara encontra uma fotografia de uma estação de trem, tirada por ela.\n\nClara: — Essa é minha. Tinha acabado de chover e o reflexo das placas ficou legal. Pensei em usar como capa de uma playlist do clube.\n\nEla coloca a fotografia ao lado das outras e observa a combinação.\n\nClara: — O problema é que ainda não escolhi o nome.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "E se fosse Depois da chuva?",
+          "speech": "E se fosse Depois da chuva?",
+          "to": "c4_clara_covers_rain",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          }
+        },
+        {
+          "label": "Que tal Última estação?",
+          "speech": "Que tal Última estação?",
+          "to": "c4_clara_covers_station",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          }
+        },
+        {
+          "label": "Por que não deixar a foto sem título?",
+          "speech": "Por que não deixar a foto sem título?",
+          "to": "c4_clara_covers_untitled",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "CLUBE DE MÚSICA",
+      "time": "S5 · Qui · Período livre",
+      "place": "patio",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_clara_covers_rain": {
+      "id": "c4_clara_covers_rain",
+      "title": "Capas que contam histórias",
+      "text": "Clara lê o nome em voz baixa e escreve a sugestão num pedaço de papel.\n\nClara: — Depois da chuva. Combina com aquela sensação de sair na rua quando o barulho diminui. Vou colocar na lista.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c4_clara_covers_list"
+        }
+      ],
+      "stage": "CLUBE DE MÚSICA",
+      "time": "S5 · Qui · Período livre",
+      "place": "patio",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_clara_covers_station": {
+      "id": "c4_clara_covers_station",
+      "title": "Capas que contam histórias",
+      "text": "Clara inclina a fotografia para enxergar melhor a plataforma.\n\nClara: — Última estação tem cara de álbum de uma banda que acabou de terminar. Gostei. Dá pra montar uma lista inteira em cima disso.\n\nEla anota o nome no verso de um recorte.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c4_clara_covers_list"
+        }
+      ],
+      "stage": "CLUBE DE MÚSICA",
+      "time": "S5 · Qui · Período livre",
+      "place": "patio",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_clara_covers_untitled": {
+      "id": "c4_clara_covers_untitled",
+      "title": "Capas que contam histórias",
+      "text": "Clara observa a foto mais uma vez.\n\nClara: — Sem título seria interessante. A pessoa tem que olhar antes de decidir o que aquilo significa. O pessoal do clube vai reclamar que não sabe como procurar a playlist, mas eu resolvo.\n\nEla escreve “sem título?” entre as ideias.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c4_clara_covers_list"
+        }
+      ],
+      "stage": "CLUBE DE MÚSICA",
+      "time": "S5 · Qui · Período livre",
+      "place": "patio",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_clara_covers_list": {
+      "id": "c4_clara_covers_list",
+      "title": "Capas que contam histórias",
+      "text": "Clara abre a lista de recomendações do clube no celular. Há rock alternativo, instrumentais e algumas bandas independentes do campus.\n\nClara: — Quero misturar tudo isso sem parecer que alguém apertou o botão de aleatório. Pensei em abrir com uma faixa instrumental e fechar com uma música mais tranquila.\n\nEla deixa o celular ao lado das fotografias.\n\nClara: — Falta decidir o que entra no meio.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Coloca uma banda do campus. O mural é deles também.",
+          "speech": "Coloca uma banda do campus. O mural é deles também.",
+          "to": "c4_clara_covers_campus",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          }
+        },
+        {
+          "label": "Uma faixa com bastante baixo faria uma boa transição.",
+          "speech": "Uma faixa com bastante baixo faria uma boa transição.",
+          "to": "c4_clara_covers_bass",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          }
+        },
+        {
+          "label": "Deixa um espaço para as recomendações do pessoal.",
+          "speech": "Deixa um espaço para as recomendações do pessoal.",
+          "to": "c4_clara_covers_suggestions",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "CLUBE DE MÚSICA",
+      "time": "S5 · Qui · Período livre",
+      "place": "patio",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_clara_covers_campus": {
+      "id": "c4_clara_covers_campus",
+      "title": "Capas que contam histórias",
+      "text": "Clara volta para a seção das bandas locais.\n\nClara: — Boa. Tem um trio que ensaia aqui toda terça. Vou perguntar se eles querem colocar uma gravação na lista. Nada de escolher por número de seguidores.\n\nEla marca o nome do trio.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c4_clara_covers_end"
+        }
+      ],
+      "stage": "CLUBE DE MÚSICA",
+      "time": "S5 · Qui · Período livre",
+      "place": "patio",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_clara_covers_bass": {
+      "id": "c4_clara_covers_bass",
+      "title": "Capas que contam histórias",
+      "text": "Clara procura entre os instrumentais e encontra duas sugestões.\n\nClara: — Uma dessas tem uma linha de baixo ótima. Se entrar depois da instrumental, não quebra o clima. Vou testar a sequência depois.\n\nEla reorganiza a lista.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c4_clara_covers_end"
+        }
+      ],
+      "stage": "CLUBE DE MÚSICA",
+      "time": "S5 · Qui · Período livre",
+      "place": "patio",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_clara_covers_suggestions": {
+      "id": "c4_clara_covers_suggestions",
+      "title": "Capas que contam histórias",
+      "text": "Clara pega um cartão em branco e escreve “Qual disco você recomenda?”.\n\nClara: — Isso pode render umas descobertas boas. Ou vinte pessoas recomendando o mesmo álbum. De qualquer jeito, vai ficar mais interessante do que decidir tudo sozinha.\n\nEla coloca o cartão junto à fotografia.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c4_clara_covers_end"
+        }
+      ],
+      "stage": "CLUBE DE MÚSICA",
+      "time": "S5 · Qui · Período livre",
+      "place": "patio",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_clara_covers_end": {
+      "id": "c4_clara_covers_end",
+      "title": "Capas que contam histórias",
+      "text": "Clara reúne as sobras de papel e confere o mural pela última vez.\n\nClara: — Valeu pela ajuda. Agora só falta o clube aprovar a montagem. Se alguém quiser colocar um anúncio da Vought no meio, eu vou sugerir que façam outro mural.\n\nEla guarda as fotografias que não utilizou. Você se despede e retorna ao pátio.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c4_free2",
+          "c4_return": true
+        }
+      ],
+      "stage": "CLUBE DE MÚSICA",
+      "time": "S5 · Qui · Período livre",
+      "place": "patio",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
     }
   }
 }

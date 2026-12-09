@@ -101,3 +101,7 @@ Cada rodada deve apresentar o contexto, mostrar o resultado da ação escolhida,
 - Quando uma escolha inicia uma conversa, o resultado deve incluir a fala concreta do NPC, com conteúdo específico que responde ao assunto. Não resumir a conversa como substituição do diálogo.
 - Nos períodos livres e na gala, introduções, ramificações e despedidas devem manter a participação dos personagens presentes. Descanso individual e menus podem permanecer narrativos.
 - Preservar identificadores, rótulos históricos, requisitos, efeitos e destinos nas correções de texto.
+
+
+### Distribuição das atividades (V1.1.4)
+Revisar a distribuição de encontros por personagem e por dia; oferecer alternativas distintas sem reutilizar diálogos nem atribuir conclusão a compromissos diferentes. Manter identificação “atividade · personagem”.
