@@ -1,7 +1,7 @@
 window.GV_STORY = {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "1.2.1",
+    "version": "1.2.2",
     "chapter": "Prólogo + Capítulos I, II, III, IV e V",
     "start": "origem_roteador",
     "chapterId": "prologo",
@@ -67747,26 +67747,18 @@ window.GV_STORY = {
     "c5_origin_influente_tour": {
       "id": "c5_origin_influente_tour",
       "title": "O campus pelos seus olhos",
-      "text": "Perto do jardim, seu pai tira o casaco e entrega a pasta à sua mãe.\n\n{PAI}: — Qual é o canto daqui que você mais gosta? Não precisa ser onde os patrocinadores ficam.",
+      "text": "Perto do jardim, seu pai tira o casaco. Sua mãe aponta para um banco vazio.\n\n{MAE}: — Vamos sentar um minutinho? A viagem me deixou com as pernas duras.",
       "people": [],
       "choices": [
         {
-          "label": "Quero mostrar onde estudo minha mutação.",
-          "to": "c5_origin_influente_arena",
-          "speech": "Quero mostrar onde estudo minha mutação.",
-          "stats190": {
-            "academico": 1
-          }
+          "label": "Às vezes é bastante coisa pra lidar.",
+          "to": "c5_origin_influente_tour_122_contract1",
+          "speech": "Às vezes é bastante coisa pra lidar."
         },
         {
-          "label": "Quero apresentar meus amigos.",
-          "to": "c5_origin_influente_friends",
-          "speech": "Quero apresentar meus amigos."
-        },
-        {
-          "label": "Vamos conversar no jardim primeiro.",
-          "to": "c5_origin_influente_garden",
-          "speech": "Vamos conversar no jardim primeiro."
+          "label": "Estou me acostumando. Tem muita coisa boa aqui.",
+          "to": "c5_origin_influente_tour_122_contract2",
+          "speech": "Estou me acostumando. Tem muita coisa boa aqui."
         }
       ],
       "stage": "PÁTIO CENTRAL",
@@ -67774,37 +67766,7 @@ window.GV_STORY = {
       "place": "patio",
       "chapterId": "cap5",
       "chapterTitle": "Capítulo V — O que ficou para trás",
-      "dynamic": [
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "nenhum"
-          },
-          "text": "{PAI}: — Ah, você deixou as propostas de lado? Depois me conta por que não gostou delas."
-        },
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "hero"
-          },
-          "text": "{PAI}: — Aquele pessoal de desenvolvimento de carreira chegou a ligar de novo?"
-        },
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "tech"
-          },
-          "text": "{PAI}: — O pessoal da pesquisa mandou mais notícias?"
-        },
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "creative"
-          },
-          "text": "{PAI}: — E o convite do estúdio? Já te falaram de algum projeto?"
-        }
-      ],
-      "c5_familyContext": true
+      "familyRank122": true
     },
     "c5_origin_influente_arena": {
       "id": "c5_origin_influente_arena",
@@ -67826,7 +67788,7 @@ window.GV_STORY = {
     "c5_origin_influente_friends": {
       "id": "c5_origin_influente_friends",
       "title": "Apresentações",
-      "text": "Maya e Otávio encontram vocês perto da biblioteca.\n\nMaya: — Prazer! A gente divide algumas aulas.\n\n{MAE}: — Ah, então vocês são os amigos de quem tanto ouço falar!\n\nOtávio: — Espero que tenha ouvido coisas boas.\n\n{PAI}: — Até agora, nenhuma reclamação.\n\nSua mãe ri e pergunta se eles também vão participar da mostra.",
+      "text": "Maya e Otávio encontram vocês perto da biblioteca.\n\nMaya: — Prazer! A gente divide algumas aulas.\n\n{MAE}: — Ah, então vocês são os amigos de quem tanto ouço falar!\n\nOtávio: — Espero que tenha ouvido coisas boas.\n\n{PAI}: — Até agora, nenhuma reclamação.\n\nSua mãe ri e pergunta se eles também vão participar da mostra.\n\nOtávio: — Eu vou ajudar na parte audiovisual. A Maya vai apresentar um trabalho.\n\n{MAE}: — Vou tentar passar lá pra ver vocês.",
       "people": [
         "maya",
         "otavio"
@@ -67841,7 +67803,8 @@ window.GV_STORY = {
       "time": "S7 · Ter · 09:40",
       "place": "library",
       "chapterId": "cap5",
-      "chapterTitle": "Capítulo V — O que ficou para trás"
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "familyIntro122": true
     },
     "c5_origin_influente_garden": {
       "id": "c5_origin_influente_garden",
@@ -67962,26 +67925,18 @@ window.GV_STORY = {
     "c5_origin_comum_tour": {
       "id": "c5_origin_comum_tour",
       "title": "O campus pelos seus olhos",
-      "text": "Seu pai vira o mapa impresso de cabeça para baixo.\n\n{PAI}: — Acho que a gente já teria se perdido três vezes sem você. Por onde começamos?",
+      "text": "Seu pai vira o mapa de cabeça para baixo. Sua mãe aponta a seta que indica a recepção.\n\n{MAE}: — Tá de ponta-cabeça! Ainda bem que a gente tem guia.",
       "people": [],
       "choices": [
         {
-          "label": "Quero mostrar onde estudo minha mutação.",
-          "to": "c5_origin_comum_arena",
-          "speech": "Quero mostrar onde estudo minha mutação.",
-          "stats190": {
-            "academico": 1
-          }
+          "label": "Às vezes é bastante coisa pra lidar.",
+          "to": "c5_origin_comum_tour_122_contract1",
+          "speech": "Às vezes é bastante coisa pra lidar."
         },
         {
-          "label": "Quero apresentar meus amigos.",
-          "to": "c5_origin_comum_friends",
-          "speech": "Quero apresentar meus amigos."
-        },
-        {
-          "label": "Vamos conversar no jardim primeiro.",
-          "to": "c5_origin_comum_garden",
-          "speech": "Vamos conversar no jardim primeiro."
+          "label": "Estou me acostumando. Tem muita coisa boa aqui.",
+          "to": "c5_origin_comum_tour_122_contract2",
+          "speech": "Estou me acostumando. Tem muita coisa boa aqui."
         }
       ],
       "stage": "PÁTIO CENTRAL",
@@ -67989,37 +67944,7 @@ window.GV_STORY = {
       "place": "patio",
       "chapterId": "cap5",
       "chapterTitle": "Capítulo V — O que ficou para trás",
-      "dynamic": [
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "nenhum"
-          },
-          "text": "{MAE}: — Você falou que não ia aceitar aquelas propostas, né? Depois me explica direitinho."
-        },
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "hero"
-          },
-          "text": "{MAE}: — Me explica uma coisa depois: esse negócio de carreira é tipo um estágio?"
-        },
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "tech"
-          },
-          "text": "{MAE}: — E aquele negócio de pesquisa que você comentou? Eu tentei explicar pro seu pai e não consegui."
-        },
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "creative"
-          },
-          "text": "{MAE}: — Você comentou de trabalhar com produção. É aqui mesmo no campus?"
-        }
-      ],
-      "c5_familyContext": true
+      "familyRank122": true
     },
     "c5_origin_comum_arena": {
       "id": "c5_origin_comum_arena",
@@ -68056,7 +67981,8 @@ window.GV_STORY = {
       "time": "S7 · Ter · 09:40",
       "place": "library",
       "chapterId": "cap5",
-      "chapterTitle": "Capítulo V — O que ficou para trás"
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "familyIntro122": true
     },
     "c5_origin_comum_garden": {
       "id": "c5_origin_comum_garden",
@@ -68177,26 +68103,18 @@ window.GV_STORY = {
     "c5_origin_legado_tour": {
       "id": "c5_origin_legado_tour",
       "title": "O campus pelos seus olhos",
-      "text": "Seu pai fecha o zíper da jaqueta enquanto sua mãe observa os cartazes dos clubes.\n\n{MAE}: — Quero conhecer algum lugar que não esteja na história de carreira dele. Escolhe você.",
+      "text": "Seu pai fecha o zíper da jaqueta enquanto sua mãe observa os cartazes dos clubes.\n\n{MAE}: — Olha, tem até clube de música. Isso não aparecia nas histórias que seu pai contava.",
       "people": [],
       "choices": [
         {
-          "label": "Quero mostrar onde estudo minha mutação.",
-          "to": "c5_origin_legado_arena",
-          "speech": "Quero mostrar onde estudo minha mutação.",
-          "stats190": {
-            "academico": 1
-          }
+          "label": "Às vezes é bastante coisa pra lidar.",
+          "to": "c5_origin_legado_tour_122_contract1",
+          "speech": "Às vezes é bastante coisa pra lidar."
         },
         {
-          "label": "Quero apresentar meus amigos.",
-          "to": "c5_origin_legado_friends",
-          "speech": "Quero apresentar meus amigos."
-        },
-        {
-          "label": "Vamos conversar no jardim primeiro.",
-          "to": "c5_origin_legado_garden",
-          "speech": "Vamos conversar no jardim primeiro."
+          "label": "Estou me acostumando. Tem muita coisa boa aqui.",
+          "to": "c5_origin_legado_tour_122_contract2",
+          "speech": "Estou me acostumando. Tem muita coisa boa aqui."
         }
       ],
       "stage": "PÁTIO CENTRAL",
@@ -68204,37 +68122,7 @@ window.GV_STORY = {
       "place": "patio",
       "chapterId": "cap5",
       "chapterTitle": "Capítulo V — O que ficou para trás",
-      "dynamic": [
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "nenhum"
-          },
-          "text": "{PAI}: — Você deixou passar aquelas propostas? Fiquei curioso pra saber o que não te agradou."
-        },
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "hero"
-          },
-          "text": "{PAI}: — Conheci gente desse programa de carreira. Depois quero saber como foi a conversa com eles."
-        },
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "tech"
-          },
-          "text": "{PAI}: — Que interessante aquele convite de pesquisa. Na minha época não tinha tanta opção."
-        },
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "creative"
-          },
-          "text": "{PAI}: — Se o estúdio te procurar de novo, me conta como foi a conversa."
-        }
-      ],
-      "c5_familyContext": true
+      "familyRank122": true
     },
     "c5_origin_legado_arena": {
       "id": "c5_origin_legado_arena",
@@ -68256,7 +68144,7 @@ window.GV_STORY = {
     "c5_origin_legado_friends": {
       "id": "c5_origin_legado_friends",
       "title": "Apresentações",
-      "text": "Perto da biblioteca, Maya cumprimenta seus pais. Otávio reconhece o distintivo antigo da jaqueta.\n\nOtávio: — Nossa, já vi esse símbolo num documentário.\n\n{PAI}: — Faz tempo, viu? Mas hoje o assunto não sou eu.\n\nMaya: — Então vamos contar como foi a nossa primeira semana de aula.\n\nSua mãe puxa uma cadeira, interessada.",
+      "text": "Perto da biblioteca, Maya cumprimenta seus pais. Otávio reconhece o distintivo antigo da jaqueta.\n\nOtávio: — Nossa, já vi esse símbolo num documentário.\n\n{PAI}: — Faz tempo, viu? Mas hoje o assunto não sou eu.\n\nMaya: — Então vamos contar como foi a nossa primeira semana de aula.\n\nSua mãe puxa uma cadeira, interessada.\n\nMaya: — A primeira aula foi na arena. Todo mundo tentando entender como funcionavam as avaliações.\n\nOtávio: — E eu já tava tentando descobrir onde ficava o cinema.",
       "people": [
         "maya",
         "otavio"
@@ -68271,7 +68159,8 @@ window.GV_STORY = {
       "time": "S7 · Ter · 09:40",
       "place": "library",
       "chapterId": "cap5",
-      "chapterTitle": "Capítulo V — O que ficou para trás"
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "familyIntro122": true
     },
     "c5_origin_legado_garden": {
       "id": "c5_origin_legado_garden",
@@ -68392,26 +68281,18 @@ window.GV_STORY = {
     "c5_origin_estrela_tour": {
       "id": "c5_origin_estrela_tour",
       "title": "O campus pelos seus olhos",
-      "text": "Sua mãe guarda a fotografia na sacola e olha para os clubes anunciados no pátio.\n\n{MAE}: — Hoje quero andar por aqui sem ter que acertar horário de gravação. Pra onde vamos?",
+      "text": "Sua mãe guarda a fotografia na sacola. Seu pai para para olhar o pátio.\n\n{PAI}: — Que alívio passear sem ter que correr pra um estúdio.",
       "people": [],
       "choices": [
         {
-          "label": "Quero mostrar onde estudo minha mutação.",
-          "to": "c5_origin_estrela_arena",
-          "speech": "Quero mostrar onde estudo minha mutação.",
-          "stats190": {
-            "academico": 1
-          }
+          "label": "Às vezes é bastante coisa pra lidar.",
+          "to": "c5_origin_estrela_tour_122_contract1",
+          "speech": "Às vezes é bastante coisa pra lidar."
         },
         {
-          "label": "Quero apresentar meus amigos.",
-          "to": "c5_origin_estrela_friends",
-          "speech": "Quero apresentar meus amigos."
-        },
-        {
-          "label": "Vamos conversar no jardim primeiro.",
-          "to": "c5_origin_estrela_garden",
-          "speech": "Vamos conversar no jardim primeiro."
+          "label": "Estou me acostumando. Tem muita coisa boa aqui.",
+          "to": "c5_origin_estrela_tour_122_contract2",
+          "speech": "Estou me acostumando. Tem muita coisa boa aqui."
         }
       ],
       "stage": "PÁTIO CENTRAL",
@@ -68419,37 +68300,7 @@ window.GV_STORY = {
       "place": "patio",
       "chapterId": "cap5",
       "chapterTitle": "Capítulo V — O que ficou para trás",
-      "dynamic": [
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "nenhum"
-          },
-          "text": "{MAE}: — Então você resolveu não aceitar aquelas propostas? Depois me conta se gostou de alguma."
-        },
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "hero"
-          },
-          "text": "{MAE}: — A proposta de carreira que você comentou parecia diferente do que fazíamos antes. Como foi?"
-        },
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "tech"
-          },
-          "text": "{MAE}: — E aquela equipe de pesquisa, já conheceu alguém de lá?"
-        },
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "creative"
-          },
-          "text": "{MAE}: — Esse convite do estúdio me deixou curiosa. O que eles querem produzir?"
-        }
-      ],
-      "c5_familyContext": true
+      "familyRank122": true
     },
     "c5_origin_estrela_arena": {
       "id": "c5_origin_estrela_arena",
@@ -68471,7 +68322,7 @@ window.GV_STORY = {
     "c5_origin_estrela_friends": {
       "id": "c5_origin_estrela_friends",
       "title": "Apresentações",
-      "text": "Otávio e Maya encontram vocês na biblioteca.\n\nOtávio: — Prazer! A gente tem conversado bastante sobre cinema.\n\n{PAI}: — Então vocês teriam muito assunto lá em casa. Temos caixas de material de gravação.\n\n{MAE}: — Só não vamos transformar a visita numa entrevista.\n\nMaya ri e pergunta se vocês querem conhecer a sala de leitura.",
+      "text": "Otávio e Maya encontram vocês na biblioteca.\n\nOtávio: — Prazer! A gente tem conversado bastante sobre cinema.\n\n{PAI}: — Então vocês teriam muito assunto lá em casa. Temos caixas de material de gravação.\n\n{MAE}: — Só não vamos transformar a visita numa entrevista.\n\nMaya ri e pergunta se vocês querem conhecer a sala de leitura.\n\n{MAE}: — Vamos sim! Quero ver esse lugar.\n\nMaya mostra a entrada da sala e explica os horários de leitura.",
       "people": [
         "maya",
         "otavio"
@@ -68486,7 +68337,8 @@ window.GV_STORY = {
       "time": "S7 · Ter · 09:40",
       "place": "library",
       "chapterId": "cap5",
-      "chapterTitle": "Capítulo V — O que ficou para trás"
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "familyIntro122": true
     },
     "c5_origin_estrela_garden": {
       "id": "c5_origin_estrela_garden",
@@ -68607,26 +68459,18 @@ window.GV_STORY = {
     "c5_origin_anti_tour": {
       "id": "c5_origin_anti_tour",
       "title": "O campus pelos seus olhos",
-      "text": "Sua mãe observa a fila da cafeteria e comenta que o cheiro lembra o café de casa. Seu pai dobra o folheto da visita.\n\n{MAE}: — Eu quero conhecer seus amigos também! Mas você escolhe por onde a gente começa.\n\n{PAI}: — Desde que não tenha outra entrevista no caminho, tô feliz.",
+      "text": "Sua mãe para perto da cafeteria e respira fundo. Seu pai dobra o folheto da visita.\n\n{MAE}: — Nossa, esse cheiro de café! Parece lá de casa.",
       "people": [],
       "choices": [
         {
-          "label": "Quero mostrar onde estudo minha mutação.",
-          "to": "c5_origin_anti_arena",
-          "speech": "Quero mostrar onde estudo minha mutação.",
-          "stats190": {
-            "academico": 1
-          }
+          "label": "Às vezes é bastante coisa pra lidar.",
+          "to": "c5_origin_anti_tour_122_contract1",
+          "speech": "Às vezes é bastante coisa pra lidar."
         },
         {
-          "label": "Quero apresentar meus amigos.",
-          "to": "c5_origin_anti_friends",
-          "speech": "Quero apresentar meus amigos."
-        },
-        {
-          "label": "Vamos conversar no jardim primeiro.",
-          "to": "c5_origin_anti_garden",
-          "speech": "Vamos conversar no jardim primeiro."
+          "label": "Estou me acostumando. Tem muita coisa boa aqui.",
+          "to": "c5_origin_anti_tour_122_contract2",
+          "speech": "Estou me acostumando. Tem muita coisa boa aqui."
         }
       ],
       "stage": "PÁTIO CENTRAL",
@@ -68634,37 +68478,7 @@ window.GV_STORY = {
       "place": "patio",
       "chapterId": "cap5",
       "chapterTitle": "Capítulo V — O que ficou para trás",
-      "dynamic": [
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "nenhum"
-          },
-          "text": "{PAI}: — E aquelas propostas, você acabou deixando pra lá? Depois a gente conversa."
-        },
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "hero"
-          },
-          "text": "{PAI}: — Aquele convite de carreira veio com alguma condição? Quero entender direito depois."
-        },
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "tech"
-          },
-          "text": "{PAI}: — E o pessoal da pesquisa, explicou o que você faria lá?"
-        },
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "creative"
-          },
-          "text": "{PAI}: — Você falou de um convite do estúdio. Eles já disseram o que você faria?"
-        }
-      ],
-      "c5_familyContext": true
+      "familyRank122": true
     },
     "c5_origin_anti_arena": {
       "id": "c5_origin_anti_arena",
@@ -68686,7 +68500,7 @@ window.GV_STORY = {
     "c5_origin_anti_friends": {
       "id": "c5_origin_anti_friends",
       "title": "Apresentações",
-      "text": "Na biblioteca, Maya e Otávio se aproximam.\n\nMaya: — Oi! Prazer em conhecer vocês.\n\n{MAE}: — Prazer, querida! Finalmente conheci alguém de quem ouço falar.\n\nOtávio: — Espero que não tenha contado as nossas vergonhas.\n\n{PAI}: — Só as que dão boas histórias.\n\nSua mãe ri e pergunta se os amigos costumam almoçar juntos.",
+      "text": "Na biblioteca, Maya e Otávio se aproximam.\n\nMaya: — Oi! Prazer em conhecer vocês.\n\n{MAE}: — Prazer, querida! Finalmente conheci alguém de quem ouço falar.\n\nOtávio: — Espero que não tenha contado as nossas vergonhas.\n\n{PAI}: — Só as que dão boas histórias.\n\nSua mãe ri e pergunta se os amigos costumam almoçar juntos.\n\nMaya: — Quando os horários batem, sim. A gente se encontra no refeitório.\n\n{MAE}: — Que bom. Já tava imaginando você comendo sozinho todo dia.",
       "people": [
         "maya",
         "otavio"
@@ -68701,7 +68515,8 @@ window.GV_STORY = {
       "time": "S7 · Ter · 09:40",
       "place": "library",
       "chapterId": "cap5",
-      "chapterTitle": "Capítulo V — O que ficou para trás"
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "familyIntro122": true
     },
     "c5_origin_anti_garden": {
       "id": "c5_origin_anti_garden",
@@ -68822,26 +68637,18 @@ window.GV_STORY = {
     "c5_origin_confidencial_tour": {
       "id": "c5_origin_confidencial_tour",
       "title": "O campus pelos seus olhos",
-      "text": "Vocês saem da recepção e passam por um grupo que carrega cartazes da mostra.\n\n{RESPONSAVEL}: — Nossa, eu não sabia que tinha tanta coisa acontecendo. Por onde você costuma andar?",
+      "text": "Vocês saem da recepção e param perto de um banco. A pessoa que cuidou de você tira os óculos para ler o folheto.",
       "people": [],
       "choices": [
         {
-          "label": "Quero mostrar onde estudo minha mutação.",
-          "to": "c5_origin_confidencial_arena",
-          "speech": "Quero mostrar onde estudo minha mutação.",
-          "stats190": {
-            "academico": 1
-          }
+          "label": "Às vezes é bastante coisa pra lidar.",
+          "to": "c5_origin_confidencial_tour_122_contract1",
+          "speech": "Às vezes é bastante coisa pra lidar."
         },
         {
-          "label": "Quero apresentar meus amigos.",
-          "to": "c5_origin_confidencial_friends",
-          "speech": "Quero apresentar meus amigos."
-        },
-        {
-          "label": "Vamos conversar no jardim primeiro.",
-          "to": "c5_origin_confidencial_garden",
-          "speech": "Vamos conversar no jardim primeiro."
+          "label": "Estou me acostumando. Tem muita coisa boa aqui.",
+          "to": "c5_origin_confidencial_tour_122_contract2",
+          "speech": "Estou me acostumando. Tem muita coisa boa aqui."
         }
       ],
       "stage": "PÁTIO CENTRAL",
@@ -68849,37 +68656,7 @@ window.GV_STORY = {
       "place": "patio",
       "chapterId": "cap5",
       "chapterTitle": "Capítulo V — O que ficou para trás",
-      "dynamic": [
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "nenhum"
-          },
-          "text": "{RESPONSAVEL}: — Ah, você não aceitou aquelas propostas, né? Foi por algum motivo especial? Depois me conta."
-        },
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "hero"
-          },
-          "text": "{RESPONSAVEL}: — Você mencionou uma proposta de carreira na última ligação. Depois quero saber mais."
-        },
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "tech"
-          },
-          "text": "{RESPONSAVEL}: — E aquele convite de pesquisa que você contou? Como foi a conversa?"
-        },
-        {
-          "equals": {
-            "key": "c4_contract",
-            "value": "creative"
-          },
-          "text": "{RESPONSAVEL}: — O pessoal da produção chegou a mandar alguma novidade?"
-        }
-      ],
-      "c5_familyContext": true
+      "familyRank122": true
     },
     "c5_origin_confidencial_arena": {
       "id": "c5_origin_confidencial_arena",
@@ -68901,7 +68678,7 @@ window.GV_STORY = {
     "c5_origin_confidencial_friends": {
       "id": "c5_origin_confidencial_friends",
       "title": "Apresentações",
-      "text": "Maya e Otávio acenam perto da biblioteca.\n\nMaya: — Prazer! A gente costuma se encontrar por aqui.\n\n{RESPONSAVEL}: — Que bom conhecer vocês. Eu ficava me perguntando com quem você passava os intervalos.\n\nOtávio: — Normalmente a gente tá tentando decidir o que assistir depois da aula.\n\nA conversa segue com algumas histórias sobre as primeiras semanas.",
+      "text": "Maya e Otávio acenam perto da biblioteca.\n\nMaya: — Prazer! A gente costuma se encontrar por aqui.\n\n{RESPONSAVEL}: — Que bom conhecer vocês. Eu ficava me perguntando com quem você passava os intervalos.\n\nOtávio: — Normalmente a gente tá tentando decidir o que assistir depois da aula.\n\n{RESPONSAVEL}: — Ah, que bom! Lá em casa também era uma dificuldade escolher filme.\n\nMaya: — A gente acaba fazendo uma lista e deixando pra decidir depois da aula.",
       "people": [
         "maya",
         "otavio"
@@ -68916,7 +68693,8 @@ window.GV_STORY = {
       "time": "S7 · Ter · 09:40",
       "place": "library",
       "chapterId": "cap5",
-      "chapterTitle": "Capítulo V — O que ficou para trás"
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "familyIntro122": true
     },
     "c5_origin_confidencial_garden": {
       "id": "c5_origin_confidencial_garden",
@@ -84368,6 +84146,684 @@ window.GV_STORY = {
       "place": "patio",
       "chapterId": "cap5",
       "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_influente_tour_122_contract1": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_influente_tour_122_contract1",
+      "title": "Novidades de Godolkin",
+      "text": "{PAI}: — Então vai no seu ritmo. Não precisa provar nada pra ninguém da minha empresa.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Ainda estou descobrindo o que quero fazer por aqui.",
+          "to": "c5_origin_influente_tour_122_reply1",
+          "speech": "Ainda estou descobrindo o que quero fazer por aqui."
+        },
+        {
+          "label": "A gente pode falar disso com mais calma depois?",
+          "to": "c5_origin_influente_tour_122_reply2",
+          "speech": "A gente pode falar disso com mais calma depois?"
+        }
+      ],
+      "familyContract122": true
+    },
+    "c5_origin_influente_tour_122_contract2": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_influente_tour_122_contract2",
+      "title": "Novidades de Godolkin",
+      "text": "{PAI}: — Que bom. Quero saber das coisas que você fez, não só da posição.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Ainda estou descobrindo o que quero fazer por aqui.",
+          "to": "c5_origin_influente_tour_122_reply1",
+          "speech": "Ainda estou descobrindo o que quero fazer por aqui."
+        },
+        {
+          "label": "A gente pode falar disso com mais calma depois?",
+          "to": "c5_origin_influente_tour_122_reply2",
+          "speech": "A gente pode falar disso com mais calma depois?"
+        }
+      ],
+      "familyContract122": true
+    },
+    "c5_origin_influente_tour_122_reply1": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_influente_tour_122_reply1",
+      "title": "Sem pressa",
+      "text": "{MAE}: — Certo. Não precisa resolver isso durante nossa visita.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar o passeio",
+          "to": "c5_origin_influente_tour_122_pick"
+        }
+      ]
+    },
+    "c5_origin_influente_tour_122_reply2": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_influente_tour_122_reply2",
+      "title": "Sem pressa",
+      "text": "{PAI}: — Tudo bem. Se precisar de uma opinião, me procura.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar o passeio",
+          "to": "c5_origin_influente_tour_122_pick"
+        }
+      ]
+    },
+    "c5_origin_influente_tour_122_pick": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_influente_tour_122_pick",
+      "title": "O campus pelos seus olhos",
+      "text": "Sua mãe se levanta e entrega o casaco ao seu pai.\n\n{MAE}: — Agora quero conhecer o seu canto preferido daqui. Por onde começamos?",
+      "people": [],
+      "choices": [
+        {
+          "label": "Quero mostrar onde estudo minha mutação.",
+          "to": "c5_origin_influente_arena",
+          "speech": "Quero mostrar onde estudo minha mutação.",
+          "stats190": {
+            "academico": 1
+          }
+        },
+        {
+          "label": "Quero apresentar meus amigos.",
+          "to": "c5_origin_influente_friends",
+          "speech": "Quero apresentar meus amigos."
+        },
+        {
+          "label": "Vamos conversar no jardim primeiro.",
+          "to": "c5_origin_influente_garden",
+          "speech": "Vamos conversar no jardim primeiro."
+        }
+      ]
+    },
+    "c5_origin_comum_tour_122_contract1": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_comum_tour_122_contract1",
+      "title": "Novidades de Godolkin",
+      "text": "{PAI}: — Imagino. Lá em casa ninguém ficava te dando nota por tudo, né?",
+      "people": [],
+      "choices": [
+        {
+          "label": "Ainda estou descobrindo o que quero fazer por aqui.",
+          "to": "c5_origin_comum_tour_122_reply1",
+          "speech": "Ainda estou descobrindo o que quero fazer por aqui."
+        },
+        {
+          "label": "A gente pode falar disso com mais calma depois?",
+          "to": "c5_origin_comum_tour_122_reply2",
+          "speech": "A gente pode falar disso com mais calma depois?"
+        }
+      ],
+      "familyContract122": true
+    },
+    "c5_origin_comum_tour_122_contract2": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_comum_tour_122_contract2",
+      "title": "Novidades de Godolkin",
+      "text": "{PAI}: — Que bom! Depois você explica pra gente esse negócio de pontuação.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Ainda estou descobrindo o que quero fazer por aqui.",
+          "to": "c5_origin_comum_tour_122_reply1",
+          "speech": "Ainda estou descobrindo o que quero fazer por aqui."
+        },
+        {
+          "label": "A gente pode falar disso com mais calma depois?",
+          "to": "c5_origin_comum_tour_122_reply2",
+          "speech": "A gente pode falar disso com mais calma depois?"
+        }
+      ],
+      "familyContract122": true
+    },
+    "c5_origin_comum_tour_122_reply1": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_comum_tour_122_reply1",
+      "title": "Sem pressa",
+      "text": "{PAI}: — Tá bom. A gente conversa mais quando você tiver novidades.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar o passeio",
+          "to": "c5_origin_comum_tour_122_pick"
+        }
+      ]
+    },
+    "c5_origin_comum_tour_122_reply2": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_comum_tour_122_reply2",
+      "title": "Sem pressa",
+      "text": "{MAE}: — Claro! Hoje eu quero saber onde você passa o dia.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar o passeio",
+          "to": "c5_origin_comum_tour_122_pick"
+        }
+      ]
+    },
+    "c5_origin_comum_tour_122_pick": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_comum_tour_122_pick",
+      "title": "O campus pelos seus olhos",
+      "text": "Seu pai entrega o mapa a você, rindo.\n\n{PAI}: — Pronto, tá nas suas mãos. Leva a gente onde quiser.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Quero mostrar onde estudo minha mutação.",
+          "to": "c5_origin_comum_arena",
+          "speech": "Quero mostrar onde estudo minha mutação.",
+          "stats190": {
+            "academico": 1
+          }
+        },
+        {
+          "label": "Quero apresentar meus amigos.",
+          "to": "c5_origin_comum_friends",
+          "speech": "Quero apresentar meus amigos."
+        },
+        {
+          "label": "Vamos conversar no jardim primeiro.",
+          "to": "c5_origin_comum_garden",
+          "speech": "Vamos conversar no jardim primeiro."
+        }
+      ]
+    },
+    "c5_origin_legado_tour_122_contract1": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_legado_tour_122_contract1",
+      "title": "Novidades de Godolkin",
+      "text": "{MAE}: — É muita coisa pra aprender. Não precisa acertar tudo de primeira.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Ainda estou descobrindo o que quero fazer por aqui.",
+          "to": "c5_origin_legado_tour_122_reply1",
+          "speech": "Ainda estou descobrindo o que quero fazer por aqui."
+        },
+        {
+          "label": "A gente pode falar disso com mais calma depois?",
+          "to": "c5_origin_legado_tour_122_reply2",
+          "speech": "A gente pode falar disso com mais calma depois?"
+        }
+      ],
+      "familyContract122": true
+    },
+    "c5_origin_legado_tour_122_contract2": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_legado_tour_122_contract2",
+      "title": "Novidades de Godolkin",
+      "text": "{MAE}: — Que bom! Seu pai também levou um tempo pra entender a própria mutação.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Ainda estou descobrindo o que quero fazer por aqui.",
+          "to": "c5_origin_legado_tour_122_reply1",
+          "speech": "Ainda estou descobrindo o que quero fazer por aqui."
+        },
+        {
+          "label": "A gente pode falar disso com mais calma depois?",
+          "to": "c5_origin_legado_tour_122_reply2",
+          "speech": "A gente pode falar disso com mais calma depois?"
+        }
+      ],
+      "familyContract122": true
+    },
+    "c5_origin_legado_tour_122_reply1": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_legado_tour_122_reply1",
+      "title": "Sem pressa",
+      "text": "{MAE}: — Boa. Hoje é dia de conhecer o campus, não de fechar negócio.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar o passeio",
+          "to": "c5_origin_legado_tour_122_pick"
+        }
+      ]
+    },
+    "c5_origin_legado_tour_122_reply2": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_legado_tour_122_reply2",
+      "title": "Sem pressa",
+      "text": "{PAI}: — Combinado. Não vou te fazer um interrogatório.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar o passeio",
+          "to": "c5_origin_legado_tour_122_pick"
+        }
+      ]
+    },
+    "c5_origin_legado_tour_122_pick": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_legado_tour_122_pick",
+      "title": "O campus pelos seus olhos",
+      "text": "Sua mãe aponta para os caminhos que saem do pátio.\n\n{MAE}: — Escolhe você. Hoje a gente veio conhecer a sua faculdade.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Quero mostrar onde estudo minha mutação.",
+          "to": "c5_origin_legado_arena",
+          "speech": "Quero mostrar onde estudo minha mutação.",
+          "stats190": {
+            "academico": 1
+          }
+        },
+        {
+          "label": "Quero apresentar meus amigos.",
+          "to": "c5_origin_legado_friends",
+          "speech": "Quero apresentar meus amigos."
+        },
+        {
+          "label": "Vamos conversar no jardim primeiro.",
+          "to": "c5_origin_legado_garden",
+          "speech": "Vamos conversar no jardim primeiro."
+        }
+      ]
+    },
+    "c5_origin_estrela_tour_122_contract1": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_estrela_tour_122_contract1",
+      "title": "Novidades de Godolkin",
+      "text": "{PAI}: — Eu lembro como era ter gente medindo tudo. Não quero que você passe por isso de novo.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Ainda estou descobrindo o que quero fazer por aqui.",
+          "to": "c5_origin_estrela_tour_122_reply1",
+          "speech": "Ainda estou descobrindo o que quero fazer por aqui."
+        },
+        {
+          "label": "A gente pode falar disso com mais calma depois?",
+          "to": "c5_origin_estrela_tour_122_reply2",
+          "speech": "A gente pode falar disso com mais calma depois?"
+        }
+      ],
+      "familyContract122": true
+    },
+    "c5_origin_estrela_tour_122_contract2": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_estrela_tour_122_contract2",
+      "title": "Novidades de Godolkin",
+      "text": "{PAI}: — Então tá sendo diferente daquela época. Fico contente de ouvir isso.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Ainda estou descobrindo o que quero fazer por aqui.",
+          "to": "c5_origin_estrela_tour_122_reply1",
+          "speech": "Ainda estou descobrindo o que quero fazer por aqui."
+        },
+        {
+          "label": "A gente pode falar disso com mais calma depois?",
+          "to": "c5_origin_estrela_tour_122_reply2",
+          "speech": "A gente pode falar disso com mais calma depois?"
+        }
+      ],
+      "familyContract122": true
+    },
+    "c5_origin_estrela_tour_122_reply1": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_estrela_tour_122_reply1",
+      "title": "Sem pressa",
+      "text": "{PAI}: — Justo. Espero que dessa vez seja algo que você realmente goste.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar o passeio",
+          "to": "c5_origin_estrela_tour_122_pick"
+        }
+      ]
+    },
+    "c5_origin_estrela_tour_122_reply2": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_estrela_tour_122_reply2",
+      "title": "Sem pressa",
+      "text": "{MAE}: — Tudo bem. Deixa esse assunto pro dia em que você quiser conversar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar o passeio",
+          "to": "c5_origin_estrela_tour_122_pick"
+        }
+      ]
+    },
+    "c5_origin_estrela_tour_122_pick": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_estrela_tour_122_pick",
+      "title": "O campus pelos seus olhos",
+      "text": "Sua mãe ajeita a bolsa no ombro.\n\n{MAE}: — Vamos andar um pouco? Quero conhecer os lugares onde você gosta de ficar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Quero mostrar onde estudo minha mutação.",
+          "to": "c5_origin_estrela_arena",
+          "speech": "Quero mostrar onde estudo minha mutação.",
+          "stats190": {
+            "academico": 1
+          }
+        },
+        {
+          "label": "Quero apresentar meus amigos.",
+          "to": "c5_origin_estrela_friends",
+          "speech": "Quero apresentar meus amigos."
+        },
+        {
+          "label": "Vamos conversar no jardim primeiro.",
+          "to": "c5_origin_estrela_garden",
+          "speech": "Vamos conversar no jardim primeiro."
+        }
+      ]
+    },
+    "c5_origin_anti_tour_122_contract1": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_anti_tour_122_contract1",
+      "title": "Novidades de Godolkin",
+      "text": "{MAE}: — Não precisa carregar esse peso sozinho. Pode ligar pra gente quando quiser.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Ainda estou descobrindo o que quero fazer por aqui.",
+          "to": "c5_origin_anti_tour_122_reply1",
+          "speech": "Ainda estou descobrindo o que quero fazer por aqui."
+        },
+        {
+          "label": "A gente pode falar disso com mais calma depois?",
+          "to": "c5_origin_anti_tour_122_reply2",
+          "speech": "A gente pode falar disso com mais calma depois?"
+        }
+      ],
+      "familyContract122": true
+    },
+    "c5_origin_anti_tour_122_contract2": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_anti_tour_122_contract2",
+      "title": "Novidades de Godolkin",
+      "text": "{MAE}: — Que bom! Eu só quero que você consiga aproveitar a faculdade também.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Ainda estou descobrindo o que quero fazer por aqui.",
+          "to": "c5_origin_anti_tour_122_reply1",
+          "speech": "Ainda estou descobrindo o que quero fazer por aqui."
+        },
+        {
+          "label": "A gente pode falar disso com mais calma depois?",
+          "to": "c5_origin_anti_tour_122_reply2",
+          "speech": "A gente pode falar disso com mais calma depois?"
+        }
+      ],
+      "familyContract122": true
+    },
+    "c5_origin_anti_tour_122_reply1": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_anti_tour_122_reply1",
+      "title": "Sem pressa",
+      "text": "{PAI}: — Entendi. Só quero que você tenha tempo de decidir sem ninguém te apertando.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar o passeio",
+          "to": "c5_origin_anti_tour_122_pick"
+        }
+      ]
+    },
+    "c5_origin_anti_tour_122_reply2": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_anti_tour_122_reply2",
+      "title": "Sem pressa",
+      "text": "{PAI}: — Claro. A gente fala disso em casa depois.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar o passeio",
+          "to": "c5_origin_anti_tour_122_pick"
+        }
+      ]
+    },
+    "c5_origin_anti_tour_122_pick": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_anti_tour_122_pick",
+      "title": "O campus pelos seus olhos",
+      "text": "Sua mãe termina o café e se levanta.\n\n{MAE}: — Eu quero conhecer seus amigos também! Mas você escolhe por onde a gente começa.\n\n{PAI}: — Desde que não tenha outra entrevista no caminho, tô feliz.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Quero mostrar onde estudo minha mutação.",
+          "to": "c5_origin_anti_arena",
+          "speech": "Quero mostrar onde estudo minha mutação.",
+          "stats190": {
+            "academico": 1
+          }
+        },
+        {
+          "label": "Quero apresentar meus amigos.",
+          "to": "c5_origin_anti_friends",
+          "speech": "Quero apresentar meus amigos."
+        },
+        {
+          "label": "Vamos conversar no jardim primeiro.",
+          "to": "c5_origin_anti_garden",
+          "speech": "Vamos conversar no jardim primeiro."
+        }
+      ]
+    },
+    "c5_origin_confidencial_tour_122_contract1": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_confidencial_tour_122_contract1",
+      "title": "Novidades de Godolkin",
+      "text": "{RESPONSAVEL}: — Imagino que não seja simples. Fico feliz que você esteja encontrando seu jeito.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Ainda estou descobrindo o que quero fazer por aqui.",
+          "to": "c5_origin_confidencial_tour_122_reply1",
+          "speech": "Ainda estou descobrindo o que quero fazer por aqui."
+        },
+        {
+          "label": "A gente pode falar disso com mais calma depois?",
+          "to": "c5_origin_confidencial_tour_122_reply2",
+          "speech": "A gente pode falar disso com mais calma depois?"
+        }
+      ],
+      "familyContract122": true
+    },
+    "c5_origin_confidencial_tour_122_contract2": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_confidencial_tour_122_contract2",
+      "title": "Novidades de Godolkin",
+      "text": "{RESPONSAVEL}: — Que bom. Parece que você encontrou professores que conseguem te ensinar bastante.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Ainda estou descobrindo o que quero fazer por aqui.",
+          "to": "c5_origin_confidencial_tour_122_reply1",
+          "speech": "Ainda estou descobrindo o que quero fazer por aqui."
+        },
+        {
+          "label": "A gente pode falar disso com mais calma depois?",
+          "to": "c5_origin_confidencial_tour_122_reply2",
+          "speech": "A gente pode falar disso com mais calma depois?"
+        }
+      ],
+      "familyContract122": true
+    },
+    "c5_origin_confidencial_tour_122_reply1": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_confidencial_tour_122_reply1",
+      "title": "Sem pressa",
+      "text": "{RESPONSAVEL}: — Tá certo. Se aparecer novidade, me conta quando quiser.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar o passeio",
+          "to": "c5_origin_confidencial_tour_122_pick"
+        }
+      ]
+    },
+    "c5_origin_confidencial_tour_122_reply2": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_confidencial_tour_122_reply2",
+      "title": "Sem pressa",
+      "text": "{RESPONSAVEL}: — Claro. Vamos aproveitar a visita.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar o passeio",
+          "to": "c5_origin_confidencial_tour_122_pick"
+        }
+      ]
+    },
+    "c5_origin_confidencial_tour_122_pick": {
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_origin_confidencial_tour_122_pick",
+      "title": "O campus pelos seus olhos",
+      "text": "A pessoa que cuidou de você guarda o folheto na bolsa.\n\n{RESPONSAVEL}: — Então, por onde você costuma andar? Quero conhecer um pouco da sua rotina.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Quero mostrar onde estudo minha mutação.",
+          "to": "c5_origin_confidencial_arena",
+          "speech": "Quero mostrar onde estudo minha mutação.",
+          "stats190": {
+            "academico": 1
+          }
+        },
+        {
+          "label": "Quero apresentar meus amigos.",
+          "to": "c5_origin_confidencial_friends",
+          "speech": "Quero apresentar meus amigos."
+        },
+        {
+          "label": "Vamos conversar no jardim primeiro.",
+          "to": "c5_origin_confidencial_garden",
+          "speech": "Vamos conversar no jardim primeiro."
+        }
+      ]
     }
   },
   "peerEvents119": {

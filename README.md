@@ -258,3 +258,8 @@ Triagem das 1.791 cenas e revisão direcionada de 209 cenas. Ver REVISAO_NARRATI
 
 ## V1.2.1 — De volta para casa
 Cadastro opcional de nomes fictícios dos pais no início do Capítulo V (também aparece ao retomar uma visita familiar em andamento sem cadastro). Na origem confidencial, há campo para o responsável pela visita. Campos vazios usam o parentesco. Os nomes são salvos no perfil e preservados ao restaurar capítulos. As seis visitas familiares foram revistas, com reencontros, diálogos distintos e menos linguagem de relatório. Nenhuma escolha, pontuação, destino ou ID foi removido ou modificado. Os diálogos já registrados no histórico não são reescritos.
+
+## V1.2.2 — Apresentações em família
+- Seis sequências de passeio divididas em perguntas, respostas e escolha do destino, preservando os efeitos originais.
+- A apresentação reconhece um compromisso único confirmado no Capítulo IV; sem compromisso, permanece a conversa com amigos.
+- 30 novas cenas, 12 cenas revisadas. Testes simulados: 108 percursos, 30 apresentações, 30 contextos de ranking/proposta e verificação de interesse sem compromisso. Safari/Render não testados.

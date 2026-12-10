@@ -145,3 +145,7 @@ Separar linguagem de interface da fala dos personagens. Uma hipótese deve ser d
 - Nomes fictícios de mãe, pai e, quando a origem exigir, responsável: personalização no início do Capítulo V; usar os nomes nos cabeçalhos de fala e preservar no save e na restauração. Não exigir informação pessoal real.
 - Uma visita familiar começa pelo reencontro e pela convivência: saudade, perguntas espontâneas, humor e gestos familiares. Ranking, contratos e divergências surgem depois, quando houver contexto, e não como leitura de uma ficha.
 - Diferenciar as seis origens inclusive nas respostas, passeios e despedidas; preservar a visita do responsável na origem confidencial.
+
+## V1.2.2 — Turnos familiares
+- Comentários dinâmicos de ranking e propostas não devem se acumular após uma pergunta sem resposta. Separar os assuntos e permitir respostas antes da próxima escolha.
+- Apresentações familiares devem reconhecer vínculos já confirmados, sem presumir reciprocidade a partir de pontos de interesse; manter uma alternativa de amizade.
