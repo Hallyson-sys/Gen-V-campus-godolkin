@@ -1,7 +1,7 @@
 window.GV_STORY = {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "1.2.5",
+    "version": "1.2.6",
     "chapter": "Prólogo + Capítulos I, II, III, IV e V",
     "start": "origem_roteador",
     "chapterId": "prologo",
@@ -82971,7 +82971,28 @@ window.GV_STORY = {
       "choices": [
         {
           "label": "Continuar",
-          "to": "c5_mothers_choice"
+          "to": "c5_mothers_choice",
+          "c5_familyFollow": "none"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_mothers_choice",
+          "c5_familyFollow": "clara"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_mothers_choice",
+          "c5_familyFollow": "luka"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_mothers_choice",
+          "c5_familyFollow": "maya"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_family_callback_otavio",
+          "c5_familyFollow": "otavio"
         }
       ],
       "stage": "REFEITÓRIO",
@@ -83077,7 +83098,28 @@ window.GV_STORY = {
       "choices": [
         {
           "label": "Continuar",
-          "to": "c5_augusto_table"
+          "to": "c5_augusto_table",
+          "c5_familyFollow": "none"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_augusto_table",
+          "c5_familyFollow": "otavio"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_family_callback_clara",
+          "c5_familyFollow": "clara"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_family_callback_luka",
+          "c5_familyFollow": "luka"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_family_callback_maya",
+          "c5_familyFollow": "maya"
         }
       ],
       "stage": "REFEITÓRIO",
@@ -86532,6 +86574,261 @@ window.GV_STORY = {
         {
           "label": "Continuar",
           "to": "c5_origin_confidencial_decision"
+        }
+      ]
+    },
+    "c5_family_callback_otavio": {
+      "stage": "REFEITÓRIO",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 12:40",
+      "people": [
+        "otavio",
+        "luka"
+      ],
+      "id": "c5_family_callback_otavio",
+      "title": "A outra versão da história",
+      "text": "Antes de guardar a pasta, a mãe de Otávio olha na sua direção.\n\nMãe de Otávio: — Ah, você é {NOME}! O Otávio me contou pelo telefone que você acompanhou umas coisas do pessoal do cinema.\n\nOtávio: — Mãe, você vai contar todas as minhas ligações também?\n\nLuka: — Agora eu quero ouvir a versão dela.",
+      "choices": [
+        {
+          "label": "Ah, então meu nome também apareceu nas ligações?",
+          "speech": "Ah, então meu nome também apareceu nas ligações?",
+          "to": "c5_family_callback_otavio_r1"
+        },
+        {
+          "label": "Espero que você tenha contado só as histórias boas.",
+          "speech": "Espero que você tenha contado só as histórias boas.",
+          "to": "c5_family_callback_otavio_r2"
+        }
+      ]
+    },
+    "c5_family_callback_otavio_r1": {
+      "stage": "REFEITÓRIO",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 12:40",
+      "people": [
+        "otavio",
+        "luka"
+      ],
+      "id": "c5_family_callback_otavio_r1",
+      "title": "A outra versão da história",
+      "text": "Otávio ri e fecha a pasta.\n\nOtávio: — Ué, você faz parte das histórias daqui. Não dava pra contar tudo sem citar o pessoal.\n\nMãe de Otávio: — E eu adoro ouvir essas histórias. Lá em casa só tem notícia de trabalho.\n\nLuka: — Se quiser, eu tenho mais umas vinte.\n\nOtávio: — Não incentiva, mãe.\n\nA mãe de Otávio abre a pasta novamente e procura um desenho antigo.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_mothers_choice"
+        }
+      ]
+    },
+    "c5_family_callback_otavio_r2": {
+      "stage": "REFEITÓRIO",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 12:40",
+      "people": [
+        "otavio",
+        "luka"
+      ],
+      "id": "c5_family_callback_otavio_r2",
+      "title": "A outra versão da história",
+      "text": "Otávio: — A edição foi muito cuidadosa. Tirei até a parte do projetor.\n\nMãe de Otávio: — Ah, mas essa você me contou!\n\nLuka dá risada.\n\nOtávio: — Tá vendo? Não dá pra confiar na equipe de divulgação.\n\nA mãe de Otávio abre a pasta novamente e procura um desenho antigo.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_mothers_choice"
+        }
+      ]
+    },
+    "c5_family_callback_clara": {
+      "stage": "PÁTIO CENTRAL",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 12:40",
+      "people": [
+        "clara"
+      ],
+      "id": "c5_family_callback_clara",
+      "title": "Notícias do campus",
+      "text": "Ao atravessar o pátio, vocês encontram Clara e sua mãe, que voltam de uma visita à mostra. Clara está carregando o programa do ensaio.\n\nMãe de Clara: — {NOME}, não é? A Clara já me falou de você pelo telefone.\n\nClara: — Mãe, pelo amor de Deus, não começa a contar minhas histórias em público.\n\nMãe de Clara: — Eu só disse que já conhecia o nome!",
+      "choices": [
+        {
+          "label": "Então meu nome também apareceu nas ligações?",
+          "speech": "Então meu nome também apareceu nas ligações?",
+          "to": "c5_family_callback_clara_r1"
+        },
+        {
+          "label": "Pelo menos não foi uma reclamação sobre o refeitório.",
+          "speech": "Pelo menos não foi uma reclamação sobre o refeitório.",
+          "to": "c5_family_callback_clara_r2"
+        }
+      ]
+    },
+    "c5_family_callback_clara_r1": {
+      "stage": "PÁTIO CENTRAL",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 12:40",
+      "people": [
+        "clara"
+      ],
+      "id": "c5_family_callback_clara_r1",
+      "title": "Notícias do campus",
+      "text": "Clara ergue uma sobrancelha.\n\nClara: — Apareceu. Não confunda isso com uma crítica favorável ao campus inteiro.\n\nMãe de Clara: — Pelo menos dessa vez ela não passou a ligação reclamando da cantina.\n\nClara: — Ainda dá tempo, mãe.\n\nA mãe de Clara consulta o programa. As duas seguem para a próxima apresentação, e você volta em direção ao refeitório.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_augusto_table"
+        }
+      ]
+    },
+    "c5_family_callback_clara_r2": {
+      "stage": "PÁTIO CENTRAL",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 12:40",
+      "people": [
+        "clara"
+      ],
+      "id": "c5_family_callback_clara_r2",
+      "title": "Notícias do campus",
+      "text": "Clara: — Não garanto nada. O cardápio de terça continua sendo um crime contra a gastronomia.\n\nMãe de Clara: — Desde pequena ela faz uma resenha de tudo que come.\n\nClara ri.\n\nClara: — Tá, essa eu não tenho como negar.\n\nA mãe de Clara consulta o programa. As duas seguem para a próxima apresentação, e você volta em direção ao refeitório.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_augusto_table"
+        }
+      ]
+    },
+    "c5_family_callback_luka": {
+      "stage": "PÁTIO CENTRAL",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 12:40",
+      "people": [
+        "luka"
+      ],
+      "id": "c5_family_callback_luka",
+      "title": "O placar das histórias",
+      "text": "Um dos familiares de Luka volta da quadra com uma programação dobrada. Luka aponta para os horários da arena.\n\nFamiliar de Luka: — Ah, {NOME}! Ouvi esse nome pelo telefone. O Luka vive contando as histórias da turma.\n\nLuka: — Só as importantes, tá? Não precisa abrir meu arquivo inteiro.",
+      "choices": [
+        {
+          "label": "Então eu também apareci nas histórias por telefone?",
+          "speech": "Então eu também apareci nas histórias por telefone?",
+          "to": "c5_family_callback_luka_r1"
+        },
+        {
+          "label": "Aposto que em todas as histórias você ganhou alguma coisa.",
+          "speech": "Aposto que em todas as histórias você ganhou alguma coisa.",
+          "to": "c5_family_callback_luka_r2"
+        }
+      ]
+    },
+    "c5_family_callback_luka_r1": {
+      "stage": "PÁTIO CENTRAL",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 12:40",
+      "people": [
+        "luka"
+      ],
+      "id": "c5_family_callback_luka_r1",
+      "title": "O placar das histórias",
+      "text": "Luka: — Claro. Não tinha como contar as histórias da turma sem falar de quem tava lá.\n\nFamiliar de Luka: — E sempre vem um placar junto.\n\nLuka ri.\n\nLuka: — Informação importante. Sem placar ninguém sabe quem ganhou.\n\nO familiar de Luka consulta o horário da arena e os dois seguem para a visita. Você retorna ao refeitório.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_augusto_table"
+        }
+      ]
+    },
+    "c5_family_callback_luka_r2": {
+      "stage": "PÁTIO CENTRAL",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 12:40",
+      "people": [
+        "luka"
+      ],
+      "id": "c5_family_callback_luka_r2",
+      "title": "O placar das histórias",
+      "text": "Luka: — Que acusação gravíssima.\n\nFamiliar de Luka: — Ele até contou o resultado de um jogo de perguntas.\n\nLuka: — Aquele merecia uma revanche. Isso ainda não acabou.\n\nO familiar de Luka consulta o horário da arena e os dois seguem para a visita. Você retorna ao refeitório.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_augusto_table"
+        }
+      ]
+    },
+    "c5_family_callback_maya": {
+      "stage": "PÁTIO CENTRAL",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 12:40",
+      "people": [
+        "maya"
+      ],
+      "id": "c5_family_callback_maya",
+      "title": "Entre uma ligação e outra",
+      "text": "Maya termina de mostrar a biblioteca à pessoa que veio visitá-la. Ao se aproximar da mesa, o familiar reconhece você.\n\nFamiliar de Maya: — {NOME}, né? A Maya já comentou de você numa ligação. Contou umas histórias das aulas e da turma.\n\nMaya: — Eu devia ter avisado que não precisava repetir o capítulo inteiro aqui.",
+      "choices": [
+        {
+          "label": "Então meu nome também apareceu nas suas ligações?",
+          "speech": "Então meu nome também apareceu nas suas ligações?",
+          "to": "c5_family_callback_maya_r1"
+        },
+        {
+          "label": "Só espero que não tenha contado todas as nossas discussões.",
+          "speech": "Só espero que não tenha contado todas as nossas discussões.",
+          "to": "c5_family_callback_maya_r2"
+        }
+      ]
+    },
+    "c5_family_callback_maya_r1": {
+      "stage": "PÁTIO CENTRAL",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 12:40",
+      "people": [
+        "maya"
+      ],
+      "id": "c5_family_callback_maya_r1",
+      "title": "Entre uma ligação e outra",
+      "text": "Maya ri e ajeita o marcador dentro do livro.\n\nMaya: — Apareceu. Eu não escrevi uma lista de personagens, mas contei como as coisas estavam por aqui.\n\nFamiliar de Maya: — Foi bom ouvir que você tem companhia.\n\nMaya: — Foi bom contar também.\n\nO familiar de Maya pergunta onde fica a exposição. Maya indica o caminho e vocês se despedem antes de você retornar ao refeitório.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_augusto_table"
+        }
+      ]
+    },
+    "c5_family_callback_maya_r2": {
+      "stage": "PÁTIO CENTRAL",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 12:40",
+      "people": [
+        "maya"
+      ],
+      "id": "c5_family_callback_maya_r2",
+      "title": "Entre uma ligação e outra",
+      "text": "Maya: — Se eu tivesse contado todas, a ligação duraria até amanhã.\n\nFamiliar de Maya: — Ela sempre foi assim com histórias. Começa por uma e lembra de outras três.\n\nMaya: — Isso se chama contexto.\n\nO familiar de Maya pergunta onde fica a exposição. Maya indica o caminho e vocês se despedem antes de você retornar ao refeitório.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_augusto_table"
         }
       ]
     }

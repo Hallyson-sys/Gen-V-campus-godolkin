@@ -274,3 +274,7 @@ Validação: 30 combinações de origem/vínculo e continuidade até a decisão 
 
 ## V1.2.5 — Histórias por telefone
 A apresentação familiar possui um breve desdobramento social com o personagem de vínculo confirmado e um amigo, com duas respostas distintas por personagem. Os seis caminhos de origem voltam à decisão familiar original. Sem ganhos ou mudanças de estado do relacionamento.
+
+## V1.2.6 — Notícias de casa
+As visitas dos familiares de Clara, Luka, Maya e Otávio retomam as ligações da universidade em quatro conversas sociais exclusivas para o vínculo confirmado no Capítulo IV. Duas respostas por personagem, sem alteração de pontos ou de estado do vínculo. Os visitantes de Maya e Luka continuam sem parentesco específico estabelecido.
+Validação V1.2.6: 108 percursos direcionados (seis origens, dois pontos de entrada, quatro vínculos, ausência de compromisso, amizade e estado ambíguo), incluindo as duas respostas. Sintaxe e integridade do pacote verificadas; Safari/Render ainda não testados.

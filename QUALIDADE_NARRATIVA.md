@@ -157,3 +157,6 @@ Separar linguagem de interface da fala dos personagens. Uma hipótese deve ser d
 
 ## V1.2.5 — Continuidade das apresentações
 - Retomar acontecimentos recentes com diálogos específicos da personalidade e interesses de cada estudante; permitir uma resposta antes de mudar de assunto. Não inventar visitas à casa durante a estadia na universidade.
+
+## V1.2.6 — Continuidade recíproca das visitas
+- Retomar as notícias compartilhadas por telefone também pelos familiares dos NPCs. Dar espaço para resposta do personagem jogável e humor específico do interlocutor. Não inventar parentesco de visitantes ainda não identificado. Preservar o vínculo e a alternativa de amizade.
