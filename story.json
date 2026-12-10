@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "1.1.6",
+    "version": "1.1.7",
     "chapter": "Prólogo + Capítulos I, II, III e IV",
     "start": "origem_roteador",
     "chapterId": "prologo",
@@ -63776,33 +63776,24 @@
     },
     "c4_relationship_review": {
       "id": "c4_relationship_review",
-      "title": "Estado dos vínculos",
-      "text": "Os encontros realizados nesta semana podem ser registrados como interesse em desenvolvimento, amizade ou compromisso mútuo quando houver reciprocidade narrativa e histórico suficiente. Esta etapa é opcional e não altera automaticamente nenhum relacionamento.",
-      "people": [],
+      "title": "Uma conversa entre amigos",
+      "text": "Entre uma apresentação e outra, Matteo encontra você perto da mesa de água. Ele olha para Zoe, que está conversando com Maya sobre as fotografias da gala.\n\nMatteo: — Quando comecei a sair com a Zoe, eu achava que a gente precisava gostar de todas as mesmas coisas. Demorei pra entender que não é bem assim. Ela tem os projetos dela, eu tenho os meus.\n\nEle aponta para a exposição no outro lado do salão.\n\nMatteo: — Hoje eu queria ficar conversando com os patrocinadores. Ela queria olhar as fotos. No fim, a gente conseguiu fazer um pouco dos dois.\n\nMatteo encosta o copo na mesa.\n\nMatteo: — E você? Tá gostando do pessoal daqui? Fez bastante amizade desde que chegou.",
+      "people": [
+        "matteo"
+      ],
       "choices": [
         {
-          "label": "Consultar vínculo de Clara",
-          "to": "c4_rel_clara",
-          "c4_relOffer": "clara"
+          "label": "Tô gostando de conhecer o pessoal.",
+          "to": "c4_relationship_choices",
+          "speech": "Tô gostando de conhecer o pessoal."
         },
         {
-          "label": "Consultar vínculo de Luka",
-          "to": "c4_rel_luka",
-          "c4_relOffer": "luka"
-        },
-        {
-          "label": "Consultar vínculo de Maya",
-          "to": "c4_rel_maya",
-          "c4_relOffer": "maya"
-        },
-        {
-          "label": "Consultar vínculo de Otávio",
-          "to": "c4_rel_otavio",
-          "c4_relOffer": "otavio"
-        },
-        {
-          "label": "Manter os vínculos como estão",
-          "to": "c4_gala_close"
+          "label": "Prefiro aproveitar a noite sem pensar nisso.",
+          "to": "c4_relationship_pass",
+          "speech": "Prefiro aproveitar a noite sem pensar nisso.",
+          "legacyLabels": [
+            "Manter os vínculos como estão"
+          ]
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -63813,14 +63804,14 @@
     },
     "c4_rel_clara": {
       "id": "c4_rel_clara",
-      "title": "Registro de vínculo · Clara",
-      "text": "O Diário reúne as escolhas anteriores, o interesse registrado e a disposição do personagem para continuar construindo o vínculo. A definição depende de reciprocidade; as escolhas de amizade permanecem válidas.",
+      "title": "Ao lado do palco",
+      "text": "Clara termina de conversar com Kieran sobre o repertório da banda. Os músicos começam a recolher os instrumentos.\n\nClara: — Finalmente uma música que não ouvi em comercial. Vou pedir o nome da banda pro Kieran.\n\nA programação da gala se aproxima do fim.",
       "people": [
         "clara"
       ],
       "choices": [
         {
-          "label": "Registrar compromisso afetivo mútuo",
+          "label": "Confirmar compromisso mútuo",
           "to": "c4_rel_clara_yes",
           "c4_relationship": "clara",
           "effects": {
@@ -63828,16 +63819,25 @@
               "c4_relationship_clara": "compromisso"
             }
           },
-          "important": true
+          "important": true,
+          "legacyLabels": [
+            "Registrar compromisso afetivo mútuo"
+          ]
         },
         {
-          "label": "Manter interesse em desenvolvimento",
-          "to": "c4_rel_clara_later"
+          "label": "Continuar conhecendo Clara",
+          "to": "c4_rel_clara_later",
+          "legacyLabels": [
+            "Manter interesse em desenvolvimento"
+          ]
         },
         {
-          "label": "Manter amizade",
+          "label": "Priorizar a amizade",
           "to": "c4_rel_clara_friend",
-          "c4_friend": "clara"
+          "c4_friend": "clara",
+          "legacyLabels": [
+            "Manter amizade"
+          ]
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -63848,15 +63848,18 @@
     },
     "c4_rel_clara_yes": {
       "id": "c4_rel_clara_yes",
-      "title": "Vínculo atualizado",
-      "text": "O registro passa a indicar um compromisso afetivo consensual entre os personagens. A história continuará respeitando os interesses individuais e as escolhas de ambos.",
+      "title": "Uma nova etapa",
+      "text": "O vínculo de Clara e de {NOME} entra numa nova etapa, construída a partir da convivência, das conversas sobre música e do interesse mútuo. A relação não resolve suas diferenças de opinião nem altera os projetos pessoais de Clara.",
       "people": [
         "clara"
       ],
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c4_gala_close"
+          "label": "Voltar à gala",
+          "to": "c4_gala_close",
+          "legacyLabels": [
+            "Continuar"
+          ]
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -63867,15 +63870,18 @@
     },
     "c4_rel_clara_later": {
       "id": "c4_rel_clara_later",
-      "title": "Vínculo em desenvolvimento",
-      "text": "O registro permanece aberto, sem compromisso definido. A continuidade dependerá dos próximos acontecimentos.",
+      "title": "Cada coisa a seu tempo",
+      "text": "Clara prefere não apressar a definição do vínculo. A convivência e os interesses musicais compartilhados continuam sendo importantes.",
       "people": [
         "clara"
       ],
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c4_gala_close"
+          "label": "Voltar à gala",
+          "to": "c4_gala_close",
+          "legacyLabels": [
+            "Continuar"
+          ]
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -63886,15 +63892,18 @@
     },
     "c4_rel_clara_friend": {
       "id": "c4_rel_clara_friend",
-      "title": "Amizade",
-      "text": "O Diário registra a preferência por amizade. As atividades e os vínculos construídos continuam disponíveis.",
+      "title": "Uma amizade que continua",
+      "text": "A amizade permanece como o caminho escolhido. Clara continua envolvida nos projetos musicais e na convivência do grupo.",
       "people": [
         "clara"
       ],
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c4_gala_close"
+          "label": "Voltar à gala",
+          "to": "c4_gala_close",
+          "legacyLabels": [
+            "Continuar"
+          ]
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -63905,14 +63914,14 @@
     },
     "c4_rel_luka": {
       "id": "c4_rel_luka",
-      "title": "Registro de vínculo · Luka",
-      "text": "O Diário reúne as escolhas anteriores, o interesse registrado e a disposição do personagem para continuar construindo o vínculo. A definição depende de reciprocidade; as escolhas de amizade permanecem válidas.",
+      "title": "Depois do jogo",
+      "text": "Luka e Enzo devolvem os cartões de perguntas sobre cinema à mesa da organização. A última rodada acabou e os estudantes dispersam pelo salão.\n\nLuka: — O Enzo guardou o cartão mais difícil. Quero ver se alguém acerta aquela pergunta amanhã.\n\nA programação da gala se aproxima do fim.",
       "people": [
         "luka"
       ],
       "choices": [
         {
-          "label": "Registrar compromisso afetivo mútuo",
+          "label": "Confirmar compromisso mútuo",
           "to": "c4_rel_luka_yes",
           "c4_relationship": "luka",
           "effects": {
@@ -63920,16 +63929,25 @@
               "c4_relationship_luka": "compromisso"
             }
           },
-          "important": true
+          "important": true,
+          "legacyLabels": [
+            "Registrar compromisso afetivo mútuo"
+          ]
         },
         {
-          "label": "Manter interesse em desenvolvimento",
-          "to": "c4_rel_luka_later"
+          "label": "Continuar conhecendo Luka",
+          "to": "c4_rel_luka_later",
+          "legacyLabels": [
+            "Manter interesse em desenvolvimento"
+          ]
         },
         {
-          "label": "Manter amizade",
+          "label": "Priorizar a amizade",
           "to": "c4_rel_luka_friend",
-          "c4_friend": "luka"
+          "c4_friend": "luka",
+          "legacyLabels": [
+            "Manter amizade"
+          ]
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -63940,15 +63958,18 @@
     },
     "c4_rel_luka_yes": {
       "id": "c4_rel_luka_yes",
-      "title": "Vínculo atualizado",
-      "text": "O registro passa a indicar um compromisso afetivo consensual entre os personagens. A história continuará respeitando os interesses individuais e as escolhas de ambos.",
+      "title": "Uma nova etapa",
+      "text": "Luka e {NOME} estabelecem um compromisso mútuo, depois das experiências compartilhadas no campus. As diferenças de opinião e a competitividade de Luka continuam fazendo parte de sua história.",
       "people": [
         "luka"
       ],
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c4_gala_close"
+          "label": "Voltar à gala",
+          "to": "c4_gala_close",
+          "legacyLabels": [
+            "Continuar"
+          ]
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -63959,15 +63980,18 @@
     },
     "c4_rel_luka_later": {
       "id": "c4_rel_luka_later",
-      "title": "Vínculo em desenvolvimento",
-      "text": "O registro permanece aberto, sem compromisso definido. A continuidade dependerá dos próximos acontecimentos.",
+      "title": "Cada coisa a seu tempo",
+      "text": "Luka ainda não definiu o vínculo. As conversas sobre cinema e os encontros com o grupo podem continuar sem compromisso.",
       "people": [
         "luka"
       ],
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c4_gala_close"
+          "label": "Voltar à gala",
+          "to": "c4_gala_close",
+          "legacyLabels": [
+            "Continuar"
+          ]
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -63978,15 +64002,18 @@
     },
     "c4_rel_luka_friend": {
       "id": "c4_rel_luka_friend",
-      "title": "Amizade",
-      "text": "O Diário registra a preferência por amizade. As atividades e os vínculos construídos continuam disponíveis.",
+      "title": "Uma amizade que continua",
+      "text": "A amizade permanece como o caminho escolhido. Luka continua participando das atividades recreativas e da investigação.",
       "people": [
         "luka"
       ],
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c4_gala_close"
+          "label": "Voltar à gala",
+          "to": "c4_gala_close",
+          "legacyLabels": [
+            "Continuar"
+          ]
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -63997,14 +64024,14 @@
     },
     "c4_rel_maya": {
       "id": "c4_rel_maya",
-      "title": "Registro de vínculo · Maya",
-      "text": "O Diário reúne as escolhas anteriores, o interesse registrado e a disposição do personagem para continuar construindo o vínculo. A definição depende de reciprocidade; as escolhas de amizade permanecem válidas.",
+      "title": "Entre as ilustrações",
+      "text": "Maya devolve a Mila os cartões dos autores da exposição. As duas comentam a organização do próximo encontro literário antes de se despedirem.\n\nMaya: — Gostei da exposição. A Mila teve a ideia de reunir os desenhos num catálogo.\n\nA programação da gala se aproxima do fim.",
       "people": [
         "maya"
       ],
       "choices": [
         {
-          "label": "Registrar compromisso afetivo mútuo",
+          "label": "Confirmar compromisso mútuo",
           "to": "c4_rel_maya_yes",
           "c4_relationship": "maya",
           "effects": {
@@ -64012,16 +64039,25 @@
               "c4_relationship_maya": "compromisso"
             }
           },
-          "important": true
+          "important": true,
+          "legacyLabels": [
+            "Registrar compromisso afetivo mútuo"
+          ]
         },
         {
-          "label": "Manter interesse em desenvolvimento",
-          "to": "c4_rel_maya_later"
+          "label": "Continuar conhecendo Maya",
+          "to": "c4_rel_maya_later",
+          "legacyLabels": [
+            "Manter interesse em desenvolvimento"
+          ]
         },
         {
-          "label": "Manter amizade",
+          "label": "Priorizar a amizade",
           "to": "c4_rel_maya_friend",
-          "c4_friend": "maya"
+          "c4_friend": "maya",
+          "legacyLabels": [
+            "Manter amizade"
+          ]
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -64032,15 +64068,18 @@
     },
     "c4_rel_maya_yes": {
       "id": "c4_rel_maya_yes",
-      "title": "Vínculo atualizado",
-      "text": "O registro passa a indicar um compromisso afetivo consensual entre os personagens. A história continuará respeitando os interesses individuais e as escolhas de ambos.",
+      "title": "Uma nova etapa",
+      "text": "Maya e {NOME} estabelecem um compromisso mútuo, preservando a liberdade de seguir os próprios interesses. A literatura, a confiança e as escolhas pessoais continuam sendo parte importante dessa trajetória.",
       "people": [
         "maya"
       ],
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c4_gala_close"
+          "label": "Voltar à gala",
+          "to": "c4_gala_close",
+          "legacyLabels": [
+            "Continuar"
+          ]
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -64051,15 +64090,18 @@
     },
     "c4_rel_maya_later": {
       "id": "c4_rel_maya_later",
-      "title": "Vínculo em desenvolvimento",
-      "text": "O registro permanece aberto, sem compromisso definido. A continuidade dependerá dos próximos acontecimentos.",
+      "title": "Cada coisa a seu tempo",
+      "text": "O vínculo permanece indefinido. Maya continua dedicada à escrita e às próprias questões acadêmicas, sem precisar tomar uma decisão agora.",
       "people": [
         "maya"
       ],
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c4_gala_close"
+          "label": "Voltar à gala",
+          "to": "c4_gala_close",
+          "legacyLabels": [
+            "Continuar"
+          ]
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -64070,15 +64112,18 @@
     },
     "c4_rel_maya_friend": {
       "id": "c4_rel_maya_friend",
-      "title": "Amizade",
-      "text": "O Diário registra a preferência por amizade. As atividades e os vínculos construídos continuam disponíveis.",
+      "title": "Uma amizade que continua",
+      "text": "A amizade permanece como o caminho escolhido. As trocas de ideias sobre literatura e a convivência continuam.",
       "people": [
         "maya"
       ],
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c4_gala_close"
+          "label": "Voltar à gala",
+          "to": "c4_gala_close",
+          "legacyLabels": [
+            "Continuar"
+          ]
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -64089,14 +64134,14 @@
     },
     "c4_rel_otavio": {
       "id": "c4_rel_otavio",
-      "title": "Registro de vínculo · Otávio",
-      "text": "O Diário reúne as escolhas anteriores, o interesse registrado e a disposição do personagem para continuar construindo o vínculo. A definição depende de reciprocidade; as escolhas de amizade permanecem válidas.",
+      "title": "A última projeção",
+      "text": "Otávio e Marcus conferem os nomes dos estudantes responsáveis pelo vídeo artístico. Marcus devolve a programação à equipe do salão e segue para a saída.\n\nOtávio: — O pessoal do segundo ano fez aquele vídeo sem depender da equipe da Vought. Quero conhecer o próximo projeto deles.\n\nA programação da gala se aproxima do fim.",
       "people": [
         "otavio"
       ],
       "choices": [
         {
-          "label": "Registrar compromisso afetivo mútuo",
+          "label": "Confirmar compromisso mútuo",
           "to": "c4_rel_otavio_yes",
           "c4_relationship": "otavio",
           "effects": {
@@ -64104,16 +64149,25 @@
               "c4_relationship_otavio": "compromisso"
             }
           },
-          "important": true
+          "important": true,
+          "legacyLabels": [
+            "Registrar compromisso afetivo mútuo"
+          ]
         },
         {
-          "label": "Manter interesse em desenvolvimento",
-          "to": "c4_rel_otavio_later"
+          "label": "Continuar conhecendo Otávio",
+          "to": "c4_rel_otavio_later",
+          "legacyLabels": [
+            "Manter interesse em desenvolvimento"
+          ]
         },
         {
-          "label": "Manter amizade",
+          "label": "Priorizar a amizade",
           "to": "c4_rel_otavio_friend",
-          "c4_friend": "otavio"
+          "c4_friend": "otavio",
+          "legacyLabels": [
+            "Manter amizade"
+          ]
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -64124,15 +64178,18 @@
     },
     "c4_rel_otavio_yes": {
       "id": "c4_rel_otavio_yes",
-      "title": "Vínculo atualizado",
-      "text": "O registro passa a indicar um compromisso afetivo consensual entre os personagens. A história continuará respeitando os interesses individuais e as escolhas de ambos.",
+      "title": "Uma nova etapa",
+      "text": "Otávio e {NOME} estabelecem um compromisso mútuo. Os interesses cinematográficos, o apoio aos projetos pessoais e o respeito pela rotina de ambos continuam fazendo parte dessa trajetória.",
       "people": [
         "otavio"
       ],
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c4_gala_close"
+          "label": "Voltar à gala",
+          "to": "c4_gala_close",
+          "legacyLabels": [
+            "Continuar"
+          ]
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -64143,15 +64200,18 @@
     },
     "c4_rel_otavio_later": {
       "id": "c4_rel_otavio_later",
-      "title": "Vínculo em desenvolvimento",
-      "text": "O registro permanece aberto, sem compromisso definido. A continuidade dependerá dos próximos acontecimentos.",
+      "title": "Cada coisa a seu tempo",
+      "text": "O interesse permanece em desenvolvimento, sem compromisso definido. Os projetos de cinema e a convivência continuam disponíveis nos próximos capítulos.",
       "people": [
         "otavio"
       ],
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c4_gala_close"
+          "label": "Voltar à gala",
+          "to": "c4_gala_close",
+          "legacyLabels": [
+            "Continuar"
+          ]
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -64162,15 +64222,18 @@
     },
     "c4_rel_otavio_friend": {
       "id": "c4_rel_otavio_friend",
-      "title": "Amizade",
-      "text": "O Diário registra a preferência por amizade. As atividades e os vínculos construídos continuam disponíveis.",
+      "title": "Uma amizade que continua",
+      "text": "A amizade permanece como o caminho escolhido. Otávio continua desenvolvendo seus projetos audiovisuais e participando da vida do grupo.",
       "people": [
         "otavio"
       ],
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c4_gala_close"
+          "label": "Voltar à gala",
+          "to": "c4_gala_close",
+          "legacyLabels": [
+            "Continuar"
+          ]
         }
       ],
       "stage": "SALÃO PRINCIPAL",
@@ -65360,6 +65423,77 @@
       "stage": "ÁREA DE CONVIVÊNCIA",
       "time": "S5 · Qui · 18:35",
       "place": "single",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_relationship_choices": {
+      "id": "c4_relationship_choices",
+      "title": "Alguém em especial?",
+      "text": "Matteo acompanha o movimento do salão.\n\nMatteo: — E tem alguém de quem você gosta de um jeito diferente? Não precisa contar se não quiser.\n\nEle ajeita a pulseira do evento.\n\nMatteo: — Uma coisa que aprendi com a Zoe é que conversa franca vale mais que ficar tentando adivinhar o que a outra pessoa pensa. Se houver interesse dos dois, vocês podem conversar sobre o futuro com calma.\n\nA banda anuncia a próxima música. Matteo deixa a pergunta em aberto.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Indicar interesse em Clara",
+          "to": "c4_rel_clara",
+          "c4_relOffer": "clara",
+          "legacyLabels": [
+            "Consultar vínculo de Clara"
+          ]
+        },
+        {
+          "label": "Indicar interesse em Luka",
+          "to": "c4_rel_luka",
+          "c4_relOffer": "luka",
+          "legacyLabels": [
+            "Consultar vínculo de Luka"
+          ]
+        },
+        {
+          "label": "Indicar interesse em Maya",
+          "to": "c4_rel_maya",
+          "c4_relOffer": "maya",
+          "legacyLabels": [
+            "Consultar vínculo de Maya"
+          ]
+        },
+        {
+          "label": "Indicar interesse em Otávio",
+          "to": "c4_rel_otavio",
+          "c4_relOffer": "otavio",
+          "legacyLabels": [
+            "Consultar vínculo de Otávio"
+          ]
+        },
+        {
+          "label": "Deixar esse assunto para outro dia.",
+          "to": "c4_relationship_pass",
+          "speech": "Vou deixar esse assunto pra outro dia."
+        }
+      ],
+      "stage": "SALÃO PRINCIPAL",
+      "time": "S6 · Sex · 22:00",
+      "place": "patio",
+      "chapterId": "cap4",
+      "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c4_relationship_pass": {
+      "id": "c4_relationship_pass",
+      "title": "Sem pressa",
+      "text": "Matteo: — Tranquilo. Não tem prazo pra isso, né?\n\nZoe chama Matteo de perto da exposição. Ele pega o copo e se despede.\n\nMatteo: — Vou lá ver as fotos com ela. A gente se encontra na saída.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Voltar à gala",
+          "to": "c4_gala_close"
+        }
+      ],
+      "stage": "SALÃO PRINCIPAL",
+      "time": "S6 · Sex · 22:00",
+      "place": "patio",
       "chapterId": "cap4",
       "chapterTitle": "Capítulo IV — A imagem perfeita"
     }

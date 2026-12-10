@@ -225,3 +225,11 @@ Após a cena do quarto vazio de Beatriz, conversa inédita com Zoe na área comu
 
 ## V1.1.6 — Opiniões em choque
 Discussão de Zoe e Clara durante o vídeo da gala, com Matteo e Luka defendendo suas perspectivas e Maya e Otávio tentando conter a discussão. Respostas públicas e encaminhamento do relatório com falas próprias. A tensão permanece no encerramento. Nenhuma alteração em escolhas, efeitos, IDs ou pontuações.
+
+
+## V1.1.7 — Uma conversa entre amigos
+- Substitui a tela de registro de vínculo por uma conversa com Matteo sobre Zoe e a convivência.
+- Seleção de personagens disponíveis com pelo menos 1 ponto de Romance; a confirmação mantém os requisitos anteriores de reciprocidade, compromisso realizado, confiança, afinidade e interesse.
+- Duas cenas novas; dezessete cenas existentes revisadas. Mantém os IDs, os efeitos e o retorno à gala. Sem cenas imersivas de intimidade.
+
+Validação direcionada: 45 percursos simulados, abrangendo 16 combinações da lista de interesses, seis estados por personagem, quatro saves já confirmados e a saída sem seleção. 1.791 cenas; 17 revisadas, duas novas. Não houve teste no Safari/Render.

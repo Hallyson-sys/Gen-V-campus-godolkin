@@ -113,3 +113,7 @@ Após cenas de NPCs sozinhos, considerar conversas contextualizadas com o jogado
 
 ### Conflitos entre amigos (V1.1.6)
 Discordâncias entre NPCs devem possuir motivos reconhecíveis, falas individuais e reações dos demais presentes. Uma interrupção ou mudança de assunto não equivale a reconciliação. Preservar a continuidade do conflito em cenas seguintes sem transformar todos os participantes em antagonistas.
+
+
+### V1.1.7 — Definição de vínculos
+Contextualizar a decisão com uma conversa de amizade, separar interesse de reciprocidade e preservar caminhos de amizade e adiamento. Apresentar mudanças afetivas como desfechos narrativos não imersivos, sem trocar pontos ou consentimento por recompensas automáticas.
