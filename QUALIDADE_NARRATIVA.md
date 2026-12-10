@@ -149,3 +149,11 @@ Separar linguagem de interface da fala dos personagens. Uma hipótese deve ser d
 ## V1.2.2 — Turnos familiares
 - Comentários dinâmicos de ranking e propostas não devem se acumular após uma pergunta sem resposta. Separar os assuntos e permitir respostas antes da próxima escolha.
 - Apresentações familiares devem reconhecer vínculos já confirmados, sem presumir reciprocidade a partir de pontos de interesse; manter uma alternativa de amizade.
+
+## V1.2.3 — Apresentações em diálogo
+- Mostrar a apresentação na própria fala do personagem jogável (bloco VOCÊ), seguida de respostas dos presentes. Não narrar que uma fala inclui uma referência ou que um vínculo foi reconhecido. Usar gestos observáveis em vez de explicar o significado da reação. Aplicar às quatro variantes de compromisso e à alternativa de amizade.
+
+- Continuidade temporal: desde a chegada a Godolkin até a Semana das Famílias, não presumir visitas à casa; referências a conversas familiares nesse intervalo devem respeitar o contato por telefone.
+
+## V1.2.5 — Continuidade das apresentações
+- Retomar acontecimentos recentes com diálogos específicos da personalidade e interesses de cada estudante; permitir uma resposta antes de mudar de assunto. Não inventar visitas à casa durante a estadia na universidade.

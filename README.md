@@ -263,3 +263,14 @@ Cadastro opcional de nomes fictícios dos pais no início do Capítulo V (també
 - Seis sequências de passeio divididas em perguntas, respostas e escolha do destino, preservando os efeitos originais.
 - A apresentação reconhece um compromisso único confirmado no Capítulo IV; sem compromisso, permanece a conversa com amigos.
 - 30 novas cenas, 12 cenas revisadas. Testes simulados: 108 percursos, 30 apresentações, 30 contextos de ranking/proposta e verificação de interesse sem compromisso. Safari/Render não testados.
+
+## V1.2.3 — Prazer em conhecer
+As seis cenas de apresentação familiar agora exibem uma fala real do jogador e respostas específicas nas quatro variantes de compromisso ou amizade. Nenhum efeito, destino ou identificador alterado.
+Validação: 30 combinações de origem/vínculo e continuidade até a decisão familiar; interesse sem compromisso; sintaxe JavaScript e preservação do grafo. Safari/Render não testados.
+
+
+## V1.2.4 — Continuidade da visita familiar
+- A apresentação de Otávio menciona a conversa por telefone com a família, não uma visita à casa durante o semestre. Nenhuma escolha ou pontuação alterada.
+
+## V1.2.5 — Histórias por telefone
+A apresentação familiar possui um breve desdobramento social com o personagem de vínculo confirmado e um amigo, com duas respostas distintas por personagem. Os seis caminhos de origem voltam à decisão familiar original. Sem ganhos ou mudanças de estado do relacionamento.

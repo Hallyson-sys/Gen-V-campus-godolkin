@@ -1,7 +1,7 @@
 window.GV_STORY = {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "1.2.2",
+    "version": "1.2.5",
     "chapter": "Prólogo + Capítulos I, II, III, IV e V",
     "start": "origem_roteador",
     "chapterId": "prologo",
@@ -67796,7 +67796,28 @@ window.GV_STORY = {
       "choices": [
         {
           "label": "Continuar",
-          "to": "c5_origin_influente_decision"
+          "to": "c5_origin_influente_decision",
+          "c5_familyFollow": "none"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_influente_phone_clara",
+          "c5_familyFollow": "clara"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_influente_phone_luka",
+          "c5_familyFollow": "luka"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_influente_phone_maya",
+          "c5_familyFollow": "maya"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_influente_phone_otavio",
+          "c5_familyFollow": "otavio"
         }
       ],
       "stage": "BIBLIOTECA",
@@ -67974,7 +67995,28 @@ window.GV_STORY = {
       "choices": [
         {
           "label": "Continuar",
-          "to": "c5_origin_comum_decision"
+          "to": "c5_origin_comum_decision",
+          "c5_familyFollow": "none"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_comum_phone_clara",
+          "c5_familyFollow": "clara"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_comum_phone_luka",
+          "c5_familyFollow": "luka"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_comum_phone_maya",
+          "c5_familyFollow": "maya"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_comum_phone_otavio",
+          "c5_familyFollow": "otavio"
         }
       ],
       "stage": "BIBLIOTECA",
@@ -68152,7 +68194,28 @@ window.GV_STORY = {
       "choices": [
         {
           "label": "Continuar",
-          "to": "c5_origin_legado_decision"
+          "to": "c5_origin_legado_decision",
+          "c5_familyFollow": "none"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_legado_phone_clara",
+          "c5_familyFollow": "clara"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_legado_phone_luka",
+          "c5_familyFollow": "luka"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_legado_phone_maya",
+          "c5_familyFollow": "maya"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_legado_phone_otavio",
+          "c5_familyFollow": "otavio"
         }
       ],
       "stage": "BIBLIOTECA",
@@ -68330,7 +68393,28 @@ window.GV_STORY = {
       "choices": [
         {
           "label": "Continuar",
-          "to": "c5_origin_estrela_decision"
+          "to": "c5_origin_estrela_decision",
+          "c5_familyFollow": "none"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_estrela_phone_clara",
+          "c5_familyFollow": "clara"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_estrela_phone_luka",
+          "c5_familyFollow": "luka"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_estrela_phone_maya",
+          "c5_familyFollow": "maya"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_estrela_phone_otavio",
+          "c5_familyFollow": "otavio"
         }
       ],
       "stage": "BIBLIOTECA",
@@ -68508,7 +68592,28 @@ window.GV_STORY = {
       "choices": [
         {
           "label": "Continuar",
-          "to": "c5_origin_anti_decision"
+          "to": "c5_origin_anti_decision",
+          "c5_familyFollow": "none"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_anti_phone_clara",
+          "c5_familyFollow": "clara"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_anti_phone_luka",
+          "c5_familyFollow": "luka"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_anti_phone_maya",
+          "c5_familyFollow": "maya"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_anti_phone_otavio",
+          "c5_familyFollow": "otavio"
         }
       ],
       "stage": "BIBLIOTECA",
@@ -68686,7 +68791,28 @@ window.GV_STORY = {
       "choices": [
         {
           "label": "Continuar",
-          "to": "c5_origin_confidencial_decision"
+          "to": "c5_origin_confidencial_decision",
+          "c5_familyFollow": "none"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_confidencial_phone_clara",
+          "c5_familyFollow": "clara"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_confidencial_phone_luka",
+          "c5_familyFollow": "luka"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_confidencial_phone_maya",
+          "c5_familyFollow": "maya"
+        },
+        {
+          "label": "Continuar",
+          "to": "c5_origin_confidencial_phone_otavio",
+          "c5_familyFollow": "otavio"
         }
       ],
       "stage": "BIBLIOTECA",
@@ -84822,6 +84948,1590 @@ window.GV_STORY = {
           "label": "Vamos conversar no jardim primeiro.",
           "to": "c5_origin_confidencial_garden",
           "speech": "Vamos conversar no jardim primeiro."
+        }
+      ]
+    },
+    "c5_origin_influente_phone_clara": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "id": "c5_origin_influente_phone_clara",
+      "title": "Histórias que chegam em casa",
+      "text": "Clara espera os visitantes se aproximarem do mural e vira o programa de ponta-cabeça. Otávio confere o horário da próxima apresentação.\n\nClara: — Então meu nome já circula nas ligações? Espero que você tenha omitido a parte em que eu reclamei do som do refeitório.\n\nOtávio: — Qual das vezes?",
+      "choices": [
+        {
+          "label": "Ah, para! Nem toda história precisa de uma trilha sonora.",
+          "speech": "Ah, para! Nem toda história precisa de uma trilha sonora.",
+          "to": "c5_origin_influente_phone_clara_r1"
+        },
+        {
+          "label": "Contei que você tem opinião sobre praticamente tudo.",
+          "speech": "Contei que você tem opinião sobre praticamente tudo.",
+          "to": "c5_origin_influente_phone_clara_r2"
+        }
+      ]
+    },
+    "c5_origin_influente_phone_clara_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "id": "c5_origin_influente_phone_clara_r1",
+      "title": "Histórias que chegam em casa",
+      "text": "Clara: — Nossa, que desperdício de uma boa história.\n\nOtávio: — Eu apoio uma versão com comentários do diretor.\n\nClara devolve o programa a Otávio.\n\nClara: — Tá, chega. Depois vocês me contam o que acharam da apresentação.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_influente_decision"
+        }
+      ]
+    },
+    "c5_origin_influente_phone_clara_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "id": "c5_origin_influente_phone_clara_r2",
+      "title": "Histórias que chegam em casa",
+      "text": "Clara: — Ótimo. Pelo menos a propaganda foi verdadeira.\n\nOtávio: — E sobre o som do refeitório ela tem razão.\n\nClara: — Finalmente alguém sensato nessa universidade.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_influente_decision"
+        }
+      ]
+    },
+    "c5_origin_influente_phone_luka": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "id": "c5_origin_influente_phone_luka",
+      "title": "Versão oficial do mapa",
+      "text": "Luka fecha o mapa pela metade enquanto os visitantes leem o mural. Maya tenta dobrar a outra ponta.\n\nLuka: — Então meu nome apareceu nas ligações? Quero saber se você contou que eu achei a sala certa antes de todo mundo.\n\nMaya: — Na segunda tentativa, né?",
+      "choices": [
+        {
+          "label": "Ah, para. Você nem acertou o prédio na primeira vez.",
+          "speech": "Ah, para. Você nem acertou o prédio na primeira vez.",
+          "to": "c5_origin_influente_phone_luka_r1"
+        },
+        {
+          "label": "Relaxa, eu preservei sua reputação de guia do campus.",
+          "speech": "Relaxa, eu preservei sua reputação de guia do campus.",
+          "to": "c5_origin_influente_phone_luka_r2"
+        }
+      ]
+    },
+    "c5_origin_influente_phone_luka_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "id": "c5_origin_influente_phone_luka_r1",
+      "title": "Versão oficial do mapa",
+      "text": "Luka: — Detalhes. O importante é que eu cheguei.\n\nMaya: — Depois de perguntar a três pessoas.\n\nLuka finalmente consegue dobrar o mapa.\n\nLuka: — Tá bom, eu mereci essa.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_influente_decision"
+        }
+      ]
+    },
+    "c5_origin_influente_phone_luka_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "id": "c5_origin_influente_phone_luka_r2",
+      "title": "Versão oficial do mapa",
+      "text": "Luka: — Excelente. Minha carreira como guia agradece.\n\nMaya aponta para a dobra errada do mapa.\n\nMaya: — O guia pode começar por aprender a fechar isso aqui.\n\nLuka: — Pronto. Agora sim.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_influente_decision"
+        }
+      ]
+    },
+    "c5_origin_influente_phone_maya": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "id": "c5_origin_influente_phone_maya",
+      "title": "Uma história fora das páginas",
+      "text": "Maya guarda o marcador no bolso enquanto os visitantes consultam o horário da exposição. Otávio se encosta no balcão.\n\nMaya: — Fiquei curiosa. O que será que chegou lá por telefone? Espero que não tenha sido aquela discussão sobre finais de livros.\n\nOtávio: — Aquela durou um almoço inteiro.",
+      "choices": [
+        {
+          "label": "Ah, para! Pelo menos ninguém saiu contando o final.",
+          "speech": "Ah, para! Pelo menos ninguém saiu contando o final.",
+          "to": "c5_origin_influente_phone_maya_r1"
+        },
+        {
+          "label": "Contei que você sempre tem uma recomendação de leitura.",
+          "speech": "Contei que você sempre tem uma recomendação de leitura.",
+          "to": "c5_origin_influente_phone_maya_r2"
+        }
+      ]
+    },
+    "c5_origin_influente_phone_maya_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "id": "c5_origin_influente_phone_maya_r1",
+      "title": "Uma história fora das páginas",
+      "text": "Maya: — Isso é o mínimo que eu espero dos meus amigos.\n\nOtávio: — Eu só perguntei se tinha adaptação.\n\nMaya ri e aponta para o horário da exposição.\n\nMaya: — Olha, ainda dá tempo de mostrar os textos pra eles.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_influente_decision"
+        }
+      ]
+    },
+    "c5_origin_influente_phone_maya_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "id": "c5_origin_influente_phone_maya_r2",
+      "title": "Uma história fora das páginas",
+      "text": "Maya: — Ah, isso eu assumo. Tenho umas três na bolsa agora.\n\nOtávio: — Três? Semana passada eram cinco.\n\nMaya: — Duas eu finalmente terminei.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_influente_decision"
+        }
+      ]
+    },
+    "c5_origin_influente_phone_otavio": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "otavio",
+        "maya"
+      ],
+      "id": "c5_origin_influente_phone_otavio",
+      "title": "Os bastidores da ligação",
+      "text": "Os visitantes param para conferir o mural. Otávio ajeita os programas da mostra e Maya espera ao lado do balcão.\n\nOtávio: — Então meu nome já apareceu nas ligações? Espero que você não tenha contado a saga do projetor que resolveu parar no pior dia possível.\n\nMaya: — Essa história já devia ter créditos finais.",
+      "choices": [
+        {
+          "label": "Ah, para! Eu não entreguei todos os seus bastidores.",
+          "speech": "Ah, para! Eu não entreguei todos os seus bastidores.",
+          "to": "c5_origin_influente_phone_otavio_r1"
+        },
+        {
+          "label": "Contei sobre a mostra. Seu trabalho merece ser conhecido.",
+          "speech": "Contei sobre a mostra. Seu trabalho merece ser conhecido.",
+          "to": "c5_origin_influente_phone_otavio_r2"
+        }
+      ]
+    },
+    "c5_origin_influente_phone_otavio_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "otavio",
+        "maya"
+      ],
+      "id": "c5_origin_influente_phone_otavio_r1",
+      "title": "Os bastidores da ligação",
+      "text": "Otávio: — Ainda bem. Deixa pelo menos alguma coisa pra versão do diretor.\n\nMaya: — Com direito a cenas extras?\n\nOtávio ri e coloca os programas restantes na mochila.\n\nOtávio: — Só se alguém me ajudar a editar.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_influente_decision"
+        }
+      ]
+    },
+    "c5_origin_influente_phone_otavio_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "otavio",
+        "maya"
+      ],
+      "id": "c5_origin_influente_phone_otavio_r2",
+      "title": "Os bastidores da ligação",
+      "text": "Otávio: — Valeu. Eu fico feliz que vocês tenham lembrado dela.\n\nMaya: — Agora só falta você conseguir assistir a alguma coisa sem trabalhar.\n\nOtávio: — Esse é o plano. Hoje eu tô tentando de verdade.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_influente_decision"
+        }
+      ]
+    },
+    "c5_origin_comum_phone_clara": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "id": "c5_origin_comum_phone_clara",
+      "title": "Histórias que chegam em casa",
+      "text": "Clara espera os visitantes se aproximarem do mural e vira o programa de ponta-cabeça. Otávio confere o horário da próxima apresentação.\n\nClara: — Então meu nome já circula nas ligações? Espero que você tenha omitido a parte em que eu reclamei do som do refeitório.\n\nOtávio: — Qual das vezes?",
+      "choices": [
+        {
+          "label": "Ah, para! Nem toda história precisa de uma trilha sonora.",
+          "speech": "Ah, para! Nem toda história precisa de uma trilha sonora.",
+          "to": "c5_origin_comum_phone_clara_r1"
+        },
+        {
+          "label": "Contei que você tem opinião sobre praticamente tudo.",
+          "speech": "Contei que você tem opinião sobre praticamente tudo.",
+          "to": "c5_origin_comum_phone_clara_r2"
+        }
+      ]
+    },
+    "c5_origin_comum_phone_clara_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "id": "c5_origin_comum_phone_clara_r1",
+      "title": "Histórias que chegam em casa",
+      "text": "Clara: — Nossa, que desperdício de uma boa história.\n\nOtávio: — Eu apoio uma versão com comentários do diretor.\n\nClara devolve o programa a Otávio.\n\nClara: — Tá, chega. Depois vocês me contam o que acharam da apresentação.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_comum_decision"
+        }
+      ]
+    },
+    "c5_origin_comum_phone_clara_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "id": "c5_origin_comum_phone_clara_r2",
+      "title": "Histórias que chegam em casa",
+      "text": "Clara: — Ótimo. Pelo menos a propaganda foi verdadeira.\n\nOtávio: — E sobre o som do refeitório ela tem razão.\n\nClara: — Finalmente alguém sensato nessa universidade.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_comum_decision"
+        }
+      ]
+    },
+    "c5_origin_comum_phone_luka": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "id": "c5_origin_comum_phone_luka",
+      "title": "Versão oficial do mapa",
+      "text": "Luka fecha o mapa pela metade enquanto os visitantes leem o mural. Maya tenta dobrar a outra ponta.\n\nLuka: — Então meu nome apareceu nas ligações? Quero saber se você contou que eu achei a sala certa antes de todo mundo.\n\nMaya: — Na segunda tentativa, né?",
+      "choices": [
+        {
+          "label": "Ah, para. Você nem acertou o prédio na primeira vez.",
+          "speech": "Ah, para. Você nem acertou o prédio na primeira vez.",
+          "to": "c5_origin_comum_phone_luka_r1"
+        },
+        {
+          "label": "Relaxa, eu preservei sua reputação de guia do campus.",
+          "speech": "Relaxa, eu preservei sua reputação de guia do campus.",
+          "to": "c5_origin_comum_phone_luka_r2"
+        }
+      ]
+    },
+    "c5_origin_comum_phone_luka_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "id": "c5_origin_comum_phone_luka_r1",
+      "title": "Versão oficial do mapa",
+      "text": "Luka: — Detalhes. O importante é que eu cheguei.\n\nMaya: — Depois de perguntar a três pessoas.\n\nLuka finalmente consegue dobrar o mapa.\n\nLuka: — Tá bom, eu mereci essa.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_comum_decision"
+        }
+      ]
+    },
+    "c5_origin_comum_phone_luka_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "id": "c5_origin_comum_phone_luka_r2",
+      "title": "Versão oficial do mapa",
+      "text": "Luka: — Excelente. Minha carreira como guia agradece.\n\nMaya aponta para a dobra errada do mapa.\n\nMaya: — O guia pode começar por aprender a fechar isso aqui.\n\nLuka: — Pronto. Agora sim.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_comum_decision"
+        }
+      ]
+    },
+    "c5_origin_comum_phone_maya": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "id": "c5_origin_comum_phone_maya",
+      "title": "Uma história fora das páginas",
+      "text": "Maya guarda o marcador no bolso enquanto os visitantes consultam o horário da exposição. Otávio se encosta no balcão.\n\nMaya: — Fiquei curiosa. O que será que chegou lá por telefone? Espero que não tenha sido aquela discussão sobre finais de livros.\n\nOtávio: — Aquela durou um almoço inteiro.",
+      "choices": [
+        {
+          "label": "Ah, para! Pelo menos ninguém saiu contando o final.",
+          "speech": "Ah, para! Pelo menos ninguém saiu contando o final.",
+          "to": "c5_origin_comum_phone_maya_r1"
+        },
+        {
+          "label": "Contei que você sempre tem uma recomendação de leitura.",
+          "speech": "Contei que você sempre tem uma recomendação de leitura.",
+          "to": "c5_origin_comum_phone_maya_r2"
+        }
+      ]
+    },
+    "c5_origin_comum_phone_maya_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "id": "c5_origin_comum_phone_maya_r1",
+      "title": "Uma história fora das páginas",
+      "text": "Maya: — Isso é o mínimo que eu espero dos meus amigos.\n\nOtávio: — Eu só perguntei se tinha adaptação.\n\nMaya ri e aponta para o horário da exposição.\n\nMaya: — Olha, ainda dá tempo de mostrar os textos pra eles.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_comum_decision"
+        }
+      ]
+    },
+    "c5_origin_comum_phone_maya_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "id": "c5_origin_comum_phone_maya_r2",
+      "title": "Uma história fora das páginas",
+      "text": "Maya: — Ah, isso eu assumo. Tenho umas três na bolsa agora.\n\nOtávio: — Três? Semana passada eram cinco.\n\nMaya: — Duas eu finalmente terminei.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_comum_decision"
+        }
+      ]
+    },
+    "c5_origin_comum_phone_otavio": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "otavio",
+        "maya"
+      ],
+      "id": "c5_origin_comum_phone_otavio",
+      "title": "Os bastidores da ligação",
+      "text": "Os visitantes param para conferir o mural. Otávio ajeita os programas da mostra e Maya espera ao lado do balcão.\n\nOtávio: — Então meu nome já apareceu nas ligações? Espero que você não tenha contado a saga do projetor que resolveu parar no pior dia possível.\n\nMaya: — Essa história já devia ter créditos finais.",
+      "choices": [
+        {
+          "label": "Ah, para! Eu não entreguei todos os seus bastidores.",
+          "speech": "Ah, para! Eu não entreguei todos os seus bastidores.",
+          "to": "c5_origin_comum_phone_otavio_r1"
+        },
+        {
+          "label": "Contei sobre a mostra. Seu trabalho merece ser conhecido.",
+          "speech": "Contei sobre a mostra. Seu trabalho merece ser conhecido.",
+          "to": "c5_origin_comum_phone_otavio_r2"
+        }
+      ]
+    },
+    "c5_origin_comum_phone_otavio_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "otavio",
+        "maya"
+      ],
+      "id": "c5_origin_comum_phone_otavio_r1",
+      "title": "Os bastidores da ligação",
+      "text": "Otávio: — Ainda bem. Deixa pelo menos alguma coisa pra versão do diretor.\n\nMaya: — Com direito a cenas extras?\n\nOtávio ri e coloca os programas restantes na mochila.\n\nOtávio: — Só se alguém me ajudar a editar.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_comum_decision"
+        }
+      ]
+    },
+    "c5_origin_comum_phone_otavio_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "otavio",
+        "maya"
+      ],
+      "id": "c5_origin_comum_phone_otavio_r2",
+      "title": "Os bastidores da ligação",
+      "text": "Otávio: — Valeu. Eu fico feliz que vocês tenham lembrado dela.\n\nMaya: — Agora só falta você conseguir assistir a alguma coisa sem trabalhar.\n\nOtávio: — Esse é o plano. Hoje eu tô tentando de verdade.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_comum_decision"
+        }
+      ]
+    },
+    "c5_origin_legado_phone_clara": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "id": "c5_origin_legado_phone_clara",
+      "title": "Histórias que chegam em casa",
+      "text": "Clara espera os visitantes se aproximarem do mural e vira o programa de ponta-cabeça. Otávio confere o horário da próxima apresentação.\n\nClara: — Então meu nome já circula nas ligações? Espero que você tenha omitido a parte em que eu reclamei do som do refeitório.\n\nOtávio: — Qual das vezes?",
+      "choices": [
+        {
+          "label": "Ah, para! Nem toda história precisa de uma trilha sonora.",
+          "speech": "Ah, para! Nem toda história precisa de uma trilha sonora.",
+          "to": "c5_origin_legado_phone_clara_r1"
+        },
+        {
+          "label": "Contei que você tem opinião sobre praticamente tudo.",
+          "speech": "Contei que você tem opinião sobre praticamente tudo.",
+          "to": "c5_origin_legado_phone_clara_r2"
+        }
+      ]
+    },
+    "c5_origin_legado_phone_clara_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "id": "c5_origin_legado_phone_clara_r1",
+      "title": "Histórias que chegam em casa",
+      "text": "Clara: — Nossa, que desperdício de uma boa história.\n\nOtávio: — Eu apoio uma versão com comentários do diretor.\n\nClara devolve o programa a Otávio.\n\nClara: — Tá, chega. Depois vocês me contam o que acharam da apresentação.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_legado_decision"
+        }
+      ]
+    },
+    "c5_origin_legado_phone_clara_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "id": "c5_origin_legado_phone_clara_r2",
+      "title": "Histórias que chegam em casa",
+      "text": "Clara: — Ótimo. Pelo menos a propaganda foi verdadeira.\n\nOtávio: — E sobre o som do refeitório ela tem razão.\n\nClara: — Finalmente alguém sensato nessa universidade.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_legado_decision"
+        }
+      ]
+    },
+    "c5_origin_legado_phone_luka": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "id": "c5_origin_legado_phone_luka",
+      "title": "Versão oficial do mapa",
+      "text": "Luka fecha o mapa pela metade enquanto os visitantes leem o mural. Maya tenta dobrar a outra ponta.\n\nLuka: — Então meu nome apareceu nas ligações? Quero saber se você contou que eu achei a sala certa antes de todo mundo.\n\nMaya: — Na segunda tentativa, né?",
+      "choices": [
+        {
+          "label": "Ah, para. Você nem acertou o prédio na primeira vez.",
+          "speech": "Ah, para. Você nem acertou o prédio na primeira vez.",
+          "to": "c5_origin_legado_phone_luka_r1"
+        },
+        {
+          "label": "Relaxa, eu preservei sua reputação de guia do campus.",
+          "speech": "Relaxa, eu preservei sua reputação de guia do campus.",
+          "to": "c5_origin_legado_phone_luka_r2"
+        }
+      ]
+    },
+    "c5_origin_legado_phone_luka_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "id": "c5_origin_legado_phone_luka_r1",
+      "title": "Versão oficial do mapa",
+      "text": "Luka: — Detalhes. O importante é que eu cheguei.\n\nMaya: — Depois de perguntar a três pessoas.\n\nLuka finalmente consegue dobrar o mapa.\n\nLuka: — Tá bom, eu mereci essa.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_legado_decision"
+        }
+      ]
+    },
+    "c5_origin_legado_phone_luka_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "id": "c5_origin_legado_phone_luka_r2",
+      "title": "Versão oficial do mapa",
+      "text": "Luka: — Excelente. Minha carreira como guia agradece.\n\nMaya aponta para a dobra errada do mapa.\n\nMaya: — O guia pode começar por aprender a fechar isso aqui.\n\nLuka: — Pronto. Agora sim.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_legado_decision"
+        }
+      ]
+    },
+    "c5_origin_legado_phone_maya": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "id": "c5_origin_legado_phone_maya",
+      "title": "Uma história fora das páginas",
+      "text": "Maya guarda o marcador no bolso enquanto os visitantes consultam o horário da exposição. Otávio se encosta no balcão.\n\nMaya: — Fiquei curiosa. O que será que chegou lá por telefone? Espero que não tenha sido aquela discussão sobre finais de livros.\n\nOtávio: — Aquela durou um almoço inteiro.",
+      "choices": [
+        {
+          "label": "Ah, para! Pelo menos ninguém saiu contando o final.",
+          "speech": "Ah, para! Pelo menos ninguém saiu contando o final.",
+          "to": "c5_origin_legado_phone_maya_r1"
+        },
+        {
+          "label": "Contei que você sempre tem uma recomendação de leitura.",
+          "speech": "Contei que você sempre tem uma recomendação de leitura.",
+          "to": "c5_origin_legado_phone_maya_r2"
+        }
+      ]
+    },
+    "c5_origin_legado_phone_maya_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "id": "c5_origin_legado_phone_maya_r1",
+      "title": "Uma história fora das páginas",
+      "text": "Maya: — Isso é o mínimo que eu espero dos meus amigos.\n\nOtávio: — Eu só perguntei se tinha adaptação.\n\nMaya ri e aponta para o horário da exposição.\n\nMaya: — Olha, ainda dá tempo de mostrar os textos pra eles.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_legado_decision"
+        }
+      ]
+    },
+    "c5_origin_legado_phone_maya_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "id": "c5_origin_legado_phone_maya_r2",
+      "title": "Uma história fora das páginas",
+      "text": "Maya: — Ah, isso eu assumo. Tenho umas três na bolsa agora.\n\nOtávio: — Três? Semana passada eram cinco.\n\nMaya: — Duas eu finalmente terminei.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_legado_decision"
+        }
+      ]
+    },
+    "c5_origin_legado_phone_otavio": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "otavio",
+        "maya"
+      ],
+      "id": "c5_origin_legado_phone_otavio",
+      "title": "Os bastidores da ligação",
+      "text": "Os visitantes param para conferir o mural. Otávio ajeita os programas da mostra e Maya espera ao lado do balcão.\n\nOtávio: — Então meu nome já apareceu nas ligações? Espero que você não tenha contado a saga do projetor que resolveu parar no pior dia possível.\n\nMaya: — Essa história já devia ter créditos finais.",
+      "choices": [
+        {
+          "label": "Ah, para! Eu não entreguei todos os seus bastidores.",
+          "speech": "Ah, para! Eu não entreguei todos os seus bastidores.",
+          "to": "c5_origin_legado_phone_otavio_r1"
+        },
+        {
+          "label": "Contei sobre a mostra. Seu trabalho merece ser conhecido.",
+          "speech": "Contei sobre a mostra. Seu trabalho merece ser conhecido.",
+          "to": "c5_origin_legado_phone_otavio_r2"
+        }
+      ]
+    },
+    "c5_origin_legado_phone_otavio_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "otavio",
+        "maya"
+      ],
+      "id": "c5_origin_legado_phone_otavio_r1",
+      "title": "Os bastidores da ligação",
+      "text": "Otávio: — Ainda bem. Deixa pelo menos alguma coisa pra versão do diretor.\n\nMaya: — Com direito a cenas extras?\n\nOtávio ri e coloca os programas restantes na mochila.\n\nOtávio: — Só se alguém me ajudar a editar.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_legado_decision"
+        }
+      ]
+    },
+    "c5_origin_legado_phone_otavio_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "otavio",
+        "maya"
+      ],
+      "id": "c5_origin_legado_phone_otavio_r2",
+      "title": "Os bastidores da ligação",
+      "text": "Otávio: — Valeu. Eu fico feliz que vocês tenham lembrado dela.\n\nMaya: — Agora só falta você conseguir assistir a alguma coisa sem trabalhar.\n\nOtávio: — Esse é o plano. Hoje eu tô tentando de verdade.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_legado_decision"
+        }
+      ]
+    },
+    "c5_origin_estrela_phone_clara": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "id": "c5_origin_estrela_phone_clara",
+      "title": "Histórias que chegam em casa",
+      "text": "Clara espera os visitantes se aproximarem do mural e vira o programa de ponta-cabeça. Otávio confere o horário da próxima apresentação.\n\nClara: — Então meu nome já circula nas ligações? Espero que você tenha omitido a parte em que eu reclamei do som do refeitório.\n\nOtávio: — Qual das vezes?",
+      "choices": [
+        {
+          "label": "Ah, para! Nem toda história precisa de uma trilha sonora.",
+          "speech": "Ah, para! Nem toda história precisa de uma trilha sonora.",
+          "to": "c5_origin_estrela_phone_clara_r1"
+        },
+        {
+          "label": "Contei que você tem opinião sobre praticamente tudo.",
+          "speech": "Contei que você tem opinião sobre praticamente tudo.",
+          "to": "c5_origin_estrela_phone_clara_r2"
+        }
+      ]
+    },
+    "c5_origin_estrela_phone_clara_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "id": "c5_origin_estrela_phone_clara_r1",
+      "title": "Histórias que chegam em casa",
+      "text": "Clara: — Nossa, que desperdício de uma boa história.\n\nOtávio: — Eu apoio uma versão com comentários do diretor.\n\nClara devolve o programa a Otávio.\n\nClara: — Tá, chega. Depois vocês me contam o que acharam da apresentação.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_estrela_decision"
+        }
+      ]
+    },
+    "c5_origin_estrela_phone_clara_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "id": "c5_origin_estrela_phone_clara_r2",
+      "title": "Histórias que chegam em casa",
+      "text": "Clara: — Ótimo. Pelo menos a propaganda foi verdadeira.\n\nOtávio: — E sobre o som do refeitório ela tem razão.\n\nClara: — Finalmente alguém sensato nessa universidade.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_estrela_decision"
+        }
+      ]
+    },
+    "c5_origin_estrela_phone_luka": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "id": "c5_origin_estrela_phone_luka",
+      "title": "Versão oficial do mapa",
+      "text": "Luka fecha o mapa pela metade enquanto os visitantes leem o mural. Maya tenta dobrar a outra ponta.\n\nLuka: — Então meu nome apareceu nas ligações? Quero saber se você contou que eu achei a sala certa antes de todo mundo.\n\nMaya: — Na segunda tentativa, né?",
+      "choices": [
+        {
+          "label": "Ah, para. Você nem acertou o prédio na primeira vez.",
+          "speech": "Ah, para. Você nem acertou o prédio na primeira vez.",
+          "to": "c5_origin_estrela_phone_luka_r1"
+        },
+        {
+          "label": "Relaxa, eu preservei sua reputação de guia do campus.",
+          "speech": "Relaxa, eu preservei sua reputação de guia do campus.",
+          "to": "c5_origin_estrela_phone_luka_r2"
+        }
+      ]
+    },
+    "c5_origin_estrela_phone_luka_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "id": "c5_origin_estrela_phone_luka_r1",
+      "title": "Versão oficial do mapa",
+      "text": "Luka: — Detalhes. O importante é que eu cheguei.\n\nMaya: — Depois de perguntar a três pessoas.\n\nLuka finalmente consegue dobrar o mapa.\n\nLuka: — Tá bom, eu mereci essa.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_estrela_decision"
+        }
+      ]
+    },
+    "c5_origin_estrela_phone_luka_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "id": "c5_origin_estrela_phone_luka_r2",
+      "title": "Versão oficial do mapa",
+      "text": "Luka: — Excelente. Minha carreira como guia agradece.\n\nMaya aponta para a dobra errada do mapa.\n\nMaya: — O guia pode começar por aprender a fechar isso aqui.\n\nLuka: — Pronto. Agora sim.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_estrela_decision"
+        }
+      ]
+    },
+    "c5_origin_estrela_phone_maya": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "id": "c5_origin_estrela_phone_maya",
+      "title": "Uma história fora das páginas",
+      "text": "Maya guarda o marcador no bolso enquanto os visitantes consultam o horário da exposição. Otávio se encosta no balcão.\n\nMaya: — Fiquei curiosa. O que será que chegou lá por telefone? Espero que não tenha sido aquela discussão sobre finais de livros.\n\nOtávio: — Aquela durou um almoço inteiro.",
+      "choices": [
+        {
+          "label": "Ah, para! Pelo menos ninguém saiu contando o final.",
+          "speech": "Ah, para! Pelo menos ninguém saiu contando o final.",
+          "to": "c5_origin_estrela_phone_maya_r1"
+        },
+        {
+          "label": "Contei que você sempre tem uma recomendação de leitura.",
+          "speech": "Contei que você sempre tem uma recomendação de leitura.",
+          "to": "c5_origin_estrela_phone_maya_r2"
+        }
+      ]
+    },
+    "c5_origin_estrela_phone_maya_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "id": "c5_origin_estrela_phone_maya_r1",
+      "title": "Uma história fora das páginas",
+      "text": "Maya: — Isso é o mínimo que eu espero dos meus amigos.\n\nOtávio: — Eu só perguntei se tinha adaptação.\n\nMaya ri e aponta para o horário da exposição.\n\nMaya: — Olha, ainda dá tempo de mostrar os textos pra eles.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_estrela_decision"
+        }
+      ]
+    },
+    "c5_origin_estrela_phone_maya_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "id": "c5_origin_estrela_phone_maya_r2",
+      "title": "Uma história fora das páginas",
+      "text": "Maya: — Ah, isso eu assumo. Tenho umas três na bolsa agora.\n\nOtávio: — Três? Semana passada eram cinco.\n\nMaya: — Duas eu finalmente terminei.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_estrela_decision"
+        }
+      ]
+    },
+    "c5_origin_estrela_phone_otavio": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "otavio",
+        "maya"
+      ],
+      "id": "c5_origin_estrela_phone_otavio",
+      "title": "Os bastidores da ligação",
+      "text": "Os visitantes param para conferir o mural. Otávio ajeita os programas da mostra e Maya espera ao lado do balcão.\n\nOtávio: — Então meu nome já apareceu nas ligações? Espero que você não tenha contado a saga do projetor que resolveu parar no pior dia possível.\n\nMaya: — Essa história já devia ter créditos finais.",
+      "choices": [
+        {
+          "label": "Ah, para! Eu não entreguei todos os seus bastidores.",
+          "speech": "Ah, para! Eu não entreguei todos os seus bastidores.",
+          "to": "c5_origin_estrela_phone_otavio_r1"
+        },
+        {
+          "label": "Contei sobre a mostra. Seu trabalho merece ser conhecido.",
+          "speech": "Contei sobre a mostra. Seu trabalho merece ser conhecido.",
+          "to": "c5_origin_estrela_phone_otavio_r2"
+        }
+      ]
+    },
+    "c5_origin_estrela_phone_otavio_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "otavio",
+        "maya"
+      ],
+      "id": "c5_origin_estrela_phone_otavio_r1",
+      "title": "Os bastidores da ligação",
+      "text": "Otávio: — Ainda bem. Deixa pelo menos alguma coisa pra versão do diretor.\n\nMaya: — Com direito a cenas extras?\n\nOtávio ri e coloca os programas restantes na mochila.\n\nOtávio: — Só se alguém me ajudar a editar.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_estrela_decision"
+        }
+      ]
+    },
+    "c5_origin_estrela_phone_otavio_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "otavio",
+        "maya"
+      ],
+      "id": "c5_origin_estrela_phone_otavio_r2",
+      "title": "Os bastidores da ligação",
+      "text": "Otávio: — Valeu. Eu fico feliz que vocês tenham lembrado dela.\n\nMaya: — Agora só falta você conseguir assistir a alguma coisa sem trabalhar.\n\nOtávio: — Esse é o plano. Hoje eu tô tentando de verdade.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_estrela_decision"
+        }
+      ]
+    },
+    "c5_origin_anti_phone_clara": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "id": "c5_origin_anti_phone_clara",
+      "title": "Histórias que chegam em casa",
+      "text": "Clara espera os visitantes se aproximarem do mural e vira o programa de ponta-cabeça. Otávio confere o horário da próxima apresentação.\n\nClara: — Então meu nome já circula nas ligações? Espero que você tenha omitido a parte em que eu reclamei do som do refeitório.\n\nOtávio: — Qual das vezes?",
+      "choices": [
+        {
+          "label": "Ah, para! Nem toda história precisa de uma trilha sonora.",
+          "speech": "Ah, para! Nem toda história precisa de uma trilha sonora.",
+          "to": "c5_origin_anti_phone_clara_r1"
+        },
+        {
+          "label": "Contei que você tem opinião sobre praticamente tudo.",
+          "speech": "Contei que você tem opinião sobre praticamente tudo.",
+          "to": "c5_origin_anti_phone_clara_r2"
+        }
+      ]
+    },
+    "c5_origin_anti_phone_clara_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "id": "c5_origin_anti_phone_clara_r1",
+      "title": "Histórias que chegam em casa",
+      "text": "Clara: — Nossa, que desperdício de uma boa história.\n\nOtávio: — Eu apoio uma versão com comentários do diretor.\n\nClara devolve o programa a Otávio.\n\nClara: — Tá, chega. Depois vocês me contam o que acharam da apresentação.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_anti_decision"
+        }
+      ]
+    },
+    "c5_origin_anti_phone_clara_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "id": "c5_origin_anti_phone_clara_r2",
+      "title": "Histórias que chegam em casa",
+      "text": "Clara: — Ótimo. Pelo menos a propaganda foi verdadeira.\n\nOtávio: — E sobre o som do refeitório ela tem razão.\n\nClara: — Finalmente alguém sensato nessa universidade.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_anti_decision"
+        }
+      ]
+    },
+    "c5_origin_anti_phone_luka": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "id": "c5_origin_anti_phone_luka",
+      "title": "Versão oficial do mapa",
+      "text": "Luka fecha o mapa pela metade enquanto os visitantes leem o mural. Maya tenta dobrar a outra ponta.\n\nLuka: — Então meu nome apareceu nas ligações? Quero saber se você contou que eu achei a sala certa antes de todo mundo.\n\nMaya: — Na segunda tentativa, né?",
+      "choices": [
+        {
+          "label": "Ah, para. Você nem acertou o prédio na primeira vez.",
+          "speech": "Ah, para. Você nem acertou o prédio na primeira vez.",
+          "to": "c5_origin_anti_phone_luka_r1"
+        },
+        {
+          "label": "Relaxa, eu preservei sua reputação de guia do campus.",
+          "speech": "Relaxa, eu preservei sua reputação de guia do campus.",
+          "to": "c5_origin_anti_phone_luka_r2"
+        }
+      ]
+    },
+    "c5_origin_anti_phone_luka_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "id": "c5_origin_anti_phone_luka_r1",
+      "title": "Versão oficial do mapa",
+      "text": "Luka: — Detalhes. O importante é que eu cheguei.\n\nMaya: — Depois de perguntar a três pessoas.\n\nLuka finalmente consegue dobrar o mapa.\n\nLuka: — Tá bom, eu mereci essa.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_anti_decision"
+        }
+      ]
+    },
+    "c5_origin_anti_phone_luka_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "id": "c5_origin_anti_phone_luka_r2",
+      "title": "Versão oficial do mapa",
+      "text": "Luka: — Excelente. Minha carreira como guia agradece.\n\nMaya aponta para a dobra errada do mapa.\n\nMaya: — O guia pode começar por aprender a fechar isso aqui.\n\nLuka: — Pronto. Agora sim.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_anti_decision"
+        }
+      ]
+    },
+    "c5_origin_anti_phone_maya": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "id": "c5_origin_anti_phone_maya",
+      "title": "Uma história fora das páginas",
+      "text": "Maya guarda o marcador no bolso enquanto os visitantes consultam o horário da exposição. Otávio se encosta no balcão.\n\nMaya: — Fiquei curiosa. O que será que chegou lá por telefone? Espero que não tenha sido aquela discussão sobre finais de livros.\n\nOtávio: — Aquela durou um almoço inteiro.",
+      "choices": [
+        {
+          "label": "Ah, para! Pelo menos ninguém saiu contando o final.",
+          "speech": "Ah, para! Pelo menos ninguém saiu contando o final.",
+          "to": "c5_origin_anti_phone_maya_r1"
+        },
+        {
+          "label": "Contei que você sempre tem uma recomendação de leitura.",
+          "speech": "Contei que você sempre tem uma recomendação de leitura.",
+          "to": "c5_origin_anti_phone_maya_r2"
+        }
+      ]
+    },
+    "c5_origin_anti_phone_maya_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "id": "c5_origin_anti_phone_maya_r1",
+      "title": "Uma história fora das páginas",
+      "text": "Maya: — Isso é o mínimo que eu espero dos meus amigos.\n\nOtávio: — Eu só perguntei se tinha adaptação.\n\nMaya ri e aponta para o horário da exposição.\n\nMaya: — Olha, ainda dá tempo de mostrar os textos pra eles.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_anti_decision"
+        }
+      ]
+    },
+    "c5_origin_anti_phone_maya_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "id": "c5_origin_anti_phone_maya_r2",
+      "title": "Uma história fora das páginas",
+      "text": "Maya: — Ah, isso eu assumo. Tenho umas três na bolsa agora.\n\nOtávio: — Três? Semana passada eram cinco.\n\nMaya: — Duas eu finalmente terminei.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_anti_decision"
+        }
+      ]
+    },
+    "c5_origin_anti_phone_otavio": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "otavio",
+        "maya"
+      ],
+      "id": "c5_origin_anti_phone_otavio",
+      "title": "Os bastidores da ligação",
+      "text": "Os visitantes param para conferir o mural. Otávio ajeita os programas da mostra e Maya espera ao lado do balcão.\n\nOtávio: — Então meu nome já apareceu nas ligações? Espero que você não tenha contado a saga do projetor que resolveu parar no pior dia possível.\n\nMaya: — Essa história já devia ter créditos finais.",
+      "choices": [
+        {
+          "label": "Ah, para! Eu não entreguei todos os seus bastidores.",
+          "speech": "Ah, para! Eu não entreguei todos os seus bastidores.",
+          "to": "c5_origin_anti_phone_otavio_r1"
+        },
+        {
+          "label": "Contei sobre a mostra. Seu trabalho merece ser conhecido.",
+          "speech": "Contei sobre a mostra. Seu trabalho merece ser conhecido.",
+          "to": "c5_origin_anti_phone_otavio_r2"
+        }
+      ]
+    },
+    "c5_origin_anti_phone_otavio_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "otavio",
+        "maya"
+      ],
+      "id": "c5_origin_anti_phone_otavio_r1",
+      "title": "Os bastidores da ligação",
+      "text": "Otávio: — Ainda bem. Deixa pelo menos alguma coisa pra versão do diretor.\n\nMaya: — Com direito a cenas extras?\n\nOtávio ri e coloca os programas restantes na mochila.\n\nOtávio: — Só se alguém me ajudar a editar.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_anti_decision"
+        }
+      ]
+    },
+    "c5_origin_anti_phone_otavio_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "otavio",
+        "maya"
+      ],
+      "id": "c5_origin_anti_phone_otavio_r2",
+      "title": "Os bastidores da ligação",
+      "text": "Otávio: — Valeu. Eu fico feliz que vocês tenham lembrado dela.\n\nMaya: — Agora só falta você conseguir assistir a alguma coisa sem trabalhar.\n\nOtávio: — Esse é o plano. Hoje eu tô tentando de verdade.\n\nSeus pais terminam de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_anti_decision"
+        }
+      ]
+    },
+    "c5_origin_confidencial_phone_clara": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "id": "c5_origin_confidencial_phone_clara",
+      "title": "Histórias que chegam em casa",
+      "text": "Clara espera os visitantes se aproximarem do mural e vira o programa de ponta-cabeça. Otávio confere o horário da próxima apresentação.\n\nClara: — Então meu nome já circula nas ligações? Espero que você tenha omitido a parte em que eu reclamei do som do refeitório.\n\nOtávio: — Qual das vezes?",
+      "choices": [
+        {
+          "label": "Ah, para! Nem toda história precisa de uma trilha sonora.",
+          "speech": "Ah, para! Nem toda história precisa de uma trilha sonora.",
+          "to": "c5_origin_confidencial_phone_clara_r1"
+        },
+        {
+          "label": "Contei que você tem opinião sobre praticamente tudo.",
+          "speech": "Contei que você tem opinião sobre praticamente tudo.",
+          "to": "c5_origin_confidencial_phone_clara_r2"
+        }
+      ]
+    },
+    "c5_origin_confidencial_phone_clara_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "id": "c5_origin_confidencial_phone_clara_r1",
+      "title": "Histórias que chegam em casa",
+      "text": "Clara: — Nossa, que desperdício de uma boa história.\n\nOtávio: — Eu apoio uma versão com comentários do diretor.\n\nClara devolve o programa a Otávio.\n\nClara: — Tá, chega. Depois vocês me contam o que acharam da apresentação.\n\nA pessoa que veio visitar você termina de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_confidencial_decision"
+        }
+      ]
+    },
+    "c5_origin_confidencial_phone_clara_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "id": "c5_origin_confidencial_phone_clara_r2",
+      "title": "Histórias que chegam em casa",
+      "text": "Clara: — Ótimo. Pelo menos a propaganda foi verdadeira.\n\nOtávio: — E sobre o som do refeitório ela tem razão.\n\nClara: — Finalmente alguém sensato nessa universidade.\n\nA pessoa que veio visitar você termina de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_confidencial_decision"
+        }
+      ]
+    },
+    "c5_origin_confidencial_phone_luka": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "id": "c5_origin_confidencial_phone_luka",
+      "title": "Versão oficial do mapa",
+      "text": "Luka fecha o mapa pela metade enquanto os visitantes leem o mural. Maya tenta dobrar a outra ponta.\n\nLuka: — Então meu nome apareceu nas ligações? Quero saber se você contou que eu achei a sala certa antes de todo mundo.\n\nMaya: — Na segunda tentativa, né?",
+      "choices": [
+        {
+          "label": "Ah, para. Você nem acertou o prédio na primeira vez.",
+          "speech": "Ah, para. Você nem acertou o prédio na primeira vez.",
+          "to": "c5_origin_confidencial_phone_luka_r1"
+        },
+        {
+          "label": "Relaxa, eu preservei sua reputação de guia do campus.",
+          "speech": "Relaxa, eu preservei sua reputação de guia do campus.",
+          "to": "c5_origin_confidencial_phone_luka_r2"
+        }
+      ]
+    },
+    "c5_origin_confidencial_phone_luka_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "id": "c5_origin_confidencial_phone_luka_r1",
+      "title": "Versão oficial do mapa",
+      "text": "Luka: — Detalhes. O importante é que eu cheguei.\n\nMaya: — Depois de perguntar a três pessoas.\n\nLuka finalmente consegue dobrar o mapa.\n\nLuka: — Tá bom, eu mereci essa.\n\nA pessoa que veio visitar você termina de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_confidencial_decision"
+        }
+      ]
+    },
+    "c5_origin_confidencial_phone_luka_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "id": "c5_origin_confidencial_phone_luka_r2",
+      "title": "Versão oficial do mapa",
+      "text": "Luka: — Excelente. Minha carreira como guia agradece.\n\nMaya aponta para a dobra errada do mapa.\n\nMaya: — O guia pode começar por aprender a fechar isso aqui.\n\nLuka: — Pronto. Agora sim.\n\nA pessoa que veio visitar você termina de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_confidencial_decision"
+        }
+      ]
+    },
+    "c5_origin_confidencial_phone_maya": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "id": "c5_origin_confidencial_phone_maya",
+      "title": "Uma história fora das páginas",
+      "text": "Maya guarda o marcador no bolso enquanto os visitantes consultam o horário da exposição. Otávio se encosta no balcão.\n\nMaya: — Fiquei curiosa. O que será que chegou lá por telefone? Espero que não tenha sido aquela discussão sobre finais de livros.\n\nOtávio: — Aquela durou um almoço inteiro.",
+      "choices": [
+        {
+          "label": "Ah, para! Pelo menos ninguém saiu contando o final.",
+          "speech": "Ah, para! Pelo menos ninguém saiu contando o final.",
+          "to": "c5_origin_confidencial_phone_maya_r1"
+        },
+        {
+          "label": "Contei que você sempre tem uma recomendação de leitura.",
+          "speech": "Contei que você sempre tem uma recomendação de leitura.",
+          "to": "c5_origin_confidencial_phone_maya_r2"
+        }
+      ]
+    },
+    "c5_origin_confidencial_phone_maya_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "id": "c5_origin_confidencial_phone_maya_r1",
+      "title": "Uma história fora das páginas",
+      "text": "Maya: — Isso é o mínimo que eu espero dos meus amigos.\n\nOtávio: — Eu só perguntei se tinha adaptação.\n\nMaya ri e aponta para o horário da exposição.\n\nMaya: — Olha, ainda dá tempo de mostrar os textos pra eles.\n\nA pessoa que veio visitar você termina de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_confidencial_decision"
+        }
+      ]
+    },
+    "c5_origin_confidencial_phone_maya_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "id": "c5_origin_confidencial_phone_maya_r2",
+      "title": "Uma história fora das páginas",
+      "text": "Maya: — Ah, isso eu assumo. Tenho umas três na bolsa agora.\n\nOtávio: — Três? Semana passada eram cinco.\n\nMaya: — Duas eu finalmente terminei.\n\nA pessoa que veio visitar você termina de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_confidencial_decision"
+        }
+      ]
+    },
+    "c5_origin_confidencial_phone_otavio": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "otavio",
+        "maya"
+      ],
+      "id": "c5_origin_confidencial_phone_otavio",
+      "title": "Os bastidores da ligação",
+      "text": "Os visitantes param para conferir o mural. Otávio ajeita os programas da mostra e Maya espera ao lado do balcão.\n\nOtávio: — Então meu nome já apareceu nas ligações? Espero que você não tenha contado a saga do projetor que resolveu parar no pior dia possível.\n\nMaya: — Essa história já devia ter créditos finais.",
+      "choices": [
+        {
+          "label": "Ah, para! Eu não entreguei todos os seus bastidores.",
+          "speech": "Ah, para! Eu não entreguei todos os seus bastidores.",
+          "to": "c5_origin_confidencial_phone_otavio_r1"
+        },
+        {
+          "label": "Contei sobre a mostra. Seu trabalho merece ser conhecido.",
+          "speech": "Contei sobre a mostra. Seu trabalho merece ser conhecido.",
+          "to": "c5_origin_confidencial_phone_otavio_r2"
+        }
+      ]
+    },
+    "c5_origin_confidencial_phone_otavio_r1": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "otavio",
+        "maya"
+      ],
+      "id": "c5_origin_confidencial_phone_otavio_r1",
+      "title": "Os bastidores da ligação",
+      "text": "Otávio: — Ainda bem. Deixa pelo menos alguma coisa pra versão do diretor.\n\nMaya: — Com direito a cenas extras?\n\nOtávio ri e coloca os programas restantes na mochila.\n\nOtávio: — Só se alguém me ajudar a editar.\n\nA pessoa que veio visitar você termina de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_confidencial_decision"
+        }
+      ]
+    },
+    "c5_origin_confidencial_phone_otavio_r2": {
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "time": "S7 · Ter · 09:45",
+      "people": [
+        "otavio",
+        "maya"
+      ],
+      "id": "c5_origin_confidencial_phone_otavio_r2",
+      "title": "Os bastidores da ligação",
+      "text": "Otávio: — Valeu. Eu fico feliz que vocês tenham lembrado dela.\n\nMaya: — Agora só falta você conseguir assistir a alguma coisa sem trabalhar.\n\nOtávio: — Esse é o plano. Hoje eu tô tentando de verdade.\n\nA pessoa que veio visitar você termina de ler o mural. Vocês se despedem dos dois amigos e retomam o passeio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_confidencial_decision"
         }
       ]
     }
