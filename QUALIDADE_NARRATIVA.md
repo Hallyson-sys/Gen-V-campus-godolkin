@@ -129,3 +129,14 @@ Separar linguagem de interface da fala dos personagens. Uma hipótese deve ser d
 - Memórias descrevem acontecimentos vividos, não rótulos de botões. Recuperar registros antigos por identificador e rótulo histórico; não inferir reciprocidade, segredos ou cenas não vividas. Descobertas mostram atividades visitadas e fatos conhecidos, sem prometer desbloqueios não implementados.
 - Menu abre sem renderizar novamente a tela atual; cadeias expansíveis no próprio cartão. Status da ficha acompanha compromisso confirmado.
 - Revisar o contexto das primeiras escolhas de interesse sem acelerar o vínculo; manter consequências, alternativas de amizade e autonomia.
+
+## V1.2.0 — Família, autonomia e consequências
+- Dar ao personagem jogável história própria conforme sua origem, sem contradizer as lembranças já estabelecidas; reconhecer ranking, evolução da mutação e oportunidades profissionais anteriores.
+- Não esconder a revelação central do passado de Otávio em atividade opcional. Reservar detalhes adicionais para conversas condicionadas à confiança.
+- Preservar a mutação sobrenatural tátil de Maya e o papel das luvas. A interferência sem consentimento gera conflitos, sem apresentar a atitude como solução recomendada; as consequências da revelação dependem das pessoas informadas.
+- NPCs podem discordar de amigos próximos e escolher a própria companhia. Registrar variações de vínculo de acordo com acontecimentos e escolhas efetivas; não presumir reconciliação após pedidos de desculpas.
+- Variar assuntos e combinações de NPCs nos períodos livres. Fazer perguntas receberem respostas específicas; usar falas contextualizadas em vez de substituir conversas por resumos de sistema.
+- Registrar fotos e lembranças apenas quando sustentadas pelo histórico; distinguir participantes de uma festa de pessoas que posaram para o registro. Não antecipar o destino dos desaparecidos ou o conteúdo de capítulos ainda bloqueados.
+- Vínculos afetivos: registrar reciprocidade, preservar amizade, recusa e autonomia; usar desfechos não imersivos. Não transformar pontuação em consentimento automático.
+- Encerrar a festa com compromissos concretos e pós-créditos com o nome escolhido pelo jogador. Preservar os resultados históricos dos capítulos anteriores.
+- Validação por grafo, simulações do motor e revisão direcionada não substitui leitura manual integral nem teste no Safari/Render.

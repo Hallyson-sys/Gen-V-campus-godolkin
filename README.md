@@ -245,3 +245,13 @@ Triagem das 1.791 cenas e revisão direcionada de 209 cenas. Ver REVISAO_NARRATI
 - Memórias descrevem acontecimentos vividos, não rótulos de botões. Recuperar registros antigos por identificador e rótulo histórico; não inferir reciprocidade, segredos ou cenas não vividas. Descobertas mostram atividades visitadas e fatos conhecidos, sem prometer desbloqueios não implementados.
 - Menu abre sem renderizar novamente a tela atual; cadeias expansíveis no próprio cartão. Status da ficha acompanha compromisso confirmado.
 - Revisar o contexto das primeiras escolhas de interesse sem acelerar o vínculo; manter consequências, alternativas de amizade e autonomia.
+
+## V1.2.0 — O que ficou para trás (Capítulo V)
+- Oito atos nas semanas 7 e 8: Semana das Famílias, histórias de origem, conflitos entre amigos, investigações, avaliação de Hart e confraternização.
+- 621 novas cenas; 2.412 no total. As 1.791 cenas anteriores permanecem idênticas à V1.1.9.
+- Seis rotas familiares, três alojamentos, oito atividades em dupla, três períodos livres, convidados condicionais, jogo de perguntas e seis conversas particulares no encerramento.
+- A ausência do pai de Clara, o episódio sobrenatural envolvendo Maya, a pressão de Augusto, a história do acidente de Otávio e a descoberta do F-01 integram o percurso narrativo.
+- Nível III: 250 XP, 45% de domínio, estágio anterior e avaliação de Hart. O desbloqueio não é obrigatório para terminar o capítulo.
+- Novos eventos de afinidade entre NPCs, descobertas, memórias, escolhas especiais e 12 conquistas (37 disponíveis). O álbum apresenta cartões descritivos com ícones; não contém fotografias novas.
+- Vínculos afetivos permanecem opcionais e consensuais. Os marcos de até +5 Romance são apresentados como resultados narrativos não imersivos, com alternativas de amizade.
+- Checkpoints, retrospectivas e migração do save anterior preservados. Consulte VALIDACAO_120.md para o escopo dos testes e limitações.

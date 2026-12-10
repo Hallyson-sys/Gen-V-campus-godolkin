@@ -1,8 +1,8 @@
 window.GV_STORY = {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "1.1.9",
-    "chapter": "Prólogo + Capítulos I, II, III e IV",
+    "version": "1.2.0",
+    "chapter": "Prólogo + Capítulos I, II, III, IV e V",
     "start": "origem_roteador",
     "chapterId": "prologo",
     "chapterTitle": "Prólogo"
@@ -66282,6 +66282,18066 @@ window.GV_STORY = {
       "place": "patio",
       "chapterId": "cap4",
       "chapterTitle": "Capítulo IV — A imagem perfeita"
+    },
+    "c5_start": {
+      "id": "c5_start",
+      "title": "De onde viemos",
+      "text": "A placa da Semana das Famílias substituiu o cartaz da gala. Pela janela, você vê funcionários montando uma mesa de recepção. No telefone há uma mensagem de quem vem visitar você amanhã. Antes da aula, ainda dá tempo de tomar café com os colegas.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Encontrar Luka e Otávio",
+          "to": "c5_dm1",
+          "requireFlag": "dorm_m"
+        },
+        {
+          "label": "Encontrar Clara e Maya",
+          "to": "c5_df1",
+          "requireFlag": "dorm_f"
+        },
+        {
+          "label": "Ir à área de convivência",
+          "to": "c5_di1",
+          "requireFlag": "dorm_ind"
+        },
+        {
+          "label": "Ir à área de convivência",
+          "to": "c5_di1",
+          "c200_noDorm": true
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:15",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_dm1_r1": {
+      "id": "c5_dm1_r1",
+      "title": "A fita do festival",
+      "text": "Otávio: — A do pessoal saindo do cinema. Ninguém tava posando. O Marcus saiu com uma cara péssima, mas ficou engraçado.\n\nLuka: — Essa devia ir pro anuário.",
+      "people": [
+        "luka",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_dm2"
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:20",
+      "place": "male",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_dm1_r2": {
+      "id": "c5_dm1_r2",
+      "title": "A fita do festival",
+      "text": "Otávio: — Ela fotografa tudo torto. Tem uma coleção de fotos em que a cabeça de alguém ficou de fora.\n\nLuka: — A arte não precisa de cabeça.",
+      "people": [
+        "luka",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_dm2"
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:20",
+      "place": "male",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_dm1": {
+      "id": "c5_dm1",
+      "title": "A fita do festival",
+      "text": "Otávio limpa a lente de uma câmera antiga. Luka segura duas canecas e tenta equilibrar o pão sobre elas.\n\nLuka: — Você viu que ainda tem foto da gala no portal? Até a cara que eu fiz quando o Capitão Pátria entrou.\n\nOtávio: — A minha mãe quer ver a universidade sem os filtros da Vought. Acho que vou levar essa câmera.",
+      "people": [
+        "luka",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Qual das fotos você mais gostou?",
+          "to": "c5_dm1_r1",
+          "speech": "Qual das fotos você mais gostou?",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "memoryText119": "Vocês conversaram sobre a fita do festival.",
+          "memoryPeople119": [
+            "otavio"
+          ]
+        },
+        {
+          "label": "A sua mãe também gosta de fotografar?",
+          "to": "c5_dm1_r2",
+          "speech": "A sua mãe também gosta de fotografar?",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:20",
+      "place": "male",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_dm2_r1": {
+      "id": "c5_dm2_r1",
+      "title": "Uma oficina de verdade",
+      "text": "Otávio: — Uma comédia de cinco minutos sobre um elevador que nunca chega.\n\nLuka: — O vilão é o botão de fechar a porta.",
+      "people": [
+        "luka",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_dm3"
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:25",
+      "place": "male",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_dm2_r2": {
+      "id": "c5_dm2_r2",
+      "title": "Uma oficina de verdade",
+      "text": "Luka: — Eu fiz merda antes da mostra. Não quero ficar repetindo aquilo.\n\nOtávio: — Então chega no horário e traz café.",
+      "people": [
+        "luka",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_dm3"
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:25",
+      "place": "male",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_dm2": {
+      "id": "c5_dm2",
+      "title": "Uma oficina de verdade",
+      "text": "Luka tira uma folha dobrada debaixo do caderno. É a programação da oficina de roteiro.\n\nLuka: — Consegui trocar meu horário de estudo. Assim não atrapalho o trabalho dele.\n\nOtávio: — E eu vou precisar de alguém que perceba quando um personagem tá falando besteira.",
+      "people": [
+        "luka",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "O que vocês vão escrever?",
+          "to": "c5_dm2_r1",
+          "speech": "O que vocês vão escrever?",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          },
+          "memoryText119": "Vocês conversaram sobre uma oficina de verdade.",
+          "memoryPeople119": [
+            "luka"
+          ]
+        },
+        {
+          "label": "Bom ver vocês trabalhando juntos.",
+          "to": "c5_dm2_r2",
+          "speech": "Bom ver vocês trabalhando juntos.",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:25",
+      "place": "male",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_dm3_r1": {
+      "id": "c5_dm3_r1",
+      "title": "O lugar à mesa",
+      "text": "Luka: — A quadra. Pelo menos lá dá pra demonstrar alguma coisa que não seja a minha nota.\n\nOtávio: — O auditório. Quero que ela veja onde o curta passou.",
+      "people": [
+        "luka",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_dm4"
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:30",
+      "place": "male",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_dm3_r2": {
+      "id": "c5_dm3_r2",
+      "title": "O lugar à mesa",
+      "text": "Otávio: — Um pouco. É estranho misturar a vida de casa com a daqui.\n\nLuka: — É. Em casa eu ainda sou o cara que esquece de tirar o lixo.",
+      "people": [
+        "luka",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_dm4"
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:30",
+      "place": "male",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_dm3": {
+      "id": "c5_dm3",
+      "title": "O lugar à mesa",
+      "text": "Otávio separa um bilhete com o número do quarto para a mãe. Luka procura um mapa impresso do campus.\n\nLuka: — Minha família nunca sabe onde fica nada. Se eu falar “encontra na biblioteca”, vão parar no estacionamento.\n\nOtávio: — A minha mãe vai pedir pra conhecer até o cara da cantina.",
+      "people": [
+        "luka",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Que lugar vocês querem mostrar primeiro?",
+          "to": "c5_dm3_r1",
+          "speech": "Que lugar vocês querem mostrar primeiro?",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "memoryText119": "Vocês conversaram sobre o lugar à mesa.",
+          "memoryPeople119": [
+            "otavio"
+          ]
+        },
+        {
+          "label": "Vocês estão nervosos com a visita?",
+          "to": "c5_dm3_r2",
+          "speech": "Vocês estão nervosos com a visita?",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:30",
+      "place": "male",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_dm4_r1": {
+      "id": "c5_dm4_r1",
+      "title": "Uma lembrança ridícula",
+      "text": "Luka: — Sempre. Um dia a gente montou uma banda sem saber tocar nada.\n\nOtávio: — Eu era o responsável por apertar o play.",
+      "people": [
+        "luka",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_dm5"
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:35",
+      "place": "male",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_dm4_r2": {
+      "id": "c5_dm4_r2",
+      "title": "Uma lembrança ridícula",
+      "text": "Luka: — Minha mãe doou faz anos. Mas eu lembro do barulho da corrente até hoje.\n\nOtávio: — Porque você nunca arrumava.",
+      "people": [
+        "luka",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_dm5"
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:35",
+      "place": "male",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_dm4": {
+      "id": "c5_dm4",
+      "title": "Uma lembrança ridícula",
+      "text": "O mapa cai no chão junto de uma fotografia de uma bicicleta infantil. Luka pega a foto antes que a caneca molhe o papel.\n\nLuka: — Clara me convenceu a pintar isso de verde. A tinta saiu na primeira chuva.\n\nOtávio: — E você disse que era efeito especial.",
+      "people": [
+        "luka",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "A Clara sempre teve essas ideias?",
+          "to": "c5_dm4_r1",
+          "speech": "A Clara sempre teve essas ideias?",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          },
+          "memoryText119": "Vocês conversaram sobre uma lembrança ridícula.",
+          "memoryPeople119": [
+            "luka"
+          ]
+        },
+        {
+          "label": "Vocês ainda têm a bicicleta?",
+          "to": "c5_dm4_r2",
+          "speech": "Vocês ainda têm a bicicleta?",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:35",
+      "place": "male",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_dm5_r1": {
+      "id": "c5_dm5_r1",
+      "title": "A primeira aula",
+      "text": "Luka: — Fechado. Mas não prometo defender a mesa se o Dante chegar antes.\n\nOtávio: — Eu levo o mapa, então.",
+      "people": [
+        "luka",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_announce"
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:40",
+      "place": "male",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_dm5_r2": {
+      "id": "c5_dm5_r2",
+      "title": "A primeira aula",
+      "text": "Otávio: — Tranquilo. Se precisar de ajuda pra achar alguma sala, manda mensagem.\n\nLuka: — Só não confia no mapa da entrada.",
+      "people": [
+        "luka",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_announce"
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:40",
+      "place": "male",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_dm5": {
+      "id": "c5_dm5",
+      "title": "A primeira aula",
+      "text": "O relógio vibra com o aviso de aula. Otávio fecha a bolsa da câmera e Luka enrola o mapa.\n\nOtávio: — Depois a gente combina onde encontrar as famílias.\n\nLuka: — Se a cantina tiver fila, vamos direto pro pátio.",
+      "people": [
+        "luka",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Vamos guardar um lugar para o pessoal no almoço.",
+          "to": "c5_dm5_r1",
+          "speech": "Vamos guardar um lugar para o pessoal no almoço.",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "memoryText119": "Vocês conversaram sobre a primeira aula.",
+          "memoryPeople119": [
+            "otavio"
+          ]
+        },
+        {
+          "label": "Hoje eu preciso resolver umas coisas com a minha família.",
+          "to": "c5_dm5_r2",
+          "speech": "Hoje eu preciso resolver umas coisas com a minha família.",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:40",
+      "place": "male",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_df1_r1": {
+      "id": "c5_df1_r1",
+      "title": "Depois da gala",
+      "text": "Clara: — É, eu também. Só espero que ela não ache que eu tava falando mal da Bea.\n\nMaya: — Quando vocês conversarem, começa por isso.",
+      "people": [
+        "clara",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_df2"
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:20",
+      "place": "female",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_df1_r2": {
+      "id": "c5_df1_r2",
+      "title": "Depois da gala",
+      "text": "Clara: — Quero esclarecer, não quero fazer outra cena.\n\nMaya: — Dá pra escolher um momento em que não tenha cinquenta jornalistas em volta.",
+      "people": [
+        "clara",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_df2"
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:20",
+      "place": "female",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_df1": {
+      "id": "c5_df1",
+      "title": "Depois da gala",
+      "text": "Clara dobra a camiseta que usou na gala. Maya fecha o portal antes que o vídeo promocional comece outra vez.\n\nClara: — A Zoe ainda tá brava comigo?\n\nMaya: — Não sei. Ela respondeu sobre a Bea, mas não comentou a discussão.",
+      "people": [
+        "clara",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Talvez ela precise de tempo.",
+          "to": "c5_df1_r1",
+          "speech": "Talvez ela precise de tempo.",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "memoryText119": "Vocês conversaram sobre depois da gala.",
+          "memoryPeople119": [
+            "clara"
+          ]
+        },
+        {
+          "label": "Você quer conversar com ela?",
+          "to": "c5_df1_r2",
+          "speech": "Você quer conversar com ela?",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:20",
+      "place": "female",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_df2_r1": {
+      "id": "c5_df2_r1",
+      "title": "Páginas soltas",
+      "text": "Maya: — Uma quis estudar fora. A outra acha que foi esquecida. Quero que as duas tenham razão em alguma coisa.\n\nClara: — Aí complica. Gosto.",
+      "people": [
+        "clara",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_df3"
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:25",
+      "place": "female",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_df2_r2": {
+      "id": "c5_df2_r2",
+      "title": "Páginas soltas",
+      "text": "Maya: — Talvez um trecho. Ainda não achei um final que preste.\n\nClara: — O final pode esperar. Mostra o começo.",
+      "people": [
+        "clara",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_df3"
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:25",
+      "place": "female",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_df2": {
+      "id": "c5_df2",
+      "title": "Páginas soltas",
+      "text": "Maya prende algumas folhas com um clipe. Clara afina uma corda do violão.\n\nMaya: — Tô escrevendo uma história sobre duas irmãs que moram em cidades diferentes.\n\nClara: — Se elas brigarem por causa de uma mala, eu quero os direitos autorais.",
+      "people": [
+        "clara",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Por que elas moram longe?",
+          "to": "c5_df2_r1",
+          "speech": "Por que elas moram longe?",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          },
+          "memoryText119": "Vocês conversaram sobre páginas soltas.",
+          "memoryPeople119": [
+            "maya"
+          ]
+        },
+        {
+          "label": "Você vai ler o texto na mostra?",
+          "to": "c5_df2_r2",
+          "speech": "Você vai ler o texto na mostra?",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:25",
+      "place": "female",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_df3_r1": {
+      "id": "c5_df3_r1",
+      "title": "O programa da visita",
+      "text": "Clara: — Uma música curta. Não vou anunciar nem nada. Só queria mostrar que aprendi.\n\nMaya: — Eu quero ouvir também.",
+      "people": [
+        "clara",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_df4"
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:30",
+      "place": "female",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_df3_r2": {
+      "id": "c5_df3_r2",
+      "title": "O programa da visita",
+      "text": "Clara: — Ela sempre confirma. O outro é que gosta de deixar tudo pro último segundo.\n\nMaya: — Quer que eu guarde um lugar com você?",
+      "people": [
+        "clara",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_df4"
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:30",
+      "place": "female",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_df3": {
+      "id": "c5_df3",
+      "title": "O programa da visita",
+      "text": "Clara coloca o violão no estojo e confere a mensagem da mãe.\n\nClara: — Ela comprou passagem. Meu pai disse que ia tentar vir também.\n\nMaya: — Você reservou dois lugares?",
+      "people": [
+        "clara",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Você preparou alguma coisa pra eles?",
+          "to": "c5_df3_r1",
+          "speech": "Você preparou alguma coisa pra eles?",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "memoryText119": "Vocês conversaram sobre o programa da visita.",
+          "memoryPeople119": [
+            "clara"
+          ]
+        },
+        {
+          "label": "Que bom que sua mãe confirmou.",
+          "to": "c5_df3_r2",
+          "speech": "Que bom que sua mãe confirmou.",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:30",
+      "place": "female",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_df4_r1": {
+      "id": "c5_df4_r1",
+      "title": "Velhas manias",
+      "text": "Clara: — O Otávio também. Ele tinha uma caixa de papelão que chamava de cinema. A gente pagava ingresso com tampinha.\n\nMaya: — Isso explica muita coisa.",
+      "people": [
+        "clara",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_df5"
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:35",
+      "place": "female",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_df4_r2": {
+      "id": "c5_df4_r2",
+      "title": "Velhas manias",
+      "text": "Clara: — Não, olha o tamanho. Mas cabe no estojo.\n\nMaya: — Então leva pra mostrar à sua mãe.",
+      "people": [
+        "clara",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_df5"
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:35",
+      "place": "female",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_df4": {
+      "id": "c5_df4",
+      "title": "Velhas manias",
+      "text": "Maya procura uma fita adesiva para prender o programa na parede. Clara tira do fundo da gaveta uma pulseira de miçangas.\n\nClara: — Fiz isso com o Luka quando a gente tinha uns dez anos. A dele arrebentou no ônibus.\n\nMaya: — Você guardou até hoje?",
+      "people": [
+        "clara",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Vocês faziam muita coisa juntos?",
+          "to": "c5_df4_r1",
+          "speech": "Vocês faziam muita coisa juntos?",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "memoryText119": "Vocês conversaram sobre velhas manias.",
+          "memoryPeople119": [
+            "clara"
+          ]
+        },
+        {
+          "label": "A pulseira ainda serve?",
+          "to": "c5_df4_r2",
+          "speech": "A pulseira ainda serve?",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:35",
+      "place": "female",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_df5_r1": {
+      "id": "c5_df5_r1",
+      "title": "Antes da aula",
+      "text": "Maya: — Boa. Vou avisar o Otávio.\n\nClara: — Se ele chegar com câmera, eu não prometo posar.",
+      "people": [
+        "clara",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_announce"
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:40",
+      "place": "female",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_df5_r2": {
+      "id": "c5_df5_r2",
+      "title": "Antes da aula",
+      "text": "Clara: — Vai lá. A gente te encontra depois.\n\nMaya: — Se precisar de companhia, avisa.",
+      "people": [
+        "clara",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_announce"
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:40",
+      "place": "female",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_df5": {
+      "id": "c5_df5",
+      "title": "Antes da aula",
+      "text": "Maya encaixa o último clipe nas folhas. Clara pega o estojo.\n\nMaya: — Vou passar na biblioteca depois. Preciso devolver um livro antes da visita.\n\nClara: — E eu tenho ensaio. A gente se encontra no almoço?",
+      "people": [
+        "clara",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Podemos reservar uma mesa.",
+          "to": "c5_df5_r1",
+          "speech": "Podemos reservar uma mesa.",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          },
+          "memoryText119": "Vocês conversaram sobre antes da aula.",
+          "memoryPeople119": [
+            "maya"
+          ]
+        },
+        {
+          "label": "Eu vou falar com minha família primeiro.",
+          "to": "c5_df5_r2",
+          "speech": "Eu vou falar com minha família primeiro.",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "DORMITÓRIO",
+      "time": "S7 · Seg · 07:40",
+      "place": "female",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_di1_r1": {
+      "id": "c5_di1_r1",
+      "title": "Café na área comum",
+      "text": "Zoe: — Quero fotografar coisas que não sejam campanha.\n\nOtávio: — Depois te mostro a câmera da minha mãe. É velha, mas funciona.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_di2"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Seg · 07:20",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_di1_r2": {
+      "id": "c5_di1_r2",
+      "title": "Café na área comum",
+      "text": "Zoe: — Continua. Eu deixei o som ligado.\n\nOtávio: — Se chegar alguma notícia, chama a gente.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_di2"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Seg · 07:20",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_di1": {
+      "id": "c5_di1",
+      "title": "Café na área comum",
+      "text": "Zoe está procurando uma tomada para carregar o celular. Otávio oferece uma extensão da mesa de estudos.\n\nZoe: — Obrigada. A bateria acaba justamente quando preciso dela.\n\nOtávio: — A minha câmera tem a mesma personalidade.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Vocês vão registrar a visita?",
+          "to": "c5_di1_r1",
+          "speech": "Vocês vão registrar a visita?",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            },
+            "flags": {}
+          },
+          "memoryText119": "Vocês conversaram sobre café na área comum.",
+          "memoryPeople119": [
+            "zoe"
+          ]
+        },
+        {
+          "label": "O celular da Bea continua sem resposta?",
+          "to": "c5_di1_r2",
+          "speech": "O celular da Bea continua sem resposta?",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Seg · 07:20",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_di2_r1": {
+      "id": "c5_di2_r1",
+      "title": "Um mapa confuso",
+      "text": "Luka: — Biblioteca, quadra, cantina. Pronto, resolvi metade da experiência.\n\nMaya: — Falta marcar o auditório.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_di3"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Seg · 07:25",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_di2_r2": {
+      "id": "c5_di2_r2",
+      "title": "Um mapa confuso",
+      "text": "Maya: — A biblioteca. Tem uma mesa perto da janela que eu adoro.\n\nLuka: — E eu vou mostrar a quadra, antes que inventem um tour de duas horas.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_di3"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Seg · 07:25",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_di2": {
+      "id": "c5_di2",
+      "title": "Um mapa confuso",
+      "text": "Luka aparece com um mapa dobrado. Maya tenta encaixar os pontos de referência.\n\nLuka: — Por que o mapa chama o refeitório de centro de experiências gastronômicas?\n\nMaya: — Porque “fila de macarrão” não vende ingresso.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Vamos marcar os lugares de verdade.",
+          "to": "c5_di2_r1",
+          "speech": "Vamos marcar os lugares de verdade.",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          },
+          "memoryText119": "Vocês conversaram sobre um mapa confuso.",
+          "memoryPeople119": [
+            "luka"
+          ]
+        },
+        {
+          "label": "Qual é o primeiro lugar que vocês vão mostrar?",
+          "to": "c5_di2_r2",
+          "speech": "Qual é o primeiro lugar que vocês vão mostrar?",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Seg · 07:25",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_di3_r1": {
+      "id": "c5_di3_r1",
+      "title": "Uma música incompleta",
+      "text": "Clara: — Pode. Mas não vale fingir que gostou.\n\nMaya: — Eu já ouvi o refrão. Ficou bom.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_di4"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Seg · 07:30",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_di3_r2": {
+      "id": "c5_di3_r2",
+      "title": "Uma música incompleta",
+      "text": "Clara: — Tô. Por enquanto. Não quero ficar olhando mensagem a manhã toda.\n\nMaya: — A gente guarda dois lugares.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_di4"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Seg · 07:30",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_di3": {
+      "id": "c5_di3",
+      "title": "Uma música incompleta",
+      "text": "Clara chega com um estojo de violão. Maya abre espaço na mesa.\n\nClara: — Tenho uma música que quero terminar antes de amanhã. Minha mãe vem. Meu pai disse que vai tentar.\n\nMaya: — Você vai tocar no salão?",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Posso ouvir quando estiver pronta?",
+          "to": "c5_di3_r1",
+          "speech": "Posso ouvir quando estiver pronta?",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "memoryText119": "Vocês conversaram sobre uma música incompleta.",
+          "memoryPeople119": [
+            "clara"
+          ]
+        },
+        {
+          "label": "Você tá esperando os dois?",
+          "to": "c5_di3_r2",
+          "speech": "Você tá esperando os dois?",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Seg · 07:30",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_di4_r1": {
+      "id": "c5_di4_r1",
+      "title": "A agenda de Matteo",
+      "text": "Matteo: — Tô. Quero mostrar o que eu fiz por aqui, não só a posição no painel.\n\nZoe: — Então começa pelo clube de culinária.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_di5"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Seg · 07:35",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_di4_r2": {
+      "id": "c5_di4_r2",
+      "title": "A agenda de Matteo",
+      "text": "Zoe: — Ver a mostra de arte e almoçar.\n\nMatteo: — Se meu pai não inventar mais uma reunião.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_di5"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Seg · 07:35",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_di4": {
+      "id": "c5_di4",
+      "title": "A agenda de Matteo",
+      "text": "Matteo chega com um saco de pão. Zoe pega um pedaço e ele coloca a sacola no centro.\n\nMatteo: — Meu pai vem amanhã cedo. Já me perguntou três vezes o horário da recepção.\n\nZoe: — Amor, ele tem a programação no telefone.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Você tá animado pra mostrar o campus?",
+          "to": "c5_di4_r1",
+          "speech": "Você tá animado pra mostrar o campus?",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            },
+            "flags": {}
+          },
+          "memoryText119": "Vocês conversaram sobre a agenda de matteo.",
+          "memoryPeople119": [
+            "matteo"
+          ]
+        },
+        {
+          "label": "O que vocês planejaram juntos?",
+          "to": "c5_di4_r2",
+          "speech": "O que vocês planejaram juntos?",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Seg · 07:35",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_di5_r1": {
+      "id": "c5_di5_r1",
+      "title": "O sinal",
+      "text": "Zoe: — Vou mandar o horário no grupo.\n\nLuka: — Sem mandar dez mensagens separadas, por favor.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_announce"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Seg · 07:40",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_di5_r2": {
+      "id": "c5_di5_r2",
+      "title": "O sinal",
+      "text": "Maya: — Tá. A primeira aula é no pavilhão, não no auditório.\n\nOtávio: — Até depois.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_announce"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Seg · 07:40",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_di5": {
+      "id": "c5_di5",
+      "title": "O sinal",
+      "text": "O aviso de aula toca. Luka devolve o mapa a Maya e Otávio reúne as canecas.\n\nOtávio: — Alguém vem comigo devolver isso na cantina?\n\nClara: — Eu vou, mas quero o último pedaço de pão.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "A gente se encontra no almoço.",
+          "to": "c5_di5_r1",
+          "speech": "A gente se encontra no almoço.",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          },
+          "memoryText119": "Vocês conversaram sobre o sinal.",
+          "memoryPeople119": [
+            "maya"
+          ]
+        },
+        {
+          "label": "Tenho que passar na secretaria antes.",
+          "to": "c5_di5_r2",
+          "speech": "Tenho que passar na secretaria antes.",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Seg · 07:40",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_announce": {
+      "id": "c5_announce",
+      "title": "A semana das famílias",
+      "text": "Audrey apresenta a programação no pavilhão. Os alunos poderão mostrar projetos, acompanhar os visitantes e participar de uma mostra de talentos.\n\nAudrey: — Os convidados têm acesso às áreas públicas e aos horários de visita agendados. Procurem a recepção se precisarem de ajuda.\n\nMatteo: — Meu pai vai querer ver a arena.\n\nClara: — A minha mãe vai querer ver se eu tô comendo direito. Prioridades.\n\nZoe olha a lista de visitantes, procurando um nome conhecido. A família de Beatriz não aparece entre as visitas confirmadas.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_family_gate"
+        }
+      ],
+      "stage": "PAVILHÃO",
+      "time": "S7 · Seg · 10:00",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_family_gate": {
+      "id": "c5_family_gate",
+      "title": "A chegada",
+      "text": "Na terça de manhã, você encontra quem veio visitar você na recepção. O barulho de malas e conversas ocupa todo o saguão.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Receber minha família",
+          "to": "c5_origin_influente",
+          "requireOrigin": "influente"
+        },
+        {
+          "label": "Receber minha família",
+          "to": "c5_origin_comum",
+          "requireOrigin": "comum"
+        },
+        {
+          "label": "Receber minha família",
+          "to": "c5_origin_legado",
+          "requireOrigin": "legado"
+        },
+        {
+          "label": "Receber minha família",
+          "to": "c5_origin_estrela",
+          "requireOrigin": "estrela"
+        },
+        {
+          "label": "Receber minha família",
+          "to": "c5_origin_anti",
+          "requireOrigin": "anti"
+        },
+        {
+          "label": "Receber minha família",
+          "to": "c5_origin_confidencial",
+          "requireOrigin": "confidencial"
+        }
+      ],
+      "stage": "RECEPÇÃO",
+      "time": "S7 · Ter · 09:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_influente_r1": {
+      "id": "c5_origin_influente_r1",
+      "title": "Família influente",
+      "text": "Familiar: — Então vou guardar os cartões. Se quiser conhecer alguém depois, você me pede.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_influente_tour"
+        }
+      ],
+      "stage": "RECEPÇÃO",
+      "time": "S7 · Ter · 09:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_influente_r2": {
+      "id": "c5_origin_influente_r2",
+      "title": "Família influente",
+      "text": "Familiar: — Justo. Posso apresentar as pessoas, mas você decide o que faz depois.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_influente_tour"
+        }
+      ],
+      "stage": "RECEPÇÃO",
+      "time": "S7 · Ter · 09:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_influente": {
+      "id": "c5_origin_influente",
+      "title": "Família influente",
+      "text": "A pessoa da sua família que veio visitar você traz uma pasta com cartões de antigos conhecidos.\n\nFamiliar: — Achei que você ia gostar de conhecer uns representantes. Seu sobrenome ainda abre portas. Mas me conta: o que você fez aqui que mais te deu orgulho?",
+      "people": [],
+      "choices": [
+        {
+          "label": "Eu quero construir contatos pelo meu próprio trabalho.",
+          "to": "c5_origin_influente_r1",
+          "speech": "Eu quero construir contatos pelo meu próprio trabalho.",
+          "important": true,
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_family_answer": "autonomia"
+            }
+          }
+        },
+        {
+          "label": "Acho que posso aproveitar as oportunidades sem depender delas.",
+          "to": "c5_origin_influente_r2",
+          "speech": "Acho que posso aproveitar as oportunidades sem depender delas.",
+          "important": true,
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_family_answer": "equilibrio"
+            }
+          }
+        }
+      ],
+      "stage": "RECEPÇÃO",
+      "time": "S7 · Ter · 09:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_influente_tour": {
+      "id": "c5_origin_influente_tour",
+      "title": "O campus pelos seus olhos",
+      "text": "Vocês atravessam o pátio. Seu familiar observa os estudantes saindo das aulas e pergunta o que você pretende mostrar.\n\nFamiliar: — Mostra um lugar em que seu trabalho importa mais do que seu sobrenome.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Quero mostrar onde estudo minha mutação.",
+          "to": "c5_origin_influente_arena",
+          "speech": "Quero mostrar onde estudo minha mutação.",
+          "stats190": {
+            "academico": 1
+          }
+        },
+        {
+          "label": "Quero apresentar meus amigos.",
+          "to": "c5_origin_influente_friends",
+          "speech": "Quero apresentar meus amigos."
+        },
+        {
+          "label": "Vamos conversar no jardim primeiro.",
+          "to": "c5_origin_influente_garden",
+          "speech": "Vamos conversar no jardim primeiro."
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "nenhum"
+          },
+          "text": "Familiar: — Vi que você não aceitou aquelas propostas da semana passada. A gente pode conversar sobre isso com calma."
+        },
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "hero"
+          },
+          "text": "Familiar: — Você comentou uma proposta de desenvolvimento de carreira. Quero ouvir mais sobre isso depois."
+        },
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "tech"
+          },
+          "text": "Familiar: — Aquela proposta de pesquisa que você contou parece interessante."
+        },
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "creative"
+          },
+          "text": "Familiar: — E a proposta de trabalhar com projetos criativos? Você me conta mais depois."
+        }
+      ],
+      "c5_familyContext": true
+    },
+    "c5_origin_influente_arena": {
+      "id": "c5_origin_influente_arena",
+      "title": "A sala de avaliação",
+      "text": "Na galeria pública da arena, uma turma termina uma demonstração com projeções coloridas. Você explica como as aulas de Hart funcionam.\n\nFamiliar: — Parece bem diferente do que imaginava. Dá pra ver que você estudou bastante. Só não esquece de descansar também.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_influente_decision"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Ter · 09:40",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_influente_friends": {
+      "id": "c5_origin_influente_friends",
+      "title": "Apresentações",
+      "text": "Vocês encontram Maya e Otávio perto da biblioteca.\n\nMaya: — Prazer! A gente costuma estudar aqui.\n\nOtávio: — E às vezes estudar significa ficar discutindo o filme de ontem.\n\nFamiliar: — Bom conhecer as pessoas que aparecem nas histórias que recebo de casa.\n\nMaya: — Hoje a gente promete não falar só de prova.",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_influente_decision"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S7 · Ter · 09:40",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_influente_garden": {
+      "id": "c5_origin_influente_garden",
+      "title": "Um banco à sombra",
+      "text": "Vocês se sentam perto de uma árvore. Seu familiar pergunta sobre as aulas e ouve o que você tem a contar sem abrir o portal do ranking.\n\nFamiliar: — Eu queria saber como você está aqui de verdade. Não só como está no boletim.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_influente_decision"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Ter · 09:40",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_influente_gift": {
+      "id": "c5_origin_influente_gift",
+      "title": "Uma lembrança de casa",
+      "text": "Antes do almoço, seu familiar tira da bolsa um pequeno cartão com um recado escrito à mão.\n\nFamiliar: — Não esquece de me contar as coisas que não saem nas notícias.\n\nVocê guarda o objeto junto de seus materiais.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_augusto",
+          "effects": {
+            "flags": {
+              "c5_family_done": true,
+              "c5_gift": "um pequeno cartão com um recado escrito à mão"
+            }
+          },
+          "c5_chain": [
+            "family5",
+            "De onde viemos",
+            "Você recebeu uma lembrança durante a visita da família."
+          ]
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:20",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_comum_r1": {
+      "id": "c5_origin_comum_r1",
+      "title": "Família comum",
+      "text": "Familiar: — Então quando tiver um dia ruim, me liga. Não precisa ter uma notícia boa pra falar comigo.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_comum_tour"
+        }
+      ],
+      "stage": "RECEPÇÃO",
+      "time": "S7 · Ter · 09:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_comum_r2": {
+      "id": "c5_origin_comum_r2",
+      "title": "Família comum",
+      "text": "Familiar: — Quero conhecer essas coisas. Me mostra onde você gosta de passar o tempo.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_comum_tour"
+        }
+      ],
+      "stage": "RECEPÇÃO",
+      "time": "S7 · Ter · 09:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_comum": {
+      "id": "c5_origin_comum",
+      "title": "Família comum",
+      "text": "Na recepção, seu familiar olha para o tamanho do painel de ranking e depois para os bancos do jardim.\n\nFamiliar: — Lá em casa ainda perguntam como você tá comendo, se tá dormindo. Aqui parece que só perguntam qual é seu número.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Sinto falta das coisas simples de casa.",
+          "to": "c5_origin_comum_r1",
+          "speech": "Sinto falta das coisas simples de casa.",
+          "important": true,
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_family_answer": "autonomia"
+            }
+          }
+        },
+        {
+          "label": "Tem muita coisa boa aqui, apesar da pressão.",
+          "to": "c5_origin_comum_r2",
+          "speech": "Tem muita coisa boa aqui, apesar da pressão.",
+          "important": true,
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_family_answer": "equilibrio"
+            }
+          }
+        }
+      ],
+      "stage": "RECEPÇÃO",
+      "time": "S7 · Ter · 09:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_comum_tour": {
+      "id": "c5_origin_comum_tour",
+      "title": "O campus pelos seus olhos",
+      "text": "Vocês atravessam o pátio. Seu familiar observa os estudantes saindo das aulas e pergunta o que você pretende mostrar.\n\nFamiliar: — Quero ver onde você passa o dia. O mapa daqui é uma confusão.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Quero mostrar onde estudo minha mutação.",
+          "to": "c5_origin_comum_arena",
+          "speech": "Quero mostrar onde estudo minha mutação.",
+          "stats190": {
+            "academico": 1
+          }
+        },
+        {
+          "label": "Quero apresentar meus amigos.",
+          "to": "c5_origin_comum_friends",
+          "speech": "Quero apresentar meus amigos."
+        },
+        {
+          "label": "Vamos conversar no jardim primeiro.",
+          "to": "c5_origin_comum_garden",
+          "speech": "Vamos conversar no jardim primeiro."
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "nenhum"
+          },
+          "text": "Familiar: — Vi que você não aceitou aquelas propostas da semana passada. A gente pode conversar sobre isso com calma."
+        },
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "hero"
+          },
+          "text": "Familiar: — Você comentou uma proposta de desenvolvimento de carreira. Quero ouvir mais sobre isso depois."
+        },
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "tech"
+          },
+          "text": "Familiar: — Aquela proposta de pesquisa que você contou parece interessante."
+        },
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "creative"
+          },
+          "text": "Familiar: — E a proposta de trabalhar com projetos criativos? Você me conta mais depois."
+        }
+      ],
+      "c5_familyContext": true
+    },
+    "c5_origin_comum_arena": {
+      "id": "c5_origin_comum_arena",
+      "title": "A sala de avaliação",
+      "text": "Na galeria pública da arena, uma turma termina uma demonstração com projeções coloridas. Você explica como as aulas de Hart funcionam.\n\nFamiliar: — Parece bem diferente do que imaginava. Dá pra ver que você estudou bastante. Só não esquece de descansar também.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_comum_decision"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Ter · 09:40",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_comum_friends": {
+      "id": "c5_origin_comum_friends",
+      "title": "Apresentações",
+      "text": "Vocês encontram Maya e Otávio perto da biblioteca.\n\nMaya: — Prazer! A gente costuma estudar aqui.\n\nOtávio: — E às vezes estudar significa ficar discutindo o filme de ontem.\n\nFamiliar: — Bom conhecer as pessoas que aparecem nas histórias que recebo de casa.\n\nMaya: — Hoje a gente promete não falar só de prova.",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_comum_decision"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S7 · Ter · 09:40",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_comum_garden": {
+      "id": "c5_origin_comum_garden",
+      "title": "Um banco à sombra",
+      "text": "Vocês se sentam perto de uma árvore. Seu familiar pergunta sobre as aulas e ouve o que você tem a contar sem abrir o portal do ranking.\n\nFamiliar: — Eu queria saber como você está aqui de verdade. Não só como está no boletim.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_comum_decision"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Ter · 09:40",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_comum_gift": {
+      "id": "c5_origin_comum_gift",
+      "title": "Uma lembrança de casa",
+      "text": "Antes do almoço, seu familiar tira da bolsa uma fotografia de casa num envelope.\n\nFamiliar: — A gente tirou essa antes de você vir. Pensei que você ia querer levar.\n\nVocê guarda o objeto junto de seus materiais.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_augusto",
+          "effects": {
+            "flags": {
+              "c5_family_done": true,
+              "c5_gift": "uma fotografia de casa num envelope"
+            }
+          },
+          "c5_chain": [
+            "family5",
+            "De onde viemos",
+            "Você recebeu uma lembrança durante a visita da família."
+          ]
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:20",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_legado_r1": {
+      "id": "c5_origin_legado_r1",
+      "title": "Legado de super-heróis",
+      "text": "Familiar: — Você tem razão. Um sobrenome não deve decidir o que alguém vai fazer da vida.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_legado_tour"
+        }
+      ],
+      "stage": "RECEPÇÃO",
+      "time": "S7 · Ter · 09:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_legado_r2": {
+      "id": "c5_origin_legado_r2",
+      "title": "Legado de super-heróis",
+      "text": "Familiar: — Eu também já senti isso. Não precisa fingir que a pressão é sempre um privilégio.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_legado_tour"
+        }
+      ],
+      "stage": "RECEPÇÃO",
+      "time": "S7 · Ter · 09:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_legado": {
+      "id": "c5_origin_legado",
+      "title": "Legado de super-heróis",
+      "text": "Um familiar chega usando uma jaqueta antiga de equipe. Um estudante reconhece o emblema e pede uma foto.\n\nFamiliar: — O pessoal ainda lembra desse símbolo. Mas hoje eu vim por você, não por uma entrevista. Como tá sendo carregar esse nome?",
+      "people": [],
+      "choices": [
+        {
+          "label": "Quero construir uma carreira que seja minha.",
+          "to": "c5_origin_legado_r1",
+          "speech": "Quero construir uma carreira que seja minha.",
+          "important": true,
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_family_answer": "autonomia"
+            }
+          }
+        },
+        {
+          "label": "Tenho orgulho do legado, mas às vezes é pesado.",
+          "to": "c5_origin_legado_r2",
+          "speech": "Tenho orgulho do legado, mas às vezes é pesado.",
+          "important": true,
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_family_answer": "equilibrio"
+            }
+          }
+        }
+      ],
+      "stage": "RECEPÇÃO",
+      "time": "S7 · Ter · 09:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_legado_tour": {
+      "id": "c5_origin_legado_tour",
+      "title": "O campus pelos seus olhos",
+      "text": "Vocês atravessam o pátio. Seu familiar observa os estudantes saindo das aulas e pergunta o que você pretende mostrar.\n\nFamiliar: — Eu já conheci bastante arena. Quero conhecer Godolkin do seu jeito.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Quero mostrar onde estudo minha mutação.",
+          "to": "c5_origin_legado_arena",
+          "speech": "Quero mostrar onde estudo minha mutação.",
+          "stats190": {
+            "academico": 1
+          }
+        },
+        {
+          "label": "Quero apresentar meus amigos.",
+          "to": "c5_origin_legado_friends",
+          "speech": "Quero apresentar meus amigos."
+        },
+        {
+          "label": "Vamos conversar no jardim primeiro.",
+          "to": "c5_origin_legado_garden",
+          "speech": "Vamos conversar no jardim primeiro."
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "nenhum"
+          },
+          "text": "Familiar: — Vi que você não aceitou aquelas propostas da semana passada. A gente pode conversar sobre isso com calma."
+        },
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "hero"
+          },
+          "text": "Familiar: — Você comentou uma proposta de desenvolvimento de carreira. Quero ouvir mais sobre isso depois."
+        },
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "tech"
+          },
+          "text": "Familiar: — Aquela proposta de pesquisa que você contou parece interessante."
+        },
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "creative"
+          },
+          "text": "Familiar: — E a proposta de trabalhar com projetos criativos? Você me conta mais depois."
+        }
+      ],
+      "c5_familyContext": true
+    },
+    "c5_origin_legado_arena": {
+      "id": "c5_origin_legado_arena",
+      "title": "A sala de avaliação",
+      "text": "Na galeria pública da arena, uma turma termina uma demonstração com projeções coloridas. Você explica como as aulas de Hart funcionam.\n\nFamiliar: — Parece bem diferente do que imaginava. Dá pra ver que você estudou bastante. Só não esquece de descansar também.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_legado_decision"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Ter · 09:40",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_legado_friends": {
+      "id": "c5_origin_legado_friends",
+      "title": "Apresentações",
+      "text": "Vocês encontram Maya e Otávio perto da biblioteca.\n\nMaya: — Prazer! A gente costuma estudar aqui.\n\nOtávio: — E às vezes estudar significa ficar discutindo o filme de ontem.\n\nFamiliar: — Bom conhecer as pessoas que aparecem nas histórias que recebo de casa.\n\nMaya: — Hoje a gente promete não falar só de prova.",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_legado_decision"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S7 · Ter · 09:40",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_legado_garden": {
+      "id": "c5_origin_legado_garden",
+      "title": "Um banco à sombra",
+      "text": "Vocês se sentam perto de uma árvore. Seu familiar pergunta sobre as aulas e ouve o que você tem a contar sem abrir o portal do ranking.\n\nFamiliar: — Eu queria saber como você está aqui de verdade. Não só como está no boletim.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_legado_decision"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Ter · 09:40",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_legado_gift": {
+      "id": "c5_origin_legado_gift",
+      "title": "Uma lembrança de casa",
+      "text": "Antes do almoço, seu familiar tira da bolsa um distintivo antigo da família.\n\nFamiliar: — Não é pra você virar uma cópia de ninguém. É só uma lembrança.\n\nVocê guarda o objeto junto de seus materiais.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_augusto",
+          "effects": {
+            "flags": {
+              "c5_family_done": true,
+              "c5_gift": "um distintivo antigo da família"
+            }
+          },
+          "c5_chain": [
+            "family5",
+            "De onde viemos",
+            "Você recebeu uma lembrança durante a visita da família."
+          ]
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:20",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_estrela_r1": {
+      "id": "c5_origin_estrela_r1",
+      "title": "Ex-estrela juvenil",
+      "text": "Familiar: — Eu devia ter perguntado isso mais vezes naquela época. Quero ouvir sua resposta agora.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_estrela_tour"
+        }
+      ],
+      "stage": "RECEPÇÃO",
+      "time": "S7 · Ter · 09:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_estrela_r2": {
+      "id": "c5_origin_estrela_r2",
+      "title": "Ex-estrela juvenil",
+      "text": "Familiar: — Então procura o tipo de trabalho que faz sentido pra você. As câmeras podem esperar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_estrela_tour"
+        }
+      ],
+      "stage": "RECEPÇÃO",
+      "time": "S7 · Ter · 09:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_estrela": {
+      "id": "c5_origin_estrela",
+      "title": "Ex-estrela juvenil",
+      "text": "Seu familiar chega com uma sacola de fotografias de eventos antigos. Uma delas mostra um camarim da época em que você trabalhava diante das câmeras.\n\nFamiliar: — Lembra de quando a gente mal tinha tempo de almoçar entre uma gravação e outra? Você sente falta daquele ritmo?",
+      "people": [],
+      "choices": [
+        {
+          "label": "Prefiro poder escolher o que faço agora.",
+          "to": "c5_origin_estrela_r1",
+          "speech": "Prefiro poder escolher o que faço agora.",
+          "important": true,
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_family_answer": "autonomia"
+            }
+          }
+        },
+        {
+          "label": "Gosto de criar coisas, não de viver só pra audiência.",
+          "to": "c5_origin_estrela_r2",
+          "speech": "Gosto de criar coisas, não de viver só pra audiência.",
+          "important": true,
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_family_answer": "equilibrio"
+            }
+          }
+        }
+      ],
+      "stage": "RECEPÇÃO",
+      "time": "S7 · Ter · 09:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_estrela_tour": {
+      "id": "c5_origin_estrela_tour",
+      "title": "O campus pelos seus olhos",
+      "text": "Vocês atravessam o pátio. Seu familiar observa os estudantes saindo das aulas e pergunta o que você pretende mostrar.\n\nFamiliar: — Hoje não precisa de câmera. Quero passear como qualquer visitante.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Quero mostrar onde estudo minha mutação.",
+          "to": "c5_origin_estrela_arena",
+          "speech": "Quero mostrar onde estudo minha mutação.",
+          "stats190": {
+            "academico": 1
+          }
+        },
+        {
+          "label": "Quero apresentar meus amigos.",
+          "to": "c5_origin_estrela_friends",
+          "speech": "Quero apresentar meus amigos."
+        },
+        {
+          "label": "Vamos conversar no jardim primeiro.",
+          "to": "c5_origin_estrela_garden",
+          "speech": "Vamos conversar no jardim primeiro."
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "nenhum"
+          },
+          "text": "Familiar: — Vi que você não aceitou aquelas propostas da semana passada. A gente pode conversar sobre isso com calma."
+        },
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "hero"
+          },
+          "text": "Familiar: — Você comentou uma proposta de desenvolvimento de carreira. Quero ouvir mais sobre isso depois."
+        },
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "tech"
+          },
+          "text": "Familiar: — Aquela proposta de pesquisa que você contou parece interessante."
+        },
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "creative"
+          },
+          "text": "Familiar: — E a proposta de trabalhar com projetos criativos? Você me conta mais depois."
+        }
+      ],
+      "c5_familyContext": true
+    },
+    "c5_origin_estrela_arena": {
+      "id": "c5_origin_estrela_arena",
+      "title": "A sala de avaliação",
+      "text": "Na galeria pública da arena, uma turma termina uma demonstração com projeções coloridas. Você explica como as aulas de Hart funcionam.\n\nFamiliar: — Parece bem diferente do que imaginava. Dá pra ver que você estudou bastante. Só não esquece de descansar também.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_estrela_decision"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Ter · 09:40",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_estrela_friends": {
+      "id": "c5_origin_estrela_friends",
+      "title": "Apresentações",
+      "text": "Vocês encontram Maya e Otávio perto da biblioteca.\n\nMaya: — Prazer! A gente costuma estudar aqui.\n\nOtávio: — E às vezes estudar significa ficar discutindo o filme de ontem.\n\nFamiliar: — Bom conhecer as pessoas que aparecem nas histórias que recebo de casa.\n\nMaya: — Hoje a gente promete não falar só de prova.",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_estrela_decision"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S7 · Ter · 09:40",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_estrela_garden": {
+      "id": "c5_origin_estrela_garden",
+      "title": "Um banco à sombra",
+      "text": "Vocês se sentam perto de uma árvore. Seu familiar pergunta sobre as aulas e ouve o que você tem a contar sem abrir o portal do ranking.\n\nFamiliar: — Eu queria saber como você está aqui de verdade. Não só como está no boletim.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_estrela_decision"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Ter · 09:40",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_estrela_gift": {
+      "id": "c5_origin_estrela_gift",
+      "title": "Uma lembrança de casa",
+      "text": "Antes do almoço, seu familiar tira da bolsa uma foto antiga dos bastidores.\n\nFamiliar: — Essa aqui não foi publicada. Achei que era melhor ficar com você.\n\nVocê guarda o objeto junto de seus materiais.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_augusto",
+          "effects": {
+            "flags": {
+              "c5_family_done": true,
+              "c5_gift": "uma foto antiga dos bastidores"
+            }
+          },
+          "c5_chain": [
+            "family5",
+            "De onde viemos",
+            "Você recebeu uma lembrança durante a visita da família."
+          ]
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:20",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_anti_r1": {
+      "id": "c5_origin_anti_r1",
+      "title": "Família anti-Vought",
+      "text": "Familiar: — Eu imaginava. Só quero que você continue podendo dizer não quando precisar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_anti_tour"
+        }
+      ],
+      "stage": "RECEPÇÃO",
+      "time": "S7 · Ter · 09:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_anti_r2": {
+      "id": "c5_origin_anti_r2",
+      "title": "Família anti-Vought",
+      "text": "Familiar: — Entendo. Podemos discordar das escolhas sem parar de conversar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_anti_tour"
+        }
+      ],
+      "stage": "RECEPÇÃO",
+      "time": "S7 · Ter · 09:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_anti": {
+      "id": "c5_origin_anti",
+      "title": "Família anti-Vought",
+      "text": "Seu familiar olha o telão da Vought com a mesma expressão que costumava fazer diante das propagandas em casa.\n\nFamiliar: — Vi a cobertura da gala. Queria ouvir a sua versão, não a do apresentador.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Nem tudo que acontece aqui aparece nas campanhas.",
+          "to": "c5_origin_anti_r1",
+          "speech": "Nem tudo que acontece aqui aparece nas campanhas.",
+          "important": true,
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_family_answer": "autonomia"
+            }
+          }
+        },
+        {
+          "label": "Eu também quero aproveitar as oportunidades que tenho aqui.",
+          "to": "c5_origin_anti_r2",
+          "speech": "Eu também quero aproveitar as oportunidades que tenho aqui.",
+          "important": true,
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_family_answer": "equilibrio"
+            }
+          }
+        }
+      ],
+      "stage": "RECEPÇÃO",
+      "time": "S7 · Ter · 09:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_anti_tour": {
+      "id": "c5_origin_anti_tour",
+      "title": "O campus pelos seus olhos",
+      "text": "Vocês atravessam o pátio. Seu familiar observa os estudantes saindo das aulas e pergunta o que você pretende mostrar.\n\nFamiliar: — Se tiver um lugar sem propaganda por perto, me mostra.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Quero mostrar onde estudo minha mutação.",
+          "to": "c5_origin_anti_arena",
+          "speech": "Quero mostrar onde estudo minha mutação.",
+          "stats190": {
+            "academico": 1
+          }
+        },
+        {
+          "label": "Quero apresentar meus amigos.",
+          "to": "c5_origin_anti_friends",
+          "speech": "Quero apresentar meus amigos."
+        },
+        {
+          "label": "Vamos conversar no jardim primeiro.",
+          "to": "c5_origin_anti_garden",
+          "speech": "Vamos conversar no jardim primeiro."
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "nenhum"
+          },
+          "text": "Familiar: — Vi que você não aceitou aquelas propostas da semana passada. A gente pode conversar sobre isso com calma."
+        },
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "hero"
+          },
+          "text": "Familiar: — Você comentou uma proposta de desenvolvimento de carreira. Quero ouvir mais sobre isso depois."
+        },
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "tech"
+          },
+          "text": "Familiar: — Aquela proposta de pesquisa que você contou parece interessante."
+        },
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "creative"
+          },
+          "text": "Familiar: — E a proposta de trabalhar com projetos criativos? Você me conta mais depois."
+        }
+      ],
+      "c5_familyContext": true
+    },
+    "c5_origin_anti_arena": {
+      "id": "c5_origin_anti_arena",
+      "title": "A sala de avaliação",
+      "text": "Na galeria pública da arena, uma turma termina uma demonstração com projeções coloridas. Você explica como as aulas de Hart funcionam.\n\nFamiliar: — Parece bem diferente do que imaginava. Dá pra ver que você estudou bastante. Só não esquece de descansar também.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_anti_decision"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Ter · 09:40",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_anti_friends": {
+      "id": "c5_origin_anti_friends",
+      "title": "Apresentações",
+      "text": "Vocês encontram Maya e Otávio perto da biblioteca.\n\nMaya: — Prazer! A gente costuma estudar aqui.\n\nOtávio: — E às vezes estudar significa ficar discutindo o filme de ontem.\n\nFamiliar: — Bom conhecer as pessoas que aparecem nas histórias que recebo de casa.\n\nMaya: — Hoje a gente promete não falar só de prova.",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_anti_decision"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S7 · Ter · 09:40",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_anti_garden": {
+      "id": "c5_origin_anti_garden",
+      "title": "Um banco à sombra",
+      "text": "Vocês se sentam perto de uma árvore. Seu familiar pergunta sobre as aulas e ouve o que você tem a contar sem abrir o portal do ranking.\n\nFamiliar: — Eu queria saber como você está aqui de verdade. Não só como está no boletim.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_anti_decision"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Ter · 09:40",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_anti_gift": {
+      "id": "c5_origin_anti_gift",
+      "title": "Uma lembrança de casa",
+      "text": "Antes do almoço, seu familiar tira da bolsa um marcador de livro usado em casa.\n\nFamiliar: — Não precisa concordar comigo em tudo. Só não deixa ninguém decidir por você.\n\nVocê guarda o objeto junto de seus materiais.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_augusto",
+          "effects": {
+            "flags": {
+              "c5_family_done": true,
+              "c5_gift": "um marcador de livro usado em casa"
+            }
+          },
+          "c5_chain": [
+            "family5",
+            "De onde viemos",
+            "Você recebeu uma lembrança durante a visita da família."
+          ]
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:20",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_confidencial_r1": {
+      "id": "c5_origin_confidencial_r1",
+      "title": "Passado confidencial",
+      "text": "Responsável: — Eu sei. Posso contar o que lembro, mas não vou fingir que tenho todas as respostas.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_confidencial_tour"
+        }
+      ],
+      "stage": "RECEPÇÃO",
+      "time": "S7 · Ter · 09:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_confidencial_r2": {
+      "id": "c5_origin_confidencial_r2",
+      "title": "Passado confidencial",
+      "text": "Responsável: — Tudo bem. A conversa sobre o passado não precisa acontecer inteira hoje.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_confidencial_tour"
+        }
+      ],
+      "stage": "RECEPÇÃO",
+      "time": "S7 · Ter · 09:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_confidencial": {
+      "id": "c5_origin_confidencial",
+      "title": "Passado confidencial",
+      "text": "A pessoa responsável por você chega à recepção com um envelope simples. O nome no crachá é familiar, mas o formulário de visitante contém poucos dados.\n\nResponsável: — Eu trouxe uma cópia de uma fotografia antiga. Tem coisas daquela época que eu ainda não sei explicar. Queria conversar com você sem pressa.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Eu queria entender melhor o que aconteceu quando era criança.",
+          "to": "c5_origin_confidencial_r1",
+          "speech": "Eu queria entender melhor o que aconteceu quando era criança.",
+          "important": true,
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_family_answer": "autonomia"
+            }
+          }
+        },
+        {
+          "label": "Hoje eu quero mostrar a vida que tenho aqui.",
+          "to": "c5_origin_confidencial_r2",
+          "speech": "Hoje eu quero mostrar a vida que tenho aqui.",
+          "important": true,
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_family_answer": "equilibrio"
+            }
+          }
+        }
+      ],
+      "stage": "RECEPÇÃO",
+      "time": "S7 · Ter · 09:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_confidencial_tour": {
+      "id": "c5_origin_confidencial_tour",
+      "title": "O campus pelos seus olhos",
+      "text": "Vocês atravessam o pátio. Seu familiar observa os estudantes saindo das aulas e pergunta o que você pretende mostrar.\n\nResponsável: — Mostra um canto que você conheceu desde que chegou. Quero saber como tá sua rotina.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Quero mostrar onde estudo minha mutação.",
+          "to": "c5_origin_confidencial_arena",
+          "speech": "Quero mostrar onde estudo minha mutação.",
+          "stats190": {
+            "academico": 1
+          }
+        },
+        {
+          "label": "Quero apresentar meus amigos.",
+          "to": "c5_origin_confidencial_friends",
+          "speech": "Quero apresentar meus amigos."
+        },
+        {
+          "label": "Vamos conversar no jardim primeiro.",
+          "to": "c5_origin_confidencial_garden",
+          "speech": "Vamos conversar no jardim primeiro."
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 09:25",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "nenhum"
+          },
+          "text": "Familiar: — Vi que você não aceitou aquelas propostas da semana passada. A gente pode conversar sobre isso com calma."
+        },
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "hero"
+          },
+          "text": "Familiar: — Você comentou uma proposta de desenvolvimento de carreira. Quero ouvir mais sobre isso depois."
+        },
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "tech"
+          },
+          "text": "Familiar: — Aquela proposta de pesquisa que você contou parece interessante."
+        },
+        {
+          "equals": {
+            "key": "c4_contract",
+            "value": "creative"
+          },
+          "text": "Familiar: — E a proposta de trabalhar com projetos criativos? Você me conta mais depois."
+        }
+      ],
+      "c5_familyContext": true
+    },
+    "c5_origin_confidencial_arena": {
+      "id": "c5_origin_confidencial_arena",
+      "title": "A sala de avaliação",
+      "text": "Na galeria pública da arena, uma turma termina uma demonstração com projeções coloridas. Você explica como as aulas de Hart funcionam.\n\nResponsável: — Parece bem diferente do que imaginava. Dá pra ver que você estudou bastante. Só não esquece de descansar também.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_confidencial_decision"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Ter · 09:40",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_confidencial_friends": {
+      "id": "c5_origin_confidencial_friends",
+      "title": "Apresentações",
+      "text": "Vocês encontram Maya e Otávio perto da biblioteca.\n\nMaya: — Prazer! A gente costuma estudar aqui.\n\nOtávio: — E às vezes estudar significa ficar discutindo o filme de ontem.\n\nResponsável: — Bom conhecer as pessoas que aparecem nas histórias que recebo de casa.\n\nMaya: — Hoje a gente promete não falar só de prova.",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_confidencial_decision"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S7 · Ter · 09:40",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_confidencial_garden": {
+      "id": "c5_origin_confidencial_garden",
+      "title": "Um banco à sombra",
+      "text": "Vocês se sentam perto de uma árvore. Seu familiar pergunta sobre as aulas e ouve o que você tem a contar sem abrir o portal do ranking.\n\nResponsável: — Eu queria saber como você está aqui de verdade. Não só como está no boletim.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_confidencial_decision"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Ter · 09:40",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_confidencial_gift": {
+      "id": "c5_origin_confidencial_gift",
+      "title": "Uma lembrança de casa",
+      "text": "Antes do almoço, seu familiar tira da bolsa uma fotografia antiga sem data.\n\nResponsável: — Guarda com você. Quando souber mais sobre ela, eu te conto.\n\nVocê guarda o objeto junto de seus materiais.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_augusto",
+          "effects": {
+            "flags": {
+              "c5_family_done": true,
+              "c5_gift": "uma fotografia antiga sem data"
+            }
+          },
+          "c5_chain": [
+            "family5",
+            "De onde viemos",
+            "Você recebeu uma lembrança durante a visita da família."
+          ]
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:20",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_augusto": {
+      "id": "c5_augusto",
+      "title": "Inferno",
+      "text": "Augusto Valença atravessa a recepção ao lado de Matteo. Uma funcionária reconhece o super veterano e pede uma fotografia. Ele aceita, brinca sobre os uniformes antigos e agradece.\n\nAugusto: — Matteo, apresenta seus amigos.\n\nMatteo: — Essa é a Zoe, você já conhece. E aqui estão Clara, Luka, Maya, Otávio e {NOME}.\n\nAugusto: — Clara Vance? Quanto tempo! Vocês viviam dando trabalho.\n\nClara: — É, faz tempo mesmo.\n\nAugusto: — Você tinha talento. Só faltava um pouco de disciplina.\n\nMatteo: — Pai...\n\nZoe: — Amor, o almoço vai começar. Vamos pegar uma mesa?",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_clara_mother"
+        }
+      ],
+      "stage": "RECEPÇÃO",
+      "time": "S7 · Ter · 11:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_clara_mother_r1": {
+      "id": "c5_clara_mother_r1",
+      "title": "Dois lugares",
+      "text": "Clara: — Pode. Só não façam aquela cara de quem tá com pena.\n\nLuka: — Eu vou fazer a cara de sempre. É muito pior.\n\nClara solta uma risada curta.",
+      "people": [
+        "clara",
+        "luka",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_lunch"
+        }
+      ],
+      "stage": "SALÃO DA MOSTRA",
+      "time": "S7 · Ter · 11:15",
+      "place": "arcade",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_clara_mother_r2": {
+      "id": "c5_clara_mother_r2",
+      "title": "Dois lugares",
+      "text": "Clara: — Valeu. Quero mostrar o resto do campus pra ela antes do almoço.\n\nOtávio: — Tá bom. A gente guarda os lugares.",
+      "people": [
+        "clara",
+        "luka",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_lunch"
+        }
+      ],
+      "stage": "SALÃO DA MOSTRA",
+      "time": "S7 · Ter · 11:15",
+      "place": "arcade",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_clara_mother": {
+      "id": "c5_clara_mother",
+      "title": "Dois lugares",
+      "text": "Clara encontra a mãe perto do palco da mostra. Há duas cadeiras reservadas. Sua mãe coloca a bolsa em uma e olha para a outra.\n\nMãe de Clara: — Seu pai não conseguiu vir, querida. Pediu pra dizer que sente muito.\n\nClara: — Ele tem meu número.\n\nMãe de Clara: — Eu sei. Queria que ele estivesse aqui também.\n\nClara: — Tá. Você quer ver o ensaio? Eu terminei a música ontem.",
+      "people": [
+        "clara",
+        "luka",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "A gente pode assistir ao ensaio com vocês.",
+          "to": "c5_clara_mother_r1",
+          "speech": "A gente pode assistir ao ensaio com vocês.",
+          "effects": {
+            "bonds": {
+              "clara": 2
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "trust": 2,
+              "closeness": 1
+            }
+          },
+          "memoryText119": "Você ofereceu companhia a Clara e sua mãe durante a mostra.",
+          "memoryPeople119": [
+            "clara"
+          ]
+        },
+        {
+          "label": "Se quiser ficar um pouco com sua mãe, a gente volta depois.",
+          "to": "c5_clara_mother_r2",
+          "speech": "Se quiser ficar um pouco com sua mãe, a gente volta depois.",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "SALÃO DA MOSTRA",
+      "time": "S7 · Ter · 11:15",
+      "place": "arcade",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_lunch": {
+      "id": "c5_lunch",
+      "title": "O almoço das famílias",
+      "text": "O refeitório está cheio. Luka e Otávio guardaram lugares, enquanto Maya ajuda a mãe de Clara a encontrar uma bandeja. Zoe e Matteo se sentam perto de Augusto. Ao lado, Dante conversa com Valerie. Você decide onde almoçar.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe",
+        "dante",
+        "valerie"
+      ],
+      "choices": [
+        {
+          "label": "Sentar com os amigos",
+          "to": "c5_lunch_all"
+        },
+        {
+          "label": "Sentar com Dante e Valerie",
+          "to": "c5_lunch_secondary"
+        },
+        {
+          "label": "Almoçar com minha família",
+          "to": "c5_lunch_family"
+        }
+      ],
+      "stage": "REFEITÓRIO",
+      "time": "S7 · Ter · 12:00",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_lunch_all": {
+      "id": "c5_lunch_all",
+      "title": "Uma mesa cheia",
+      "text": "Luka aponta a sobremesa que Clara escolheu.\n\nLuka: — Ainda pede a mesma coisa que quando era criança.\n\nClara: — E você ainda rouba batata dos outros.\n\nMãe de Clara: — Lembro bem. O Otávio ficava tentando dividir tudo igual.\n\nOtávio: — Era a única maneira de não sair briga.\n\nMaya: — Agora eu entendo por que vocês três parecem irmãos quando discutem.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_mothers"
+        }
+      ],
+      "stage": "REFEITÓRIO",
+      "time": "S7 · Ter · 12:15",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_lunch_secondary": {
+      "id": "c5_lunch_secondary",
+      "title": "A mesa dos veteranos",
+      "text": "Dante aponta o lugar vazio ao lado de Valerie.\n\nDante: — Meus convidados estão atrasados. Quer dividir a mesa?\n\nValerie: — A minha tia passou vinte minutos perguntando se a biblioteca tinha livros normais.\n\nDante: — A minha quer saber se o ranking dá desconto na cantina.\n\nValerie: — Se desse, você ia falir a universidade.",
+      "people": [
+        "dante",
+        "valerie"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_mothers"
+        }
+      ],
+      "stage": "REFEITÓRIO",
+      "time": "S7 · Ter · 12:15",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_lunch_family": {
+      "id": "c5_lunch_family",
+      "title": "Uma refeição familiar",
+      "text": "Vocês encontram uma mesa perto da janela. Seu familiar pergunta quem são os colegas que aparecem do outro lado do salão. Você apresenta os nomes e conta sobre a rotina do campus.\n\nFamiliar: — Parece que cada um tem um plano diferente. Isso é bom. Você não precisa escolher os mesmos caminhos que eles.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_mothers"
+        }
+      ],
+      "stage": "REFEITÓRIO",
+      "time": "S7 · Ter · 12:15",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_augusto_table_r1": {
+      "id": "c5_augusto_table_r1",
+      "title": "Os planos dos dois",
+      "text": "Matteo: — Eu ouvi, só achei que a proposta valia a conversa.\n\nZoe: — Então conversa comigo antes de concordar com os outros, tá?\n\nAugusto: — Vocês têm tempo pra resolver isso.",
+      "people": [
+        "zoe",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_talent"
+        }
+      ],
+      "stage": "REFEITÓRIO",
+      "time": "S7 · Ter · 12:40",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_augusto_table_r2": {
+      "id": "c5_augusto_table_r2",
+      "title": "Os planos dos dois",
+      "text": "Zoe: — Eu não quero decidir nada nessa mesa.\n\nMatteo: — Tá. Depois a gente conversa, amor.\n\nEla recolhe a pasta e vai para a mostra.",
+      "people": [
+        "zoe",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_talent"
+        }
+      ],
+      "stage": "REFEITÓRIO",
+      "time": "S7 · Ter · 12:40",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_augusto_table_r3": {
+      "id": "c5_augusto_table_r3",
+      "title": "Os planos dos dois",
+      "text": "Augusto: — Ouvi. E respeito a ambição. Só acho que ela deveria olhar todas as possibilidades.\n\nMatteo: — Cara, não precisa falar desse jeito com meu pai.\n\nZoe: — Eu consigo responder por mim mesma, Matteo.",
+      "people": [
+        "zoe",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_talent"
+        }
+      ],
+      "stage": "REFEITÓRIO",
+      "time": "S7 · Ter · 12:40",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_augusto_table": {
+      "id": "c5_augusto_table",
+      "title": "Os planos dos dois",
+      "text": "Ao sair do refeitório, você encontra Zoe mostrando a Augusto as fotografias de seu projeto.\n\nZoe: — Quero fazer uma exposição independente. Eu mesma escolho as fotos e escrevo os textos.\n\nAugusto: — Vocês dois juntos dariam uma campanha excelente. A Vought adora casais que já têm público.\n\nMatteo: — Ele tem razão, amor. Talvez a gente devesse pensar melhor.\n\nZoe: — A gente já pensou. Eu te falei por que não quero isso.\n\nAugusto: — Não é nada pessoal, querida. É uma oportunidade.\n\nZoe fecha a pasta.\n\nZoe: — Justamente. É pessoal pra mim.",
+      "people": [
+        "zoe",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "O projeto é dela. Talvez seja melhor ouvir o que ela quer.",
+          "to": "c5_augusto_table_r1",
+          "speech": "O projeto é dela. Talvez seja melhor ouvir o que ela quer.",
+          "important": true,
+          "effects": {
+            "bonds": {
+              "zoe": 2,
+              "matteo": -1
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "respect": 2,
+              "trust": 1
+            }
+          }
+        },
+        {
+          "label": "Vocês podem falar sobre a proposta sem decidir agora.",
+          "to": "c5_augusto_table_r2",
+          "speech": "Vocês podem falar sobre a proposta sem decidir agora.",
+          "effects": {
+            "bonds": {
+              "zoe": 1,
+              "matteo": 1
+            },
+            "flags": {}
+          }
+        },
+        {
+          "label": "Augusto, ela acabou de dizer que quer fazer uma exposição independente.",
+          "to": "c5_augusto_table_r3",
+          "speech": "Augusto, ela acabou de dizer que quer fazer uma exposição independente.",
+          "requireAttr": {
+            "attr": "carisma",
+            "min": 3
+          },
+          "effects": {
+            "bonds": {
+              "matteo": -2,
+              "zoe": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "matteo": {
+              "rivalry": 2
+            },
+            "zoe": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "REFEITÓRIO",
+      "time": "S7 · Ter · 12:40",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_talent": {
+      "id": "c5_talent",
+      "title": "Talento além da mutação",
+      "text": "A mostra ocupa o auditório. Um trio apresenta um arranjo musical, Valerie explica um pequeno projeto de astronomia e Otávio mostra cenas de uma animação de colegas. Clara toca a música que preparou. Sua mãe aplaude de pé. Quando a apresentação termina, Clara guarda o instrumento e olha uma última vez para a cadeira vazia.\n\nOtávio: — O segundo refrão ficou muito bom.\n\nClara: — Valeu. Finalmente acertei aquela troca.\n\nAugusto: — É bonito, mas vocês vieram aqui pra ser supers. Não dá pra perder o foco com essas coisas.\n\nOtávio: — Essas coisas também são o que a gente quer fazer da vida.\n\nMatteo: — Ele só tá dizendo que a carreira precisa vir primeiro.\n\nOtávio: — Então deixa ele dizer. Você não precisa falar por ele.\n\nClara: — Essa eu conheço bem.\n\nMatteo: — Porra, Clara, não começa.\n\nLuka: — Ninguém começou nada. Foi seu pai que desmereceu o trabalho dos outros.\n\nMaya: — Vamos sair do corredor. A próxima apresentação tá entrando.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_matteo_talk"
+        }
+      ],
+      "stage": "AUDITÓRIO",
+      "time": "S7 · Ter · 15:30",
+      "place": "arcade",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_matteo_talk_r1": {
+      "id": "c5_matteo_talk_r1",
+      "title": "Uma história que seja sua",
+      "text": "Matteo: — Eu sei. É fácil falar quando não é o nome dele que aparece junto do meu em toda matéria.\n\nEle guarda o programa.\n\nMatteo: — Mas eu devia ter ficado quieto quando ele falou do filme do Otávio.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_maya_clara"
+        }
+      ],
+      "stage": "CORREDOR DO AUDITÓRIO",
+      "time": "S7 · Ter · 16:00",
+      "place": "arcade",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_matteo_talk_r2": {
+      "id": "c5_matteo_talk_r2",
+      "title": "Uma história que seja sua",
+      "text": "Matteo: — Não. Eu gosto do trabalho dele. Só... não queria discutir com meu pai no meio de todo mundo.\n\nMatteo: — Vou procurar o Otávio depois.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_maya_clara"
+        }
+      ],
+      "stage": "CORREDOR DO AUDITÓRIO",
+      "time": "S7 · Ter · 16:00",
+      "place": "arcade",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_matteo_talk_r3": {
+      "id": "c5_matteo_talk_r3",
+      "title": "Uma história que seja sua",
+      "text": "Matteo: — Pois é. Todo mundo acha que é só privilégio. Tem coisa boa, claro, mas você nunca sabe se tá fazendo algo porque quer.\n\nMatteo: — Valeu por entender.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_maya_clara"
+        }
+      ],
+      "stage": "CORREDOR DO AUDITÓRIO",
+      "time": "S7 · Ter · 16:00",
+      "place": "arcade",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_matteo_talk_r4": {
+      "id": "c5_matteo_talk_r4",
+      "title": "Uma história que seja sua",
+      "text": "Matteo: — Ela tem razão de estar brava. Vou tentar falar com ela sem trazer meu pai pra conversa.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_maya_clara"
+        }
+      ],
+      "stage": "CORREDOR DO AUDITÓRIO",
+      "time": "S7 · Ter · 16:00",
+      "place": "arcade",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_matteo_talk": {
+      "id": "c5_matteo_talk",
+      "title": "Uma história que seja sua",
+      "text": "Matteo fica perto da janela enquanto Augusto conversa com um representante. Ele parece prestes a voltar à sala.\n\nMatteo: — Meu pai não tem jeito pra falar dessas coisas. Mas ele sabe como esse mercado funciona.\n\nEle olha a programação da mostra e dobra o papel.\n\nMatteo: — Se eu fizer tudo errado, vou ouvir disso até o próximo semestre.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Seu pai já teve a história dele. Você precisa construir a sua.",
+          "to": "c5_matteo_talk_r1",
+          "speech": "Seu pai já teve a história dele. Você precisa construir a sua.",
+          "important": true,
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            },
+            "flags": {
+              "c5_matteo_advice": "autonomia"
+            }
+          },
+          "social": {
+            "matteo": {
+              "respect": 2
+            }
+          }
+        },
+        {
+          "label": "Você concordava com o que ele disse sobre o Otávio?",
+          "to": "c5_matteo_talk_r2",
+          "speech": "Você concordava com o que ele disse sobre o Otávio?",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            },
+            "flags": {
+              "c5_matteo_advice": "otavio"
+            }
+          },
+          "social": {
+            "matteo": {
+              "trust": 1
+            }
+          }
+        },
+        {
+          "label": "Também conheço o peso de carregar um sobrenome.",
+          "to": "c5_matteo_talk_r3",
+          "speech": "Também conheço o peso de carregar um sobrenome.",
+          "requireOrigin": "legado",
+          "effects": {
+            "bonds": {
+              "matteo": 2
+            },
+            "flags": {
+              "c5_matteo_advice": "legado"
+            }
+          },
+          "social": {
+            "matteo": {
+              "trust": 2
+            }
+          }
+        },
+        {
+          "label": "Você devia conversar com Zoe antes de prometer alguma campanha.",
+          "to": "c5_matteo_talk_r4",
+          "speech": "Você devia conversar com Zoe antes de prometer alguma campanha.",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            },
+            "flags": {
+              "c5_matteo_advice": "zoe"
+            }
+          }
+        },
+        {
+          "label": "Se você quer chegar aos Sete, precisa descobrir o que quer fazer quando chegar lá.",
+          "speech": "Se você quer chegar aos Sete, precisa descobrir o que quer fazer quando chegar lá.",
+          "to": "c5_matteo_talk_special5",
+          "requireArq": "prodigio",
+          "effects": {
+            "bonds": {
+              "matteo": 2
+            }
+          },
+          "social": {
+            "matteo": {
+              "respect": 2
+            }
+          }
+        },
+        {
+          "label": "Eu quero entrar nos Sete também, mas não quero deixar outra pessoa escolher meus passos.",
+          "speech": "Eu quero entrar nos Sete também, mas não quero deixar outra pessoa escolher meus passos.",
+          "to": "c5_matteo_talk_special6",
+          "requireMotive": "sete",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            }
+          },
+          "social": {
+            "matteo": {
+              "trust": 1
+            }
+          }
+        }
+      ],
+      "stage": "CORREDOR DO AUDITÓRIO",
+      "time": "S7 · Ter · 16:00",
+      "place": "arcade",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_maya_clara": {
+      "id": "c5_maya_clara",
+      "title": "Não era pedir muito",
+      "text": "Clara senta na área de convivência depois de acompanhar a mãe até a recepção. Maya está ao lado dela.\n\nClara: — Eu nem queria que ele fizesse nada demais. Era só aparecer. Uma vez.\n\nMaya: — Você conseguiu falar com ele?\n\nClara: — Nem visualizou. Que se foda. Eu devia ter aprendido.\n\nMaya: — Você não precisa fingir que não liga.\n\nClara: — Toda vez eu acho que vai ser diferente.\n\nMaya: — Calma, Clara. Você vai ficar bem.\n\nVocê percebe um breve brilho sobrenatural. Maya está sem uma das luvas; houve contato direto com a pele de Clara. A mudança de humor é brusca demais para passar despercebida.\n\nClara: — Acho que vou procurar minha mãe. Ela deve estar esperando.\n\nClara sai. Maya percebe sua presença e recoloca a luva.\n\nMaya: — Eu só queria que ela parasse de sofrer.",
+      "people": [
+        "maya",
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_maya_question"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Ter · 17:20",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_maya_question_r1": {
+      "id": "c5_maya_question_r1",
+      "title": "O que aconteceu?",
+      "text": "Maya: — Não. Eu devia ter perguntado.\n\nMaya: — Não quero que ela ache que não pode confiar em mim.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_disclose"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Ter · 17:25",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_maya_question_r2": {
+      "id": "c5_maya_question_r2",
+      "title": "O que aconteceu?",
+      "text": "Maya: — Eu sei. Só não queria ficar sentada olhando.\n\nEla guarda as duas mãos nos bolsos.\n\nMaya: — Preciso pensar no que aconteceu.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_disclose"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Ter · 17:25",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_maya_question_r3": {
+      "id": "c5_maya_question_r3",
+      "title": "O que aconteceu?",
+      "text": "Maya: — Quero. Não sei se hoje.\n\nMaya: — Preciso conseguir explicar sem parecer que tô inventando desculpa.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_disclose"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Ter · 17:25",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_maya_question": {
+      "id": "c5_maya_question",
+      "title": "O que aconteceu?",
+      "text": "Maya observa a porta por onde Clara saiu.\n\nMaya: — Eu não sabia se ia conseguir. Ela parecia tão mal.\n\nEla não parece convencida da própria explicação.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Ela sabia que você ia usar sua mutação?",
+          "to": "c5_maya_question_r1",
+          "speech": "Ela sabia que você ia usar sua mutação?",
+          "effects": {
+            "bonds": {
+              "maya": -1
+            },
+            "flags": {
+              "c5_maya_question": "consentimento"
+            }
+          },
+          "social": {
+            "maya": {
+              "trust": -1,
+              "respect": 1
+            }
+          }
+        },
+        {
+          "label": "Entendo que você queria ajudar, mas ela tem direito de sentir o que sente.",
+          "to": "c5_maya_question_r2",
+          "speech": "Entendo que você queria ajudar, mas ela tem direito de sentir o que sente.",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {
+              "c5_maya_question": "limites"
+            }
+          },
+          "social": {
+            "maya": {
+              "respect": 1
+            }
+          }
+        },
+        {
+          "label": "Você quer falar sobre isso com ela?",
+          "to": "c5_maya_question_r3",
+          "speech": "Você quer falar sobre isso com ela?",
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_maya_question": "conversa"
+            }
+          }
+        },
+        {
+          "label": "Não quero que você fique sozinha com isso, mas a Clara tem direito de saber.",
+          "speech": "Não quero que você fique sozinha com isso, mas a Clara tem direito de saber.",
+          "to": "c5_maya_question_special4",
+          "requireArq": "protetor",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            }
+          },
+          "social": {
+            "maya": {
+              "respect": 2
+            }
+          }
+        },
+        {
+          "label": "Você sabe a diferença entre ajudar alguém e decidir por alguém.",
+          "speech": "Você sabe a diferença entre ajudar alguém e decidir por alguém.",
+          "to": "c5_maya_question_special5",
+          "requireTrait": "leal",
+          "effects": {
+            "bonds": {
+              "maya": -1
+            }
+          },
+          "social": {
+            "maya": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Ter · 17:25",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_disclose": {
+      "id": "c5_disclose",
+      "title": "Uma decisão difícil",
+      "text": "No corredor, a música do auditório ainda chega abafada. Clara está com a mãe no pátio. Luka e Otávio acabaram de sair da mostra. Você decide o que fazer com o que presenciou.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Conversar com Luka",
+          "to": "c5_tell_luka",
+          "important": true
+        },
+        {
+          "label": "Conversar com Otávio",
+          "to": "c5_tell_otavio",
+          "important": true
+        },
+        {
+          "label": "Conversar com Clara",
+          "to": "c5_tell_clara",
+          "important": true
+        },
+        {
+          "label": "Deixar a conversa para depois",
+          "to": "c5_keep",
+          "important": true
+        }
+      ],
+      "stage": "CORREDOR",
+      "time": "S7 · Ter · 17:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_tell_luka": {
+      "id": "c5_tell_luka",
+      "title": "O que você viu",
+      "text": "Luka ouve sem interromper.\n\nLuka: — Você tem certeza de que viu ela sem a luva?\n\nVocê relata apenas o que viu.\n\nLuka: — Tá. Vou perguntar pra Maya. Não vou espalhar isso pelo campus.",
+      "people": [
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confront_luka"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 17:40",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confront_luka": {
+      "id": "c5_confront_luka",
+      "title": "Uma conversa necessária",
+      "text": "Luka: — Maya, a Clara tinha pedido pra você usar o poder?\n\nMaya: — Não. Eu queria ajudar.\n\nLuka: — Então por que não perguntou? Ela confia em você.\n\nMaya: — Eu sei, Luka. Não precisa falar como se eu quisesse machucar ela.\n\nLuka: — Não tô dizendo isso. Tô dizendo que ela tem o direito de saber.",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_disclose_end",
+          "effects": {
+            "flags": {
+              "c5_maya_disclosed": "luka"
+            },
+            "bonds": {
+              "maya": -3,
+              "luka": 1
+            }
+          },
+          "social": {
+            "maya": {
+              "trust": -3
+            },
+            "luka": {
+              "respect": 1
+            }
+          },
+          "c5_chain": [
+            "maya_help",
+            "A melhor das intenções",
+            "Você compartilhou o que presenciou com Luka."
+          ]
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Ter · 17:50",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_tell_otavio": {
+      "id": "c5_tell_otavio",
+      "title": "O que você viu",
+      "text": "Otávio deixa a sacola da mostra sobre um banco.\n\nOtávio: — Isso é sério. Não quero tirar conclusão antes de ouvir a Maya. Mas a Clara precisa poder decidir por ela mesma.",
+      "people": [
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confront_otavio"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 17:40",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confront_otavio": {
+      "id": "c5_confront_otavio",
+      "title": "Uma conversa necessária",
+      "text": "Otávio: — Maya, queria entender o que aconteceu.\n\nMaya: — Eu só tentei ajudar.\n\nOtávio: — Eu acredito que você queria ajudar. Isso não quer dizer que podia decidir pela Clara.\n\nMaya: — Eu não queria que isso virasse assunto do grupo.\n\nOtávio: — Então conversa com ela. Não comigo.",
+      "people": [
+        "otavio",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_disclose_end",
+          "effects": {
+            "flags": {
+              "c5_maya_disclosed": "otavio"
+            },
+            "bonds": {
+              "maya": -3,
+              "otavio": 1
+            }
+          },
+          "social": {
+            "maya": {
+              "trust": -3
+            },
+            "otavio": {
+              "respect": 1
+            }
+          },
+          "c5_chain": [
+            "maya_help",
+            "A melhor das intenções",
+            "Você compartilhou o que presenciou com Otávio."
+          ]
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Ter · 17:50",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_tell_clara": {
+      "id": "c5_tell_clara",
+      "title": "O que você viu",
+      "text": "Clara demora a responder.\n\nClara: — Espera. A Maya fez o quê?\n\nVocê explica o que presenciou. Clara olha para as próprias mãos e pede que Maya venha conversar.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confront_clara"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 17:40",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confront_clara": {
+      "id": "c5_confront_clara",
+      "title": "Uma conversa necessária",
+      "text": "Clara: — Você usou seu poder em mim sem perguntar?\n\nMaya: — Clara, eu sinto muito.\n\nClara: — Eu passei o dia inteiro esperando alguém me ouvir. Não era pra você decidir o que eu ia sentir.\n\nMaya: — Eu não pensei direito.\n\nClara: — Eu preciso ficar sozinha agora.",
+      "people": [
+        "clara",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_disclose_end",
+          "effects": {
+            "flags": {
+              "c5_maya_disclosed": "clara"
+            },
+            "bonds": {
+              "maya": -3,
+              "clara": 1
+            }
+          },
+          "social": {
+            "maya": {
+              "trust": -3
+            },
+            "clara": {
+              "respect": 1
+            }
+          },
+          "c5_chain": [
+            "maya_help",
+            "A melhor das intenções",
+            "Você compartilhou o que presenciou com Clara."
+          ]
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Ter · 17:50",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_keep": {
+      "id": "c5_keep",
+      "title": "O corredor vazio",
+      "text": "Você volta ao pátio. Maya ainda está na área de convivência e Clara conversa com a mãe. A situação permanece sem esclarecimento.\n\nOtávio: — A cantina ainda tá aberta. Vamos comer alguma coisa?",
+      "people": [
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_disclose_end"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 17:50",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_disclose_end": {
+      "id": "c5_disclose_end",
+      "title": "Fim da visita",
+      "text": "Os visitantes começam a deixar o salão. Clara acompanha a mãe até o portão. Maya permanece alguns passos atrás e não tenta forçar outra conversa. O barulho das apresentações dá lugar ao som das cadeiras sendo recolhidas. Amanhã haverá uma tarde de atividades abertas.",
+      "people": [
+        "clara",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free1"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 18:10",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "dynamic": [
+        {
+          "flag": "c5_maya_disclosed",
+          "text": "Maya passa pelo grupo com a expressão fechada. Quando alguém pergunta se ela quer jantar, diz que prefere ficar um pouco na biblioteca."
+        }
+      ]
+    },
+    "c5_duo_child_r1": {
+      "id": "c5_duo_child_r1",
+      "title": "De volta à infância",
+      "text": "Clara: — Quem tirasse seis podia trocar a posição de dois jogadores. Uma injustiça maravilhosa.\n\nOtávio: — Ela inventou porque tava perdendo.",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_child_2"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_child_r2": {
+      "id": "c5_duo_child_r2",
+      "title": "De volta à infância",
+      "text": "Otávio: — Beleza, mas a Clara vai tentar negociar no meio da rodada.\n\nClara: — Negociação é uma habilidade de vida.",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_child_2"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_child": {
+      "id": "c5_duo_child",
+      "title": "De volta à infância",
+      "text": "Na área comum, Clara abre uma caixa de jogos que trouxe de casa. Otávio encontra um tabuleiro com peças improvisadas.\n\nClara: — Esse aqui a gente jogava na casa do Luka. O tabuleiro rasgou quando ele derrubou refrigerante.\n\nOtávio: — E a gente desenhou um pedaço novo atrás de uma caixa de cereal.",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Qual era a regra que vocês inventaram?",
+          "to": "c5_duo_child_r1",
+          "speech": "Qual era a regra que vocês inventaram?",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "trust": 1
+            }
+          }
+        },
+        {
+          "label": "Vamos jogar com as regras originais.",
+          "to": "c5_duo_child_r2",
+          "speech": "Vamos jogar com as regras originais.",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_child_2_r1": {
+      "id": "c5_duo_child_2_r1",
+      "title": "De volta à infância",
+      "text": "Otávio: — A gente montava cabana com lençol. Eu fazia placas de cinema.\n\nClara: — O ingresso era uma tampinha. Ele chegou a fazer promoção de meia-entrada.",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_child_3"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_child_2_r2": {
+      "id": "c5_duo_child_2_r2",
+      "title": "De volta à infância",
+      "text": "Clara: — Menos do que antes. Mas quando a gente volta pro bairro, passa nos mesmos lugares.\n\nOtávio: — Tem uma padaria que ainda vende o mesmo pão.",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_child_3"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_child_2": {
+      "id": "c5_duo_child_2",
+      "title": "De volta à infância",
+      "text": "A conversa continua enquanto as peças do jogo ficam espalhadas na mesa.",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "O que mais vocês faziam quando eram pequenos?",
+          "to": "c5_duo_child_2_r1",
+          "speech": "O que mais vocês faziam quando eram pequenos?",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Clara e Otávio guardam histórias das brincadeiras que faziam no bairro com Luka.",
+          "memoryPeople119": [
+            "clara"
+          ]
+        },
+        {
+          "label": "Vocês ainda se veem fora da universidade?",
+          "to": "c5_duo_child_2_r2",
+          "speech": "Vocês ainda se veem fora da universidade?",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_child_3_r1": {
+      "id": "c5_duo_child_3_r1",
+      "title": "De volta à infância",
+      "text": "Clara: — Vou deixar as peças separadas. Ele vai dizer que perdeu porque o dado tava viciado.\n\nOtávio: — Eu filmo a derrota pra provar.",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_child_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_child_3_r2": {
+      "id": "c5_duo_child_3_r2",
+      "title": "De volta à infância",
+      "text": "Otávio: — Posso pôr as regras num papel.\n\nClara: — Só não coloca a regra do seis. Essa é minha.",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_child_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_child_3": {
+      "id": "c5_duo_child_3",
+      "title": "De volta à infância",
+      "text": "O horário da atividade está quase terminando. Clara procura as peças que ficaram debaixo da caixa.",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Vamos fazer uma revanche quando o Luka estiver aqui.",
+          "to": "c5_duo_child_3_r1",
+          "speech": "Vamos fazer uma revanche quando o Luka estiver aqui.",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "trust": 1
+            }
+          }
+        },
+        {
+          "label": "Essa caixa merece ficar na área comum.",
+          "to": "c5_duo_child_3_r2",
+          "speech": "Essa caixa merece ficar na área comum.",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "respect": 1
+            }
+          }
+        },
+        {
+          "label": "Registrar interesse afetivo · Clara",
+          "to": "c5_duo_child_3_interest",
+          "c5_interest": {
+            "id": "clara",
+            "points": 2
+          },
+          "effects": {
+            "bonds": {
+              "clara": 1
+            }
+          },
+          "memoryText119": "A convivência durante o jogo foi registrada como um momento significativo no vínculo com Clara.",
+          "memoryPeople119": [
+            "clara"
+          ]
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_child_end": {
+      "id": "c5_duo_child_end",
+      "title": "Fim da atividade",
+      "text": "Clara: — Vou guardar as peças no mesmo lugar. Se o Luka perguntar, ninguém mexeu nas regras.\n\nOtávio: — Aí vai ser a primeira mentira da noite.",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_quiz_r1": {
+      "id": "c5_duo_quiz_r1",
+      "title": "Uma teoria absurda",
+      "text": "Luka: — Qual animal consegue reconhecer o próprio reflexo? Tem várias respostas.\n\nMaya: — Finalmente uma pergunta em que você não pode fingir que só existe uma alternativa.",
+      "people": [
+        "maya",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_quiz_2"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_quiz_r2": {
+      "id": "c5_duo_quiz_r2",
+      "title": "Uma teoria absurda",
+      "text": "Maya: — Qual objeto você levaria pra uma ilha imaginária?\n\nLuka: — Um livro com todas as respostas desse jogo.",
+      "people": [
+        "maya",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_quiz_2"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_quiz": {
+      "id": "c5_duo_quiz",
+      "title": "Uma teoria absurda",
+      "text": "Maya encontra um livro de perguntas curiosas na biblioteca. Luka trouxe uma caixa de cartões de conhecimentos gerais.\n\nMaya: — Você sabia que existe um campeonato de inventar palavras?\n\nLuka: — Não, mas aposto que metade dos participantes trabalha pra Vought.",
+      "people": [
+        "maya",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Qual é a pergunta mais estranha do jogo?",
+          "to": "c5_duo_quiz_r1",
+          "speech": "Qual é a pergunta mais estranha do jogo?",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "trust": 1
+            }
+          }
+        },
+        {
+          "label": "Vamos inventar uma pergunta cada um.",
+          "to": "c5_duo_quiz_r2",
+          "speech": "Vamos inventar uma pergunta cada um.",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "luka": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_quiz_2_r1": {
+      "id": "c5_duo_quiz_2_r1",
+      "title": "Uma teoria absurda",
+      "text": "Maya: — Ele me ajudou com uma lista de física quando eu cheguei.\n\nLuka: — E ela me fez devolver um livro atrasado. Uma amizade baseada em dívidas.",
+      "people": [
+        "maya",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_quiz_3"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_quiz_2_r2": {
+      "id": "c5_duo_quiz_2_r2",
+      "title": "Uma teoria absurda",
+      "text": "Luka: — Gosto se ninguém ficar mudando a regra.\n\nMaya: — Gosto quando alguém lembra que ganhar não é a única coisa divertida.",
+      "people": [
+        "maya",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_quiz_3"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_quiz_2": {
+      "id": "c5_duo_quiz_2",
+      "title": "Uma teoria absurda",
+      "text": "A conversa continua enquanto Maya vira o próximo cartão.",
+      "people": [
+        "maya",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Vocês estudavam juntos antes daqui?",
+          "to": "c5_duo_quiz_2_r1",
+          "speech": "Vocês estudavam juntos antes daqui?",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Maya e Luka gostam de jogos de curiosidades e têm maneiras diferentes de lidar com a competição.",
+          "memoryPeople119": [
+            "maya"
+          ]
+        },
+        {
+          "label": "Vocês gostam de jogos em equipe?",
+          "to": "c5_duo_quiz_2_r2",
+          "speech": "Vocês gostam de jogos em equipe?",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "luka": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_quiz_3_r1": {
+      "id": "c5_duo_quiz_3_r1",
+      "title": "Uma teoria absurda",
+      "text": "Maya: — Uma sobre histórias. Qual é a diferença entre uma lembrança e uma fotografia?\n\nLuka: — Essa aí não tem gabarito, mas gostei.",
+      "people": [
+        "maya",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_quiz_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_quiz_3_r2": {
+      "id": "c5_duo_quiz_3_r2",
+      "title": "Uma teoria absurda",
+      "text": "Luka: — Já vou preparar um cartão sobre astronomia.\n\nMaya: — E eu um sobre literatura. Sem escolher só o que você sabe.",
+      "people": [
+        "maya",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_quiz_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_quiz_3": {
+      "id": "c5_duo_quiz_3",
+      "title": "Uma teoria absurda",
+      "text": "O horário da atividade está quase terminando. Luka conta quantos cartões sobraram.",
+      "people": [
+        "maya",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Vamos deixar uma pergunta para o pessoal da festa.",
+          "to": "c5_duo_quiz_3_r1",
+          "speech": "Vamos deixar uma pergunta para o pessoal da festa.",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "trust": 1
+            }
+          }
+        },
+        {
+          "label": "Eu quero ver quem acerta mais perguntas na próxima rodada.",
+          "to": "c5_duo_quiz_3_r2",
+          "speech": "Eu quero ver quem acerta mais perguntas na próxima rodada.",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "luka": {
+              "respect": 1
+            }
+          }
+        },
+        {
+          "label": "Registrar interesse afetivo · Luka",
+          "to": "c5_duo_quiz_3_interest",
+          "c5_interest": {
+            "id": "luka",
+            "points": 2
+          },
+          "effects": {
+            "bonds": {
+              "luka": 1
+            }
+          },
+          "memoryText119": "O interesse já registrado por Luka ganhou continuidade durante o jogo de perguntas.",
+          "memoryPeople119": [
+            "luka"
+          ]
+        },
+        {
+          "label": "Registrar interesse afetivo · Maya",
+          "to": "c5_duo_quiz_3_interest_maya",
+          "c5_interest": {
+            "id": "maya",
+            "points": 2
+          },
+          "effects": {
+            "bonds": {
+              "maya": 1
+            }
+          },
+          "memoryText119": "A atividade de perguntas foi registrada como um momento de continuidade do interesse afetivo por Maya.",
+          "memoryPeople119": [
+            "maya"
+          ]
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_quiz_end": {
+      "id": "c5_duo_quiz_end",
+      "title": "Fim da atividade",
+      "text": "Maya: — Eu vou deixar os cartões na caixa. Depois você tenta responder sem consultar o livro.\n\nLuka: — Cruel, mas justo.",
+      "people": [
+        "maya",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_art_r1": {
+      "id": "c5_duo_art_r1",
+      "title": "O outro lado da imagem",
+      "text": "Zoe: — Uma pessoa que mudou de cidade e ainda guarda coisas da casa antiga.\n\nOtávio: — Então a gente precisa de algo que não combine com o resto do quarto.",
+      "people": [
+        "otavio",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_art_2"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_art_r2": {
+      "id": "c5_duo_art_r2",
+      "title": "O outro lado da imagem",
+      "text": "Otávio: — Boa. Um bilhete, um copo usado, um livro amassado.\n\nZoe: — Dá até pra fotografar sem esconder as imperfeições.",
+      "people": [
+        "otavio",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_art_2"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_art": {
+      "id": "c5_duo_art",
+      "title": "O outro lado da imagem",
+      "text": "Na oficina de direção de arte, Zoe coloca amostras de tecido e Otávio arruma pequenos cartões de cores.\n\nZoe: — Quero montar um cenário que pareça vivido, não um anúncio.\n\nOtávio: — Dá pra contar uma história com os objetos que estão numa mesa.",
+      "people": [
+        "otavio",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Que história vocês querem contar?",
+          "to": "c5_duo_art_r1",
+          "speech": "Que história vocês querem contar?",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "trust": 1
+            }
+          }
+        },
+        {
+          "label": "Que tal usar objetos cotidianos, sem marca?",
+          "to": "c5_duo_art_r2",
+          "speech": "Que tal usar objetos cotidianos, sem marca?",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_art_2_r1": {
+      "id": "c5_duo_art_2_r1",
+      "title": "O outro lado da imagem",
+      "text": "Zoe: — Primeiro penso no que a cena quer dizer. Não no que tá na moda.\n\nOtávio: — Exatamente. Um objeto amarelo pode ser alegre ou solitário, depende do quadro.",
+      "people": [
+        "otavio",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_art_3"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_art_2_r2": {
+      "id": "c5_duo_art_2_r2",
+      "title": "O outro lado da imagem",
+      "text": "Otávio: — Só ajudando amigos. Quero aprender mais.\n\nZoe: — Posso te apresentar a Sienna, ela entende muito de tecido.",
+      "people": [
+        "otavio",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_art_3"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_art_2": {
+      "id": "c5_duo_art_2",
+      "title": "O outro lado da imagem",
+      "text": "A conversa continua enquanto Zoe e Otávio organizam o pequeno cenário.",
+      "people": [
+        "otavio",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Zoe, como você escolhe as cores?",
+          "to": "c5_duo_art_2_r1",
+          "speech": "Zoe, como você escolhe as cores?",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Zoe e Otávio descobriram interesses compartilhados na direção de arte.",
+          "memoryPeople119": [
+            "otavio"
+          ]
+        },
+        {
+          "label": "Otávio, você já trabalhou com figurino?",
+          "to": "c5_duo_art_2_r2",
+          "speech": "Otávio, você já trabalhou com figurino?",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_art_3_r1": {
+      "id": "c5_duo_art_3_r1",
+      "title": "O outro lado da imagem",
+      "text": "Zoe: — Eu não sabia que você gostava tanto de direção de arte.\n\nOtávio: — E eu não sabia que você queria trabalhar com algo tão diferente das campanhas.",
+      "people": [
+        "otavio",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_art_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_art_3_r2": {
+      "id": "c5_duo_art_3_r2",
+      "title": "O outro lado da imagem",
+      "text": "Otávio: — Vou anotar os nomes de quem ajudou.\n\nZoe: — Obrigada. É bom ver um projeto em que ninguém precisa discutir autoria.",
+      "people": [
+        "otavio",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_art_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_art_3": {
+      "id": "c5_duo_art_3",
+      "title": "O outro lado da imagem",
+      "text": "O horário da atividade está quase terminando. Otávio recolhe os cartões de cores.",
+      "people": [
+        "otavio",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Vocês formam uma boa equipe.",
+          "to": "c5_duo_art_3_r1",
+          "speech": "Vocês formam uma boa equipe.",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "trust": 1
+            }
+          }
+        },
+        {
+          "label": "Podemos deixar o cenário pronto para outra turma usar.",
+          "to": "c5_duo_art_3_r2",
+          "speech": "Podemos deixar o cenário pronto para outra turma usar.",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "respect": 1
+            }
+          }
+        },
+        {
+          "label": "Registrar interesse afetivo · Otávio",
+          "to": "c5_duo_art_3_interest",
+          "c5_interest": {
+            "id": "otavio",
+            "points": 3
+          },
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            }
+          },
+          "memoryText119": "O trabalho compartilhado na oficina foi registrado como um momento importante no vínculo com Otávio.",
+          "memoryPeople119": [
+            "otavio"
+          ]
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_art_end": {
+      "id": "c5_duo_art_end",
+      "title": "Fim da atividade",
+      "text": "Zoe: — Vou mandar a foto do cenário pra equipe da oficina.\n\nOtávio: — E eu vou escrever o nome de quem fez cada parte.",
+      "people": [
+        "otavio",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_custom_r1": {
+      "id": "c5_duo_custom_r1",
+      "title": "Gostos inesperados",
+      "text": "Zoe: — Uma linha irregular, seguindo a costura antiga.\n\nClara: — Gostei. Parece que foi feito de propósito.",
+      "people": [
+        "clara",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_custom_2"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_custom_r2": {
+      "id": "c5_duo_custom_r2",
+      "title": "Gostos inesperados",
+      "text": "Clara: — Tenho recortes de revistas velhas.\n\nZoe: — Vou procurar os que não parecem propaganda.",
+      "people": [
+        "clara",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_custom_2"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_custom": {
+      "id": "c5_duo_custom",
+      "title": "Gostos inesperados",
+      "text": "Zoe organiza retalhos na mesa da oficina de figurino. Clara traz uma jaqueta antiga com um remendo.\n\nClara: — A ideia é esconder esse rasgo sem deixar a jaqueta parecendo uniforme.\n\nZoe: — Se a gente usar o remendo como parte do desenho, nem precisa esconder.",
+      "people": [
+        "clara",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Qual desenho combina com a jaqueta?",
+          "to": "c5_duo_custom_r1",
+          "speech": "Qual desenho combina com a jaqueta?",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "trust": 1
+            }
+          }
+        },
+        {
+          "label": "Vocês querem separar algumas referências?",
+          "to": "c5_duo_custom_r2",
+          "speech": "Vocês querem separar algumas referências?",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_custom_2_r1": {
+      "id": "c5_duo_custom_2_r1",
+      "title": "Gostos inesperados",
+      "text": "Clara: — Eu costumava remendar roupa de brechó.\n\nZoe: — Eu aprendi a ajustar roupa porque nunca achava exatamente o que queria.",
+      "people": [
+        "clara",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_custom_3"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_custom_2_r2": {
+      "id": "c5_duo_custom_2_r2",
+      "title": "Gostos inesperados",
+      "text": "Zoe: — Camisa larga e calça confortável.\n\nClara: — Finalmente uma coisa em que a gente concorda.",
+      "people": [
+        "clara",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_custom_3"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_custom_2": {
+      "id": "c5_duo_custom_2",
+      "title": "Gostos inesperados",
+      "text": "A conversa continua enquanto a costura da jaqueta começa a tomar forma.",
+      "people": [
+        "clara",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Vocês já tinham feito algo assim?",
+          "to": "c5_duo_custom_2_r1",
+          "speech": "Vocês já tinham feito algo assim?",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Clara e Zoe trabalharam juntas em uma jaqueta, mesmo com as divergências anteriores.",
+          "memoryPeople119": [
+            "clara"
+          ]
+        },
+        {
+          "label": "O que vocês mais gostam de usar fora dos eventos?",
+          "to": "c5_duo_custom_2_r2",
+          "speech": "O que vocês mais gostam de usar fora dos eventos?",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_custom_3_r1": {
+      "id": "c5_duo_custom_3_r1",
+      "title": "Gostos inesperados",
+      "text": "Zoe: — É o objetivo. Não quero transformar a roupa de alguém numa roupa minha.\n\nClara: — Tá. Eu admito que ficou bom.",
+      "people": [
+        "clara",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_custom_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_custom_3_r2": {
+      "id": "c5_duo_custom_3_r2",
+      "title": "Gostos inesperados",
+      "text": "Clara: — Deixa a caixa no armário.\n\nZoe: — Eu etiqueto. E você não precisa pedir desculpa por gostar do resultado.",
+      "people": [
+        "clara",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_custom_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_custom_3": {
+      "id": "c5_duo_custom_3",
+      "title": "Gostos inesperados",
+      "text": "O horário da atividade está quase terminando. Zoe confere o último remendo.",
+      "people": [
+        "clara",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "A jaqueta ficou com a cara da Clara.",
+          "to": "c5_duo_custom_3_r1",
+          "speech": "A jaqueta ficou com a cara da Clara.",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "trust": 1
+            }
+          }
+        },
+        {
+          "label": "Podemos guardar o material para uma próxima oficina.",
+          "to": "c5_duo_custom_3_r2",
+          "speech": "Podemos guardar o material para uma próxima oficina.",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "respect": 1
+            }
+          }
+        },
+        {
+          "label": "Registrar interesse afetivo · Clara",
+          "to": "c5_duo_custom_3_interest",
+          "c5_interest": {
+            "id": "clara",
+            "points": 3
+          },
+          "effects": {
+            "bonds": {
+              "clara": 1
+            }
+          },
+          "memoryText119": "A oficina marcou uma nova oportunidade de reconhecer o interesse por Clara.",
+          "memoryPeople119": [
+            "clara"
+          ]
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_custom_end": {
+      "id": "c5_duo_custom_end",
+      "title": "Fim da atividade",
+      "text": "Clara veste a jaqueta e confere a costura.\n\nClara: — Ficou bem melhor. Valeu, Zoe.\n\nZoe: — Usa bastante. Foi pra isso que a gente fez.",
+      "people": [
+        "clara",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_sport_r1": {
+      "id": "c5_duo_sport_r1",
+      "title": "Sem classificação",
+      "text": "Luka: — Boa. Quero ver se ele aprendeu a sacar sem mandar a bola pro outro lado do campus.\n\nMatteo: — Vou pedir pra ele vir.",
+      "people": [
+        "matteo",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_sport_2"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_sport_r2": {
+      "id": "c5_duo_sport_r2",
+      "title": "Sem classificação",
+      "text": "Matteo: — Estranho jogar sem contar, mas tá bom.\n\nLuka: — Essa é a ideia, gênio.",
+      "people": [
+        "matteo",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_sport_2"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_sport": {
+      "id": "c5_duo_sport",
+      "title": "Sem classificação",
+      "text": "A quadra recreativa está vazia. Luka encontra uma bola esquecida na arquibancada e Matteo propõe uma partida informal.\n\nLuka: — Sem ranking, sem entrevista. Só a bola.\n\nMatteo: — Fechado. E sem discutir cada ponto.",
+      "people": [
+        "matteo",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Vamos jogar em duplas quando o Marcus chegar.",
+          "to": "c5_duo_sport_r1",
+          "speech": "Vamos jogar em duplas quando o Marcus chegar.",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "matteo": {
+              "trust": 1
+            }
+          }
+        },
+        {
+          "label": "Vamos começar com uma rodada sem placar.",
+          "to": "c5_duo_sport_r2",
+          "speech": "Vamos começar com uma rodada sem placar.",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "luka": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_sport_2_r1": {
+      "id": "c5_duo_sport_2_r1",
+      "title": "Sem classificação",
+      "text": "Matteo: — Futebol com os primos. Meu pai nem assistia direito, mas sabia o placar.\n\nLuka: — Eu fazia torneio de vôlei na praça. Valia um pacote de biscoito.",
+      "people": [
+        "matteo",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_sport_3"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_sport_2_r2": {
+      "id": "c5_duo_sport_2_r2",
+      "title": "Sem classificação",
+      "text": "Luka: — Uma vez num evento de bairro. Ele ficou reclamando da camiseta.\n\nMatteo: — Era horrível. Você reclamou também.",
+      "people": [
+        "matteo",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_sport_3"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_sport_2": {
+      "id": "c5_duo_sport_2",
+      "title": "Sem classificação",
+      "text": "A conversa continua enquanto vocês descansam na arquibancada.",
+      "people": [
+        "matteo",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "O que vocês jogavam antes da faculdade?",
+          "to": "c5_duo_sport_2_r1",
+          "speech": "O que vocês jogavam antes da faculdade?",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "matteo": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Luka e Matteo conseguiram jogar sem transformar a atividade em uma disputa de ranking.",
+          "memoryPeople119": [
+            "matteo"
+          ]
+        },
+        {
+          "label": "Vocês já participaram do mesmo time?",
+          "to": "c5_duo_sport_2_r2",
+          "speech": "Vocês já participaram do mesmo time?",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "luka": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_sport_3_r1": {
+      "id": "c5_duo_sport_3_r1",
+      "title": "Sem classificação",
+      "text": "Matteo: — É. Faz tempo que não faço isso.\n\nLuka: — Não precisa virar um evento oficial. A quadra tá sempre aqui.",
+      "people": [
+        "matteo",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_sport_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_sport_3_r2": {
+      "id": "c5_duo_sport_3_r2",
+      "title": "Sem classificação",
+      "text": "Luka: — Eu levo.\n\nMatteo: — E eu busco água. Pelo menos isso não precisa de patrocinador.",
+      "people": [
+        "matteo",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_sport_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_sport_3": {
+      "id": "c5_duo_sport_3",
+      "title": "Sem classificação",
+      "text": "O horário da atividade está quase terminando. Matteo guarda a garrafa de água.",
+      "people": [
+        "matteo",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Foi legal jogar sem falar de carreira.",
+          "to": "c5_duo_sport_3_r1",
+          "speech": "Foi legal jogar sem falar de carreira.",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "matteo": {
+              "trust": 1
+            }
+          }
+        },
+        {
+          "label": "Vamos devolver a bola antes que a Hart reclame.",
+          "to": "c5_duo_sport_3_r2",
+          "speech": "Vamos devolver a bola antes que a Hart reclame.",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "luka": {
+              "respect": 1
+            }
+          }
+        },
+        {
+          "label": "Registrar interesse afetivo · Luka",
+          "to": "c5_duo_sport_3_interest",
+          "c5_interest": {
+            "id": "luka",
+            "points": 3
+          },
+          "effects": {
+            "bonds": {
+              "luka": 1
+            }
+          },
+          "memoryText119": "A convivência fora do ranking marcou uma evolução do interesse por Luka.",
+          "memoryPeople119": [
+            "luka"
+          ]
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_sport_end": {
+      "id": "c5_duo_sport_end",
+      "title": "Fim da atividade",
+      "text": "Luka: — A bola voltou inteira. Milagre.\n\nMatteo: — Semana que vem a gente joga de novo, se quiser.",
+      "people": [
+        "matteo",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_travel_r1": {
+      "id": "c5_duo_travel_r1",
+      "title": "Uma tarde sem pressa",
+      "text": "Maya: — Uma com biblioteca antiga e cafés pequenos.\n\nOtávio: — E uma estação bonita. Eu gosto de olhar pela janela quando viajo.",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_travel_2"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_travel_r2": {
+      "id": "c5_duo_travel_r2",
+      "title": "Uma tarde sem pressa",
+      "text": "Otávio: — Qualquer coisa que tenha pão.\n\nMaya: — Eu quero provar sobremesas que não conheço.",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_travel_2"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_travel": {
+      "id": "c5_duo_travel",
+      "title": "Uma tarde sem pressa",
+      "text": "Maya e Otávio observam um mapa de cidades exposto no clube de viagens. Há cartões postais e uma caixa de receitas regionais.\n\nMaya: — Eu queria conhecer uma cidade onde pudesse andar de trem sem ter horário.\n\nOtávio: — Eu queria descobrir um lugar com comida boa e cinema de rua.",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Que cidade vocês escolheriam?",
+          "to": "c5_duo_travel_r1",
+          "speech": "Que cidade vocês escolheriam?",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "trust": 1
+            }
+          }
+        },
+        {
+          "label": "Qual comida vocês provariam primeiro?",
+          "to": "c5_duo_travel_r2",
+          "speech": "Qual comida vocês provariam primeiro?",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_travel_2_r1": {
+      "id": "c5_duo_travel_2_r1",
+      "title": "Uma tarde sem pressa",
+      "text": "Otávio: — Uma vez a gente foi à praia com chuva. Minha mãe levou um guarda-chuva que virou do avesso.\n\nMaya: — Eu já passei uma hora esperando no ponto errado.",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_travel_3"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_travel_2_r2": {
+      "id": "c5_duo_travel_2_r2",
+      "title": "Uma tarde sem pressa",
+      "text": "Maya: — Um cartão postal sem texto. Gostei tanto do desenho que não quis mandar.\n\nOtávio: — Um ingresso de cinema que achei no bolso meses depois.",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_travel_3"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_travel_2": {
+      "id": "c5_duo_travel_2",
+      "title": "Uma tarde sem pressa",
+      "text": "A conversa continua enquanto vocês observam os cartões postais.",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Vocês já fizeram uma viagem que deu errado?",
+          "to": "c5_duo_travel_2_r1",
+          "speech": "Vocês já fizeram uma viagem que deu errado?",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Maya e Otávio compartilharam lembranças de viagens e planos fora do campus.",
+          "memoryPeople119": [
+            "maya"
+          ]
+        },
+        {
+          "label": "Qual lembrança de viagem vocês guardam?",
+          "to": "c5_duo_travel_2_r2",
+          "speech": "Qual lembrança de viagem vocês guardam?",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_travel_3_r1": {
+      "id": "c5_duo_travel_3_r1",
+      "title": "Uma tarde sem pressa",
+      "text": "Maya: — Esse tem um jardim enorme. Pode virar o convite.\n\nOtávio: — Escreve o horário no verso. Sem logotipo da universidade.",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_travel_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_travel_3_r2": {
+      "id": "c5_duo_travel_3_r2",
+      "title": "Uma tarde sem pressa",
+      "text": "Otávio: — Eu também. Tava precisando falar de uma viagem que não precisa existir amanhã.\n\nMaya: — Vamos levar os cartões de volta.",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_travel_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_travel_3": {
+      "id": "c5_duo_travel_3",
+      "title": "Uma tarde sem pressa",
+      "text": "O horário da atividade está quase terminando. Maya coloca o mapa de volta no suporte.",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Vamos escolher um cartão pra festa.",
+          "to": "c5_duo_travel_3_r1",
+          "speech": "Vamos escolher um cartão pra festa.",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "trust": 1
+            }
+          }
+        },
+        {
+          "label": "Gostei de conversar sobre outra coisa que não fosse aula.",
+          "to": "c5_duo_travel_3_r2",
+          "speech": "Gostei de conversar sobre outra coisa que não fosse aula.",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "respect": 1
+            }
+          }
+        },
+        {
+          "label": "Registrar interesse afetivo · Otávio",
+          "to": "c5_duo_travel_3_interest",
+          "c5_interest": {
+            "id": "otavio",
+            "points": 4
+          },
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            }
+          },
+          "memoryText119": "A atividade compartilhada reconheceu a continuidade do interesse afetivo já estabelecido com Otávio.",
+          "memoryPeople119": [
+            "otavio"
+          ]
+        },
+        {
+          "label": "Registrar interesse afetivo · Maya",
+          "to": "c5_duo_travel_3_interest_maya",
+          "c5_interest": {
+            "id": "maya",
+            "points": 3
+          },
+          "effects": {
+            "bonds": {
+              "maya": 1
+            }
+          },
+          "memoryText119": "A conversa sobre viagens e planos pessoais marcou a continuidade do interesse por Maya.",
+          "memoryPeople119": [
+            "maya"
+          ]
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_travel_end": {
+      "id": "c5_duo_travel_end",
+      "title": "Fim da atividade",
+      "text": "Otávio: — Vou guardar uma foto do cartão da estação.\n\nMaya: — E eu vou procurar aquele livro sobre viagens. A gente conversa depois.",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_old_r1": {
+      "id": "c5_duo_old_r1",
+      "title": "Você ainda lembra?",
+      "text": "Clara: — A gente improvisou uma apresentação porque o som deu problema.\n\nMatteo: — Ela cantou sem microfone. Eu fiquei marcando o ritmo na mesa.",
+      "people": [
+        "clara",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_old_2"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_old_r2": {
+      "id": "c5_duo_old_r2",
+      "title": "Você ainda lembra?",
+      "text": "Matteo: — A gente se divertia. Antes de tudo virar compromisso.\n\nClara: — Antes de algumas pessoas começarem a furar os compromissos.",
+      "people": [
+        "clara",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_old_2"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_old": {
+      "id": "c5_duo_old",
+      "title": "Você ainda lembra?",
+      "text": "Clara encontra Matteo perto do mural da mostra. Um cartão antigo de eventos juvenis aparece entre as lembranças que a mãe dela trouxe.\n\nMatteo: — Você guardou isso?\n\nClara: — Minha mãe guardou. Eu nem lembrava que ainda existia.",
+      "people": [
+        "clara",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "O que aconteceu nesse evento?",
+          "to": "c5_duo_old_r1",
+          "speech": "O que aconteceu nesse evento?",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "trust": 1
+            }
+          }
+        },
+        {
+          "label": "Vocês pareciam se divertir juntos.",
+          "to": "c5_duo_old_r2",
+          "speech": "Vocês pareciam se divertir juntos.",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "matteo": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_old_2_r1": {
+      "id": "c5_duo_old_2_r1",
+      "title": "Você ainda lembra?",
+      "text": "Matteo: — Se a Clara quiser, claro.\n\nClara: — Eu vou guardar. É uma lembrança minha também.",
+      "people": [
+        "clara",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_old_3"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_old_2_r2": {
+      "id": "c5_duo_old_2_r2",
+      "title": "Você ainda lembra?",
+      "text": "Clara: — Trouxe uma de nós três na praça.\n\nMatteo: — Eu lembro daquele dia. O Luka apareceu com a camiseta ao contrário.",
+      "people": [
+        "clara",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_old_3"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_old_2": {
+      "id": "c5_duo_old_2",
+      "title": "Você ainda lembra?",
+      "text": "A conversa continua enquanto Clara vira o cartão antigo.",
+      "people": [
+        "clara",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Vocês querem guardar o cartão?",
+          "to": "c5_duo_old_2_r1",
+          "speech": "Vocês querem guardar o cartão?",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Clara e Matteo relembraram a apresentação juvenil, sem considerar o rompimento resolvido.",
+          "memoryPeople119": [
+            "clara"
+          ]
+        },
+        {
+          "label": "A mãe da Clara trouxe outras fotos?",
+          "to": "c5_duo_old_2_r2",
+          "speech": "A mãe da Clara trouxe outras fotos?",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "matteo": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_old_3_r1": {
+      "id": "c5_duo_old_3_r1",
+      "title": "Você ainda lembra?",
+      "text": "Clara: — Ótimo. Porque não vou fingir que tá tudo resolvido.\n\nMatteo: — Eu entendi.",
+      "people": [
+        "clara",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_old_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_old_3_r2": {
+      "id": "c5_duo_old_3_r2",
+      "title": "Você ainda lembra?",
+      "text": "Matteo: — Tá. Eu não quero estragar mais uma coisa.\n\nClara: — Então deixa a foto comigo.",
+      "people": [
+        "clara",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_old_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_old_3": {
+      "id": "c5_duo_old_3",
+      "title": "Você ainda lembra?",
+      "text": "O horário da atividade está quase terminando. Matteo devolve o cartão a Clara.",
+      "people": [
+        "clara",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Não precisa resolver tudo nesta conversa.",
+          "to": "c5_duo_old_3_r1",
+          "speech": "Não precisa resolver tudo nesta conversa.",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "trust": 1
+            }
+          }
+        },
+        {
+          "label": "Vocês podem falar sobre as lembranças sem discutir o resto agora.",
+          "to": "c5_duo_old_3_r2",
+          "speech": "Vocês podem falar sobre as lembranças sem discutir o resto agora.",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "matteo": {
+              "respect": 1
+            }
+          }
+        },
+        {
+          "label": "Registrar interesse afetivo · Clara",
+          "to": "c5_duo_old_3_interest_clara",
+          "c5_interest": {
+            "id": "clara",
+            "points": 2
+          },
+          "effects": {
+            "bonds": {
+              "clara": 1
+            }
+          },
+          "memoryText119": "A escuta da história de Clara foi registrada como uma aproximação afetiva, sem presumir reciprocidade.",
+          "memoryPeople119": [
+            "clara"
+          ]
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_old_end": {
+      "id": "c5_duo_old_end",
+      "title": "Fim da atividade",
+      "text": "Clara guarda o cartão na pasta.\n\nClara: — Vou levar isso pra minha mãe. Ela gosta dessas coisas.\n\nMatteo: — Tá. A gente se vê depois.",
+      "people": [
+        "clara",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_plans_r1": {
+      "id": "c5_duo_plans_r1",
+      "title": "Planos que são nossos",
+      "text": "Maya: — Aprender a fazer pão. Minha primeira tentativa ficou dura igual pedra.\n\nZoe: — Eu quero aprender cerâmica. Sem precisar fotografar o resultado.",
+      "people": [
+        "zoe",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_plans_2"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_plans_r2": {
+      "id": "c5_duo_plans_r2",
+      "title": "Planos que são nossos",
+      "text": "Zoe: — Uma tarde inteira sem olhar o ranking.\n\nMaya: — E ler um livro ruim até o fim só porque eu quero.",
+      "people": [
+        "zoe",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_plans_2"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_plans": {
+      "id": "c5_duo_plans",
+      "title": "Planos que são nossos",
+      "text": "Zoe e Maya organizam cartões de objetivos pessoais na sala de estudos. Cada cartão tem uma coisa que gostariam de fazer fora das obrigações acadêmicas.\n\nZoe: — Eu escrevi “expor fotos sem precisar de autorização de patrocinador”.\n\nMaya: — Eu escrevi “terminar um livro sem achar que preciso mostrar pra alguém”.",
+      "people": [
+        "zoe",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "O que mais vocês colocariam na lista?",
+          "to": "c5_duo_plans_r1",
+          "speech": "O que mais vocês colocariam na lista?",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "trust": 1
+            }
+          }
+        },
+        {
+          "label": "Vamos escrever algo que não tenha relação com carreira.",
+          "to": "c5_duo_plans_r2",
+          "speech": "Vamos escrever algo que não tenha relação com carreira.",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_plans_2_r1": {
+      "id": "c5_duo_plans_2_r1",
+      "title": "Planos que são nossos",
+      "text": "Zoe: — Comecei a mostrar as fotos pra Maya porque ela pergunta o que eu quis dizer com elas.\n\nMaya: — E ela lê o que eu escrevo sem tentar escolher o final.",
+      "people": [
+        "zoe",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_plans_3"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_plans_2_r2": {
+      "id": "c5_duo_plans_2_r2",
+      "title": "Planos que são nossos",
+      "text": "Maya: — Às vezes. Mas gosto de saber que posso dizer não.\n\nZoe: — Isso devia ser normal em qualquer lugar.",
+      "people": [
+        "zoe",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_plans_3"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_plans_2": {
+      "id": "c5_duo_plans_2",
+      "title": "Planos que são nossos",
+      "text": "A conversa continua enquanto Maya separa um envelope para os cartões.",
+      "people": [
+        "zoe",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Vocês costumam mostrar os projetos uma à outra?",
+          "to": "c5_duo_plans_2_r1",
+          "speech": "Vocês costumam mostrar os projetos uma à outra?",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Maya e Zoe conversaram sobre projetos pessoais e independência criativa.",
+          "memoryPeople119": [
+            "zoe"
+          ]
+        },
+        {
+          "label": "Vocês gostam de fazer coisas em grupo?",
+          "to": "c5_duo_plans_2_r2",
+          "speech": "Vocês gostam de fazer coisas em grupo?",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_plans_3_r1": {
+      "id": "c5_duo_plans_3_r1",
+      "title": "Planos que são nossos",
+      "text": "Zoe: — Boa. Quero saber se realizei pelo menos um.\n\nMaya: — Sem transformar isso numa competição, por favor.",
+      "people": [
+        "zoe",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_plans_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_plans_3_r2": {
+      "id": "c5_duo_plans_3_r2",
+      "title": "Planos que são nossos",
+      "text": "Maya: — Obrigada. É bom falar de uma coisa que não precise ser avaliada.\n\nZoe: — Vou guardar os cartões no envelope.",
+      "people": [
+        "zoe",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_plans_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_plans_3": {
+      "id": "c5_duo_plans_3",
+      "title": "Planos que são nossos",
+      "text": "O horário da atividade está quase terminando. Zoe escreve a data no envelope.",
+      "people": [
+        "zoe",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Vamos guardar os cartões para o fim do semestre.",
+          "to": "c5_duo_plans_3_r1",
+          "speech": "Vamos guardar os cartões para o fim do semestre.",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "trust": 1
+            }
+          }
+        },
+        {
+          "label": "Gostei de ouvir os planos de vocês.",
+          "to": "c5_duo_plans_3_r2",
+          "speech": "Gostei de ouvir os planos de vocês.",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "respect": 1
+            }
+          }
+        },
+        {
+          "label": "Registrar interesse afetivo · Maya",
+          "to": "c5_duo_plans_3_interest",
+          "c5_interest": {
+            "id": "maya",
+            "points": 3
+          },
+          "effects": {
+            "bonds": {
+              "maya": 1
+            }
+          },
+          "memoryText119": "A conversa sobre projetos pessoais recebeu um registro de aproximação afetiva com Maya.",
+          "memoryPeople119": [
+            "maya"
+          ]
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_plans_end": {
+      "id": "c5_duo_plans_end",
+      "title": "Fim da atividade",
+      "text": "Zoe: — O envelope fica na minha gaveta. Sem campanha, sem nota.\n\nMaya: — Quando terminar o semestre, a gente abre.",
+      "people": [
+        "zoe",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_free1": {
+      "id": "c5_free1",
+      "title": "Período livre",
+      "text": "Na quarta, os clubes retomam as atividades depois da mostra. Há duas oportunidades antes de voltar aos compromissos da semana.",
+      "people": [],
+      "choices": [
+        {
+          "label": "De volta à infância · Clara e Otávio",
+          "to": "c5_duo_child",
+          "c5_pick": "free1",
+          "once": "c5_duo_child"
+        },
+        {
+          "label": "Uma teoria absurda · Maya e Luka",
+          "to": "c5_duo_quiz",
+          "c5_pick": "free1",
+          "once": "c5_duo_quiz"
+        },
+        {
+          "label": "O outro lado da imagem · Otávio e Zoe",
+          "to": "c5_duo_art",
+          "c5_pick": "free1",
+          "once": "c5_duo_art"
+        },
+        {
+          "label": "Gostos inesperados · Clara e Zoe",
+          "to": "c5_duo_custom",
+          "c5_pick": "free1",
+          "once": "c5_duo_custom"
+        },
+        {
+          "label": "Sem classificação · Matteo e Luka",
+          "to": "c5_duo_sport",
+          "c5_pick": "free1",
+          "once": "c5_duo_sport"
+        },
+        {
+          "label": "Uma tarde sem pressa · Maya e Otávio",
+          "to": "c5_duo_travel",
+          "c5_pick": "free1",
+          "once": "c5_duo_travel"
+        },
+        {
+          "label": "Você ainda lembra? · Clara e Matteo",
+          "to": "c5_duo_old",
+          "c5_pick": "free1",
+          "once": "c5_duo_old"
+        },
+        {
+          "label": "Planos que são nossos · Zoe e Maya",
+          "to": "c5_duo_plans",
+          "c5_pick": "free1",
+          "once": "c5_duo_plans"
+        },
+        {
+          "label": "Treinamento complementar · Prof. Hart",
+          "to": "c5_opt_1",
+          "c5_pick": "free1",
+          "once": "c5_opt_1"
+        },
+        {
+          "label": "Descansar",
+          "to": "c5_rest_1",
+          "c5_pick": "free1",
+          "once": "c5_rest_1"
+        },
+        {
+          "label": "Encerrar período livre",
+          "to": "c5_apology"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Qua · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_hub": "free1"
+    },
+    "c5_rest_1": {
+      "id": "c5_rest_1",
+      "title": "Um intervalo",
+      "text": "Você escolhe um banco perto das árvores. O movimento da mostra ainda chega ao pátio, mas o vento torna o intervalo agradável.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao pátio",
+          "to": "c5_free1",
+          "cost": {
+            "vitalidade": 9,
+            "estresse": -7
+          }
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_opt_1": {
+      "id": "c5_opt_1",
+      "title": "Treinamento complementar",
+      "text": "A sala de simulação está aberta para a prática complementar. Hart recebe os estudantes junto ao cenário de treinamento.\n\nHart: — Vamos trabalhar com pequenas demonstrações antes da avaliação da próxima semana.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_1_hemocinese",
+          "requirePower": "hemocinese"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_1_superforca",
+          "requirePower": "superforca"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_1_tecnopatia",
+          "requirePower": "tecnopatia"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_1_telecinese",
+          "requirePower": "telecinese"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_1_troca_corpo",
+          "requirePower": "troca_corpo"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_1_eletrocinese",
+          "requirePower": "eletrocinese"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_1_umbracinese",
+          "requirePower": "umbracinese"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_1_criocinese",
+          "requirePower": "criocinese"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_1_campos_forca",
+          "requirePower": "campos_forca"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_1_duplicacao",
+          "requirePower": "duplicacao"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_1_ilusionismo",
+          "requirePower": "ilusionismo"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:00",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_free2": {
+      "id": "c5_free2",
+      "title": "Período livre",
+      "text": "Na quinta, alguns visitantes ainda circulam pelo campus. O período da tarde permite escolher duas atividades diferentes.",
+      "people": [],
+      "choices": [
+        {
+          "label": "De volta à infância · Clara e Otávio",
+          "to": "c5_duo_child",
+          "c5_pick": "free2",
+          "once": "c5_duo_child"
+        },
+        {
+          "label": "Uma teoria absurda · Maya e Luka",
+          "to": "c5_duo_quiz",
+          "c5_pick": "free2",
+          "once": "c5_duo_quiz"
+        },
+        {
+          "label": "O outro lado da imagem · Otávio e Zoe",
+          "to": "c5_duo_art",
+          "c5_pick": "free2",
+          "once": "c5_duo_art"
+        },
+        {
+          "label": "Gostos inesperados · Clara e Zoe",
+          "to": "c5_duo_custom",
+          "c5_pick": "free2",
+          "once": "c5_duo_custom"
+        },
+        {
+          "label": "Sem classificação · Matteo e Luka",
+          "to": "c5_duo_sport",
+          "c5_pick": "free2",
+          "once": "c5_duo_sport"
+        },
+        {
+          "label": "Uma tarde sem pressa · Maya e Otávio",
+          "to": "c5_duo_travel",
+          "c5_pick": "free2",
+          "once": "c5_duo_travel"
+        },
+        {
+          "label": "Você ainda lembra? · Clara e Matteo",
+          "to": "c5_duo_old",
+          "c5_pick": "free2",
+          "once": "c5_duo_old"
+        },
+        {
+          "label": "Planos que são nossos · Zoe e Maya",
+          "to": "c5_duo_plans",
+          "c5_pick": "free2",
+          "once": "c5_duo_plans"
+        },
+        {
+          "label": "Treinamento complementar · Prof. Hart",
+          "to": "c5_opt_2",
+          "c5_pick": "free2",
+          "once": "c5_opt_2"
+        },
+        {
+          "label": "Descansar",
+          "to": "c5_rest_2",
+          "c5_pick": "free2",
+          "once": "c5_rest_2"
+        },
+        {
+          "label": "Encerrar período livre",
+          "to": "c5_invest_start"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_hub": "free2"
+    },
+    "c5_rest_2": {
+      "id": "c5_rest_2",
+      "title": "Um intervalo",
+      "text": "Você passa alguns minutos lendo os avisos no jardim antes de fechar o portal e guardar o telefone.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao pátio",
+          "to": "c5_free2",
+          "cost": {
+            "vitalidade": 9,
+            "estresse": -7
+          }
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_opt_2": {
+      "id": "c5_opt_2",
+      "title": "Treinamento complementar",
+      "text": "A sala de simulação está aberta para a prática complementar. Hart recebe os estudantes junto ao cenário de treinamento.\n\nHart: — Hoje quero observar uma aplicação diferente daquela que fizemos na última sessão.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_2_hemocinese",
+          "requirePower": "hemocinese"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_2_superforca",
+          "requirePower": "superforca"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_2_tecnopatia",
+          "requirePower": "tecnopatia"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_2_telecinese",
+          "requirePower": "telecinese"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_2_troca_corpo",
+          "requirePower": "troca_corpo"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_2_eletrocinese",
+          "requirePower": "eletrocinese"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_2_umbracinese",
+          "requirePower": "umbracinese"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_2_criocinese",
+          "requirePower": "criocinese"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_2_campos_forca",
+          "requirePower": "campos_forca"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_2_duplicacao",
+          "requirePower": "duplicacao"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_2_ilusionismo",
+          "requirePower": "ilusionismo"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:00",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_free3": {
+      "id": "c5_free3",
+      "title": "Período livre",
+      "text": "Na quarta da oitava semana, as oficinas voltam a funcionar normalmente. Há tempo para dois encontros antes da reunião na biblioteca.",
+      "people": [],
+      "choices": [
+        {
+          "label": "De volta à infância · Clara e Otávio",
+          "to": "c5_duo_child",
+          "c5_pick": "free3",
+          "once": "c5_duo_child"
+        },
+        {
+          "label": "Uma teoria absurda · Maya e Luka",
+          "to": "c5_duo_quiz",
+          "c5_pick": "free3",
+          "once": "c5_duo_quiz"
+        },
+        {
+          "label": "O outro lado da imagem · Otávio e Zoe",
+          "to": "c5_duo_art",
+          "c5_pick": "free3",
+          "once": "c5_duo_art"
+        },
+        {
+          "label": "Gostos inesperados · Clara e Zoe",
+          "to": "c5_duo_custom",
+          "c5_pick": "free3",
+          "once": "c5_duo_custom"
+        },
+        {
+          "label": "Sem classificação · Matteo e Luka",
+          "to": "c5_duo_sport",
+          "c5_pick": "free3",
+          "once": "c5_duo_sport"
+        },
+        {
+          "label": "Uma tarde sem pressa · Maya e Otávio",
+          "to": "c5_duo_travel",
+          "c5_pick": "free3",
+          "once": "c5_duo_travel"
+        },
+        {
+          "label": "Você ainda lembra? · Clara e Matteo",
+          "to": "c5_duo_old",
+          "c5_pick": "free3",
+          "once": "c5_duo_old"
+        },
+        {
+          "label": "Planos que são nossos · Zoe e Maya",
+          "to": "c5_duo_plans",
+          "c5_pick": "free3",
+          "once": "c5_duo_plans"
+        },
+        {
+          "label": "Treinamento complementar · Prof. Hart",
+          "to": "c5_opt_3",
+          "c5_pick": "free3",
+          "once": "c5_opt_3"
+        },
+        {
+          "label": "Descansar",
+          "to": "c5_rest_3",
+          "c5_pick": "free3",
+          "once": "c5_rest_3"
+        },
+        {
+          "label": "Encerrar período livre",
+          "to": "c5_f01_meet"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S8 · Qua · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_hub": "free3"
+    },
+    "c5_rest_3": {
+      "id": "c5_rest_3",
+      "title": "Um intervalo",
+      "text": "A sala de convivência está tranquila. Você se senta perto da janela e descansa antes da reunião na biblioteca.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao pátio",
+          "to": "c5_free3",
+          "cost": {
+            "vitalidade": 9,
+            "estresse": -7
+          }
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Qua · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_opt_3": {
+      "id": "c5_opt_3",
+      "title": "Treinamento complementar",
+      "text": "A sala de simulação está aberta para a prática complementar. Hart recebe os estudantes junto ao cenário de treinamento.\n\nHart: — Agora que passamos pela avaliação, escolha uma atividade que ajude a consolidar o que aprendeu.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_3_hemocinese",
+          "requirePower": "hemocinese"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_3_superforca",
+          "requirePower": "superforca"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_3_tecnopatia",
+          "requirePower": "tecnopatia"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_3_telecinese",
+          "requirePower": "telecinese"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_3_troca_corpo",
+          "requirePower": "troca_corpo"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_3_eletrocinese",
+          "requirePower": "eletrocinese"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_3_umbracinese",
+          "requirePower": "umbracinese"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_3_criocinese",
+          "requirePower": "criocinese"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_3_campos_forca",
+          "requirePower": "campos_forca"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_3_duplicacao",
+          "requirePower": "duplicacao"
+        },
+        {
+          "label": "Começar exercício",
+          "to": "c5_optpower_3_ilusionismo",
+          "requirePower": "ilusionismo"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:00",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_apology": {
+      "id": "c5_apology",
+      "title": "Ainda não",
+      "text": "No caminho para a cantina, Matteo encontra Otávio carregando uma caixa de materiais da oficina.\n\nMatteo: — Cara, eu queria pedir desculpa pelo que falei ontem.\n\nOtávio: — Valeu por falar. Mas eu não tô a fim de fingir que não aconteceu.\n\nMatteo: — Eu sei.\n\nOtávio: — Quando seu pai falou aquilo, você podia ter ficado quieto. Preferiu concordar.\n\nMatteo: — Eu não queria discutir com ele.\n\nOtávio: — E sobrou pra mim. Preciso de um tempo, tá?\n\nMatteo não insiste. Otávio segue para a oficina.",
+      "people": [
+        "matteo",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_player_support"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Qua · 16:45",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_player_support": {
+      "id": "c5_player_support",
+      "title": "E você?",
+      "text": "Depois de uma semana cheia de histórias familiares, alguém do grupo percebe que você também teve muito sobre o que pensar. Você pode conversar ou reservar um momento para si.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Conversar com Clara",
+          "to": "c5_support_clara",
+          "c5_support": "clara"
+        },
+        {
+          "label": "Conversar com Luka",
+          "to": "c5_support_luka",
+          "c5_support": "luka"
+        },
+        {
+          "label": "Conversar com Maya",
+          "to": "c5_support_maya",
+          "c5_support": "maya"
+        },
+        {
+          "label": "Conversar com Otávio",
+          "to": "c5_support_otavio",
+          "c5_support": "otavio"
+        },
+        {
+          "label": "Conversar com Matteo",
+          "to": "c5_support_matteo",
+          "c5_support": "matteo"
+        },
+        {
+          "label": "Conversar com Zoe",
+          "to": "c5_support_zoe",
+          "c5_support": "zoe"
+        },
+        {
+          "label": "Prefiro organizar minhas coisas",
+          "to": "c5_free2"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:10",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c5_supporter",
+            "value": "clara"
+          },
+          "text": "Clara: — Ei, tem um minuto? Queria saber como foi sua semana."
+        },
+        {
+          "equals": {
+            "key": "c5_supporter",
+            "value": "luka"
+          },
+          "text": "Luka: — Ei, tem um minuto? Queria saber como foi sua semana."
+        },
+        {
+          "equals": {
+            "key": "c5_supporter",
+            "value": "maya"
+          },
+          "text": "Maya: — Ei, tem um minuto? Queria saber como foi sua semana."
+        },
+        {
+          "equals": {
+            "key": "c5_supporter",
+            "value": "otavio"
+          },
+          "text": "Otávio: — Ei, tem um minuto? Queria saber como foi sua semana."
+        },
+        {
+          "equals": {
+            "key": "c5_supporter",
+            "value": "matteo"
+          },
+          "text": "Matteo: — Ei, tem um minuto? Queria saber como foi sua semana."
+        },
+        {
+          "equals": {
+            "key": "c5_supporter",
+            "value": "zoe"
+          },
+          "text": "Zoe: — Ei, tem um minuto? Queria saber como foi sua semana."
+        }
+      ]
+    },
+    "c5_support_clara_r1": {
+      "id": "c5_support_clara_r1",
+      "title": "Um momento de escuta",
+      "text": "Clara: — Tá. Não precisa fingir que foi perfeito só porque tinha foto de família.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free2"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_support_clara_r2": {
+      "id": "c5_support_clara_r2",
+      "title": "Um momento de escuta",
+      "text": "Clara: — Beleza. Se quiser conversar depois, eu vou estar no ensaio.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free2"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_support_clara": {
+      "id": "c5_support_clara",
+      "title": "Um momento de escuta",
+      "text": "Clara espera você responder antes de continuar.\n\nClara: — Quer falar de como foi a visita? Eu sei que às vezes a família dá mais trabalho que as aulas.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Foi uma semana intensa. Obrigado por perguntar.",
+          "to": "c5_support_clara_r1",
+          "speech": "Foi uma semana intensa. Obrigado por perguntar.",
+          "effects": {
+            "bonds": {
+              "clara": 2
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "trust": 2,
+              "closeness": 1
+            }
+          },
+          "memoryText119": "Clara perguntou como foi sua visita familiar.",
+          "memoryPeople119": [
+            "clara"
+          ]
+        },
+        {
+          "label": "Ainda estou pensando sobre tudo. Podemos conversar outra hora.",
+          "to": "c5_support_clara_r2",
+          "speech": "Ainda estou pensando sobre tudo. Podemos conversar outra hora.",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_support_luka_r1": {
+      "id": "c5_support_luka_r1",
+      "title": "Um momento de escuta",
+      "text": "Luka: — Valeu por me contar. Eu também fico tentando fazer tudo parecer mais simples do que é.",
+      "people": [
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free2"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_support_luka_r2": {
+      "id": "c5_support_luka_r2",
+      "title": "Um momento de escuta",
+      "text": "Luka: — Certo. Vou te deixar aproveitar o intervalo.",
+      "people": [
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free2"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_support_luka": {
+      "id": "c5_support_luka",
+      "title": "Um momento de escuta",
+      "text": "Luka espera você responder antes de continuar.\n\nLuka: — Como foi a visita? Eu fiquei tão ocupado tentando ajudar o pessoal que nem perguntei.",
+      "people": [
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Foi uma semana intensa. Obrigado por perguntar.",
+          "to": "c5_support_luka_r1",
+          "speech": "Foi uma semana intensa. Obrigado por perguntar.",
+          "effects": {
+            "bonds": {
+              "luka": 2
+            },
+            "flags": {}
+          },
+          "social": {
+            "luka": {
+              "trust": 2,
+              "closeness": 1
+            }
+          },
+          "memoryText119": "Luka perguntou como foi sua visita familiar.",
+          "memoryPeople119": [
+            "luka"
+          ]
+        },
+        {
+          "label": "Ainda estou pensando sobre tudo. Podemos conversar outra hora.",
+          "to": "c5_support_luka_r2",
+          "speech": "Ainda estou pensando sobre tudo. Podemos conversar outra hora.",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "luka": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_support_maya_r1": {
+      "id": "c5_support_maya_r1",
+      "title": "Um momento de escuta",
+      "text": "Maya: — Obrigada por confiar em mim. Não vou tentar decidir o que você devia sentir.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free2"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_support_maya_r2": {
+      "id": "c5_support_maya_r2",
+      "title": "Um momento de escuta",
+      "text": "Maya: — Claro. Se quiser só companhia, a gente pode ficar aqui.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free2"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_support_maya": {
+      "id": "c5_support_maya",
+      "title": "Um momento de escuta",
+      "text": "Maya espera você responder antes de continuar.\n\nMaya: — Você conseguiu conversar com quem veio te visitar? Não precisa me contar nada que prefira guardar.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Foi uma semana intensa. Obrigado por perguntar.",
+          "to": "c5_support_maya_r1",
+          "speech": "Foi uma semana intensa. Obrigado por perguntar.",
+          "effects": {
+            "bonds": {
+              "maya": 2
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "trust": 2,
+              "closeness": 1
+            }
+          },
+          "memoryText119": "Maya perguntou como foi sua visita familiar.",
+          "memoryPeople119": [
+            "maya"
+          ]
+        },
+        {
+          "label": "Ainda estou pensando sobre tudo. Podemos conversar outra hora.",
+          "to": "c5_support_maya_r2",
+          "speech": "Ainda estou pensando sobre tudo. Podemos conversar outra hora.",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_support_otavio_r1": {
+      "id": "c5_support_otavio_r1",
+      "title": "Um momento de escuta",
+      "text": "Otávio: — Entendi. Às vezes a gente precisa que alguém só escute.",
+      "people": [
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free2"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_support_otavio_r2": {
+      "id": "c5_support_otavio_r2",
+      "title": "Um momento de escuta",
+      "text": "Otávio: — Sem problema. Vou devolver esses materiais e te encontro no almoço.",
+      "people": [
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free2"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_support_otavio": {
+      "id": "c5_support_otavio",
+      "title": "Um momento de escuta",
+      "text": "Otávio deixa a caixa de materiais de lado e espera você responder.\n\nOtávio: — Todo mundo falou da própria família. Queria saber como você ficou depois da visita.",
+      "people": [
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Foi uma semana intensa. Obrigado por perguntar.",
+          "to": "c5_support_otavio_r1",
+          "speech": "Foi uma semana intensa. Obrigado por perguntar.",
+          "effects": {
+            "bonds": {
+              "otavio": 2
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "trust": 2,
+              "closeness": 1
+            }
+          },
+          "memoryText119": "Otávio perguntou como foi sua visita familiar.",
+          "memoryPeople119": [
+            "otavio"
+          ]
+        },
+        {
+          "label": "Ainda estou pensando sobre tudo. Podemos conversar outra hora.",
+          "to": "c5_support_otavio_r2",
+          "speech": "Ainda estou pensando sobre tudo. Podemos conversar outra hora.",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_support_matteo_r1": {
+      "id": "c5_support_matteo_r1",
+      "title": "Um momento de escuta",
+      "text": "Matteo: — Obrigado por contar. Acho que eu tava tão preocupado com o meu pai que esqueci de perguntar.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free2"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_support_matteo_r2": {
+      "id": "c5_support_matteo_r2",
+      "title": "Um momento de escuta",
+      "text": "Matteo: — Tá certo. Não vou ficar fazendo pergunta.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free2"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_support_matteo": {
+      "id": "c5_support_matteo",
+      "title": "Um momento de escuta",
+      "text": "Matteo espera você responder antes de continuar.\n\nMatteo: — Eu falei demais do meu pai essa semana. E a sua visita, como foi?",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Foi uma semana intensa. Obrigado por perguntar.",
+          "to": "c5_support_matteo_r1",
+          "speech": "Foi uma semana intensa. Obrigado por perguntar.",
+          "effects": {
+            "bonds": {
+              "matteo": 2
+            },
+            "flags": {}
+          },
+          "social": {
+            "matteo": {
+              "trust": 2,
+              "closeness": 1
+            }
+          },
+          "memoryText119": "Matteo perguntou como foi sua visita familiar.",
+          "memoryPeople119": [
+            "matteo"
+          ]
+        },
+        {
+          "label": "Ainda estou pensando sobre tudo. Podemos conversar outra hora.",
+          "to": "c5_support_matteo_r2",
+          "speech": "Ainda estou pensando sobre tudo. Podemos conversar outra hora.",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "matteo": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_support_zoe_r1": {
+      "id": "c5_support_zoe_r1",
+      "title": "Um momento de escuta",
+      "text": "Zoe: — Entendi. É bom ter alguém que lembre que a gente tem vida além do campus.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free2"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_support_zoe_r2": {
+      "id": "c5_support_zoe_r2",
+      "title": "Um momento de escuta",
+      "text": "Zoe: — Tudo bem. Vou procurar a Sienna depois, se quiser aparecer.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free2"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_support_zoe": {
+      "id": "c5_support_zoe",
+      "title": "Um momento de escuta",
+      "text": "Zoe espera você responder antes de continuar.\n\nZoe: — A semana foi uma confusão. Você teve tempo de conversar com a sua família?",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Foi uma semana intensa. Obrigado por perguntar.",
+          "to": "c5_support_zoe_r1",
+          "speech": "Foi uma semana intensa. Obrigado por perguntar.",
+          "effects": {
+            "bonds": {
+              "zoe": 2
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "trust": 2,
+              "closeness": 1
+            }
+          },
+          "memoryText119": "Zoe perguntou como foi sua visita familiar.",
+          "memoryPeople119": [
+            "zoe"
+          ]
+        },
+        {
+          "label": "Ainda estou pensando sobre tudo. Podemos conversar outra hora.",
+          "to": "c5_support_zoe_r2",
+          "speech": "Ainda estou pensando sobre tudo. Podemos conversar outra hora.",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_invest_start": {
+      "id": "c5_invest_start",
+      "title": "O que ninguém contou",
+      "text": "Na sexta, Zoe coloca um envelope sobre a mesa da biblioteca. Ela pediu à recepção que encaminhasse seu contato à família de Beatriz, e recebeu uma resposta.\n\nZoe: — Eles querem conversar comigo. Não sei se sabem de alguma coisa que a gente não sabe.\n\nLuka: — O Elias também disse que podia mostrar o programa impresso da mostra antiga.\n\nClara: — E a secretaria ainda não respondeu direito.\n\nOtávio: — Vamos falar com as pessoas antes de concluir qualquer coisa.\n\nMatteo: — Eu posso acompanhar a Zoe, se ela quiser.\n\nMaya: — Vamos ouvir a família primeiro.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_invest_choose"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S7 · Sex · 09:00",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_invest_choose": {
+      "id": "c5_invest_choose",
+      "title": "Três perguntas",
+      "text": "Zoe confere o horário marcado com a família de Beatriz. Eleanor está na biblioteca e Audrey receberá estudantes no fim da manhã.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Ouvir a família de Beatriz",
+          "to": "c5_family_bea",
+          "c5_pick": "invest",
+          "once": "c5_family_bea"
+        },
+        {
+          "label": "Consultar Elias e Eleanor",
+          "to": "c5_elias",
+          "c5_pick": "invest",
+          "once": "c5_elias"
+        },
+        {
+          "label": "Pedir esclarecimentos a Audrey",
+          "to": "c5_audrey",
+          "c5_pick": "invest",
+          "once": "c5_audrey"
+        },
+        {
+          "label": "Reunir o grupo",
+          "to": "c5_invest_report",
+          "c5_min": {
+            "key": "invest",
+            "min": 2
+          }
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S7 · Sex · 09:10",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_hub": "invest"
+    },
+    "c5_family_bea_r1": {
+      "id": "c5_family_bea_r1",
+      "title": "Uma ligação",
+      "text": "Familiar de Beatriz: — Não. Só o aviso da secretaria. Continuamos pedindo uma resposta.\n\nMatteo: — Então nem vocês sabem onde ela tá?\n\nFamiliar de Beatriz: — Não.",
+      "people": [
+        "zoe",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bea_report"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Sex · 09:30",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_family_bea_r2": {
+      "id": "c5_family_bea_r2",
+      "title": "Uma ligação",
+      "text": "Familiar de Beatriz: — Eu agradeço. Qualquer informação ajuda a entender a situação.\n\nZoe: — Vou separar as mensagens que ela me mandou e falar com vocês depois.",
+      "people": [
+        "zoe",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bea_report"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Sex · 09:30",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_family_bea": {
+      "id": "c5_family_bea",
+      "title": "Uma ligação",
+      "text": "Com autorização da família, Zoe abre uma chamada na área de convivência. Matteo e você ficam por perto.\n\nFamiliar de Beatriz: — Recebemos um aviso de afastamento. Disseram que ela seria encaminhada a outro lugar, mas não disseram onde. Desde então, estamos pedindo notícias.\n\nZoe: — Ela tinha dito que ia voltar pro quarto depois da avaliação. A gente tinha planos.\n\nFamiliar de Beatriz: — Isso é o que mais me preocupa. Não consegui falar com ela desde então.",
+      "people": [
+        "zoe",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Vocês receberam alguma confirmação da instituição de destino?",
+          "to": "c5_family_bea_r1",
+          "speech": "Vocês receberam alguma confirmação da instituição de destino?",
+          "important": true,
+          "effects": {
+            "bonds": {
+              "zoe": 2
+            },
+            "flags": {
+              "c5_bea_family": true
+            }
+          },
+          "social": {
+            "zoe": {
+              "trust": 2
+            }
+          }
+        },
+        {
+          "label": "Podemos compartilhar com vocês o que a Bea contou antes de ir.",
+          "to": "c5_family_bea_r2",
+          "speech": "Podemos compartilhar com vocês o que a Bea contou antes de ir.",
+          "effects": {
+            "bonds": {
+              "zoe": 2
+            },
+            "flags": {
+              "c5_bea_family": true
+            }
+          },
+          "social": {
+            "zoe": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Sex · 09:30",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_bea_report": {
+      "id": "c5_bea_report",
+      "title": "Sem notícias",
+      "text": "Zoe encerra a ligação. Matteo olha para a tela apagada.\n\nMatteo: — Eu achei que a família soubesse.\n\nZoe: — Eu também. Agora me diz como alguém pode ser transferido e ninguém saber pra onde.\n\nMatteo: — Não sei, amor. Vamos pedir uma resposta de novo. Dessa vez juntos.",
+      "people": [
+        "zoe",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_invest_choose"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Sex · 09:45",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_elias_r1": {
+      "id": "c5_elias_r1",
+      "title": "O programa antigo",
+      "text": "Elias: — Só o setor acadêmico e o número do programa. Não tem assinatura de um professor específico.\n\nMaya: — Então pelo menos sabemos de onde veio o papel.",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_invest_choose"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S7 · Sex · 10:00",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_elias_r2": {
+      "id": "c5_elias_r2",
+      "title": "O programa antigo",
+      "text": "Elias: — Ele queria continuar. Achava que ia ter acesso a pesquisas novas. Depois disso, não vi mais ele nas aulas.\n\nLuka: — Vou anotar exatamente isso.",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_invest_choose"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S7 · Sex · 10:00",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_elias": {
+      "id": "c5_elias",
+      "title": "O programa antigo",
+      "text": "Elias traz um programa dobrado da mostra, que Eleanor havia separado a pedido do grupo.\n\nElias: — Isso era entregue aos participantes. A atividade regular tinha um nome, mas aqui embaixo tem uma referência que eu não entendia.\n\nLuka: — F-01. É o mesmo código que a gente viu antes.\n\nEleanor: — Posso confirmar que esse programa foi distribuído na época. Não sei dizer o que acontecia depois da mostra.",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "O documento menciona quem organizava a atividade?",
+          "to": "c5_elias_r1",
+          "speech": "O documento menciona quem organizava a atividade?",
+          "stats190": {
+            "academico": 2
+          },
+          "important": true,
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_elias_doc": true
+            }
+          }
+        },
+        {
+          "label": "Você lembra de como Nicolas reagiu à avaliação?",
+          "to": "c5_elias_r2",
+          "speech": "Você lembra de como Nicolas reagiu à avaliação?",
+          "stats190": {
+            "academico": 1
+          },
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_elias_doc": true
+            }
+          }
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S7 · Sex · 10:00",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_audrey_r1": {
+      "id": "c5_audrey_r1",
+      "title": "Um pedido por escrito",
+      "text": "Audrey: — Vou registrar o pedido. Se receberem retorno, será pelo portal.\n\nZoe: — Obrigada. A gente vai acompanhar.",
+      "people": [
+        "zoe",
+        "clara",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_invest_choose"
+        }
+      ],
+      "stage": "SECRETARIA",
+      "time": "S7 · Sex · 10:45",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_audrey_r2": {
+      "id": "c5_audrey_r2",
+      "title": "Um pedido por escrito",
+      "text": "Audrey: — A biblioteca mantém programas antigos da mostra. Posso solicitar que consultem o catálogo.\n\nLuka: — Isso já ajuda.",
+      "people": [
+        "zoe",
+        "clara",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_invest_choose"
+        }
+      ],
+      "stage": "SECRETARIA",
+      "time": "S7 · Sex · 10:45",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_audrey": {
+      "id": "c5_audrey",
+      "title": "Um pedido por escrito",
+      "text": "Audrey recebe o grupo na sala de atendimento. Zoe mostra o aviso de transferência de Beatriz.\n\nAudrey: — O registro que vocês veem é o que o setor acadêmico autorizou publicar. Eu não tenho acesso a um endereço de destino.\n\nClara: — Então quem tem?\n\nAudrey: — Posso encaminhar uma solicitação, mas não posso prometer o que vão responder.",
+      "people": [
+        "zoe",
+        "clara",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Queremos uma resposta por escrito sobre as duas transferências.",
+          "to": "c5_audrey_r1",
+          "speech": "Queremos uma resposta por escrito sobre as duas transferências.",
+          "stats190": {
+            "suspeita": 2
+          },
+          "important": true,
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_admin_request": true
+            }
+          }
+        },
+        {
+          "label": "O programa de avaliação tem algum documento público?",
+          "to": "c5_audrey_r2",
+          "speech": "O programa de avaliação tem algum documento público?",
+          "stats190": {
+            "academico": 1
+          },
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_admin_request": true
+            }
+          }
+        }
+      ],
+      "stage": "SECRETARIA",
+      "time": "S7 · Sex · 10:45",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_invest_report": {
+      "id": "c5_invest_report",
+      "title": "O que falta",
+      "text": "O grupo retorna à biblioteca. Zoe quer conferir se todos ouviram as duas informações principais antes de fechar o caderno.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Ouvir o retorno de Zoe",
+          "to": "c5_family_follow",
+          "c5_missing": "c5_bea_family"
+        },
+        {
+          "label": "Consultar o programa de Elias",
+          "to": "c5_doc_follow",
+          "c5_missing": "c5_elias_doc"
+        },
+        {
+          "label": "Conversar sobre o que encontramos",
+          "to": "c5_invest_debate",
+          "c5_all": [
+            "c5_bea_family",
+            "c5_elias_doc"
+          ]
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S7 · Sex · 12:00",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_family_follow": {
+      "id": "c5_family_follow",
+      "title": "O retorno de Zoe",
+      "text": "Zoe termina de falar com a família de Beatriz e pede que todos ouçam o que foi confirmado.\n\nZoe: — Eles receberam o aviso. Não sabem pra onde ela foi. Não conseguiram falar com ela desde a convocação.\n\nMatteo: — Eu achei que pelo menos a família tivesse recebido o destino.\n\nZoe: — Pois é. Não recebeu.",
+      "people": [
+        "zoe",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_invest_report",
+          "effects": {
+            "flags": {
+              "c5_bea_family": true
+            }
+          },
+          "c5_chain": [
+            "bea_case",
+            "A última da lista",
+            "A família de Beatriz informou que não recebeu notícias sobre o destino dela."
+          ]
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S7 · Sex · 12:05",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_doc_follow": {
+      "id": "c5_doc_follow",
+      "title": "A cópia da mostra",
+      "text": "Luka pede a Eleanor que mostre o programa que Elias ofereceu consultar. Ela coloca o documento na mesa de leitura.\n\nLuka: — Aqui. O código F-01 aparece associado à mostra.\n\nEleanor: — Isso confirma a referência no programa. O restante vocês ainda precisam esclarecer.",
+      "people": [
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_invest_report",
+          "effects": {
+            "flags": {
+              "c5_elias_doc": true
+            }
+          }
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S7 · Sex · 12:10",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_invest_debate_r1": {
+      "id": "c5_invest_debate_r1",
+      "title": "Duas histórias",
+      "text": "Zoe: — Obrigada. Não quero que a Bea desapareça da conversa também.\n\nLuka: — Certo. Vou deixar os dois nomes na primeira página.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_train_intro"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S7 · Sex · 12:30",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_invest_debate_r2": {
+      "id": "c5_invest_debate_r2",
+      "title": "Duas histórias",
+      "text": "Maya: — Concordo. Vamos verificar o código no arquivo da mostra.\n\nClara: — Só não vamos esquecer por que começamos a fazer isso.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_train_intro"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S7 · Sex · 12:30",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_invest_debate_r3": {
+      "id": "c5_invest_debate_r3",
+      "title": "Duas histórias",
+      "text": "Zoe: — Quero que a gente guarde o que eles contaram sem publicar. Eles só querem uma resposta.\n\nMatteo: — Tá. A gente respeita isso.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_train_intro"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S7 · Sex · 12:30",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_invest_debate": {
+      "id": "c5_invest_debate",
+      "title": "Duas histórias",
+      "text": "Luka coloca as datas lado a lado.\n\nLuka: — Os dois receberam um convite ou uma convocação antes de sair do ranking.\n\nMaya: — Mas não sabemos se foram encaminhados ao mesmo lugar.\n\nClara: — A família da Bea não sabe de nada. Isso não é normal.\n\nZoe: — Eu queria que a gente parasse de tratar ela como uma data no caderno.\n\nOtávio: — Ela tem razão. A próxima pergunta tem que ser sobre onde a Bea está.\n\nMatteo: — E sobre quem pode responder por essas avaliações.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Vamos continuar procurando os dois, sem deixar ninguém de lado.",
+          "to": "c5_invest_debate_r1",
+          "speech": "Vamos continuar procurando os dois, sem deixar ninguém de lado.",
+          "important": true,
+          "effects": {
+            "bonds": {
+              "zoe": 2,
+              "luka": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "trust": 2
+            }
+          }
+        },
+        {
+          "label": "A gente precisa saber o que é o F-01 antes de tirar conclusões.",
+          "to": "c5_invest_debate_r2",
+          "speech": "A gente precisa saber o que é o F-01 antes de tirar conclusões.",
+          "stats190": {
+            "academico": 2
+          },
+          "effects": {
+            "bonds": {
+              "maya": 1,
+              "clara": 1
+            },
+            "flags": {}
+          }
+        },
+        {
+          "label": "Zoe, você quer decidir como vamos lidar com as informações da família?",
+          "to": "c5_invest_debate_r3",
+          "speech": "Zoe, você quer decidir como vamos lidar com as informações da família?",
+          "requireTrait": "empatico",
+          "effects": {
+            "bonds": {
+              "zoe": 2
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "respect": 2
+            }
+          }
+        },
+        {
+          "label": "Vamos montar uma linha do tempo antes de fazer outra pergunta.",
+          "speech": "Vamos montar uma linha do tempo antes de fazer outra pergunta.",
+          "to": "c5_invest_debate_special4",
+          "requireArq": "estrategico",
+          "stats190": {
+            "academico": 3
+          },
+          "effects": {
+            "bonds": {
+              "luka": 2,
+              "zoe": 1
+            }
+          }
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S7 · Sex · 12:30",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_train_intro": {
+      "id": "c5_train_intro",
+      "title": "Além dos limites",
+      "text": "Na segunda-feira da oitava semana, Hart abre a sala de simulação. Os cenários foram preparados para avaliações individuais de expansão de mutação.\n\nHart: — Não é uma disputa. Cada um vai trabalhar com o próprio nível de domínio. Se uma atividade ainda não estiver ao alcance de vocês, vamos construir essa base.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Iniciar avaliação",
+          "to": "c5_power_hemocinese",
+          "requirePower": "hemocinese"
+        },
+        {
+          "label": "Iniciar avaliação",
+          "to": "c5_power_superforca",
+          "requirePower": "superforca"
+        },
+        {
+          "label": "Iniciar avaliação",
+          "to": "c5_power_tecnopatia",
+          "requirePower": "tecnopatia"
+        },
+        {
+          "label": "Iniciar avaliação",
+          "to": "c5_power_telecinese",
+          "requirePower": "telecinese"
+        },
+        {
+          "label": "Iniciar avaliação",
+          "to": "c5_power_troca_corpo",
+          "requirePower": "troca_corpo"
+        },
+        {
+          "label": "Iniciar avaliação",
+          "to": "c5_power_eletrocinese",
+          "requirePower": "eletrocinese"
+        },
+        {
+          "label": "Iniciar avaliação",
+          "to": "c5_power_umbracinese",
+          "requirePower": "umbracinese"
+        },
+        {
+          "label": "Iniciar avaliação",
+          "to": "c5_power_criocinese",
+          "requirePower": "criocinese"
+        },
+        {
+          "label": "Iniciar avaliação",
+          "to": "c5_power_campos_forca",
+          "requirePower": "campos_forca"
+        },
+        {
+          "label": "Iniciar avaliação",
+          "to": "c5_power_duplicacao",
+          "requirePower": "duplicacao"
+        },
+        {
+          "label": "Iniciar avaliação",
+          "to": "c5_power_ilusionismo",
+          "requirePower": "ilusionismo"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:00",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_hemocinese": {
+      "id": "c5_power_hemocinese",
+      "title": "Assinatura Vital",
+      "text": "Na sala de simulação, Hart apresenta projeções carmesins. O desafio é identificar o pulso das figuras holográficas.\n\nHart: — Quero observar como você organiza essa manifestação. Se precisar ajustar, pare e retome o exercício quando estiver confortável.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Realizar a avaliação com cuidado",
+          "to": "c5_power_hemocinese_control",
+          "stats190": {
+            "xp": 25,
+            "dominio": 4,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          },
+          "important": true
+        },
+        {
+          "label": "Apresentar uma manifestação mais elaborada",
+          "to": "c5_power_hemocinese_power",
+          "requireAttr": {
+            "attr": "potencia",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 5,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -3,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Priorizar a precisão do exercício",
+          "to": "c5_power_hemocinese_precision",
+          "requireAttr": {
+            "attr": "controle",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 6,
+            "academico": 2
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Observar a demonstração de Hart",
+          "to": "c5_power_hemocinese_safe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:10",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_hemocinese_control": {
+      "id": "c5_power_hemocinese_control",
+      "title": "Assinatura Vital",
+      "text": "Os sinais carmesins da projeção ficam visíveis em três posições diferentes.\n\nHart: — A leitura dos sinais mudou quando o fundo da projeção mudou. Você notou isso?",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_hemocinese_power": {
+      "id": "c5_power_hemocinese_power",
+      "title": "Assinatura Vital",
+      "text": "Os sinais carmesins da projeção ficam visíveis em três posições diferentes.\n\nHart: — O contraste entre as projeções ficou claro.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_hemocinese_precision": {
+      "id": "c5_power_hemocinese_precision",
+      "title": "Assinatura Vital",
+      "text": "Os sinais carmesins da projeção ficam visíveis em três posições diferentes.\n\nHart: — A próxima vez, quero comparar as três leituras.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_hemocinese_safe": {
+      "id": "c5_power_hemocinese_safe",
+      "title": "Assinatura Vital",
+      "text": "Hart apresenta uma demonstração fictícia de como separar três sinais luminosos.\n\nHart: — Observar também faz parte da aula. Você poderá repetir esse exercício em outra sessão.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_hemocinese": {
+      "id": "c5_optpower_1_hemocinese",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara projeções carmesins no ambiente fictício de treinamento. Nesta sessão, a proposta é separar três sinais luminosos.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_1_hemocinese_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_1_hemocinese_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_hemocinese_done": {
+      "id": "c5_optpower_1_hemocinese_done",
+      "title": "Fim da prática",
+      "text": "Os sinais carmesins da projeção ficam visíveis em três posições diferentes.\n\nHart: — A próxima vez, quero comparar as três leituras. Compare com o que você viu na aula anterior.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_hemocinese_observe": {
+      "id": "c5_optpower_1_hemocinese_observe",
+      "title": "Fim da prática",
+      "text": "Na tela, a demonstração chega ao fim. A sessão trata sobre projeções carmesins.\n\nHart: — Observe a diferença entre o cenário inicial e o resultado. Essa é a referência para a próxima aula.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_hemocinese": {
+      "id": "c5_optpower_2_hemocinese",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara projeções carmesins no ambiente fictício de treinamento. Nesta sessão, a proposta é manter os sinais visíveis durante a troca de cenário.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_2_hemocinese_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_2_hemocinese_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_hemocinese_done": {
+      "id": "c5_optpower_2_hemocinese_done",
+      "title": "Fim da prática",
+      "text": "Os sinais carmesins da projeção ficam visíveis em três posições diferentes.\n\nHart: — A leitura dos sinais mudou quando o fundo da projeção mudou. Você notou isso? Gostei de ver outra tentativa sua.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_hemocinese_observe": {
+      "id": "c5_optpower_2_hemocinese_observe",
+      "title": "Fim da prática",
+      "text": "O cenário de treino muda para a última configuração. A sessão trata sobre projeções carmesins.\n\nHart: — Compare esta demonstração com as anteriores. Não são exercícios idênticos.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_hemocinese": {
+      "id": "c5_optpower_3_hemocinese",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara projeções carmesins no ambiente fictício de treinamento. Nesta sessão, a proposta é identificar o pulso das figuras holográficas.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_3_hemocinese_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_3_hemocinese_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_hemocinese_done": {
+      "id": "c5_optpower_3_hemocinese_done",
+      "title": "Fim da prática",
+      "text": "Os sinais carmesins da projeção ficam visíveis em três posições diferentes.\n\nHart: — O contraste entre as projeções ficou claro. Registre o resultado antes de voltar ao clube.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_hemocinese_observe": {
+      "id": "c5_optpower_3_hemocinese_observe",
+      "title": "Fim da prática",
+      "text": "Hart encerra a projeção após a última etapa. A sessão trata sobre projeções carmesins.\n\nHart: — Anote qual parte da demonstração você quer rever antes da próxima avaliação.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_superforca": {
+      "id": "c5_power_superforca",
+      "title": "Resistência ampliada",
+      "text": "Na sala de simulação, Hart apresenta estruturas de espuma holográfica. O desafio é manter uma plataforma simulada estável.\n\nHart: — Quero observar como você organiza essa manifestação. Se precisar ajustar, pare e retome o exercício quando estiver confortável.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Realizar a avaliação com cuidado",
+          "to": "c5_power_superforca_control",
+          "stats190": {
+            "xp": 25,
+            "dominio": 4,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          },
+          "important": true
+        },
+        {
+          "label": "Apresentar uma manifestação mais elaborada",
+          "to": "c5_power_superforca_power",
+          "requireAttr": {
+            "attr": "potencia",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 5,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -3,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Priorizar a precisão do exercício",
+          "to": "c5_power_superforca_precision",
+          "requireAttr": {
+            "attr": "controle",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 6,
+            "academico": 2
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Observar a demonstração de Hart",
+          "to": "c5_power_superforca_safe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:10",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_superforca_control": {
+      "id": "c5_power_superforca_control",
+      "title": "Resistência ampliada",
+      "text": "A plataforma de treino simulada permanece estável no cenário.\n\nHart: — A plataforma permaneceu estável sem perder a forma.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_superforca_power": {
+      "id": "c5_power_superforca_power",
+      "title": "Resistência ampliada",
+      "text": "A plataforma de treino simulada permanece estável no cenário.\n\nHart: — A estrutura de luz ficou mais regular.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_superforca_precision": {
+      "id": "c5_power_superforca_precision",
+      "title": "Resistência ampliada",
+      "text": "A plataforma de treino simulada permanece estável no cenário.\n\nHart: — Gostei do cuidado com a mudança de cenário.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_superforca_safe": {
+      "id": "c5_power_superforca_safe",
+      "title": "Resistência ampliada",
+      "text": "Hart apresenta uma demonstração fictícia de como ajustar a força das projeções.\n\nHart: — Observar também faz parte da aula. Você poderá repetir esse exercício em outra sessão.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_superforca": {
+      "id": "c5_optpower_1_superforca",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara estruturas de espuma holográfica no ambiente fictício de treinamento. Nesta sessão, a proposta é ajustar a força das projeções.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_1_superforca_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_1_superforca_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_superforca_done": {
+      "id": "c5_optpower_1_superforca_done",
+      "title": "Fim da prática",
+      "text": "A plataforma de treino simulada permanece estável no cenário.\n\nHart: — Gostei do cuidado com a mudança de cenário. Compare com o que você viu na aula anterior.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_superforca_observe": {
+      "id": "c5_optpower_1_superforca_observe",
+      "title": "Fim da prática",
+      "text": "Na tela, a demonstração chega ao fim. A sessão trata sobre estruturas de espuma holográfica.\n\nHart: — Observe a diferença entre o cenário inicial e o resultado. Essa é a referência para a próxima aula.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_superforca": {
+      "id": "c5_optpower_2_superforca",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara estruturas de espuma holográfica no ambiente fictício de treinamento. Nesta sessão, a proposta é sustentar uma forma durante a mudança de cenário.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_2_superforca_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_2_superforca_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_superforca_done": {
+      "id": "c5_optpower_2_superforca_done",
+      "title": "Fim da prática",
+      "text": "A plataforma de treino simulada permanece estável no cenário.\n\nHart: — A plataforma permaneceu estável sem perder a forma. Gostei de ver outra tentativa sua.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_superforca_observe": {
+      "id": "c5_optpower_2_superforca_observe",
+      "title": "Fim da prática",
+      "text": "O cenário de treino muda para a última configuração. A sessão trata sobre estruturas de espuma holográfica.\n\nHart: — Compare esta demonstração com as anteriores. Não são exercícios idênticos.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_superforca": {
+      "id": "c5_optpower_3_superforca",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara estruturas de espuma holográfica no ambiente fictício de treinamento. Nesta sessão, a proposta é manter uma plataforma simulada estável.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_3_superforca_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_3_superforca_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_superforca_done": {
+      "id": "c5_optpower_3_superforca_done",
+      "title": "Fim da prática",
+      "text": "A plataforma de treino simulada permanece estável no cenário.\n\nHart: — A estrutura de luz ficou mais regular. Registre o resultado antes de voltar ao clube.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_superforca_observe": {
+      "id": "c5_optpower_3_superforca_observe",
+      "title": "Fim da prática",
+      "text": "Hart encerra a projeção após a última etapa. A sessão trata sobre estruturas de espuma holográfica.\n\nHart: — Anote qual parte da demonstração você quer rever antes da próxima avaliação.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_tecnopatia": {
+      "id": "c5_power_tecnopatia",
+      "title": "Coordenação de sistemas simulados",
+      "text": "Na sala de simulação, Hart apresenta painéis de luz fictícios. O desafio é coordenar símbolos virtuais independentes.\n\nHart: — Quero observar como você organiza essa manifestação. Se precisar ajustar, pare e retome o exercício quando estiver confortável.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Realizar a avaliação com cuidado",
+          "to": "c5_power_tecnopatia_control",
+          "stats190": {
+            "xp": 25,
+            "dominio": 4,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          },
+          "important": true
+        },
+        {
+          "label": "Apresentar uma manifestação mais elaborada",
+          "to": "c5_power_tecnopatia_power",
+          "requireAttr": {
+            "attr": "potencia",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 5,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -3,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Priorizar a precisão do exercício",
+          "to": "c5_power_tecnopatia_precision",
+          "requireAttr": {
+            "attr": "controle",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 6,
+            "academico": 2
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Observar a demonstração de Hart",
+          "to": "c5_power_tecnopatia_safe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:10",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_tecnopatia_control": {
+      "id": "c5_power_tecnopatia_control",
+      "title": "Coordenação de sistemas simulados",
+      "text": "Os símbolos virtuais passam a aparecer em ordem no painel fictício.\n\nHart: — Você percebeu que os símbolos da simulação mudaram sem se sobrepor.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_tecnopatia_power": {
+      "id": "c5_power_tecnopatia_power",
+      "title": "Coordenação de sistemas simulados",
+      "text": "Os símbolos virtuais passam a aparecer em ordem no painel fictício.\n\nHart: — Os três padrões ficaram bem distintos.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_tecnopatia_precision": {
+      "id": "c5_power_tecnopatia_precision",
+      "title": "Coordenação de sistemas simulados",
+      "text": "Os símbolos virtuais passam a aparecer em ordem no painel fictício.\n\nHart: — O painel mostrou o resultado esperado.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_tecnopatia_safe": {
+      "id": "c5_power_tecnopatia_safe",
+      "title": "Coordenação de sistemas simulados",
+      "text": "Hart apresenta uma demonstração fictícia de como organizar padrões de cores no painel.\n\nHart: — Observar também faz parte da aula. Você poderá repetir esse exercício em outra sessão.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_tecnopatia": {
+      "id": "c5_optpower_1_tecnopatia",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara painéis de luz fictícios no ambiente fictício de treinamento. Nesta sessão, a proposta é organizar padrões de cores no painel.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_1_tecnopatia_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_1_tecnopatia_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_tecnopatia_done": {
+      "id": "c5_optpower_1_tecnopatia_done",
+      "title": "Fim da prática",
+      "text": "Os símbolos virtuais passam a aparecer em ordem no painel fictício.\n\nHart: — O painel mostrou o resultado esperado. Compare com o que você viu na aula anterior.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_tecnopatia_observe": {
+      "id": "c5_optpower_1_tecnopatia_observe",
+      "title": "Fim da prática",
+      "text": "Na tela, a demonstração chega ao fim. A sessão trata sobre painéis de luz fictícios.\n\nHart: — Observe a diferença entre o cenário inicial e o resultado. Essa é a referência para a próxima aula.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_tecnopatia": {
+      "id": "c5_optpower_2_tecnopatia",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara painéis de luz fictícios no ambiente fictício de treinamento. Nesta sessão, a proposta é acompanhar a mudança de três símbolos.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_2_tecnopatia_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_2_tecnopatia_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_tecnopatia_done": {
+      "id": "c5_optpower_2_tecnopatia_done",
+      "title": "Fim da prática",
+      "text": "Os símbolos virtuais passam a aparecer em ordem no painel fictício.\n\nHart: — Você percebeu que os símbolos da simulação mudaram sem se sobrepor. Gostei de ver outra tentativa sua.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_tecnopatia_observe": {
+      "id": "c5_optpower_2_tecnopatia_observe",
+      "title": "Fim da prática",
+      "text": "O cenário de treino muda para a última configuração. A sessão trata sobre painéis de luz fictícios.\n\nHart: — Compare esta demonstração com as anteriores. Não são exercícios idênticos.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_tecnopatia": {
+      "id": "c5_optpower_3_tecnopatia",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara painéis de luz fictícios no ambiente fictício de treinamento. Nesta sessão, a proposta é coordenar símbolos virtuais independentes.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_3_tecnopatia_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_3_tecnopatia_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_tecnopatia_done": {
+      "id": "c5_optpower_3_tecnopatia_done",
+      "title": "Fim da prática",
+      "text": "Os símbolos virtuais passam a aparecer em ordem no painel fictício.\n\nHart: — Os três padrões ficaram bem distintos. Registre o resultado antes de voltar ao clube.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_tecnopatia_observe": {
+      "id": "c5_optpower_3_tecnopatia_observe",
+      "title": "Fim da prática",
+      "text": "Hart encerra a projeção após a última etapa. A sessão trata sobre painéis de luz fictícios.\n\nHart: — Anote qual parte da demonstração você quer rever antes da próxima avaliação.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_telecinese": {
+      "id": "c5_power_telecinese",
+      "title": "Órbita múltipla",
+      "text": "Na sala de simulação, Hart apresenta esferas holográficas. O desafio é manter três esferas em órbitas diferentes.\n\nHart: — Quero observar como você organiza essa manifestação. Se precisar ajustar, pare e retome o exercício quando estiver confortável.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Realizar a avaliação com cuidado",
+          "to": "c5_power_telecinese_control",
+          "stats190": {
+            "xp": 25,
+            "dominio": 4,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          },
+          "important": true
+        },
+        {
+          "label": "Apresentar uma manifestação mais elaborada",
+          "to": "c5_power_telecinese_power",
+          "requireAttr": {
+            "attr": "potencia",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 5,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -3,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Priorizar a precisão do exercício",
+          "to": "c5_power_telecinese_precision",
+          "requireAttr": {
+            "attr": "controle",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 6,
+            "academico": 2
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Observar a demonstração de Hart",
+          "to": "c5_power_telecinese_safe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:10",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_telecinese_control": {
+      "id": "c5_power_telecinese_control",
+      "title": "Órbita múltipla",
+      "text": "As esferas projetadas seguem caminhos distintos no cenário virtual.\n\nHart: — Conseguiu acompanhar a posição de cada esfera até o fim.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_telecinese_power": {
+      "id": "c5_power_telecinese_power",
+      "title": "Órbita múltipla",
+      "text": "As esferas projetadas seguem caminhos distintos no cenário virtual.\n\nHart: — As órbitas ficaram bem separadas.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_telecinese_precision": {
+      "id": "c5_power_telecinese_precision",
+      "title": "Órbita múltipla",
+      "text": "As esferas projetadas seguem caminhos distintos no cenário virtual.\n\nHart: — Boa leitura dos movimentos da simulação.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_telecinese_safe": {
+      "id": "c5_power_telecinese_safe",
+      "title": "Órbita múltipla",
+      "text": "Hart apresenta uma demonstração fictícia de como conduzir uma esfera até uma marca luminosa.\n\nHart: — Observar também faz parte da aula. Você poderá repetir esse exercício em outra sessão.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_telecinese": {
+      "id": "c5_optpower_1_telecinese",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara esferas holográficas no ambiente fictício de treinamento. Nesta sessão, a proposta é conduzir uma esfera até uma marca luminosa.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_1_telecinese_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_1_telecinese_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_telecinese_done": {
+      "id": "c5_optpower_1_telecinese_done",
+      "title": "Fim da prática",
+      "text": "As esferas projetadas seguem caminhos distintos no cenário virtual.\n\nHart: — Boa leitura dos movimentos da simulação. Compare com o que você viu na aula anterior.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_telecinese_observe": {
+      "id": "c5_optpower_1_telecinese_observe",
+      "title": "Fim da prática",
+      "text": "Na tela, a demonstração chega ao fim. A sessão trata sobre esferas holográficas.\n\nHart: — Observe a diferença entre o cenário inicial e o resultado. Essa é a referência para a próxima aula.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_telecinese": {
+      "id": "c5_optpower_2_telecinese",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara esferas holográficas no ambiente fictício de treinamento. Nesta sessão, a proposta é separar as projeções sobre o tabuleiro.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_2_telecinese_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_2_telecinese_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_telecinese_done": {
+      "id": "c5_optpower_2_telecinese_done",
+      "title": "Fim da prática",
+      "text": "As esferas projetadas seguem caminhos distintos no cenário virtual.\n\nHart: — Conseguiu acompanhar a posição de cada esfera até o fim. Gostei de ver outra tentativa sua.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_telecinese_observe": {
+      "id": "c5_optpower_2_telecinese_observe",
+      "title": "Fim da prática",
+      "text": "O cenário de treino muda para a última configuração. A sessão trata sobre esferas holográficas.\n\nHart: — Compare esta demonstração com as anteriores. Não são exercícios idênticos.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_telecinese": {
+      "id": "c5_optpower_3_telecinese",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara esferas holográficas no ambiente fictício de treinamento. Nesta sessão, a proposta é manter três esferas em órbitas diferentes.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_3_telecinese_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_3_telecinese_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_telecinese_done": {
+      "id": "c5_optpower_3_telecinese_done",
+      "title": "Fim da prática",
+      "text": "As esferas projetadas seguem caminhos distintos no cenário virtual.\n\nHart: — As órbitas ficaram bem separadas. Registre o resultado antes de voltar ao clube.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_telecinese_observe": {
+      "id": "c5_optpower_3_telecinese_observe",
+      "title": "Fim da prática",
+      "text": "Hart encerra a projeção após a última etapa. A sessão trata sobre esferas holográficas.\n\nHart: — Anote qual parte da demonstração você quer rever antes da próxima avaliação.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_troca_corpo": {
+      "id": "c5_power_troca_corpo",
+      "title": "Adaptação corporal",
+      "text": "Na sala de simulação, Hart apresenta projeções de movimento. O desafio é alternar formas em uma sequência artística.\n\nHart: — Quero observar como você organiza essa manifestação. Se precisar ajustar, pare e retome o exercício quando estiver confortável.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Realizar a avaliação com cuidado",
+          "to": "c5_power_troca_corpo_control",
+          "stats190": {
+            "xp": 25,
+            "dominio": 4,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          },
+          "important": true
+        },
+        {
+          "label": "Apresentar uma manifestação mais elaborada",
+          "to": "c5_power_troca_corpo_power",
+          "requireAttr": {
+            "attr": "potencia",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 5,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -3,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Priorizar a precisão do exercício",
+          "to": "c5_power_troca_corpo_precision",
+          "requireAttr": {
+            "attr": "controle",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 6,
+            "academico": 2
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Observar a demonstração de Hart",
+          "to": "c5_power_troca_corpo_safe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:10",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_troca_corpo_control": {
+      "id": "c5_power_troca_corpo_control",
+      "title": "Adaptação corporal",
+      "text": "A sequência de formas fica clara na projeção artística.\n\nHart: — A apresentação manteve continuidade entre as formas.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_troca_corpo_power": {
+      "id": "c5_power_troca_corpo_power",
+      "title": "Adaptação corporal",
+      "text": "A sequência de formas fica clara na projeção artística.\n\nHart: — As transições ficaram mais estáveis.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_troca_corpo_precision": {
+      "id": "c5_power_troca_corpo_precision",
+      "title": "Adaptação corporal",
+      "text": "A sequência de formas fica clara na projeção artística.\n\nHart: — Você encontrou um ritmo próprio na demonstração.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_troca_corpo_safe": {
+      "id": "c5_power_troca_corpo_safe",
+      "title": "Adaptação corporal",
+      "text": "Hart apresenta uma demonstração fictícia de como ajustar a postura diante de uma projeção.\n\nHart: — Observar também faz parte da aula. Você poderá repetir esse exercício em outra sessão.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_troca_corpo": {
+      "id": "c5_optpower_1_troca_corpo",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara projeções de movimento no ambiente fictício de treinamento. Nesta sessão, a proposta é ajustar a postura diante de uma projeção.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_1_troca_corpo_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_1_troca_corpo_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_troca_corpo_done": {
+      "id": "c5_optpower_1_troca_corpo_done",
+      "title": "Fim da prática",
+      "text": "A sequência de formas fica clara na projeção artística.\n\nHart: — Você encontrou um ritmo próprio na demonstração. Compare com o que você viu na aula anterior.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_troca_corpo_observe": {
+      "id": "c5_optpower_1_troca_corpo_observe",
+      "title": "Fim da prática",
+      "text": "Na tela, a demonstração chega ao fim. A sessão trata sobre projeções de movimento.\n\nHart: — Observe a diferença entre o cenário inicial e o resultado. Essa é a referência para a próxima aula.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_troca_corpo": {
+      "id": "c5_optpower_2_troca_corpo",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara projeções de movimento no ambiente fictício de treinamento. Nesta sessão, a proposta é manter a continuidade de uma apresentação.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_2_troca_corpo_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_2_troca_corpo_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_troca_corpo_done": {
+      "id": "c5_optpower_2_troca_corpo_done",
+      "title": "Fim da prática",
+      "text": "A sequência de formas fica clara na projeção artística.\n\nHart: — A apresentação manteve continuidade entre as formas. Gostei de ver outra tentativa sua.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_troca_corpo_observe": {
+      "id": "c5_optpower_2_troca_corpo_observe",
+      "title": "Fim da prática",
+      "text": "O cenário de treino muda para a última configuração. A sessão trata sobre projeções de movimento.\n\nHart: — Compare esta demonstração com as anteriores. Não são exercícios idênticos.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_troca_corpo": {
+      "id": "c5_optpower_3_troca_corpo",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara projeções de movimento no ambiente fictício de treinamento. Nesta sessão, a proposta é alternar formas em uma sequência artística.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_3_troca_corpo_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_3_troca_corpo_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_troca_corpo_done": {
+      "id": "c5_optpower_3_troca_corpo_done",
+      "title": "Fim da prática",
+      "text": "A sequência de formas fica clara na projeção artística.\n\nHart: — As transições ficaram mais estáveis. Registre o resultado antes de voltar ao clube.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_troca_corpo_observe": {
+      "id": "c5_optpower_3_troca_corpo_observe",
+      "title": "Fim da prática",
+      "text": "Hart encerra a projeção após a última etapa. A sessão trata sobre projeções de movimento.\n\nHart: — Anote qual parte da demonstração você quer rever antes da próxima avaliação.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_eletrocinese": {
+      "id": "c5_power_eletrocinese",
+      "title": "Expansão energética",
+      "text": "Na sala de simulação, Hart apresenta figuras de luz. O desafio é manter três formas luminosas independentes.\n\nHart: — Quero observar como você organiza essa manifestação. Se precisar ajustar, pare e retome o exercício quando estiver confortável.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Realizar a avaliação com cuidado",
+          "to": "c5_power_eletrocinese_control",
+          "stats190": {
+            "xp": 25,
+            "dominio": 4,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          },
+          "important": true
+        },
+        {
+          "label": "Apresentar uma manifestação mais elaborada",
+          "to": "c5_power_eletrocinese_power",
+          "requireAttr": {
+            "attr": "potencia",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 5,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -3,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Priorizar a precisão do exercício",
+          "to": "c5_power_eletrocinese_precision",
+          "requireAttr": {
+            "attr": "controle",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 6,
+            "academico": 2
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Observar a demonstração de Hart",
+          "to": "c5_power_eletrocinese_safe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:10",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_eletrocinese_control": {
+      "id": "c5_power_eletrocinese_control",
+      "title": "Expansão energética",
+      "text": "As formas luminosas acendem separadamente no painel de treino.\n\nHart: — As três formas permaneceram visíveis durante a mudança de luz.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_eletrocinese_power": {
+      "id": "c5_power_eletrocinese_power",
+      "title": "Expansão energética",
+      "text": "As formas luminosas acendem separadamente no painel de treino.\n\nHart: — O ritmo das projeções ficou regular.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_eletrocinese_precision": {
+      "id": "c5_power_eletrocinese_precision",
+      "title": "Expansão energética",
+      "text": "As formas luminosas acendem separadamente no painel de treino.\n\nHart: — Você manteve a apresentação sem interromper as formas.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_eletrocinese_safe": {
+      "id": "c5_power_eletrocinese_safe",
+      "title": "Expansão energética",
+      "text": "Hart apresenta uma demonstração fictícia de como acompanhar o ritmo das luzes.\n\nHart: — Observar também faz parte da aula. Você poderá repetir esse exercício em outra sessão.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_eletrocinese": {
+      "id": "c5_optpower_1_eletrocinese",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara figuras de luz no ambiente fictício de treinamento. Nesta sessão, a proposta é acompanhar o ritmo das luzes.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_1_eletrocinese_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_1_eletrocinese_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_eletrocinese_done": {
+      "id": "c5_optpower_1_eletrocinese_done",
+      "title": "Fim da prática",
+      "text": "As formas luminosas acendem separadamente no painel de treino.\n\nHart: — Você manteve a apresentação sem interromper as formas. Compare com o que você viu na aula anterior.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_eletrocinese_observe": {
+      "id": "c5_optpower_1_eletrocinese_observe",
+      "title": "Fim da prática",
+      "text": "Na tela, a demonstração chega ao fim. A sessão trata sobre figuras de luz.\n\nHart: — Observe a diferença entre o cenário inicial e o resultado. Essa é a referência para a próxima aula.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_eletrocinese": {
+      "id": "c5_optpower_2_eletrocinese",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara figuras de luz no ambiente fictício de treinamento. Nesta sessão, a proposta é alternar cores em um painel imaginário.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_2_eletrocinese_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_2_eletrocinese_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_eletrocinese_done": {
+      "id": "c5_optpower_2_eletrocinese_done",
+      "title": "Fim da prática",
+      "text": "As formas luminosas acendem separadamente no painel de treino.\n\nHart: — As três formas permaneceram visíveis durante a mudança de luz. Gostei de ver outra tentativa sua.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_eletrocinese_observe": {
+      "id": "c5_optpower_2_eletrocinese_observe",
+      "title": "Fim da prática",
+      "text": "O cenário de treino muda para a última configuração. A sessão trata sobre figuras de luz.\n\nHart: — Compare esta demonstração com as anteriores. Não são exercícios idênticos.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_eletrocinese": {
+      "id": "c5_optpower_3_eletrocinese",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara figuras de luz no ambiente fictício de treinamento. Nesta sessão, a proposta é manter três formas luminosas independentes.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_3_eletrocinese_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_3_eletrocinese_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_eletrocinese_done": {
+      "id": "c5_optpower_3_eletrocinese_done",
+      "title": "Fim da prática",
+      "text": "As formas luminosas acendem separadamente no painel de treino.\n\nHart: — O ritmo das projeções ficou regular. Registre o resultado antes de voltar ao clube.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_eletrocinese_observe": {
+      "id": "c5_optpower_3_eletrocinese_observe",
+      "title": "Fim da prática",
+      "text": "Hart encerra a projeção após a última etapa. A sessão trata sobre figuras de luz.\n\nHart: — Anote qual parte da demonstração você quer rever antes da próxima avaliação.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_umbracinese": {
+      "id": "c5_power_umbracinese",
+      "title": "Projeções ampliadas",
+      "text": "Na sala de simulação, Hart apresenta sombras artificiais. O desafio é desenhar três figuras distintas na parede.\n\nHart: — Quero observar como você organiza essa manifestação. Se precisar ajustar, pare e retome o exercício quando estiver confortável.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Realizar a avaliação com cuidado",
+          "to": "c5_power_umbracinese_control",
+          "stats190": {
+            "xp": 25,
+            "dominio": 4,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          },
+          "important": true
+        },
+        {
+          "label": "Apresentar uma manifestação mais elaborada",
+          "to": "c5_power_umbracinese_power",
+          "requireAttr": {
+            "attr": "potencia",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 5,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -3,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Priorizar a precisão do exercício",
+          "to": "c5_power_umbracinese_precision",
+          "requireAttr": {
+            "attr": "controle",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 6,
+            "academico": 2
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Observar a demonstração de Hart",
+          "to": "c5_power_umbracinese_safe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:10",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_umbracinese_control": {
+      "id": "c5_power_umbracinese_control",
+      "title": "Projeções ampliadas",
+      "text": "As silhuetas artificiais aparecem lado a lado.\n\nHart: — Cada uma das formas tem um contorno próprio.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_umbracinese_power": {
+      "id": "c5_power_umbracinese_power",
+      "title": "Projeções ampliadas",
+      "text": "As silhuetas artificiais aparecem lado a lado.\n\nHart: — O desenho ficou reconhecível mesmo com a mudança de fundo.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_umbracinese_precision": {
+      "id": "c5_power_umbracinese_precision",
+      "title": "Projeções ampliadas",
+      "text": "As silhuetas artificiais aparecem lado a lado.\n\nHart: — A projeção conseguiu manter os detalhes.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_umbracinese_safe": {
+      "id": "c5_power_umbracinese_safe",
+      "title": "Projeções ampliadas",
+      "text": "Hart apresenta uma demonstração fictícia de como reproduzir uma silhueta abstrata.\n\nHart: — Observar também faz parte da aula. Você poderá repetir esse exercício em outra sessão.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_umbracinese": {
+      "id": "c5_optpower_1_umbracinese",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara sombras artificiais no ambiente fictício de treinamento. Nesta sessão, a proposta é reproduzir uma silhueta abstrata.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_1_umbracinese_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_1_umbracinese_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_umbracinese_done": {
+      "id": "c5_optpower_1_umbracinese_done",
+      "title": "Fim da prática",
+      "text": "As silhuetas artificiais aparecem lado a lado.\n\nHart: — A projeção conseguiu manter os detalhes. Compare com o que você viu na aula anterior.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_umbracinese_observe": {
+      "id": "c5_optpower_1_umbracinese_observe",
+      "title": "Fim da prática",
+      "text": "Na tela, a demonstração chega ao fim. A sessão trata sobre sombras artificiais.\n\nHart: — Observe a diferença entre o cenário inicial e o resultado. Essa é a referência para a próxima aula.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_umbracinese": {
+      "id": "c5_optpower_2_umbracinese",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara sombras artificiais no ambiente fictício de treinamento. Nesta sessão, a proposta é acompanhar as formas de um cenário fictício.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_2_umbracinese_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_2_umbracinese_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_umbracinese_done": {
+      "id": "c5_optpower_2_umbracinese_done",
+      "title": "Fim da prática",
+      "text": "As silhuetas artificiais aparecem lado a lado.\n\nHart: — Cada uma das formas tem um contorno próprio. Gostei de ver outra tentativa sua.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_umbracinese_observe": {
+      "id": "c5_optpower_2_umbracinese_observe",
+      "title": "Fim da prática",
+      "text": "O cenário de treino muda para a última configuração. A sessão trata sobre sombras artificiais.\n\nHart: — Compare esta demonstração com as anteriores. Não são exercícios idênticos.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_umbracinese": {
+      "id": "c5_optpower_3_umbracinese",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara sombras artificiais no ambiente fictício de treinamento. Nesta sessão, a proposta é desenhar três figuras distintas na parede.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_3_umbracinese_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_3_umbracinese_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_umbracinese_done": {
+      "id": "c5_optpower_3_umbracinese_done",
+      "title": "Fim da prática",
+      "text": "As silhuetas artificiais aparecem lado a lado.\n\nHart: — O desenho ficou reconhecível mesmo com a mudança de fundo. Registre o resultado antes de voltar ao clube.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_umbracinese_observe": {
+      "id": "c5_optpower_3_umbracinese_observe",
+      "title": "Fim da prática",
+      "text": "Hart encerra a projeção após a última etapa. A sessão trata sobre sombras artificiais.\n\nHart: — Anote qual parte da demonstração você quer rever antes da próxima avaliação.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_criocinese": {
+      "id": "c5_power_criocinese",
+      "title": "Estruturas glaciais complexas",
+      "text": "Na sala de simulação, Hart apresenta formas glaciais simuladas. O desafio é criar um conjunto de formas translúcidas.\n\nHart: — Quero observar como você organiza essa manifestação. Se precisar ajustar, pare e retome o exercício quando estiver confortável.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Realizar a avaliação com cuidado",
+          "to": "c5_power_criocinese_control",
+          "stats190": {
+            "xp": 25,
+            "dominio": 4,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          },
+          "important": true
+        },
+        {
+          "label": "Apresentar uma manifestação mais elaborada",
+          "to": "c5_power_criocinese_power",
+          "requireAttr": {
+            "attr": "potencia",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 5,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -3,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Priorizar a precisão do exercício",
+          "to": "c5_power_criocinese_precision",
+          "requireAttr": {
+            "attr": "controle",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 6,
+            "academico": 2
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Observar a demonstração de Hart",
+          "to": "c5_power_criocinese_safe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:10",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_criocinese_control": {
+      "id": "c5_power_criocinese_control",
+      "title": "Estruturas glaciais complexas",
+      "text": "As esculturas simuladas formam um conjunto translúcido.\n\nHart: — As figuras mantiveram os detalhes durante a apresentação.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_criocinese_power": {
+      "id": "c5_power_criocinese_power",
+      "title": "Estruturas glaciais complexas",
+      "text": "As esculturas simuladas formam um conjunto translúcido.\n\nHart: — O conjunto ficou equilibrado.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_criocinese_precision": {
+      "id": "c5_power_criocinese_precision",
+      "title": "Estruturas glaciais complexas",
+      "text": "As esculturas simuladas formam um conjunto translúcido.\n\nHart: — A simulação apresentou formas bem definidas.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_criocinese_safe": {
+      "id": "c5_power_criocinese_safe",
+      "title": "Estruturas glaciais complexas",
+      "text": "Hart apresenta uma demonstração fictícia de como reproduzir um motivo geométrico.\n\nHart: — Observar também faz parte da aula. Você poderá repetir esse exercício em outra sessão.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_criocinese": {
+      "id": "c5_optpower_1_criocinese",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara formas glaciais simuladas no ambiente fictício de treinamento. Nesta sessão, a proposta é reproduzir um motivo geométrico.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_1_criocinese_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_1_criocinese_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_criocinese_done": {
+      "id": "c5_optpower_1_criocinese_done",
+      "title": "Fim da prática",
+      "text": "As esculturas simuladas formam um conjunto translúcido.\n\nHart: — A simulação apresentou formas bem definidas. Compare com o que você viu na aula anterior.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_criocinese_observe": {
+      "id": "c5_optpower_1_criocinese_observe",
+      "title": "Fim da prática",
+      "text": "Na tela, a demonstração chega ao fim. A sessão trata sobre formas glaciais simuladas.\n\nHart: — Observe a diferença entre o cenário inicial e o resultado. Essa é a referência para a próxima aula.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_criocinese": {
+      "id": "c5_optpower_2_criocinese",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara formas glaciais simuladas no ambiente fictício de treinamento. Nesta sessão, a proposta é manter uma escultura fictícia durante a troca de luz.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_2_criocinese_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_2_criocinese_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_criocinese_done": {
+      "id": "c5_optpower_2_criocinese_done",
+      "title": "Fim da prática",
+      "text": "As esculturas simuladas formam um conjunto translúcido.\n\nHart: — As figuras mantiveram os detalhes durante a apresentação. Gostei de ver outra tentativa sua.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_criocinese_observe": {
+      "id": "c5_optpower_2_criocinese_observe",
+      "title": "Fim da prática",
+      "text": "O cenário de treino muda para a última configuração. A sessão trata sobre formas glaciais simuladas.\n\nHart: — Compare esta demonstração com as anteriores. Não são exercícios idênticos.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_criocinese": {
+      "id": "c5_optpower_3_criocinese",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara formas glaciais simuladas no ambiente fictício de treinamento. Nesta sessão, a proposta é criar um conjunto de formas translúcidas.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_3_criocinese_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_3_criocinese_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_criocinese_done": {
+      "id": "c5_optpower_3_criocinese_done",
+      "title": "Fim da prática",
+      "text": "As esculturas simuladas formam um conjunto translúcido.\n\nHart: — O conjunto ficou equilibrado. Registre o resultado antes de voltar ao clube.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_criocinese_observe": {
+      "id": "c5_optpower_3_criocinese_observe",
+      "title": "Fim da prática",
+      "text": "Hart encerra a projeção após a última etapa. A sessão trata sobre formas glaciais simuladas.\n\nHart: — Anote qual parte da demonstração você quer rever antes da próxima avaliação.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_campos_forca": {
+      "id": "c5_power_campos_forca",
+      "title": "Proteção múltipla",
+      "text": "Na sala de simulação, Hart apresenta cúpulas luminosas. O desafio é sustentar três cúpulas simuladas independentes.\n\nHart: — Quero observar como você organiza essa manifestação. Se precisar ajustar, pare e retome o exercício quando estiver confortável.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Realizar a avaliação com cuidado",
+          "to": "c5_power_campos_forca_control",
+          "stats190": {
+            "xp": 25,
+            "dominio": 4,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          },
+          "important": true
+        },
+        {
+          "label": "Apresentar uma manifestação mais elaborada",
+          "to": "c5_power_campos_forca_power",
+          "requireAttr": {
+            "attr": "potencia",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 5,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -3,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Priorizar a precisão do exercício",
+          "to": "c5_power_campos_forca_precision",
+          "requireAttr": {
+            "attr": "controle",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 6,
+            "academico": 2
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Observar a demonstração de Hart",
+          "to": "c5_power_campos_forca_safe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:10",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_campos_forca_control": {
+      "id": "c5_power_campos_forca_control",
+      "title": "Proteção múltipla",
+      "text": "As cúpulas projetadas ocupam espaços distintos no cenário virtual.\n\nHart: — A demonstração mostra que você consegue manter as formas separadas.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_campos_forca_power": {
+      "id": "c5_power_campos_forca_power",
+      "title": "Proteção múltipla",
+      "text": "As cúpulas projetadas ocupam espaços distintos no cenário virtual.\n\nHart: — As três cúpulas permaneceram estáveis.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_campos_forca_precision": {
+      "id": "c5_power_campos_forca_precision",
+      "title": "Proteção múltipla",
+      "text": "As cúpulas projetadas ocupam espaços distintos no cenário virtual.\n\nHart: — Você acompanhou a mudança de cenário sem perder a forma.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_campos_forca_safe": {
+      "id": "c5_power_campos_forca_safe",
+      "title": "Proteção múltipla",
+      "text": "Hart apresenta uma demonstração fictícia de como ajustar uma barreira de luz.\n\nHart: — Observar também faz parte da aula. Você poderá repetir esse exercício em outra sessão.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_campos_forca": {
+      "id": "c5_optpower_1_campos_forca",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara cúpulas luminosas no ambiente fictício de treinamento. Nesta sessão, a proposta é ajustar uma barreira de luz.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_1_campos_forca_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_1_campos_forca_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_campos_forca_done": {
+      "id": "c5_optpower_1_campos_forca_done",
+      "title": "Fim da prática",
+      "text": "As cúpulas projetadas ocupam espaços distintos no cenário virtual.\n\nHart: — Você acompanhou a mudança de cenário sem perder a forma. Compare com o que você viu na aula anterior.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_campos_forca_observe": {
+      "id": "c5_optpower_1_campos_forca_observe",
+      "title": "Fim da prática",
+      "text": "Na tela, a demonstração chega ao fim. A sessão trata sobre cúpulas luminosas.\n\nHart: — Observe a diferença entre o cenário inicial e o resultado. Essa é a referência para a próxima aula.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_campos_forca": {
+      "id": "c5_optpower_2_campos_forca",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara cúpulas luminosas no ambiente fictício de treinamento. Nesta sessão, a proposta é acompanhar formas móveis da simulação.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_2_campos_forca_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_2_campos_forca_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_campos_forca_done": {
+      "id": "c5_optpower_2_campos_forca_done",
+      "title": "Fim da prática",
+      "text": "As cúpulas projetadas ocupam espaços distintos no cenário virtual.\n\nHart: — A demonstração mostra que você consegue manter as formas separadas. Gostei de ver outra tentativa sua.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_campos_forca_observe": {
+      "id": "c5_optpower_2_campos_forca_observe",
+      "title": "Fim da prática",
+      "text": "O cenário de treino muda para a última configuração. A sessão trata sobre cúpulas luminosas.\n\nHart: — Compare esta demonstração com as anteriores. Não são exercícios idênticos.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_campos_forca": {
+      "id": "c5_optpower_3_campos_forca",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara cúpulas luminosas no ambiente fictício de treinamento. Nesta sessão, a proposta é sustentar três cúpulas simuladas independentes.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_3_campos_forca_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_3_campos_forca_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_campos_forca_done": {
+      "id": "c5_optpower_3_campos_forca_done",
+      "title": "Fim da prática",
+      "text": "As cúpulas projetadas ocupam espaços distintos no cenário virtual.\n\nHart: — As três cúpulas permaneceram estáveis. Registre o resultado antes de voltar ao clube.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_campos_forca_observe": {
+      "id": "c5_optpower_3_campos_forca_observe",
+      "title": "Fim da prática",
+      "text": "Hart encerra a projeção após a última etapa. A sessão trata sobre cúpulas luminosas.\n\nHart: — Anote qual parte da demonstração você quer rever antes da próxima avaliação.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_duplicacao": {
+      "id": "c5_power_duplicacao",
+      "title": "Coordenação avançada",
+      "text": "Na sala de simulação, Hart apresenta duplicatas em ambiente simulado. O desafio é coordenar três movimentos de uma apresentação.\n\nHart: — Quero observar como você organiza essa manifestação. Se precisar ajustar, pare e retome o exercício quando estiver confortável.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Realizar a avaliação com cuidado",
+          "to": "c5_power_duplicacao_control",
+          "stats190": {
+            "xp": 25,
+            "dominio": 4,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          },
+          "important": true
+        },
+        {
+          "label": "Apresentar uma manifestação mais elaborada",
+          "to": "c5_power_duplicacao_power",
+          "requireAttr": {
+            "attr": "potencia",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 5,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -3,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Priorizar a precisão do exercício",
+          "to": "c5_power_duplicacao_precision",
+          "requireAttr": {
+            "attr": "controle",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 6,
+            "academico": 2
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Observar a demonstração de Hart",
+          "to": "c5_power_duplicacao_safe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:10",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_duplicacao_control": {
+      "id": "c5_power_duplicacao_control",
+      "title": "Coordenação avançada",
+      "text": "As duplicatas concluem a apresentação coreografada.\n\nHart: — A sequência mostrou boa coordenação entre as projeções.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_duplicacao_power": {
+      "id": "c5_power_duplicacao_power",
+      "title": "Coordenação avançada",
+      "text": "As duplicatas concluem a apresentação coreografada.\n\nHart: — Os movimentos permaneceram distintos.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_duplicacao_precision": {
+      "id": "c5_power_duplicacao_precision",
+      "title": "Coordenação avançada",
+      "text": "As duplicatas concluem a apresentação coreografada.\n\nHart: — O ritmo da apresentação ficou consistente.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_duplicacao_safe": {
+      "id": "c5_power_duplicacao_safe",
+      "title": "Coordenação avançada",
+      "text": "Hart apresenta uma demonstração fictícia de como organizar uma sequência de gestos.\n\nHart: — Observar também faz parte da aula. Você poderá repetir esse exercício em outra sessão.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_duplicacao": {
+      "id": "c5_optpower_1_duplicacao",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara duplicatas em ambiente simulado no ambiente fictício de treinamento. Nesta sessão, a proposta é organizar uma sequência de gestos.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_1_duplicacao_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_1_duplicacao_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_duplicacao_done": {
+      "id": "c5_optpower_1_duplicacao_done",
+      "title": "Fim da prática",
+      "text": "As duplicatas concluem a apresentação coreografada.\n\nHart: — O ritmo da apresentação ficou consistente. Compare com o que você viu na aula anterior.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_duplicacao_observe": {
+      "id": "c5_optpower_1_duplicacao_observe",
+      "title": "Fim da prática",
+      "text": "Na tela, a demonstração chega ao fim. A sessão trata sobre duplicatas em ambiente simulado.\n\nHart: — Observe a diferença entre o cenário inicial e o resultado. Essa é a referência para a próxima aula.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_duplicacao": {
+      "id": "c5_optpower_2_duplicacao",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara duplicatas em ambiente simulado no ambiente fictício de treinamento. Nesta sessão, a proposta é acompanhar uma coreografia fictícia.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_2_duplicacao_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_2_duplicacao_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_duplicacao_done": {
+      "id": "c5_optpower_2_duplicacao_done",
+      "title": "Fim da prática",
+      "text": "As duplicatas concluem a apresentação coreografada.\n\nHart: — A sequência mostrou boa coordenação entre as projeções. Gostei de ver outra tentativa sua.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_duplicacao_observe": {
+      "id": "c5_optpower_2_duplicacao_observe",
+      "title": "Fim da prática",
+      "text": "O cenário de treino muda para a última configuração. A sessão trata sobre duplicatas em ambiente simulado.\n\nHart: — Compare esta demonstração com as anteriores. Não são exercícios idênticos.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_duplicacao": {
+      "id": "c5_optpower_3_duplicacao",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara duplicatas em ambiente simulado no ambiente fictício de treinamento. Nesta sessão, a proposta é coordenar três movimentos de uma apresentação.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_3_duplicacao_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_3_duplicacao_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_duplicacao_done": {
+      "id": "c5_optpower_3_duplicacao_done",
+      "title": "Fim da prática",
+      "text": "As duplicatas concluem a apresentação coreografada.\n\nHart: — Os movimentos permaneceram distintos. Registre o resultado antes de voltar ao clube.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_duplicacao_observe": {
+      "id": "c5_optpower_3_duplicacao_observe",
+      "title": "Fim da prática",
+      "text": "Hart encerra a projeção após a última etapa. A sessão trata sobre duplicatas em ambiente simulado.\n\nHart: — Anote qual parte da demonstração você quer rever antes da próxima avaliação.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_ilusionismo": {
+      "id": "c5_power_ilusionismo",
+      "title": "Projeções sensoriais complexas",
+      "text": "Na sala de simulação, Hart apresenta projeções de paisagem. O desafio é compor três imagens complementares.\n\nHart: — Quero observar como você organiza essa manifestação. Se precisar ajustar, pare e retome o exercício quando estiver confortável.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Realizar a avaliação com cuidado",
+          "to": "c5_power_ilusionismo_control",
+          "stats190": {
+            "xp": 25,
+            "dominio": 4,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          },
+          "important": true
+        },
+        {
+          "label": "Apresentar uma manifestação mais elaborada",
+          "to": "c5_power_ilusionismo_power",
+          "requireAttr": {
+            "attr": "potencia",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 5,
+            "academico": 1
+          },
+          "cost": {
+            "vitalidade": -3,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Priorizar a precisão do exercício",
+          "to": "c5_power_ilusionismo_precision",
+          "requireAttr": {
+            "attr": "controle",
+            "min": 3
+          },
+          "stats190": {
+            "xp": 30,
+            "dominio": 6,
+            "academico": 2
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Observar a demonstração de Hart",
+          "to": "c5_power_ilusionismo_safe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:10",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_ilusionismo_control": {
+      "id": "c5_power_ilusionismo_control",
+      "title": "Projeções sensoriais complexas",
+      "text": "As paisagens projetadas aparecem como partes de uma mesma imagem.\n\nHart: — A composição ficou clara. As três imagens conversam entre si.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_ilusionismo_power": {
+      "id": "c5_power_ilusionismo_power",
+      "title": "Projeções sensoriais complexas",
+      "text": "As paisagens projetadas aparecem como partes de uma mesma imagem.\n\nHart: — A iluminação mudou sem perder o cenário.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_ilusionismo_precision": {
+      "id": "c5_power_ilusionismo_precision",
+      "title": "Projeções sensoriais complexas",
+      "text": "As paisagens projetadas aparecem como partes de uma mesma imagem.\n\nHart: — Você conseguiu manter a proposta visual.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_power_ilusionismo_safe": {
+      "id": "c5_power_ilusionismo_safe",
+      "title": "Projeções sensoriais complexas",
+      "text": "Hart apresenta uma demonstração fictícia de como reproduzir uma mudança de iluminação.\n\nHart: — Observar também faz parte da aula. Você poderá repetir esse exercício em outra sessão.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_level_gate"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:25",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_ilusionismo": {
+      "id": "c5_optpower_1_ilusionismo",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara projeções de paisagem no ambiente fictício de treinamento. Nesta sessão, a proposta é reproduzir uma mudança de iluminação.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_1_ilusionismo_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_1_ilusionismo_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_ilusionismo_done": {
+      "id": "c5_optpower_1_ilusionismo_done",
+      "title": "Fim da prática",
+      "text": "As paisagens projetadas aparecem como partes de uma mesma imagem.\n\nHart: — Você conseguiu manter a proposta visual. Compare com o que você viu na aula anterior.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_1_ilusionismo_observe": {
+      "id": "c5_optpower_1_ilusionismo_observe",
+      "title": "Fim da prática",
+      "text": "Na tela, a demonstração chega ao fim. A sessão trata sobre projeções de paisagem.\n\nHart: — Observe a diferença entre o cenário inicial e o resultado. Essa é a referência para a próxima aula.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free1",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_ilusionismo": {
+      "id": "c5_optpower_2_ilusionismo",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara projeções de paisagem no ambiente fictício de treinamento. Nesta sessão, a proposta é combinar projeções em um cenário imaginário.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_2_ilusionismo_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_2_ilusionismo_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_ilusionismo_done": {
+      "id": "c5_optpower_2_ilusionismo_done",
+      "title": "Fim da prática",
+      "text": "As paisagens projetadas aparecem como partes de uma mesma imagem.\n\nHart: — A composição ficou clara. As três imagens conversam entre si. Gostei de ver outra tentativa sua.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_2_ilusionismo_observe": {
+      "id": "c5_optpower_2_ilusionismo_observe",
+      "title": "Fim da prática",
+      "text": "O cenário de treino muda para a última configuração. A sessão trata sobre projeções de paisagem.\n\nHart: — Compare esta demonstração com as anteriores. Não são exercícios idênticos.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free2",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S7 · Qui · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_ilusionismo": {
+      "id": "c5_optpower_3_ilusionismo",
+      "title": "Uma sessão de prática",
+      "text": "Hart prepara projeções de paisagem no ambiente fictício de treinamento. Nesta sessão, a proposta é compor três imagens complementares.\n\nHart: — Concentre-se na apresentação. Depois vamos conversar sobre o que você conseguiu observar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Participar da prática",
+          "to": "c5_optpower_3_ilusionismo_done",
+          "stats190": {
+            "xp": 24,
+            "dominio": 4
+          },
+          "cost": {
+            "vitalidade": -2,
+            "estresse": 1
+          }
+        },
+        {
+          "label": "Acompanhar a demonstração",
+          "to": "c5_optpower_3_ilusionismo_observe",
+          "stats190": {
+            "xp": 12,
+            "dominio": 2
+          }
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_ilusionismo_done": {
+      "id": "c5_optpower_3_ilusionismo_done",
+      "title": "Fim da prática",
+      "text": "As paisagens projetadas aparecem como partes de uma mesma imagem.\n\nHart: — A iluminação mudou sem perder o cenário. Registre o resultado antes de voltar ao clube.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_optpower_3_ilusionismo_observe": {
+      "id": "c5_optpower_3_ilusionismo_observe",
+      "title": "Fim da prática",
+      "text": "Hart encerra a projeção após a última etapa. A sessão trata sobre projeções de paisagem.\n\nHart: — Anote qual parte da demonstração você quer rever antes da próxima avaliação.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Voltar ao período livre",
+          "to": "c5_free3",
+          "c5_return": true
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Qua · 14:30",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_level_gate": {
+      "id": "c5_level_gate",
+      "title": "A avaliação de Hart",
+      "text": "Hart confere os registros de seu desenvolvimento.\n\nHart: — Seu progresso ao longo do semestre importa mais que uma única demonstração. Vou considerar o que você já fez nas avaliações e nas aulas.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Realizar avaliação de Controle",
+          "to": "c5_level2",
+          "c5_evolve": 2
+        },
+        {
+          "label": "Realizar avaliação de Expansão",
+          "to": "c5_level3",
+          "c5_evolve": 3
+        },
+        {
+          "label": "Continuar os estudos",
+          "to": "c5_level_later"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:40",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_level2": {
+      "id": "c5_level2",
+      "title": "Controle",
+      "text": "Hart registra a conclusão da etapa de Controle.\n\nHart: — Você construiu uma base importante. Vamos continuar trabalhando a consistência nas próximas aulas.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_after_train"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:45",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_level3": {
+      "id": "c5_level3",
+      "title": "Expansão",
+      "text": "Hart confere a demonstração e os registros anteriores.\n\nHart: — Você já pode começar a estudar aplicações de Expansão. É uma nova etapa, não uma obrigação de fazer tudo de uma vez.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_after_train"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:45",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_level_later": {
+      "id": "c5_level_later",
+      "title": "No seu ritmo",
+      "text": "Hart devolve sua ficha.\n\nHart: — Ainda tem tempo de aprender. A avaliação não precisa ser concluída hoje.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_after_train"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 09:45",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_after_train": {
+      "id": "c5_after_train",
+      "title": "Depois da aula",
+      "text": "Maya e Luka esperam perto da saída.\n\nLuka: — Eu gostei do cenário novo. Pelo menos não tinha ninguém dando nota pra entrevista.\n\nMaya: — Hart explicou melhor os limites de cada exercício. Eu queria conversar sobre isso depois.\n\nLuka: — Beleza. Mas hoje eu preciso levar um negócio pro Otávio primeiro.",
+      "people": [
+        "maya",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_past"
+        }
+      ],
+      "stage": "ARENA",
+      "time": "S8 · Seg · 10:00",
+      "place": "arena",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_past_r1": {
+      "id": "c5_past_r1",
+      "title": "O convite antigo",
+      "text": "Matteo: — Eu sei. Não espero que ela esqueça.\n\nClara: — Ótimo. Porque hoje eu não tô disposta a fingir que foi pouca coisa.",
+      "people": [
+        "clara",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_couple"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S8 · Ter · 12:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_past_r2": {
+      "id": "c5_past_r2",
+      "title": "O convite antigo",
+      "text": "Clara: — Eu ouvi. Só não tenho resposta pra isso hoje.\n\nMatteo: — Tá. Eu vou parar de insistir.",
+      "people": [
+        "clara",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_couple"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S8 · Ter · 12:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_past_r3": {
+      "id": "c5_past_r3",
+      "title": "O convite antigo",
+      "text": "Matteo: — Eu sei que parece simples. Mas você tem razão sobre aquela escolha. Foi minha.\n\nClara: — Pelo menos agora você tá falando isso.",
+      "people": [
+        "clara",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_couple"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S8 · Ter · 12:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_past": {
+      "id": "c5_past",
+      "title": "O convite antigo",
+      "text": "Matteo encontra Clara perto do mural e tira do bolso um convite dobrado.\n\nMatteo: — Eu ainda tenho o meu. Aquele dia da apresentação, meu pai disse que a reunião da Vought era a única chance que eu ia ter.\n\nClara: — E você me deixou esperando sem falar nada.\n\nMatteo: — Eu sabia que você ia me mandar pro inferno se eu dissesse que tinha aceitado. Fiquei com vergonha de admitir que tava fazendo aquilo por causa dele.\n\nClara: — Não foi só a apresentação, Matteo. Você sumiu depois. Eu fiquei tentando entender o que tinha feito de errado.\n\nMatteo: — Você não tinha feito nada.",
+      "people": [
+        "clara",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Clara tem razão de ainda estar magoada.",
+          "to": "c5_past_r1",
+          "speech": "Clara tem razão de ainda estar magoada.",
+          "important": true,
+          "effects": {
+            "bonds": {
+              "clara": 1,
+              "matteo": -1
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "trust": 1
+            }
+          },
+          "peerChanges": [
+            [
+              "clara",
+              "matteo",
+              -1
+            ]
+          ]
+        },
+        {
+          "label": "Vocês podem ouvir um ao outro sem resolver tudo agora.",
+          "to": "c5_past_r2",
+          "speech": "Vocês podem ouvir um ao outro sem resolver tudo agora.",
+          "effects": {
+            "bonds": {
+              "clara": 1,
+              "matteo": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "matteo": {
+              "respect": 1
+            }
+          },
+          "peerChanges": [
+            [
+              "matteo",
+              "clara",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "Matteo, não dá pra deixar seu pai decidir tudo por você.",
+          "to": "c5_past_r3",
+          "speech": "Matteo, não dá pra deixar seu pai decidir tudo por você.",
+          "requireArq": "cetico",
+          "effects": {
+            "bonds": {
+              "matteo": 1,
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "matteo": {
+              "respect": 2
+            }
+          }
+        },
+        {
+          "label": "Eu prefiro ouvir o que cada um lembra antes de decidir alguma coisa.",
+          "speech": "Eu prefiro ouvir o que cada um lembra antes de decidir alguma coisa.",
+          "to": "c5_past_special4",
+          "requireArq": "reservado",
+          "effects": {
+            "bonds": {
+              "clara": 1,
+              "matteo": 1
+            }
+          },
+          "social": {
+            "clara": {
+              "trust": 1
+            }
+          }
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S8 · Ter · 12:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_couple_r1": {
+      "id": "c5_couple_r1",
+      "title": "Planos diferentes",
+      "text": "Zoe: — É isso que eu tô pedindo desde terça.\n\nMatteo: — Tá. Vamos sentar lá fora, amor. Eu vou deixar o telefone guardado.",
+      "people": [
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_couple_after"
+        }
+      ],
+      "stage": "CANTINA",
+      "time": "S8 · Ter · 12:30",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_couple_r2": {
+      "id": "c5_couple_r2",
+      "title": "Planos diferentes",
+      "text": "Matteo: — Valeu.\n\nZoe: — A gente precisa mesmo de uns minutos.",
+      "people": [
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_couple_after"
+        }
+      ],
+      "stage": "CANTINA",
+      "time": "S8 · Ter · 12:30",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_couple_r3": {
+      "id": "c5_couple_r3",
+      "title": "Planos diferentes",
+      "text": "Matteo: — Tá. Eu vou falar com ela. Só não quero discutir na frente de todo mundo.\n\nZoe: — Então vamos conversar lá fora.",
+      "people": [
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_couple_after"
+        }
+      ],
+      "stage": "CANTINA",
+      "time": "S8 · Ter · 12:30",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_couple": {
+      "id": "c5_couple",
+      "title": "Planos diferentes",
+      "text": "Zoe encontra Matteo perto da cantina. Ele recebe uma nova mensagem de Augusto e coloca o telefone de lado.\n\nZoe: — Amor, eu quero saber se você ainda acha que a gente tem que fazer aquela campanha juntos.\n\nMatteo: — Eu falei com meu pai. Ele ainda acha que é uma boa ideia.\n\nZoe: — Eu perguntei o que você acha.\n\nMatteo: — Acho que quero a oportunidade. Mas não quero que você desista do seu projeto.\n\nZoe: — Então por que você não falou isso na frente dele?",
+      "people": [
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Talvez vocês precisem conversar sem o Augusto participar.",
+          "to": "c5_couple_r1",
+          "speech": "Talvez vocês precisem conversar sem o Augusto participar.",
+          "effects": {
+            "bonds": {
+              "zoe": 1,
+              "matteo": 1
+            },
+            "flags": {
+              "c5_couple_talk": true
+            }
+          },
+          "social": {
+            "zoe": {
+              "respect": 1
+            }
+          },
+          "peerChanges": [
+            [
+              "matteo",
+              "zoe",
+              1
+            ]
+          ]
+        },
+        {
+          "label": "Eu vou deixar vocês conversarem.",
+          "to": "c5_couple_r2",
+          "speech": "Eu vou deixar vocês conversarem.",
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_couple_talk": true
+            }
+          }
+        },
+        {
+          "label": "Você precisa assumir o que quer, Matteo.",
+          "to": "c5_couple_r3",
+          "speech": "Você precisa assumir o que quer, Matteo.",
+          "effects": {
+            "bonds": {
+              "matteo": -1,
+              "zoe": 1
+            },
+            "flags": {
+              "c5_couple_talk": true
+            }
+          },
+          "social": {
+            "matteo": {
+              "rivalry": 1
+            }
+          }
+        },
+        {
+          "label": "O que vocês dois gostariam que acontecesse, sem pensar na opinião de Augusto?",
+          "speech": "O que vocês dois gostariam que acontecesse, sem pensar na opinião de Augusto?",
+          "to": "c5_couple_special4",
+          "requireArq": "carismatico",
+          "effects": {
+            "bonds": {
+              "zoe": 1,
+              "matteo": 1
+            },
+            "flags": {
+              "c5_couple_talk": true
+            }
+          },
+          "social": {
+            "matteo": {
+              "respect": 1
+            },
+            "zoe": {
+              "trust": 1
+            }
+          }
+        }
+      ],
+      "stage": "CANTINA",
+      "time": "S8 · Ter · 12:30",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_couple_after": {
+      "id": "c5_couple_after",
+      "title": "Uma decisão dos dois",
+      "text": "Mais tarde, Matteo e Zoe retornam ao pátio juntos. Ele carrega a pasta de fotografias, enquanto ela mostra o horário da oficina a Sienna.\n\nMatteo: — Amor, eu vou falar com meu pai sobre a campanha. Você não precisa mudar seu projeto por causa disso.\n\nZoe: — Obrigada. Só quero que dessa vez você fale isso pra ele também.\n\nEle concorda. Zoe apoia a cabeça no ombro de Matteo por um instante antes de apontar uma das fotos da pasta.\n\nZoe: — Essa aqui é a que eu quero imprimir primeiro.\n\nMatteo: — Ficou boa. Vai ficar grande na parede?\n\nZoe: — Vai. E sem logotipo embaixo.",
+      "people": [
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_sloane"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S8 · Ter · 15:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_sloane_r1": {
+      "id": "c5_sloane_r1",
+      "title": "A reunião",
+      "text": "Maya: — Eu vou. Não quero que alguém responda por mim.\n\nClara: — Então pergunta o que eles querem de você.",
+      "people": [
+        "maya",
+        "clara",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free3"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S8 · Qua · 13:00",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_sloane_r2": {
+      "id": "c5_sloane_r2",
+      "title": "A reunião",
+      "text": "Clara: — Eu tô ouvindo. Só não gosto desse assunto.\n\nMaya: — Eu também tenho dúvidas. Só queria que vocês entendessem isso.",
+      "people": [
+        "maya",
+        "clara",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free3"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S8 · Qua · 13:00",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_sloane_r3": {
+      "id": "c5_sloane_r3",
+      "title": "A reunião",
+      "text": "Luka: — Sim. Vou separar as perguntas.\n\nMaya: — Eu posso ajudar a conferir antes de entregar.",
+      "people": [
+        "maya",
+        "clara",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free3"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S8 · Qua · 13:00",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_sloane": {
+      "id": "c5_sloane",
+      "title": "A reunião",
+      "text": "Maya retorna de uma consulta com Sloane. Clara e Luka estão perto da biblioteca.\n\nMaya: — Caldwell quer que eu participe de uma conversa sobre aplicações da minha mutação. Ele acha que eu posso aprender a lidar melhor com algumas situações.\n\nClara: — E você quer isso?\n\nMaya: — Quero entender. Não quer dizer que eu vá aceitar tudo.\n\nLuka: — Só queria que ele respondesse uma pergunta nossa antes de oferecer mais um programa.",
+      "people": [
+        "maya",
+        "clara",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Você pode fazer perguntas sem aceitar nada na hora.",
+          "to": "c5_sloane_r1",
+          "speech": "Você pode fazer perguntas sem aceitar nada na hora.",
+          "effects": {
+            "bonds": {
+              "maya": 1,
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "respect": 1
+            }
+          }
+        },
+        {
+          "label": "Clara, deixa a Maya explicar o que ela quer fazer.",
+          "to": "c5_sloane_r2",
+          "speech": "Clara, deixa a Maya explicar o que ela quer fazer.",
+          "effects": {
+            "bonds": {
+              "maya": 2,
+              "clara": -1
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "trust": 1
+            }
+          }
+        },
+        {
+          "label": "Luka, a gente ainda pode pedir respostas sobre a mostra.",
+          "to": "c5_sloane_r3",
+          "speech": "Luka, a gente ainda pode pedir respostas sobre a mostra.",
+          "stats190": {
+            "academico": 2
+          },
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S8 · Qua · 13:00",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c5_maya_disclosed",
+            "value": "clara"
+          },
+          "text": "Clara: — Depois do que aconteceu comigo, não consigo ouvir essa conversa do mesmo jeito."
+        },
+        {
+          "equals": {
+            "key": "c5_maya_disclosed",
+            "value": "luka"
+          },
+          "text": "Luka: — Ainda quero conversar sobre o que aconteceu com a Clara, Maya."
+        },
+        {
+          "equals": {
+            "key": "c5_maya_disclosed",
+            "value": "otavio"
+          },
+          "text": "Maya passa um instante em silêncio quando Otávio chega perto da biblioteca. A conversa anterior ainda está entre os dois."
+        }
+      ]
+    },
+    "c5_f01_meet": {
+      "id": "c5_f01_meet",
+      "title": "A resposta que chegou",
+      "text": "Na sexta de manhã, Eleanor entrega a cópia de uma resposta do setor acadêmico à consulta do catálogo. O documento identifica o F-01 como uma série interna de avaliações especiais. Ela deixa claro que não possui os anexos reservados.\n\nEleanor: — É o que consegui confirmar pelo arquivo. A descrição das atividades está incompleta.\n\nLuka: — Então o F-01 era mesmo um programa. Não só uma referência num convite.\n\nZoe: — Tem o nome da Bea?\n\nEleanor: — Não neste documento.\n\nOtávio: — Vamos ler com calma.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_f01_debate"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S8 · Sex · 10:00",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_f01_debate_r1": {
+      "id": "c5_f01_debate_r1",
+      "title": "Projeto F-01",
+      "text": "Luka: — Certo. Vou organizar os documentos com as datas.\n\nZoe: — E eu vou avisar a família da Bea do que realmente sabemos.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_autonomy"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S8 · Sex · 10:25",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_f01_debate_r2": {
+      "id": "c5_f01_debate_r2",
+      "title": "Projeto F-01",
+      "text": "Otávio: — Concordo. A gente não quer assustar a família com uma teoria.\n\nClara: — Tá. Mas não vou deixar o assunto morrer.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_autonomy"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S8 · Sex · 10:25",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_f01_debate_r3": {
+      "id": "c5_f01_debate_r3",
+      "title": "Projeto F-01",
+      "text": "Luka: — Boa. A coluna que o Elias mencionou tá aqui também.\n\nMaya: — Vamos marcar a referência exata, antes de tirar conclusão.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_autonomy"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S8 · Sex · 10:25",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_f01_debate": {
+      "id": "c5_f01_debate",
+      "title": "Projeto F-01",
+      "text": "Luka coloca a cópia do catálogo ao lado do depoimento de Elias.\n\nLuka: — Nicolas estava na mostra. O programa aparece no papel da mesma época.\n\nMaya: — Isso não diz o que aconteceu depois.\n\nClara: — Mas diz que tinha uma avaliação que ninguém explicava.\n\nMatteo: — Eu não consigo entender por que esconderiam uma coisa dessas se fosse só pesquisa.\n\nZoe: — Eu quero saber se a Bea foi chamada pra alguma coisa parecida.\n\nOtávio: — A gente ainda não tem essa resposta. Vamos guardar os papéis e continuar procurando.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Vamos procurar a origem dessas avaliações e pedir mais respostas.",
+          "to": "c5_f01_debate_r1",
+          "speech": "Vamos procurar a origem dessas avaliações e pedir mais respostas.",
+          "stats190": {
+            "suspeita": 3
+          },
+          "important": true,
+          "c5_chain": [
+            "investigation",
+            "Perguntas sem resposta",
+            "O grupo confirmou a existência de F-01 nos registros acadêmicos."
+          ],
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_f01": true,
+              "c5_f01_next": "respostas"
+            }
+          }
+        },
+        {
+          "label": "Temos que continuar olhando os dois casos, sem publicar o que não sabemos.",
+          "to": "c5_f01_debate_r2",
+          "speech": "Temos que continuar olhando os dois casos, sem publicar o que não sabemos.",
+          "stats190": {
+            "academico": 2
+          },
+          "important": true,
+          "c5_chain": [
+            "investigation",
+            "Perguntas sem resposta",
+            "O grupo confirmou a existência de F-01 nos registros acadêmicos."
+          ],
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_f01": true,
+              "c5_f01_next": "cuidado"
+            }
+          }
+        },
+        {
+          "label": "Luka, podemos comparar as categorias do ranking com o documento.",
+          "to": "c5_f01_debate_r3",
+          "speech": "Luka, podemos comparar as categorias do ranking com o documento.",
+          "stats190": {
+            "academico": 4
+          },
+          "requireAttr": {
+            "attr": "intelecto",
+            "min": 3
+          },
+          "important": true,
+          "c5_chain": [
+            "investigation",
+            "Perguntas sem resposta",
+            "O grupo confirmou a existência de F-01 nos registros acadêmicos."
+          ],
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_f01": true,
+              "c5_f01_next": "analise"
+            }
+          }
+        },
+        {
+          "label": "Não podemos aceitar que uma família fique sem saber onde está a própria filha.",
+          "speech": "Não podemos aceitar que uma família fique sem saber onde está a própria filha.",
+          "to": "c5_f01_debate_special4",
+          "requireArq": "idealista",
+          "effects": {
+            "flags": {
+              "c5_f01": true,
+              "c5_f01_next": "familia"
+            },
+            "bonds": {
+              "zoe": 2
+            }
+          },
+          "stats190": {
+            "suspeita": 2
+          },
+          "important": true,
+          "c5_chain": [
+            "investigation",
+            "Perguntas sem resposta",
+            "O grupo confirmou a existência de F-01 nos registros acadêmicos."
+          ]
+        },
+        {
+          "label": "Se a gente pedir esclarecimentos, quero que eles respondam ao que perguntamos, sem outro discurso.",
+          "speech": "Se a gente pedir esclarecimentos, quero que eles respondam ao que perguntamos, sem outro discurso.",
+          "to": "c5_f01_debate_special5",
+          "requireArq": "cetico",
+          "effects": {
+            "flags": {
+              "c5_f01": true,
+              "c5_f01_next": "questionou"
+            },
+            "bonds": {
+              "clara": 1
+            }
+          },
+          "stats190": {
+            "suspeita": 4
+          },
+          "important": true,
+          "c5_chain": [
+            "investigation",
+            "Perguntas sem resposta",
+            "O grupo confirmou a existência de F-01 nos registros acadêmicos."
+          ]
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S8 · Sex · 10:25",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_autonomy": {
+      "id": "c5_autonomy",
+      "title": "O próximo passo",
+      "text": "Clara fecha a pasta.\n\nClara: — Eu não quero esperar mais uma semana pra procurar respostas.\n\nLuka: — A gente precisa pensar antes de falar com o próximo funcionário.\n\nMatteo: — Eu posso tentar pedir uma reunião pela secretaria.\n\nOtávio: — A gente já tem um documento. Vamos combinar o que fazer na segunda.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_invite"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S8 · Sex · 10:45",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c5_maya_stance",
+            "value": "luka"
+          },
+          "text": "Maya: — Eu concordo com o Luka nessa. Melhor levar perguntas que a gente consiga explicar. Clara, isso não quer dizer desistir."
+        },
+        {
+          "equals": {
+            "key": "c5_maya_stance",
+            "value": "clara"
+          },
+          "text": "Maya: — Entendo a Clara. Esperar não trouxe a Bea de volta. Mas vamos combinar o que vamos perguntar."
+        },
+        {
+          "equals": {
+            "key": "c5_maya_stance",
+            "value": "reservada"
+          },
+          "text": "Maya: — Eu preciso pensar um pouco antes de decidir. Vou ler o documento de novo."
+        }
+      ]
+    },
+    "c5_invite": {
+      "id": "c5_invite",
+      "title": "Quem a gente chama?",
+      "text": "Otávio coloca um cartão postal sobre a mesa. No verso está escrito “sábado, jardins”.\n\nOtávio: — A gente podia fazer uma coisa que não fosse reunião de investigação.\n\nLuka: — Chama o Dante, a Valerie, o Marcus. Só não sei se colocar Clara e Matteo juntos agora é uma boa ideia.\n\nZoe: — Eu quero que meu namorado venha. Mas também não quero passar a noite discutindo.\n\nMaya: — Podemos perguntar aos dois separadamente.\n\nOtávio: — Eu topo. Só queria uma noite sem ouvir falar do Augusto.",
+      "people": [
+        "luka",
+        "otavio",
+        "maya",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Vamos chamar os dois. Eles decidem se querem ir.",
+          "to": "c5_invite_both",
+          "speech": "Vamos chamar os dois. Eles decidem se querem ir.",
+          "important": true,
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_invite_mode": "both"
+            }
+          }
+        },
+        {
+          "label": "Conversem com Matteo antes de fazer o convite.",
+          "to": "c5_invite_matteo",
+          "speech": "Conversem com Matteo antes de fazer o convite.",
+          "important": true,
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_invite_mode": "matteo"
+            }
+          }
+        },
+        {
+          "label": "A Clara precisa de companhia. Não acho justo deixar ela de fora.",
+          "to": "c5_invite_clara",
+          "speech": "A Clara precisa de companhia. Não acho justo deixar ela de fora.",
+          "important": true,
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_invite_mode": "clara"
+            }
+          }
+        },
+        {
+          "label": "Melhor deixar cada um decidir sem pressão.",
+          "to": "c5_invite_auto",
+          "speech": "Melhor deixar cada um decidir sem pressão.",
+          "important": true,
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_invite_mode": "auto"
+            }
+          }
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S8 · Sex · 17:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_invite_both": {
+      "id": "c5_invite_both",
+      "title": "Convites",
+      "text": "Zoe: — Eu falo com o Matteo.\n\nLuka: — E eu pergunto pra Clara. Sem obrigar ninguém a ficar na mesma mesa.",
+      "people": [
+        "zoe",
+        "luka",
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_party_start"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S8 · Sex · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_invite_matteo": {
+      "id": "c5_invite_matteo",
+      "title": "Convites",
+      "text": "Otávio: — Eu posso perguntar se ele tá disposto a deixar a discussão pra outro dia.\n\nZoe: — Obrigada. Vou falar com ele também.",
+      "people": [
+        "zoe",
+        "luka",
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_party_start"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S8 · Sex · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_invite_clara": {
+      "id": "c5_invite_clara",
+      "title": "Convites",
+      "text": "Luka: — Eu falo com ela.\n\nZoe: — E eu vou perguntar ao Matteo. Não quero que a festa vire uma disputa de convidados.",
+      "people": [
+        "zoe",
+        "luka",
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_party_start"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S8 · Sex · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_invite_auto": {
+      "id": "c5_invite_auto",
+      "title": "Convites",
+      "text": "Maya: — Vou mandar o horário pra Clara e a Zoe manda pro Matteo.\n\nOtávio: — Tá. Cada um responde quando puder.",
+      "people": [
+        "zoe",
+        "luka",
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_party_start"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S8 · Sex · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_start": {
+      "id": "c5_party_start",
+      "title": "Uma noite só nossa",
+      "text": "No sábado, luzes decorativas aparecem entre as árvores do jardim. Otávio traz a câmera, Luka organiza os cartões de perguntas e Maya distribui os guardanapos. Zoe chega com uma caixa de materiais.\n\nDante: — Vim pela comida. Se tiver competição, já vou avisando que tô de folga.\n\nValerie: — Você fala isso toda vez e acaba querendo ganhar.\n\nOtávio: — Hoje ninguém tem que ganhar nada.",
+      "people": [
+        "otavio",
+        "luka",
+        "maya",
+        "zoe",
+        "dante",
+        "valerie"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_party_food"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 19:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "dynamic": [
+        {
+          "flag": "c5_attend_clara",
+          "text": "Clara aparece carregando uma caixa de discos.\n\nClara: — Vim pela música. Não inventem discurso de boas-vindas."
+        },
+        {
+          "flag": "c5_attend_matteo",
+          "text": "Matteo chega com uma travessa de pão e coloca o telefone virado para baixo.\n\nMatteo: — O jantar tá garantido. E hoje não tem reunião."
+        },
+        {
+          "flag": "c5_guest_kieran",
+          "text": "Kieran aparece trazendo uma pequena caixa de som."
+        },
+        {
+          "flag": "c5_guest_sienna",
+          "text": "Sienna ajuda Zoe a organizar as luzes."
+        },
+        {
+          "flag": "c5_guest_brenda",
+          "text": "Brenda chega com uma caixa de biscoitos."
+        },
+        {
+          "flag": "c5_guest_mila",
+          "text": "Mila traz cartões de perguntas."
+        },
+        {
+          "flag": "c5_guest_enzo",
+          "text": "Enzo chega com Marcus e os dois perguntam onde vão ficar os jogos."
+        },
+        {
+          "flag": "c5_guest_marcus",
+          "notFlag": "c5_guest_enzo",
+          "text": "Marcus aparece com um pacote de cartões de jogos."
+        },
+        {
+          "equals": {
+            "key": "c5_attend_clara",
+            "value": false
+          },
+          "text": "Luka confere o telefone. Clara respondeu que prefere descansar hoje."
+        },
+        {
+          "equals": {
+            "key": "c5_attend_matteo",
+            "value": false
+          },
+          "text": "Zoe recebe uma mensagem de Matteo: ele preferiu deixar a conversa sobre Augusto para outro dia."
+        },
+        {
+          "equals": {
+            "key": "c5_party_pair",
+            "value": "tensa"
+          },
+          "text": "Luka leva os cartões para a outra ponta da mesa quando Matteo chega. Otávio não tenta reunir os dois.",
+          "notFlag": "c5_party_pair_unused"
+        },
+        {
+          "equals": {
+            "key": "c5_party_pair",
+            "value": "aberta"
+          },
+          "text": "Otávio oferece um lugar a Matteo perto da mesa dos jogos. Luka apenas acena, sem retomar a discussão do auditório."
+        }
+      ]
+    },
+    "c5_party_food_r1": {
+      "id": "c5_party_food_r1",
+      "title": "Comida e histórias",
+      "text": "Valerie: — Minha tia achou que a sala de projeção era um museu. Pediu pra comprar ingresso.\n\nDante: — A minha tentou entrar na fila dos calouros. Achou que tinha degustação.",
+      "people": [
+        "dante",
+        "valerie",
+        "zoe",
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_game1"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_food_r2": {
+      "id": "c5_party_food_r2",
+      "title": "Comida e histórias",
+      "text": "Otávio: — Boa. Vou pegar a câmera.\n\nZoe: — Só confere se ninguém que não quer aparecer tá no quadro.\n\nOtávio encontra um ângulo em que aparece apenas a mesa e registra a fotografia.",
+      "people": [
+        "dante",
+        "valerie",
+        "zoe",
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_game1"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_food_r3": {
+      "id": "c5_party_food_r3",
+      "title": "Comida e histórias",
+      "text": "Dante: — Fechado. Se alguém perguntar minha posição, eu digo que tô em segundo na fila do pão.\n\nMaya: — E perde pra Valerie.",
+      "people": [
+        "dante",
+        "valerie",
+        "zoe",
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_game1"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_food": {
+      "id": "c5_party_food",
+      "title": "Comida e histórias",
+      "text": "Dante tenta adivinhar quem preparou a comida. Valerie aponta a etiqueta que indica os ingredientes.\n\nDante: — Tá, essa eu consigo ler. Mas quem fez o pão?\n\nZoe: — A Brenda ajudou com a receita.\n\nMaya: — O melhor é que não tem ninguém tirando foto pra um anúncio.\n\nOtávio: — Só pra gente lembrar depois.",
+      "people": [
+        "dante",
+        "valerie",
+        "zoe",
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Quero saber qual foi a história mais engraçada dessa semana.",
+          "to": "c5_party_food_r1",
+          "speech": "Quero saber qual foi a história mais engraçada dessa semana.",
+          "effects": {
+            "bonds": {
+              "valerie": 1,
+              "dante": 1
+            },
+            "flags": {}
+          }
+        },
+        {
+          "label": "Vamos guardar uma foto da mesa antes de acabar tudo.",
+          "to": "c5_party_food_r2",
+          "speech": "Vamos guardar uma foto da mesa antes de acabar tudo.",
+          "effects": {
+            "bonds": {
+              "zoe": 1,
+              "otavio": 1
+            },
+            "flags": {
+              "c5_table_photo": true
+            }
+          }
+        },
+        {
+          "label": "Hoje não vamos discutir ranking, combinado?",
+          "to": "c5_party_food_r3",
+          "speech": "Hoje não vamos discutir ranking, combinado?",
+          "effects": {
+            "bonds": {
+              "dante": 1,
+              "maya": 1
+            },
+            "flags": {}
+          }
+        },
+        {
+          "label": "Posso ajudar a organizar as atividades antes que a mesa fique lotada.",
+          "speech": "Posso ajudar a organizar as atividades antes que a mesa fique lotada.",
+          "to": "c5_party_food_special4",
+          "requireAttr": {
+            "attr": "vigor",
+            "min": 3
+          },
+          "effects": {
+            "bonds": {
+              "maya": 1,
+              "dante": 1
+            }
+          },
+          "stats190": {
+            "cooperacao": 2
+          }
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_game1": {
+      "id": "c5_game1",
+      "title": "Quem conhece quem?",
+      "text": "Luka lê um cartão do jogo.\n\nLuka: — Qual gênero de história Maya mais gosta de ler?",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Romance",
+          "to": "c5_game1_r1",
+          "c5_quiz": true
+        },
+        {
+          "label": "Mistério policial",
+          "to": "c5_game1_r2",
+          "c5_quiz": false
+        },
+        {
+          "label": "Aventura espacial",
+          "to": "c5_game1_r3",
+          "c5_quiz": false
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_game1_r1": {
+      "id": "c5_game1_r1",
+      "title": "Quem conhece quem?",
+      "text": "Maya: — Acertou. Gosto de histórias em que as pessoas demoram a entender o que sentem.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_game2"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_game1_r2": {
+      "id": "c5_game1_r2",
+      "title": "Quem conhece quem?",
+      "text": "Maya: — Também leio, mas romance ainda é o meu favorito.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_game2"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_game1_r3": {
+      "id": "c5_game1_r3",
+      "title": "Quem conhece quem?",
+      "text": "Maya: — Gosto de algumas, mas prefiro romance.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_game2"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_game2": {
+      "id": "c5_game2",
+      "title": "Quem conhece quem?",
+      "text": "Luka lê um cartão do jogo.\n\nLuka: — Qual esporte Luka costuma praticar?",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Vôlei",
+          "to": "c5_game2_r1",
+          "c5_quiz": true
+        },
+        {
+          "label": "Tênis",
+          "to": "c5_game2_r2",
+          "c5_quiz": false
+        },
+        {
+          "label": "Basquete",
+          "to": "c5_game2_r3",
+          "c5_quiz": false
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_game2_r1": {
+      "id": "c5_game2_r1",
+      "title": "Quem conhece quem?",
+      "text": "Luka: — Isso. E antes que alguém fale do placar, hoje é só jogo de perguntas.",
+      "people": [
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_game3"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_game2_r2": {
+      "id": "c5_game2_r2",
+      "title": "Quem conhece quem?",
+      "text": "Luka: — Não. Vôlei. Se eu jogar tênis, a bola provavelmente vai parar no telhado.",
+      "people": [
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_game3"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_game2_r3": {
+      "id": "c5_game2_r3",
+      "title": "Quem conhece quem?",
+      "text": "Luka: — Já joguei, mas vôlei é o que mais gosto.",
+      "people": [
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_game3"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_game3": {
+      "id": "c5_game3",
+      "title": "Quem conhece quem?",
+      "text": "Luka lê um cartão do jogo.\n\nLuka: — Em uma produção audiovisual, Otávio prefere ficar onde?",
+      "people": [
+        "luka",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Atrás das câmeras",
+          "to": "c5_game3_r1",
+          "c5_quiz": true
+        },
+        {
+          "label": "Na frente das câmeras",
+          "to": "c5_game3_r2",
+          "c5_quiz": false
+        },
+        {
+          "label": "Na apresentação de notícias",
+          "to": "c5_game3_r3",
+          "c5_quiz": false
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_game3_r1": {
+      "id": "c5_game3_r1",
+      "title": "Quem conhece quem?",
+      "text": "Otávio: — É. Eu gosto de pensar no quadro e montar a história depois.",
+      "people": [
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_game4"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_game3_r2": {
+      "id": "c5_game3_r2",
+      "title": "Quem conhece quem?",
+      "text": "Otávio: — Não. Prefiro operar a câmera e pensar na montagem.",
+      "people": [
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_game4"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_game3_r3": {
+      "id": "c5_game3_r3",
+      "title": "Quem conhece quem?",
+      "text": "Otávio: — Deus me livre. Prefiro trabalhar atrás da câmera.",
+      "people": [
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_game4"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_game4": {
+      "id": "c5_game4",
+      "title": "Quem conhece quem?",
+      "text": "Luka lê um cartão do jogo.\n\nLuka: — Qual atividade Zoe escolheu para um projeto independente?",
+      "people": [
+        "luka",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Fotografia",
+          "to": "c5_game4_r1",
+          "c5_quiz": true
+        },
+        {
+          "label": "Vôlei",
+          "to": "c5_game4_r2",
+          "c5_quiz": false
+        },
+        {
+          "label": "Composição musical",
+          "to": "c5_game4_r3",
+          "c5_quiz": false
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_game4_r1": {
+      "id": "c5_game4_r1",
+      "title": "Quem conhece quem?",
+      "text": "Zoe: — Isso. Quero poder escolher as fotos que fazem sentido pra mim.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_game_end"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_game4_r2": {
+      "id": "c5_game4_r2",
+      "title": "Quem conhece quem?",
+      "text": "Zoe: — Não. Fotografia. O vôlei eu deixo pro Luka.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_game_end"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_game4_r3": {
+      "id": "c5_game4_r3",
+      "title": "Quem conhece quem?",
+      "text": "Zoe: — Ainda não. Meu projeto é de fotografia.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_game_end"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_game_end": {
+      "id": "c5_game_end",
+      "title": "A vez dos outros",
+      "text": "Valerie pega um cartão novo.\n\nValerie: — Dante, que tipo de projeto o Otávio fez na mostra?\n\nDante: — Um filme. O que fica. Eu lembro do cartaz.\n\nOtávio: — Olha só, alguém leu o cartaz.\n\nZoe: — E agora eu quero saber quem lembra qual foi o nome da oficina de arte.\n\nMaya: — Isso não vale ponto extra.",
+      "people": [
+        "valerie",
+        "dante",
+        "otavio",
+        "zoe",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_party_hub"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:50",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_hub": {
+      "id": "c5_party_hub",
+      "title": "A noite continua",
+      "text": "Há pequenos grupos espalhados pelo jardim. Escolha uma conversa antes de voltar à mesa principal.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Sem medalhas · Dante e Valerie",
+          "to": "c5_party_dante",
+          "c5_pick": "party",
+          "once": "c5_party_dante"
+        },
+        {
+          "label": "Uma foto sem pose · Zoe e Otávio",
+          "to": "c5_party_zoe",
+          "c5_pick": "party",
+          "once": "c5_party_zoe"
+        },
+        {
+          "label": "Cartões inventados · Maya e Luka",
+          "to": "c5_party_maya",
+          "c5_pick": "party",
+          "once": "c5_party_maya"
+        },
+        {
+          "label": "Uma rodada sem prêmio · Enzo e Marcus",
+          "to": "c5_party_games",
+          "c5_pick": "party",
+          "once": "c5_party_games",
+          "c5_guestReq": [
+            "enzo",
+            "marcus"
+          ]
+        },
+        {
+          "label": "O lado B da festa · Kieran e Mila",
+          "to": "c5_party_music",
+          "c5_pick": "party",
+          "once": "c5_party_music",
+          "c5_guestReq": [
+            "kieran",
+            "mila"
+          ]
+        },
+        {
+          "label": "A mesa de histórias · Sienna e Brenda",
+          "to": "c5_party_table",
+          "c5_pick": "party",
+          "once": "c5_party_table",
+          "c5_guestReq": [
+            "sienna",
+            "brenda"
+          ]
+        },
+        {
+          "label": "Voltar à mesa",
+          "to": "c5_otavio_past"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_hub": "party"
+    },
+    "c5_party_dante_r1": {
+      "id": "c5_party_dante_r1",
+      "title": "Sem medalhas",
+      "text": "Dante: — Aí a Valerie tem vantagem.\n\nValerie: — Finalmente uma competição que não depende do tamanho do seu ego.",
+      "people": [
+        "dante",
+        "valerie"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_party_dante_end"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_dante_r2": {
+      "id": "c5_party_dante_r2",
+      "title": "Sem medalhas",
+      "text": "Dante: — A Valerie inventa palavras que nem eu consigo pronunciar.\n\nValerie: — Porque você insiste em responder antes de terminar a pergunta.",
+      "people": [
+        "dante",
+        "valerie"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_party_dante_end"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_dante": {
+      "id": "c5_party_dante",
+      "title": "Sem medalhas",
+      "text": "Dante e Valerie discutem qual jogo usar.\n\nDante: — Vamos jogar alguma coisa que não tenha prêmio.\n\nValerie: — Se você perder, continua sem prêmio.",
+      "people": [
+        "dante",
+        "valerie"
+      ],
+      "choices": [
+        {
+          "label": "Vamos fazer um jogo de palavras.",
+          "to": "c5_party_dante_r1",
+          "speech": "Vamos fazer um jogo de palavras.",
+          "effects": {
+            "bonds": {
+              "dante": 1,
+              "valerie": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "dante": {
+              "closeness": 1
+            }
+          },
+          "memoryText119": "Vocês participaram de sem medalhas durante a festa.",
+          "memoryPeople119": [
+            "dante",
+            "valerie"
+          ]
+        },
+        {
+          "label": "Quero ouvir mais sobre isso.",
+          "to": "c5_party_dante_r2",
+          "speech": "Quero ouvir mais sobre isso.",
+          "effects": {
+            "bonds": {
+              "valerie": 1
+            },
+            "flags": {}
+          }
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_dante_end": {
+      "id": "c5_party_dante_end",
+      "title": "De volta à mesa",
+      "text": "Valerie junta os cartões e Dante leva o placar improvisado de volta à mesa.",
+      "people": [
+        "dante",
+        "valerie"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_party_hub"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_zoe_r1": {
+      "id": "c5_party_zoe_r1",
+      "title": "Uma foto sem pose",
+      "text": "Zoe: — É isso. Não precisa parecer anúncio.\n\nOtávio: — Vou deixar as fotos ruins também. Faz parte.",
+      "people": [
+        "zoe",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_party_zoe_end"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_zoe_r2": {
+      "id": "c5_party_zoe_r2",
+      "title": "Uma foto sem pose",
+      "text": "Zoe: — Vou guardar uma foto da mesa junto das outras.\n\nOtávio: — Eu gosto daquelas em que dá pra perceber o que tava acontecendo no fundo.",
+      "people": [
+        "zoe",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_party_zoe_end"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_zoe": {
+      "id": "c5_party_zoe",
+      "title": "Uma foto sem pose",
+      "text": "Zoe e Otávio procuram um lugar onde a luz fique boa.\n\nZoe: — Quero uma foto da festa sem ninguém fazendo pose.\n\nOtávio: — Se a gente pegar a mesa de longe, dá pra ver o jardim também.",
+      "people": [
+        "zoe",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Gostei da ideia de guardar o momento como ele é.",
+          "to": "c5_party_zoe_r1",
+          "speech": "Gostei da ideia de guardar o momento como ele é.",
+          "effects": {
+            "bonds": {
+              "zoe": 1,
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "closeness": 1
+            }
+          },
+          "memoryText119": "Vocês participaram de uma foto sem pose durante a festa.",
+          "memoryPeople119": [
+            "zoe",
+            "otavio"
+          ]
+        },
+        {
+          "label": "Quero ouvir mais sobre isso.",
+          "to": "c5_party_zoe_r2",
+          "speech": "Quero ouvir mais sobre isso.",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          }
+        },
+        {
+          "label": "Registrar interesse afetivo · Otávio",
+          "to": "c5_party_zoe_interest_otavio",
+          "c5_interest": {
+            "id": "otavio",
+            "points": 2
+          },
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            }
+          },
+          "memoryText119": "O trabalho compartilhado com Otávio durante a confraternização foi registrado como um novo momento do vínculo.",
+          "memoryPeople119": [
+            "otavio"
+          ]
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_zoe_end": {
+      "id": "c5_party_zoe_end",
+      "title": "De volta à mesa",
+      "text": "Zoe guarda o telefone, enquanto Otávio verifica se a câmera está com bateria.",
+      "people": [
+        "zoe",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_party_hub"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_maya_r1": {
+      "id": "c5_party_maya_r1",
+      "title": "Cartões inventados",
+      "text": "Maya: — Horrível. Ela ia estragar todas as histórias.\n\nLuka: — E teria a pior avaliação do campus.",
+      "people": [
+        "maya",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_party_maya_end"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_maya_r2": {
+      "id": "c5_party_maya_r2",
+      "title": "Cartões inventados",
+      "text": "Maya: — Minha próxima pergunta vai ser sobre um livro que você nunca leu.\n\nLuka: — Então eu vou inventar uma resposta e fingir que li.",
+      "people": [
+        "maya",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_party_maya_end"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_maya": {
+      "id": "c5_party_maya",
+      "title": "Cartões inventados",
+      "text": "Maya e Luka criam perguntas absurdas.\n\nMaya: — Se a biblioteca fosse um personagem, qual seria o poder dela?\n\nLuka: — Fazer gente devolver livro atrasado por telepatia.",
+      "people": [
+        "maya",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Uma biblioteca que sabe o final de todos os livros.",
+          "to": "c5_party_maya_r1",
+          "speech": "Uma biblioteca que sabe o final de todos os livros.",
+          "effects": {
+            "bonds": {
+              "maya": 1,
+              "luka": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "closeness": 1
+            }
+          },
+          "memoryText119": "Vocês participaram de cartões inventados durante a festa.",
+          "memoryPeople119": [
+            "maya",
+            "luka"
+          ]
+        },
+        {
+          "label": "Quero ouvir mais sobre isso.",
+          "to": "c5_party_maya_r2",
+          "speech": "Quero ouvir mais sobre isso.",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          }
+        },
+        {
+          "label": "Registrar interesse afetivo · Luka",
+          "to": "c5_party_maya_interest_luka",
+          "c5_interest": {
+            "id": "luka",
+            "points": 2
+          },
+          "effects": {
+            "bonds": {
+              "luka": 1
+            }
+          },
+          "memoryText119": "A convivência durante a confraternização foi registrada como continuidade do interesse por Luka.",
+          "memoryPeople119": [
+            "luka"
+          ]
+        },
+        {
+          "label": "Registrar interesse afetivo · Maya",
+          "to": "c5_party_maya_interest_maya",
+          "c5_interest": {
+            "id": "maya",
+            "points": 2
+          },
+          "effects": {
+            "bonds": {
+              "maya": 1
+            }
+          },
+          "memoryText119": "A atividade de perguntas durante a festa marcou a continuidade do interesse por Maya.",
+          "memoryPeople119": [
+            "maya"
+          ]
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_maya_end": {
+      "id": "c5_party_maya_end",
+      "title": "De volta à mesa",
+      "text": "Luka coloca os cartões inventados num envelope. Maya escreve no verso a data da festa.",
+      "people": [
+        "maya",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_party_hub"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_otavio_past_r1": {
+      "id": "c5_otavio_past_r1",
+      "title": "O que ele nunca contou",
+      "text": "Otávio: — Valeu por ouvir. Não quero que o assunto tome conta da noite. Só queria parar de guardar tudo sozinho.\n\nLuka: — E a gente pode perguntar como você tá antes de começar a despejar problema em cima de você.",
+      "people": [
+        "otavio",
+        "luka",
+        "maya",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_gate"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_otavio_past_r2": {
+      "id": "c5_otavio_past_r2",
+      "title": "O que ele nunca contou",
+      "text": "Otávio: — Tô tentando aprender isso. É mais difícil do que parece.\n\nMaya: — Você também pode pedir ajuda.\n\nOtávio: — É. Vou tentar lembrar.",
+      "people": [
+        "otavio",
+        "luka",
+        "maya",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_gate"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_otavio_past_r3": {
+      "id": "c5_otavio_past_r3",
+      "title": "O que ele nunca contou",
+      "text": "Otávio: — Obrigado. Era isso que eu queria contar. Agora quero ver as fotos que ficaram engraçadas.\n\nZoe: — Tem uma em que o Dante tá tentando abrir a caixa de biscoito.",
+      "people": [
+        "otavio",
+        "luka",
+        "maya",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_gate"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_otavio_past": {
+      "id": "c5_otavio_past",
+      "title": "O que ele nunca contou",
+      "text": "Otávio revisa as fotografias com Luka. Uma delas mostra as mãos de várias pessoas sobre a mesa, entre peças de jogo e copos.\n\nOtávio: — Minha mãe ficou feliz de ver o curta. Faz tempo que eu não via ela assim.\n\nLuka: — Ela me contou que guardou todos os cartazes.\n\nOtávio: — É. Depois do acidente eu parei de fazer um monte de coisa. Achei que, se ficasse sempre cuidando de todo mundo, ia conseguir evitar que alguma coisa ruim acontecesse de novo.\n\nEle pousa a câmera.\n\nOtávio: — Eu era mais novo. Alguém próximo ficou gravemente ferido num incidente em que minha mutação se manifestou. Eu tentei ajudar e não consegui. Durante muito tempo achei que tinha sido culpa minha.\n\nLuka: — Eu lembro de você parar de sair com a gente.\n\nOtávio: — Pois é. Eu não falava disso. Só queria que vocês soubessem por que às vezes fico tão preocupado.",
+      "people": [
+        "otavio",
+        "luka",
+        "maya",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Obrigado por confiar na gente pra contar isso.",
+          "to": "c5_otavio_past_r1",
+          "speech": "Obrigado por confiar na gente pra contar isso.",
+          "important": true,
+          "effects": {
+            "bonds": {
+              "otavio": 2,
+              "luka": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "trust": 3,
+              "closeness": 1
+            }
+          },
+          "memoryText119": "Otávio contou por que o acidente do passado ainda o afeta.",
+          "memoryPeople119": [
+            "otavio",
+            "luka"
+          ]
+        },
+        {
+          "label": "Você não precisa resolver os problemas de todo mundo sozinho.",
+          "to": "c5_otavio_past_r2",
+          "speech": "Você não precisa resolver os problemas de todo mundo sozinho.",
+          "important": true,
+          "effects": {
+            "bonds": {
+              "otavio": 2
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "trust": 2,
+              "respect": 1
+            }
+          }
+        },
+        {
+          "label": "Podemos falar de outra coisa quando você quiser.",
+          "to": "c5_otavio_past_r3",
+          "speech": "Podemos falar de outra coisa quando você quiser.",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "respect": 2
+            }
+          }
+        },
+        {
+          "label": "Eu percebi que você tem tentado assumir tudo sozinho desde a primeira semana.",
+          "speech": "Eu percebi que você tem tentado assumir tudo sozinho desde a primeira semana.",
+          "to": "c5_otavio_past_special4",
+          "requireTrait": "empatico",
+          "effects": {
+            "bonds": {
+              "otavio": 2
+            }
+          },
+          "social": {
+            "otavio": {
+              "trust": 3,
+              "closeness": 1
+            }
+          }
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_bond_gate": {
+      "id": "c5_bond_gate",
+      "title": "Vínculos importantes",
+      "text": "A noite já está mais tranquila. O grupo reserva um momento para reconhecer as amizades e compromissos que se desenvolveram ao longo do semestre.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Registrar um momento especial com Clara",
+          "to": "c5_bond_clara",
+          "c5_bond": "clara"
+        },
+        {
+          "label": "Registrar um momento especial com Luka",
+          "to": "c5_bond_luka",
+          "c5_bond": "luka"
+        },
+        {
+          "label": "Registrar um momento especial com Maya",
+          "to": "c5_bond_maya",
+          "c5_bond": "maya"
+        },
+        {
+          "label": "Registrar um momento especial com Otávio",
+          "to": "c5_bond_otavio",
+          "c5_bond": "otavio"
+        },
+        {
+          "label": "Celebrar as amizades do grupo",
+          "to": "c5_bond_friend"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_bond_clara": {
+      "id": "c5_bond_clara",
+      "title": "Um vínculo especial",
+      "text": "Registro da história: Clara e o par já haviam confirmado seu compromisso. A confraternização oferece um marco de continuidade após uma semana difícil.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Registrar o marco do relacionamento",
+          "to": "c5_confide_gate",
+          "c5_interest": {
+            "id": "clara",
+            "points": 5
+          },
+          "c5_bond": "clara",
+          "effects": {
+            "bonds": {
+              "clara": 2
+            },
+            "flags": {
+              "c5_bond_milestone": "clara"
+            }
+          },
+          "social": {
+            "clara": {
+              "trust": 2,
+              "closeness": 2
+            }
+          },
+          "memoryText119": "O relacionamento confirmado com Clara ganhou um novo marco durante a confraternização.",
+          "memoryPeople119": [
+            "clara"
+          ],
+          "c5_chain": [
+            "commitments4",
+            "Compromissos do coração",
+            "O vínculo confirmado com Clara continuou durante a Semana das Famílias."
+          ]
+        },
+        {
+          "label": "Continuar sem registrar um marco",
+          "to": "c5_confide_gate"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_bond_luka": {
+      "id": "c5_bond_luka",
+      "title": "Um vínculo especial",
+      "text": "Registro da história: o relacionamento confirmado de Luka continua, com espaço para os interesses individuais e o respeito pelas diferenças.",
+      "people": [
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Registrar o marco do relacionamento",
+          "to": "c5_confide_gate",
+          "c5_interest": {
+            "id": "luka",
+            "points": 5
+          },
+          "c5_bond": "luka",
+          "effects": {
+            "bonds": {
+              "luka": 2
+            },
+            "flags": {
+              "c5_bond_milestone": "luka"
+            }
+          },
+          "social": {
+            "luka": {
+              "trust": 2,
+              "closeness": 2
+            }
+          },
+          "memoryText119": "O relacionamento confirmado com Luka ganhou um novo marco durante a confraternização.",
+          "memoryPeople119": [
+            "luka"
+          ],
+          "c5_chain": [
+            "commitments4",
+            "Compromissos do coração",
+            "O vínculo confirmado com Luka continuou durante a Semana das Famílias."
+          ]
+        },
+        {
+          "label": "Continuar sem registrar um marco",
+          "to": "c5_confide_gate"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_bond_maya": {
+      "id": "c5_bond_maya",
+      "title": "Um vínculo especial",
+      "text": "Registro da história: o vínculo confirmado de Maya continua sendo uma escolha mútua, sem confundir afeto com controle.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Registrar o marco do relacionamento",
+          "to": "c5_confide_gate",
+          "c5_interest": {
+            "id": "maya",
+            "points": 5
+          },
+          "c5_bond": "maya",
+          "effects": {
+            "bonds": {
+              "maya": 2
+            },
+            "flags": {
+              "c5_bond_milestone": "maya"
+            }
+          },
+          "social": {
+            "maya": {
+              "trust": 2,
+              "closeness": 2
+            }
+          },
+          "memoryText119": "O relacionamento confirmado com Maya ganhou um novo marco durante a confraternização.",
+          "memoryPeople119": [
+            "maya"
+          ],
+          "c5_chain": [
+            "commitments4",
+            "Compromissos do coração",
+            "O vínculo confirmado com Maya continuou durante a Semana das Famílias."
+          ]
+        },
+        {
+          "label": "Continuar sem registrar um marco",
+          "to": "c5_confide_gate"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_bond_otavio": {
+      "id": "c5_bond_otavio",
+      "title": "Um vínculo especial",
+      "text": "Registro da história: Otávio e o par confirmaram a importância dos compromissos compartilhados ao longo do semestre.",
+      "people": [
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Registrar o marco do relacionamento",
+          "to": "c5_confide_gate",
+          "c5_interest": {
+            "id": "otavio",
+            "points": 5
+          },
+          "c5_bond": "otavio",
+          "effects": {
+            "bonds": {
+              "otavio": 2
+            },
+            "flags": {
+              "c5_bond_milestone": "otavio"
+            }
+          },
+          "social": {
+            "otavio": {
+              "trust": 2,
+              "closeness": 2
+            }
+          },
+          "memoryText119": "O relacionamento confirmado com Otávio ganhou um novo marco durante a confraternização.",
+          "memoryPeople119": [
+            "otavio"
+          ],
+          "c5_chain": [
+            "commitments4",
+            "Compromissos do coração",
+            "O vínculo confirmado com Otávio continuou durante a Semana das Famílias."
+          ]
+        },
+        {
+          "label": "Continuar sem registrar um marco",
+          "to": "c5_confide_gate"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_bond_friend": {
+      "id": "c5_bond_friend",
+      "title": "Boas companhias",
+      "text": "Dante propõe uma última rodada de perguntas. Valerie começa a recolher as cartas.\n\nValerie: — A gente pode repetir isso outro dia, sem esperar uma semana de evento.\n\nOtávio: — Fechado. Quero uma noite de jogos que não termine com prova na manhã seguinte.",
+      "people": [
+        "dante",
+        "valerie",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_gate"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:10",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_gate": {
+      "id": "c5_confide_gate",
+      "title": "Antes de ir embora",
+      "text": "Há tempo para uma conversa particular antes de recolher os materiais. Se Clara ou Matteo não estiverem no jardim, é possível conversar por telefone, se estiverem disponíveis.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Conversar com Clara",
+          "to": "c5_confide_clara"
+        },
+        {
+          "label": "Conversar com Luka",
+          "to": "c5_confide_luka"
+        },
+        {
+          "label": "Conversar com Maya",
+          "to": "c5_confide_maya"
+        },
+        {
+          "label": "Conversar com Otávio",
+          "to": "c5_confide_otavio"
+        },
+        {
+          "label": "Conversar com Matteo",
+          "to": "c5_confide_matteo"
+        },
+        {
+          "label": "Conversar com Zoe",
+          "to": "c5_confide_zoe"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_clara_r1": {
+      "id": "c5_confide_clara_r1",
+      "title": "A cadeira vazia",
+      "text": "Clara: — Eu gostei de tocar. A minha mãe gravou tudo. Acho que vou pedir o vídeo pra ela.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_clara_2"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_confidePerson": "clara"
+    },
+    "c5_confide_clara_r2": {
+      "id": "c5_confide_clara_r2",
+      "title": "A cadeira vazia",
+      "text": "Clara: — É. Só não queria que o dia inteiro girasse em torno de alguém que nem apareceu.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_clara_2"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_confidePerson": "clara"
+    },
+    "c5_confide_clara": {
+      "id": "c5_confide_clara",
+      "title": "A cadeira vazia",
+      "text": "Clara guarda o programa da mostra junto da fotografia da mãe.\n\nClara: — Eu fiquei esperando meu pai até a última música. Nem sei por quê. A minha mãe tava ali, fez de tudo pra vir.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Você preparou a apresentação porque queria tocar.",
+          "to": "c5_confide_clara_r1",
+          "speech": "Você preparou a apresentação porque queria tocar.",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Clara falou sobre a cadeira vazia.",
+          "memoryPeople119": [
+            "clara"
+          ]
+        },
+        {
+          "label": "É compreensível que você tenha ficado chateada.",
+          "to": "c5_confide_clara_r2",
+          "speech": "É compreensível que você tenha ficado chateada.",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "dynamic": [
+        {
+          "flag": "c5_trust_clara",
+          "text": "Clara: — Eu não costumo mostrar essas fotos pra quem chegou depois. Mas você já ouviu bastante dessas histórias."
+        },
+        {
+          "equals": {
+            "key": "c5_attend_clara",
+            "value": false
+          },
+          "text": "Clara: — Oi. Posso conversar uns minutos pelo telefone, sim."
+        }
+      ],
+      "c5_confidePerson": "clara"
+    },
+    "c5_confide_clara_2_r1": {
+      "id": "c5_confide_clara_2_r1",
+      "title": "A antiga fotografia",
+      "text": "Clara: — Uma que a gente inventou. Tinha três acordes e uma letra horrorosa. O Luka dizia que era punk.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_clara_3"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_confidePerson": "clara"
+    },
+    "c5_confide_clara_2_r2": {
+      "id": "c5_confide_clara_2_r2",
+      "title": "A antiga fotografia",
+      "text": "Clara: — Gosto. Tem uma rua em que eu lembro de todo mundo correndo pra pegar o ônibus.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_clara_3"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_confidePerson": "clara"
+    },
+    "c5_confide_clara_2": {
+      "id": "c5_confide_clara_2",
+      "title": "A antiga fotografia",
+      "text": "Ela mostra uma fotografia do bairro, com a caixa de jogos ao fundo.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Qual era a música que vocês tocavam naquela época?",
+          "to": "c5_confide_clara_2_r1",
+          "speech": "Qual era a música que vocês tocavam naquela época?",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Clara falou sobre a antiga fotografia.",
+          "memoryPeople119": [
+            "clara"
+          ]
+        },
+        {
+          "label": "Você ainda gosta de voltar ao bairro?",
+          "to": "c5_confide_clara_2_r2",
+          "speech": "Você ainda gosta de voltar ao bairro?",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "respect": 1
+            }
+          }
+        },
+        {
+          "label": "Você gostaria de guardar a gravação da apresentação para você?",
+          "to": "c5_confide_clara_2_trusted",
+          "speech": "Você gostaria de guardar a gravação da apresentação para você?",
+          "requireTrust": {
+            "id": "clara",
+            "min": 38
+          },
+          "effects": {
+            "bonds": {
+              "clara": 2
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "trust": 2
+            }
+          },
+          "memoryText119": "Clara compartilhou uma lembrança reservada.",
+          "memoryPeople119": [
+            "clara"
+          ]
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_confidePerson": "clara"
+    },
+    "c5_confide_clara_3_r1": {
+      "id": "c5_confide_clara_3_r1",
+      "title": "Uma escolha sua",
+      "text": "Clara: — Quero terminar outra. Dessa vez sem escolher o que vou tocar pra agradar alguém.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_clara_end"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_confidePerson": "clara"
+    },
+    "c5_confide_clara_3_r2": {
+      "id": "c5_confide_clara_3_r2",
+      "title": "Uma escolha sua",
+      "text": "Clara: — Acho que é isso. Não preciso jogar tudo fora só porque algumas coisas deram errado.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_clara_end"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_confidePerson": "clara"
+    },
+    "c5_confide_clara_3": {
+      "id": "c5_confide_clara_3",
+      "title": "Uma escolha sua",
+      "text": "Clara devolve a foto ao envelope.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "O que você quer fazer com a música agora?",
+          "to": "c5_confide_clara_3_r1",
+          "speech": "O que você quer fazer com a música agora?",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Clara falou sobre uma escolha sua.",
+          "memoryPeople119": [
+            "clara"
+          ]
+        },
+        {
+          "label": "Você pode guardar as lembranças boas sem esquecer o resto.",
+          "to": "c5_confide_clara_3_r2",
+          "speech": "Você pode guardar as lembranças boas sem esquecer o resto.",
+          "effects": {
+            "bonds": {
+              "clara": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "clara": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_confidePerson": "clara"
+    },
+    "c5_confide_clara_end": {
+      "id": "c5_confide_clara_end",
+      "title": "Uma promessa para amanhã",
+      "text": "Clara: — Amanhã vou procurar a gravação da mostra com minha mãe. Se eu achar a versão inteira, mando no grupo.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Encerrar a conversa",
+          "to": "c5_album",
+          "effects": {
+            "flags": {
+              "c5_confidant": "clara"
+            }
+          },
+          "c5_chain": [
+            "tomorrow5",
+            "Até amanhã",
+            "Você conversou com Clara sobre sua história antes do encerramento da semana."
+          ]
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:45",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_confidePerson": "clara"
+    },
+    "c5_confide_luka_r1": {
+      "id": "c5_confide_luka_r1",
+      "title": "Mais que um placar",
+      "text": "Luka: — Tô aprendendo. O erro das datas do Nicolas me deixou mal por dias. Agora eu tento conferir com outra pessoa.",
+      "people": [
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_luka_2"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_luka_r2": {
+      "id": "c5_confide_luka_r2",
+      "title": "Mais que um placar",
+      "text": "Luka: — Sinto. Às vezes eu nem percebo que tô estragando a brincadeira.",
+      "people": [
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_luka_2"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_luka": {
+      "id": "c5_confide_luka",
+      "title": "Mais que um placar",
+      "text": "Luka fecha o caderno de perguntas e coloca a bola ao lado do banco.\n\nLuka: — Quando eu era menor, se eu não soubesse responder alguma coisa, ficava com vergonha de perguntar. Demorei pra perceber que ninguém esperava que eu soubesse tudo.",
+      "people": [
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Você não precisa ter todas as respostas.",
+          "to": "c5_confide_luka_r1",
+          "speech": "Você não precisa ter todas as respostas.",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "luka": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Luka falou sobre mais que um placar.",
+          "memoryPeople119": [
+            "luka"
+          ]
+        },
+        {
+          "label": "Você ainda sente essa pressão quando joga?",
+          "to": "c5_confide_luka_r2",
+          "speech": "Você ainda sente essa pressão quando joga?",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "luka": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "dynamic": [
+        {
+          "flag": "c5_trust_luka",
+          "text": "Luka: — Tem umas páginas aqui que eu não mostrei pra todo mundo. Se quiser, te conto por que guardei."
+        }
+      ]
+    },
+    "c5_confide_luka_2_r1": {
+      "id": "c5_confide_luka_2_r1",
+      "title": "Um jogo antigo",
+      "text": "Luka: — Sim. Eu inventava perguntas pra Clara e ela inventava respostas. O Otávio era o juiz.",
+      "people": [
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_luka_3"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_luka_2_r2": {
+      "id": "c5_confide_luka_2_r2",
+      "title": "Um jogo antigo",
+      "text": "Luka: — Que a Clara consegue discutir dez minutos sobre um nome de banda. E que eu ainda não sei escolher fila de refeitório.",
+      "people": [
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_luka_3"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_luka_2": {
+      "id": "c5_confide_luka_2",
+      "title": "Um jogo antigo",
+      "text": "Ele encontra um cartão com uma pergunta escrita à mão.",
+      "people": [
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Você sempre gostou desses jogos?",
+          "to": "c5_confide_luka_2_r1",
+          "speech": "Você sempre gostou desses jogos?",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "luka": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Luka falou sobre um jogo antigo.",
+          "memoryPeople119": [
+            "luka"
+          ]
+        },
+        {
+          "label": "Qual foi a coisa mais engraçada que você aprendeu aqui?",
+          "to": "c5_confide_luka_2_r2",
+          "speech": "Qual foi a coisa mais engraçada que você aprendeu aqui?",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "luka": {
+              "respect": 1
+            }
+          }
+        },
+        {
+          "label": "Quer me mostrar uma das perguntas que anotou antes de chegar aqui?",
+          "to": "c5_confide_luka_2_trusted",
+          "speech": "Quer me mostrar uma das perguntas que anotou antes de chegar aqui?",
+          "requireTrust": {
+            "id": "luka",
+            "min": 38
+          },
+          "effects": {
+            "bonds": {
+              "luka": 2
+            },
+            "flags": {}
+          },
+          "social": {
+            "luka": {
+              "trust": 2
+            }
+          },
+          "memoryText119": "Luka compartilhou uma lembrança reservada.",
+          "memoryPeople119": [
+            "luka"
+          ]
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_luka_3_r1": {
+      "id": "c5_confide_luka_3_r1",
+      "title": "O que importa",
+      "text": "Luka: — Voltar a jogar vôlei só por diversão. E terminar um jogo de estratégia que comecei nas férias.",
+      "people": [
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_luka_end"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_luka_3_r2": {
+      "id": "c5_confide_luka_3_r2",
+      "title": "O que importa",
+      "text": "Luka: — Boa. Amanhã eu quero almoçar sem abrir o portal.",
+      "people": [
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_luka_end"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_luka_3": {
+      "id": "c5_confide_luka_3",
+      "title": "O que importa",
+      "text": "Luka guarda o cartão no caderno.",
+      "people": [
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "O que você quer fazer além de estudar?",
+          "to": "c5_confide_luka_3_r1",
+          "speech": "O que você quer fazer além de estudar?",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "luka": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Luka falou sobre o que importa.",
+          "memoryPeople119": [
+            "luka"
+          ]
+        },
+        {
+          "label": "Vamos deixar o ranking um pouco de lado.",
+          "to": "c5_confide_luka_3_r2",
+          "speech": "Vamos deixar o ranking um pouco de lado.",
+          "effects": {
+            "bonds": {
+              "luka": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "luka": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_luka_end": {
+      "id": "c5_confide_luka_end",
+      "title": "Uma promessa para amanhã",
+      "text": "Luka: — Segunda eu levo o caderno pra biblioteca. Mas amanhã quero terminar aquele jogo.",
+      "people": [
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Encerrar a conversa",
+          "to": "c5_album",
+          "effects": {
+            "flags": {
+              "c5_confidant": "luka"
+            }
+          },
+          "c5_chain": [
+            "tomorrow5",
+            "Até amanhã",
+            "Você conversou com Luka sobre sua história antes do encerramento da semana."
+          ]
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:45",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_maya_r1": {
+      "id": "c5_confide_maya_r1",
+      "title": "Cartas guardadas",
+      "text": "Maya: — Sobre coisas que eu queria que as pessoas entendessem. Às vezes só sobre um dia que tinha sido bom.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_maya_2"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_maya_r2": {
+      "id": "c5_confide_maya_r2",
+      "title": "Cartas guardadas",
+      "text": "Maya: — De vez em quando. Agora tento conversar antes de guardar tudo num caderno.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_maya_2"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_maya": {
+      "id": "c5_confide_maya",
+      "title": "Cartas guardadas",
+      "text": "Maya segura um pequeno caderno de capa azul.\n\nMaya: — Eu escrevia cartas quando era mais nova, principalmente quando não conseguia falar o que queria. Nunca entreguei a maioria delas.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Sobre o que você escrevia?",
+          "to": "c5_confide_maya_r1",
+          "speech": "Sobre o que você escrevia?",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Maya falou sobre cartas guardadas.",
+          "memoryPeople119": [
+            "maya"
+          ]
+        },
+        {
+          "label": "Você ainda escreve cartas?",
+          "to": "c5_confide_maya_r2",
+          "speech": "Você ainda escreve cartas?",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "dynamic": [
+        {
+          "flag": "c5_trust_maya",
+          "text": "Maya: — Você já sabe que eu gosto de escrever quando não consigo explicar uma coisa. Tem umas cartas que guardo até hoje."
+        }
+      ]
+    },
+    "c5_confide_maya_2_r1": {
+      "id": "c5_confide_maya_2_r1",
+      "title": "Um lugar próprio",
+      "text": "Maya: — É de uma biblioteca que eu visitava. Gostava de ficar olhando a chuva sem precisar fazer nada.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_maya_3"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_maya_2_r2": {
+      "id": "c5_confide_maya_2_r2",
+      "title": "Um lugar próprio",
+      "text": "Maya: — Quero viajar e conhecer bibliotecas diferentes. E aprender a cozinhar alguma coisa que não queime.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_maya_3"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_maya_2": {
+      "id": "c5_confide_maya_2",
+      "title": "Um lugar próprio",
+      "text": "Maya abre o caderno numa página com o desenho de uma janela.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Por que você desenhou essa janela?",
+          "to": "c5_confide_maya_2_r1",
+          "speech": "Por que você desenhou essa janela?",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Maya falou sobre um lugar próprio.",
+          "memoryPeople119": [
+            "maya"
+          ]
+        },
+        {
+          "label": "Você tem vontade de conhecer outros lugares?",
+          "to": "c5_confide_maya_2_r2",
+          "speech": "Você tem vontade de conhecer outros lugares?",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "respect": 1
+            }
+          }
+        },
+        {
+          "label": "Você já entregou alguma das cartas que escreveu?",
+          "to": "c5_confide_maya_2_trusted",
+          "speech": "Você já entregou alguma das cartas que escreveu?",
+          "requireTrust": {
+            "id": "maya",
+            "min": 38
+          },
+          "effects": {
+            "bonds": {
+              "maya": 2
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "trust": 2
+            }
+          },
+          "memoryText119": "Maya compartilhou uma lembrança reservada.",
+          "memoryPeople119": [
+            "maya"
+          ]
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_maya_3_r1": {
+      "id": "c5_confide_maya_3_r1",
+      "title": "Amanhã",
+      "text": "Maya: — Obrigada. Quero aprender a ouvir isso de mim também.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_maya_end"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_maya_3_r2": {
+      "id": "c5_confide_maya_3_r2",
+      "title": "Amanhã",
+      "text": "Maya: — Terminar um texto. Depois quero perguntar pra Zoe se ela quer mostrar as fotos.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_maya_end"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_maya_3": {
+      "id": "c5_confide_maya_3",
+      "title": "Amanhã",
+      "text": "Ela fecha o caderno.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Você pode decidir o que quer compartilhar e quando.",
+          "to": "c5_confide_maya_3_r1",
+          "speech": "Você pode decidir o que quer compartilhar e quando.",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Maya falou sobre amanhã.",
+          "memoryPeople119": [
+            "maya"
+          ]
+        },
+        {
+          "label": "O que você gostaria de fazer na próxima semana?",
+          "to": "c5_confide_maya_3_r2",
+          "speech": "O que você gostaria de fazer na próxima semana?",
+          "effects": {
+            "bonds": {
+              "maya": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "maya": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_maya_end": {
+      "id": "c5_confide_maya_end",
+      "title": "Uma promessa para amanhã",
+      "text": "Maya: — Vou tentar terminar aquele texto antes da próxima aula. Depois eu decido se mostro.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Encerrar a conversa",
+          "to": "c5_album",
+          "effects": {
+            "flags": {
+              "c5_confidant": "maya"
+            }
+          },
+          "c5_chain": [
+            "tomorrow5",
+            "Até amanhã",
+            "Você conversou com Maya sobre sua história antes do encerramento da semana."
+          ]
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:45",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_otavio_r1": {
+      "id": "c5_confide_otavio_r1",
+      "title": "Depois de contar",
+      "text": "Otávio: — Valeu. Às vezes eu acho que preciso explicar tudo pra ninguém entender errado.",
+      "people": [
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_otavio_2"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_otavio_r2": {
+      "id": "c5_confide_otavio_r2",
+      "title": "Depois de contar",
+      "text": "Otávio: — Foi bom. Ela contou que ainda tem a caixa de tampinhas que eu usava como ingresso.",
+      "people": [
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_otavio_2"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_otavio": {
+      "id": "c5_confide_otavio",
+      "title": "Depois de contar",
+      "text": "Otávio procura um lugar para guardar a câmera.\n\nOtávio: — Eu achei que ia ficar muito estranho depois de falar daquele acidente. Mas foi bom não precisar inventar uma desculpa.",
+      "people": [
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Você não precisa contar mais nada hoje.",
+          "to": "c5_confide_otavio_r1",
+          "speech": "Você não precisa contar mais nada hoje.",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Otávio falou sobre depois de contar.",
+          "memoryPeople119": [
+            "otavio"
+          ]
+        },
+        {
+          "label": "Como foi ter sua mãe aqui?",
+          "to": "c5_confide_otavio_r2",
+          "speech": "Como foi ter sua mãe aqui?",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "dynamic": [
+        {
+          "flag": "c5_trust_otavio",
+          "text": "Otávio: — Tem algumas lembranças da minha mãe que eu queria te mostrar quando der tempo."
+        }
+      ]
+    },
+    "c5_confide_otavio_2_r1": {
+      "id": "c5_confide_otavio_2_r1",
+      "title": "Outros sonhos",
+      "text": "Otávio: — Quero experimentar animação de papel. Não precisa virar filme longo. Só quero aprender.",
+      "people": [
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_otavio_3"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_otavio_2_r2": {
+      "id": "c5_confide_otavio_2_r2",
+      "title": "Outros sonhos",
+      "text": "Otávio: — Sim. Queria conhecer um festival pequeno, daqueles em que dá pra conversar com quem fez os filmes.",
+      "people": [
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_otavio_3"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_otavio_2": {
+      "id": "c5_confide_otavio_2",
+      "title": "Outros sonhos",
+      "text": "Otávio mostra um cartão de uma mostra de animação.",
+      "people": [
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "O que você quer fazer depois da oficina?",
+          "to": "c5_confide_otavio_2_r1",
+          "speech": "O que você quer fazer depois da oficina?",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Otávio falou sobre outros sonhos.",
+          "memoryPeople119": [
+            "otavio"
+          ]
+        },
+        {
+          "label": "Você ainda pensa em viajar pra fazer cinema?",
+          "to": "c5_confide_otavio_2_r2",
+          "speech": "Você ainda pensa em viajar pra fazer cinema?",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "respect": 1
+            }
+          }
+        },
+        {
+          "label": "O que você sentiu quando percebeu que queria trabalhar com cinema?",
+          "to": "c5_confide_otavio_2_trusted",
+          "speech": "O que você sentiu quando percebeu que queria trabalhar com cinema?",
+          "requireTrust": {
+            "id": "otavio",
+            "min": 38
+          },
+          "effects": {
+            "bonds": {
+              "otavio": 2
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "trust": 2
+            }
+          },
+          "memoryText119": "Otávio compartilhou uma lembrança reservada.",
+          "memoryPeople119": [
+            "otavio"
+          ]
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_otavio_3_r1": {
+      "id": "c5_confide_otavio_3_r1",
+      "title": "Um compromisso",
+      "text": "Otávio: — Tô tentando. Amanhã vou separar as fotos sem pensar na próxima entrega.",
+      "people": [
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_otavio_end"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_otavio_3_r2": {
+      "id": "c5_confide_otavio_3_r2",
+      "title": "Um compromisso",
+      "text": "Otávio: — Vou. Quero mandar as que ficaram engraçadas junto com as boas.",
+      "people": [
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_otavio_end"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_otavio_3": {
+      "id": "c5_confide_otavio_3",
+      "title": "Um compromisso",
+      "text": "Ele guarda o cartão junto da câmera.",
+      "people": [
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Você também merece tempo pra fazer as coisas de que gosta.",
+          "to": "c5_confide_otavio_3_r1",
+          "speech": "Você também merece tempo pra fazer as coisas de que gosta.",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Otávio falou sobre um compromisso.",
+          "memoryPeople119": [
+            "otavio"
+          ]
+        },
+        {
+          "label": "Vai mostrar as fotos da festa pro pessoal?",
+          "to": "c5_confide_otavio_3_r2",
+          "speech": "Vai mostrar as fotos da festa pro pessoal?",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "otavio": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_otavio_end": {
+      "id": "c5_confide_otavio_end",
+      "title": "Uma promessa para amanhã",
+      "text": "Otávio: — Amanhã vou organizar as fotos. Se eu encontrar aquela do Dante com o pão, já sei qual vai ser a primeira.",
+      "people": [
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Encerrar a conversa",
+          "to": "c5_album",
+          "effects": {
+            "flags": {
+              "c5_confidant": "otavio"
+            }
+          },
+          "c5_chain": [
+            "tomorrow5",
+            "Até amanhã",
+            "Você conversou com Otávio sobre sua história antes do encerramento da semana."
+          ]
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:45",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_matteo_r1": {
+      "id": "c5_confide_matteo_r1",
+      "title": "O que ele espera",
+      "text": "Matteo: — Eu sei. Quero conseguir falar isso pra ele sem parecer que tô desistindo de tudo.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_matteo_2"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_confidePerson": "matteo"
+    },
+    "c5_confide_matteo_r2": {
+      "id": "c5_confide_matteo_r2",
+      "title": "O que ele espera",
+      "text": "Matteo: — Abrir um clube de culinária de verdade. Gosto de cozinhar pra gente que não tá nem aí pro meu sobrenome.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_matteo_2"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_confidePerson": "matteo"
+    },
+    "c5_confide_matteo": {
+      "id": "c5_confide_matteo",
+      "title": "O que ele espera",
+      "text": "Matteo guarda o celular com a tela virada para baixo.\n\nMatteo: — Meu pai me ensinou muita coisa. Só que às vezes eu acho que não consigo discordar dele sem sentir que tô jogando tudo fora.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Discordar não apaga o que você aprendeu.",
+          "to": "c5_confide_matteo_r1",
+          "speech": "Discordar não apaga o que você aprendeu.",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "matteo": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Matteo falou sobre o que ele espera.",
+          "memoryPeople119": [
+            "matteo"
+          ]
+        },
+        {
+          "label": "O que você queria fazer se ninguém perguntasse do ranking?",
+          "to": "c5_confide_matteo_r2",
+          "speech": "O que você queria fazer se ninguém perguntasse do ranking?",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "matteo": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "dynamic": [
+        {
+          "flag": "c5_trust_matteo",
+          "text": "Matteo: — Quase ninguém sabe que eu guardo esse convite. Não gosto de olhar pra ele, mas também não quero jogar fora."
+        },
+        {
+          "equals": {
+            "key": "c5_attend_matteo",
+            "value": false
+          },
+          "text": "Matteo: — Oi. Posso conversar uns minutos pelo telefone, sim."
+        }
+      ],
+      "c5_confidePerson": "matteo"
+    },
+    "c5_confide_matteo_2_r1": {
+      "id": "c5_confide_matteo_2_r1",
+      "title": "Aquele compromisso",
+      "text": "Matteo: — Porque eu queria ter ido. Não adianta dizer isso agora, mas é verdade.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_matteo_3"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_confidePerson": "matteo"
+    },
+    "c5_confide_matteo_2_r2": {
+      "id": "c5_confide_matteo_2_r2",
+      "title": "Aquele compromisso",
+      "text": "Matteo: — Não sei. Ela não me deve isso. Quero pelo menos parar de repetir a mesma escolha.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_matteo_3"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_confidePerson": "matteo"
+    },
+    "c5_confide_matteo_2": {
+      "id": "c5_confide_matteo_2",
+      "title": "Aquele compromisso",
+      "text": "Ele tira do bolso o convite antigo da apresentação.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Você ainda lembra por que guardou isso?",
+          "to": "c5_confide_matteo_2_r1",
+          "speech": "Você ainda lembra por que guardou isso?",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "matteo": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Matteo falou sobre aquele compromisso.",
+          "memoryPeople119": [
+            "matteo"
+          ]
+        },
+        {
+          "label": "Você acha que a Clara vai conseguir perdoar?",
+          "to": "c5_confide_matteo_2_r2",
+          "speech": "Você acha que a Clara vai conseguir perdoar?",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "matteo": {
+              "respect": 1
+            }
+          }
+        },
+        {
+          "label": "Você lembra de uma vez em que seu pai ouviu uma ideia sua?",
+          "to": "c5_confide_matteo_2_trusted",
+          "speech": "Você lembra de uma vez em que seu pai ouviu uma ideia sua?",
+          "requireTrust": {
+            "id": "matteo",
+            "min": 38
+          },
+          "effects": {
+            "bonds": {
+              "matteo": 2
+            },
+            "flags": {}
+          },
+          "social": {
+            "matteo": {
+              "trust": 2
+            }
+          },
+          "memoryText119": "Matteo compartilhou uma lembrança reservada.",
+          "memoryPeople119": [
+            "matteo"
+          ]
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_confidePerson": "matteo"
+    },
+    "c5_confide_matteo_3_r1": {
+      "id": "c5_confide_matteo_3_r1",
+      "title": "Por conta própria",
+      "text": "Matteo: — É. Vou conversar com meu pai sobre a campanha da Zoe. Não quero que ela tenha que pedir de novo.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_matteo_end"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_confidePerson": "matteo"
+    },
+    "c5_confide_matteo_3_r2": {
+      "id": "c5_confide_matteo_3_r2",
+      "title": "Por conta própria",
+      "text": "Matteo: — Comer alguma coisa com a Zoe sem falar de reunião. Parece simples, né?",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_matteo_end"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_confidePerson": "matteo"
+    },
+    "c5_confide_matteo_3": {
+      "id": "c5_confide_matteo_3",
+      "title": "Por conta própria",
+      "text": "Matteo dobra o convite com cuidado.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Você pode começar pela próxima decisão.",
+          "to": "c5_confide_matteo_3_r1",
+          "speech": "Você pode começar pela próxima decisão.",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "matteo": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Matteo falou sobre por conta própria.",
+          "memoryPeople119": [
+            "matteo"
+          ]
+        },
+        {
+          "label": "O que você gostaria de fazer amanhã?",
+          "to": "c5_confide_matteo_3_r2",
+          "speech": "O que você gostaria de fazer amanhã?",
+          "effects": {
+            "bonds": {
+              "matteo": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "matteo": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_confidePerson": "matteo"
+    },
+    "c5_confide_matteo_end": {
+      "id": "c5_confide_matteo_end",
+      "title": "Uma promessa para amanhã",
+      "text": "Matteo: — Amanhã vou procurar a Zoe sem trazer meu pai pra conversa. Valeu por ouvir.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Encerrar a conversa",
+          "to": "c5_album",
+          "effects": {
+            "flags": {
+              "c5_confidant": "matteo"
+            }
+          },
+          "c5_chain": [
+            "tomorrow5",
+            "Até amanhã",
+            "Você conversou com Matteo sobre sua história antes do encerramento da semana."
+          ]
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:45",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_confidePerson": "matteo"
+    },
+    "c5_confide_zoe_r1": {
+      "id": "c5_confide_zoe_r1",
+      "title": "Um lugar vazio",
+      "text": "Zoe: — Obrigada. Falar com a família dela foi difícil, mas pelo menos agora sei que eles também estão procurando.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_zoe_2"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_zoe_r2": {
+      "id": "c5_confide_zoe_r2",
+      "title": "Um lugar vazio",
+      "text": "Zoe: — Quero. Só não quero que ninguém transforme a história dela em outra campanha.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_zoe_2"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_zoe": {
+      "id": "c5_confide_zoe",
+      "title": "Um lugar vazio",
+      "text": "Zoe olha uma fotografia de Beatriz que ficou guardada no telefone.\n\nZoe: — Eu ainda acordo achando que vou ouvir a Bea abrindo o armário. Aí lembro que o quarto tá vazio.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Você não precisa carregar isso sozinha.",
+          "to": "c5_confide_zoe_r1",
+          "speech": "Você não precisa carregar isso sozinha.",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Zoe falou sobre um lugar vazio.",
+          "memoryPeople119": [
+            "zoe"
+          ]
+        },
+        {
+          "label": "Você quer continuar procurando respostas com o grupo?",
+          "to": "c5_confide_zoe_r2",
+          "speech": "Você quer continuar procurando respostas com o grupo?",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "dynamic": [
+        {
+          "flag": "c5_trust_zoe",
+          "text": "Zoe: — Tem algumas fotos que nunca publiquei. Posso falar delas sem precisar transformar tudo em trabalho."
+        }
+      ]
+    },
+    "c5_confide_zoe_2_r1": {
+      "id": "c5_confide_zoe_2_r1",
+      "title": "Planos de antes",
+      "text": "Zoe: — Uma amiga me levou. Gostei de ver gente mostrando o que fazia sem precisar parecer perfeita.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_zoe_3"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_zoe_2_r2": {
+      "id": "c5_confide_zoe_2_r2",
+      "title": "Planos de antes",
+      "text": "Zoe: — Coisas de casa. Mercados, janelas, gente conversando. Nada de pose.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_zoe_3"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_zoe_2": {
+      "id": "c5_confide_zoe_2",
+      "title": "Planos de antes",
+      "text": "Zoe muda para uma foto de uma pequena exposição de rua.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Foi aí que você começou a gostar de fotografia?",
+          "to": "c5_confide_zoe_2_r1",
+          "speech": "Foi aí que você começou a gostar de fotografia?",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Zoe falou sobre planos de antes.",
+          "memoryPeople119": [
+            "zoe"
+          ]
+        },
+        {
+          "label": "O que você gostaria de fotografar fora daqui?",
+          "to": "c5_confide_zoe_2_r2",
+          "speech": "O que você gostaria de fotografar fora daqui?",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "respect": 1
+            }
+          }
+        },
+        {
+          "label": "Qual fotografia você ainda não mostrou a ninguém?",
+          "to": "c5_confide_zoe_2_trusted",
+          "speech": "Qual fotografia você ainda não mostrou a ninguém?",
+          "requireTrust": {
+            "id": "zoe",
+            "min": 38
+          },
+          "effects": {
+            "bonds": {
+              "zoe": 2
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "trust": 2
+            }
+          },
+          "memoryText119": "Zoe compartilhou uma lembrança reservada.",
+          "memoryPeople119": [
+            "zoe"
+          ]
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_zoe_3_r1": {
+      "id": "c5_confide_zoe_3_r1",
+      "title": "Uma decisão",
+      "text": "Zoe: — É. Vou terminar a exposição do jeito que planejei. E vou continuar cobrando respostas sobre a Bea.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_zoe_end"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_zoe_3_r2": {
+      "id": "c5_confide_zoe_3_r2",
+      "title": "Uma decisão",
+      "text": "Zoe: — Quero montar um álbum só nosso. Sem postagem automática, sem legenda de patrocinador.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_zoe_end"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_zoe_3": {
+      "id": "c5_confide_zoe_3",
+      "title": "Uma decisão",
+      "text": "Zoe guarda o telefone.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Seu projeto continua sendo seu.",
+          "to": "c5_confide_zoe_3_r1",
+          "speech": "Seu projeto continua sendo seu.",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "trust": 1
+            }
+          },
+          "memoryText119": "Zoe falou sobre uma decisão.",
+          "memoryPeople119": [
+            "zoe"
+          ]
+        },
+        {
+          "label": "O que você quer fazer com as fotos de hoje?",
+          "to": "c5_confide_zoe_3_r2",
+          "speech": "O que você quer fazer com as fotos de hoje?",
+          "effects": {
+            "bonds": {
+              "zoe": 1
+            },
+            "flags": {}
+          },
+          "social": {
+            "zoe": {
+              "respect": 1
+            }
+          }
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_zoe_end": {
+      "id": "c5_confide_zoe_end",
+      "title": "Uma promessa para amanhã",
+      "text": "Zoe: — Vou organizar as fotos e mandar uma mensagem pra família da Bea. Não quero deixar ninguém sem notícia.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Encerrar a conversa",
+          "to": "c5_album",
+          "effects": {
+            "flags": {
+              "c5_confidant": "zoe"
+            }
+          },
+          "c5_chain": [
+            "tomorrow5",
+            "Até amanhã",
+            "Você conversou com Zoe sobre sua história antes do encerramento da semana."
+          ]
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:45",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_album": {
+      "id": "c5_album",
+      "title": "Uma lembrança para guardar",
+      "text": "Perto das mesas, Otávio confere a câmera. Zoe pergunta quem quer aparecer em uma fotografia da noite.\n\nZoe: — Ninguém precisa posar se não quiser. Quero guardar como foi de verdade.\n\nLuka: — Só não escolhe aquela em que eu tô mastigando.\n\nDante: — Essa vai ser a capa.",
+      "people": [
+        "otavio",
+        "zoe",
+        "luka",
+        "dante",
+        "valerie",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Vamos guardar uma foto de quem quiser aparecer.",
+          "to": "c5_photo_yes",
+          "speech": "Vamos guardar uma foto de quem quiser aparecer.",
+          "important": true,
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_photo": true
+            }
+          }
+        },
+        {
+          "label": "Prefiro guardar a lembrança sem tirar outra foto.",
+          "to": "c5_photo_no",
+          "speech": "Prefiro guardar a lembrança sem tirar outra foto.",
+          "effects": {
+            "bonds": {},
+            "flags": {
+              "c5_photo": false
+            }
+          }
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 23:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_photo_yes": {
+      "id": "c5_photo_yes",
+      "title": "A fotografia",
+      "text": "Zoe espera os estudantes que querem participar e registra a fotografia. Otávio confere o enquadramento e salva uma cópia.\n\nZoe: — Pronto. Essa fica com a gente.\n\nOtávio: — Amanhã mando as outras.",
+      "people": [
+        "zoe",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_goodnight"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 23:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_photo_no": {
+      "id": "c5_photo_no",
+      "title": "Sem pose",
+      "text": "Zoe guarda o telefone.\n\nZoe: — Tudo bem. Já temos bastante coisa pra lembrar.\n\nOtávio: — Amanhã eu organizo o que ficou da noite.",
+      "people": [
+        "zoe",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_goodnight"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 23:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_goodnight": {
+      "id": "c5_goodnight",
+      "title": "Até amanhã",
+      "text": "O grupo recolhe as caixas e deixa o jardim como encontrou. Luka entrega a Maya os cartões de perguntas. Zoe guarda a lista de fotografias e Otávio coloca a câmera na bolsa.\n\nLuka: — Segunda, depois da aula, a gente termina de olhar os documentos?\n\nMaya: — Tá. Antes disso quero devolver os livros.\n\nOtávio: — Amanhã eu mando as fotos e os vídeos que ficaram bons.\n\nZoe: — Manda os ruins também, por favor.\n\nValerie: — Boa noite, pessoal.\n\nDante: — Até amanhã.",
+      "people": [
+        "luka",
+        "maya",
+        "otavio",
+        "zoe",
+        "dante",
+        "valerie"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_credits"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 23:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "dynamic": [
+        {
+          "flag": "c5_attend_clara",
+          "text": "Clara: — Se alguém achar um disco perdido, é meu. Amanhã eu passo lá."
+        },
+        {
+          "flag": "c5_attend_matteo",
+          "text": "Matteo: — Amor, vamos deixar as travessas na cantina antes de voltar?\n\nZoe: — Vamos."
+        }
+      ]
+    },
+    "c5_credits": {
+      "id": "c5_credits",
+      "title": "O que ficou para trás",
+      "text": "As luzes do jardim se apagam uma a uma. Os caminhos do campus ficam silenciosos.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_post"
+        }
+      ],
+      "stage": "GODOLKIN",
+      "time": "S8 · Sáb · 23:40",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_post": {
+      "id": "c5_post",
+      "title": "Novos nomes",
+      "text": "Em outro ponto do campus, Caldwell folheia relatórios no gabinete. Sloane entra e coloca uma pasta sobre a mesa.\n\nSloane: — Os resultados das últimas avaliações chegaram.\n\nCaldwell: — Alguma novidade?\n\nSloane: — Alguns estudantes estão apresentando resultados interessantes. Outros começaram a fazer perguntas demais.\n\nCaldwell: — E os novos candidatos?\n\nSloane separa uma ficha.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Concluir o Capítulo V",
+          "to": "c5_end",
+          "c5_finish": true
+        }
+      ],
+      "stage": "GABINETE DE CALDWELL",
+      "time": "S8 · Sáb · 23:45",
+      "place": "director",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c5_focus",
+            "value": "rank"
+          },
+          "text": "Sloane: — Este nome tem aparecido entre os melhores resultados."
+        },
+        {
+          "equals": {
+            "key": "c5_focus",
+            "value": "level"
+          },
+          "text": "Sloane: — A evolução da mutação chamou atenção nas avaliações."
+        },
+        {
+          "equals": {
+            "key": "c5_focus",
+            "value": "invest"
+          },
+          "text": "Sloane: — Também esteve entre os estudantes que fizeram perguntas sobre os arquivos."
+        },
+        {
+          "equals": {
+            "key": "c5_focus",
+            "value": "origin"
+          },
+          "text": "Sloane: — Há detalhes no registro de origem que merecem outra análise."
+        },
+        {
+          "equals": {
+            "key": "c5_focus",
+            "value": "vought"
+          },
+          "text": "Sloane: — Os representantes comerciais destacaram o desempenho."
+        },
+        {
+          "equals": {
+            "key": "c5_focus",
+            "value": "potential"
+          },
+          "text": "Sloane: — A classificação ainda não mostra tudo que encontramos."
+        }
+      ],
+      "textAfterDynamic": "Caldwell examina o documento.\n\nCaldwell: — {NOME_COMPLETO}...\n\nEle fecha a pasta.\n\nCaldwell: — Interessante."
+    },
+    "c5_end": {
+      "id": "c5_end",
+      "title": "Fim do Capítulo V",
+      "text": "O semestre continua.",
+      "people": [],
+      "choices": [],
+      "stage": "GODOLKIN",
+      "time": "S8 · Sáb · 23:50",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_child_3_interest": {
+      "id": "c5_duo_child_3_interest",
+      "title": "Um vínculo em desenvolvimento",
+      "text": "A convivência durante o jogo foi registrada como um momento significativo no vínculo com Clara.",
+      "people": [
+        "clara",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_child_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_quiz_3_interest": {
+      "id": "c5_duo_quiz_3_interest",
+      "title": "Um vínculo em desenvolvimento",
+      "text": "O interesse já registrado por Luka ganhou continuidade durante o jogo de perguntas.",
+      "people": [
+        "maya",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_quiz_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_plans_3_interest": {
+      "id": "c5_duo_plans_3_interest",
+      "title": "Um vínculo em desenvolvimento",
+      "text": "A conversa sobre projetos pessoais recebeu um registro de aproximação afetiva com Maya.",
+      "people": [
+        "zoe",
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_plans_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_art_3_interest": {
+      "id": "c5_duo_art_3_interest",
+      "title": "Um vínculo em desenvolvimento",
+      "text": "O trabalho compartilhado na oficina foi registrado como um momento importante no vínculo com Otávio.",
+      "people": [
+        "otavio",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_art_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_travel_3_interest": {
+      "id": "c5_duo_travel_3_interest",
+      "title": "Um vínculo em desenvolvimento",
+      "text": "A atividade compartilhada reconheceu a continuidade do interesse afetivo já estabelecido com Otávio.",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_travel_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_custom_3_interest": {
+      "id": "c5_duo_custom_3_interest",
+      "title": "Um vínculo em desenvolvimento",
+      "text": "A oficina marcou uma nova oportunidade de reconhecer o interesse por Clara.",
+      "people": [
+        "clara",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_custom_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_sport_3_interest": {
+      "id": "c5_duo_sport_3_interest",
+      "title": "Um vínculo em desenvolvimento",
+      "text": "A convivência fora do ranking marcou uma evolução do interesse por Luka.",
+      "people": [
+        "matteo",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_sport_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_clara_2_trusted": {
+      "id": "c5_confide_clara_2_trusted",
+      "title": "Uma lembrança reservada",
+      "text": "Clara: — Quero. Minha mãe fez a gravação e eu vou pedir pra ela mandar sem cortar as partes em que errei.",
+      "people": [
+        "clara"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_clara_3"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_confidePerson": "clara"
+    },
+    "c5_confide_luka_2_trusted": {
+      "id": "c5_confide_luka_2_trusted",
+      "title": "Uma lembrança reservada",
+      "text": "Luka: — Essa sobre a antiga mostra. Eu escrevi quando ainda nem sabia o nome do Nicolas. Vou deixar você ler o resto depois.",
+      "people": [
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_luka_3"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_maya_2_trusted": {
+      "id": "c5_confide_maya_2_trusted",
+      "title": "Uma lembrança reservada",
+      "text": "Maya: — Uma vez. Era pra uma amiga. Ela guardou e me escreveu de volta. Acho que eu devia ter feito isso mais vezes.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_maya_3"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_otavio_2_trusted": {
+      "id": "c5_confide_otavio_2_trusted",
+      "title": "Uma lembrança reservada",
+      "text": "Otávio: — Alívio. Eu podia contar uma história sem precisar demonstrar minha mutação. Gostei disso desde o primeiro trabalho.",
+      "people": [
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_otavio_3"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_confide_matteo_2_trusted": {
+      "id": "c5_confide_matteo_2_trusted",
+      "title": "Uma lembrança reservada",
+      "text": "Matteo: — Quando eu disse que queria cozinhar num evento de bairro. Ele ficou surpreso, mas apareceu. Queria que fosse mais vezes assim.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_matteo_3"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "c5_confidePerson": "matteo"
+    },
+    "c5_confide_zoe_2_trusted": {
+      "id": "c5_confide_zoe_2_trusted",
+      "title": "Uma lembrança reservada",
+      "text": "Zoe: — Uma janela do dormitório que a Bea gostava de fotografar. Quero guardar a imagem até entender o que aconteceu.",
+      "people": [
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_zoe_3"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S8 · Sáb · 22:35",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_mothers": {
+      "id": "c5_mothers",
+      "title": "O álbum de casa",
+      "text": "Otávio encontra sua mãe perto da entrada do auditório. Ela está com uma pasta de cartazes de cinema.\n\nMãe de Otávio: — Você esqueceu de me mandar essa versão. Eu só tinha o cartaz antigo.\n\nOtávio: — Mãe, você imprimiu todos?\n\nMãe de Otávio: — Claro. Até aquele em que você escreveu o título errado.\n\nLuka: — Esse é o meu favorito.\n\nEla ri e entrega a pasta a Otávio.\n\nMãe de Otávio: — Quero conhecer a sala em que você fez o filme. E depois a gente pode comer alguma coisa sem falar de nota.\n\nOtávio: — Nossa, finalmente alguém com uma programação boa.",
+      "people": [
+        "otavio",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_mothers_choice"
+        }
+      ],
+      "stage": "REFEITÓRIO",
+      "time": "S7 · Ter · 12:40",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_mothers_choice": {
+      "id": "c5_mothers_choice",
+      "title": "Uma lembrança engraçada",
+      "text": "A mãe de Otávio mostra um cartaz desenhado à mão, com um título torto e pequenos desenhos de estrelas.\n\nMãe de Otávio: — Ele montava sessões em casa e distribuía ingressos de papel. Um dia cobrou dois biscoitos de cada pessoa.\n\nOtávio: — Eu tinha oito anos! Não era um negócio lucrativo.\n\nLuka: — Eu ainda quero meu biscoito de volta.",
+      "people": [
+        "otavio",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Eu queria ter visto esse cinema.",
+          "speech": "Eu queria ter visto esse cinema.",
+          "to": "c5_mothers_r1",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            }
+          },
+          "social": {
+            "otavio": {
+              "closeness": 1
+            }
+          },
+          "memoryText119": "A mãe de Otávio contou sobre o cinema improvisado da infância.",
+          "memoryPeople119": [
+            "otavio"
+          ]
+        },
+        {
+          "label": "Você guardou mesmo o primeiro cartaz?",
+          "speech": "Você guardou mesmo o primeiro cartaz?",
+          "to": "c5_mothers_r2",
+          "effects": {
+            "bonds": {
+              "otavio": 1
+            }
+          }
+        }
+      ],
+      "stage": "REFEITÓRIO",
+      "time": "S7 · Ter · 12:40",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_mothers_r1": {
+      "id": "c5_mothers_r1",
+      "title": "Uma lembrança engraçada",
+      "text": "Otávio: — Era um lençol pendurado e uma caixa de papelão. A gente chamava de estreia.\n\nMãe de Otávio: — E tinha fila. A Clara reclamava que o lugar dela tinha sido vendido.\n\nLuka: — Porque tinha três cadeiras.",
+      "people": [
+        "otavio",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_otherfamily"
+        }
+      ],
+      "stage": "REFEITÓRIO",
+      "time": "S7 · Ter · 12:40",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_mothers_r2": {
+      "id": "c5_mothers_r2",
+      "title": "Uma lembrança engraçada",
+      "text": "Mãe de Otávio: — Guardei. Ele fazia esses desenhos até nas contas da casa.\n\nOtávio: — Vou digitalizar pra não perder.\n\nLuka: — Coloca nos extras do próximo filme.",
+      "people": [
+        "otavio",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_otherfamily"
+        }
+      ],
+      "stage": "REFEITÓRIO",
+      "time": "S7 · Ter · 12:40",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_otherfamily": {
+      "id": "c5_otherfamily",
+      "title": "Outras visitas",
+      "text": "Maya acompanha uma pessoa de sua família pelo pátio, mostrando a biblioteca. Luka acaba de voltar da quadra com seus visitantes.\n\nMaya: — Essa é a mesa que eu falei. À tarde a luz fica boa pra ler.\n\nLuka: — Minha família queria saber se dá pra visitar a arena. A Hart marcou um horário.\n\nZoe: — A Sienna me ajudou a organizar a exposição. Quero mostrar o que a gente fez antes de todo mundo ir embora.\n\nMaya: — Vou passar lá depois.",
+      "people": [
+        "maya",
+        "luka",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_augusto_table"
+        }
+      ],
+      "stage": "REFEITÓRIO",
+      "time": "S7 · Ter · 12:40",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_matteo_talk_special5": {
+      "id": "c5_matteo_talk_special5",
+      "title": "Uma história que seja sua",
+      "text": "Matteo: — Eu nunca pensei muito no depois. Sempre foi chegar lá.\n\nEle olha o cartaz da mostra.\n\nMatteo: — Talvez eu tenha que pensar nisso.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_maya_clara"
+        }
+      ],
+      "stage": "CORREDOR DO AUDITÓRIO",
+      "time": "S7 · Ter · 16:00",
+      "place": "arcade",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_maya_question_special4": {
+      "id": "c5_maya_question_special4",
+      "title": "O que aconteceu?",
+      "text": "Maya: — Eu sei. Posso falar com ela sem tentar mudar o que ela vai sentir.\n\nEla procura as luvas na bolsa.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_disclose"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Ter · 17:25",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_invest_debate_special4": {
+      "id": "c5_invest_debate_special4",
+      "title": "Duas histórias",
+      "text": "Luka: — Boa. Convocação, último contato, comunicado. São três datas que a gente precisa conferir.\n\nZoe: — Eu consigo confirmar quando falei com ela pela última vez.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_train_intro"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S7 · Sex · 12:30",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_past_special4": {
+      "id": "c5_past_special4",
+      "title": "O convite antigo",
+      "text": "Clara: — Tá. Só não quero contar a mesma história pela décima vez.\n\nMatteo: — Eu vou deixar você terminar.",
+      "people": [
+        "clara",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_couple"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S8 · Ter · 12:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_couple_special4": {
+      "id": "c5_couple_special4",
+      "title": "Planos diferentes",
+      "text": "Zoe: — Quero terminar minha exposição.\n\nMatteo: — Eu quero aceitar minhas oportunidades sem fazer você aceitar junto.\n\nZoe: — Então começa falando isso com ele.",
+      "people": [
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_couple_after"
+        }
+      ],
+      "stage": "CANTINA",
+      "time": "S8 · Ter · 12:30",
+      "place": "food",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_f01_debate_special4": {
+      "id": "c5_f01_debate_special4",
+      "title": "Projeto F-01",
+      "text": "Zoe: — É isso. Mesmo que a gente nunca descubra o que queriam com o programa, ela precisa voltar a falar com a família.\n\nMatteo: — Vou pedir outra resposta por escrito.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_autonomy"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S8 · Sex · 10:25",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_matteo_talk_special6": {
+      "id": "c5_matteo_talk_special6",
+      "title": "Uma história que seja sua",
+      "text": "Matteo: — É. A gente pode querer a mesma coisa por motivos diferentes.\n\nEle dá uma olhada no telefone, mas não abre a mensagem.",
+      "people": [
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_maya_clara"
+        }
+      ],
+      "stage": "CORREDOR DO AUDITÓRIO",
+      "time": "S7 · Ter · 16:00",
+      "place": "arcade",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_otavio_past_special4": {
+      "id": "c5_otavio_past_special4",
+      "title": "O que ele nunca contou",
+      "text": "Otávio: — Eu não sabia que era tão visível. Valeu por ter perguntado como eu tava antes de hoje.\n\nLuka: — E agora deixa a gente ajudar a guardar as caixas.",
+      "people": [
+        "otavio",
+        "luka",
+        "maya",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_gate"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:30",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_food_special4": {
+      "id": "c5_party_food_special4",
+      "title": "Comida e histórias",
+      "text": "Maya: — Boa. Deixa os cartões nessa ponta.\n\nDante: — E guarda um espaço pra comida. É a parte mais importante.",
+      "people": [
+        "dante",
+        "valerie",
+        "zoe",
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_game1"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 20:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_maya_question_special5": {
+      "id": "c5_maya_question_special5",
+      "title": "O que aconteceu?",
+      "text": "Maya: — Eu sei. E é isso que tá me incomodando.\n\nEla olha para o corredor.\n\nMaya: — Eu preciso falar com a Clara.",
+      "people": [
+        "maya"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_disclose"
+        }
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "time": "S7 · Ter · 17:25",
+      "place": "single",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_f01_debate_special5": {
+      "id": "c5_f01_debate_special5",
+      "title": "Projeto F-01",
+      "text": "Clara: — Finalmente alguém falando a minha língua.\n\nLuka: — Vamos preparar perguntas claras. Sem afirmar coisa que ainda não sabemos.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_autonomy"
+        }
+      ],
+      "stage": "BIBLIOTECA",
+      "time": "S8 · Sex · 10:25",
+      "place": "library",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_influente_decision_r1": {
+      "id": "c5_origin_influente_decision_r1",
+      "title": "O nome no crachá",
+      "text": "Familiar: — Entendi. Vou guardar o convite com você. Não vou marcar nada sem perguntar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_influente_gift"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_influente_decision_r2": {
+      "id": "c5_origin_influente_decision_r2",
+      "title": "O nome no crachá",
+      "text": "Familiar: — Não era a intenção. Mas percebo que pareceu isso. Desculpa.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_influente_gift"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_influente_decision_r3": {
+      "id": "c5_origin_influente_decision_r3",
+      "title": "O nome no crachá",
+      "text": "Familiar: — Combinado. Hoje não precisa virar uma reunião de trabalho.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_influente_gift"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_influente_decision": {
+      "id": "c5_origin_influente_decision",
+      "title": "O nome no crachá",
+      "text": "Seu familiar encontra um antigo conhecido perto da saída da mostra. Depois de uma conversa breve, volta com um convite para uma reunião.\n\nFamiliar: — Eu sei que você quer fazer as coisas do seu jeito. Mas recusar ajuda só pra provar alguma coisa também pode fechar portas.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Eu não quero recusar ajuda. Quero poder decidir quando preciso dela.",
+          "speech": "Eu não quero recusar ajuda. Quero poder decidir quando preciso dela.",
+          "to": "c5_origin_influente_decision_r1",
+          "important": true,
+          "effects": {
+            "flags": {
+              "c5_family_dilemma": "autonomia"
+            }
+          }
+        },
+        {
+          "label": "Você está tentando escolher uma carreira por mim?",
+          "speech": "Você está tentando escolher uma carreira por mim?",
+          "to": "c5_origin_influente_decision_r2",
+          "important": true,
+          "effects": {
+            "flags": {
+              "c5_family_dilemma": "discordancia"
+            }
+          }
+        },
+        {
+          "label": "Podemos conversar sobre os contatos depois, sem fazer promessas agora.",
+          "speech": "Podemos conversar sobre os contatos depois, sem fazer promessas agora.",
+          "to": "c5_origin_influente_decision_r3",
+          "important": true,
+          "effects": {
+            "flags": {
+              "c5_family_dilemma": "conversa"
+            }
+          }
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_comum_decision_r1": {
+      "id": "c5_origin_comum_decision_r1",
+      "title": "Uma rotina diferente",
+      "text": "Familiar: — Que bom. Vou continuar contando as fofocas da rua, então.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_comum_gift"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_comum_decision_r2": {
+      "id": "c5_origin_comum_decision_r2",
+      "title": "Uma rotina diferente",
+      "text": "Familiar: — Não precisa explicar tudo. Só quero que saiba que pode procurar a gente quando quiser.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_comum_gift"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_comum_decision_r3": {
+      "id": "c5_origin_comum_decision_r3",
+      "title": "Uma rotina diferente",
+      "text": "Familiar: — Podemos combinar uma ligação no domingo. Sem obrigação de falar de nota.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_comum_gift"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_comum_decision": {
+      "id": "c5_origin_comum_decision",
+      "title": "Uma rotina diferente",
+      "text": "Seu familiar observa o portal acadêmico por alguns instantes.\n\nFamiliar: — Eu fico pensando em como você lida com tanto compromisso. Lá em casa é diferente. Às vezes parece que a gente não sabe mais o que perguntar quando você liga.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Pode perguntar as mesmas coisas de antes. Eu ainda gosto de falar de casa.",
+          "speech": "Pode perguntar as mesmas coisas de antes. Eu ainda gosto de falar de casa.",
+          "to": "c5_origin_comum_decision_r1",
+          "important": true,
+          "effects": {
+            "flags": {
+              "c5_family_dilemma": "autonomia"
+            }
+          }
+        },
+        {
+          "label": "Às vezes eu também não sei explicar o que acontece aqui.",
+          "speech": "Às vezes eu também não sei explicar o que acontece aqui.",
+          "to": "c5_origin_comum_decision_r2",
+          "important": true,
+          "effects": {
+            "flags": {
+              "c5_family_dilemma": "discordancia"
+            }
+          }
+        },
+        {
+          "label": "Quero encontrar um jeito de manter a rotina de casa e a daqui.",
+          "speech": "Quero encontrar um jeito de manter a rotina de casa e a daqui.",
+          "to": "c5_origin_comum_decision_r3",
+          "important": true,
+          "effects": {
+            "flags": {
+              "c5_family_dilemma": "conversa"
+            }
+          }
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_legado_decision_r1": {
+      "id": "c5_origin_legado_decision_r1",
+      "title": "Mais que um sobrenome",
+      "text": "Familiar: — Justo. Vou prestar mais atenção nisso quando falar sobre suas conquistas.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_legado_gift"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_legado_decision_r2": {
+      "id": "c5_origin_legado_decision_r2",
+      "title": "Mais que um sobrenome",
+      "text": "Familiar: — Uma coisa não apaga a outra. Você pode escolher quais histórias quer continuar.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_legado_gift"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_legado_decision_r3": {
+      "id": "c5_origin_legado_decision_r3",
+      "title": "Mais que um sobrenome",
+      "text": "Familiar: — Tá. Me conta qual atividade você mais gostou até agora.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_legado_gift"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_legado_decision": {
+      "id": "c5_origin_legado_decision",
+      "title": "Mais que um sobrenome",
+      "text": "O familiar observa a fotografia de um antigo super exposta no corredor.\n\nFamiliar: — Quando eu tinha a sua idade, todo mundo me comparava a quem veio antes. Achei que podia evitar isso pra você. Mas talvez tenha feito algumas comparações sem perceber.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Eu quero ser reconhecido pelas coisas que faço, não pelas que fizeram antes de mim.",
+          "speech": "Eu quero ser reconhecido pelas coisas que faço, não pelas que fizeram antes de mim.",
+          "to": "c5_origin_legado_decision_r1",
+          "important": true,
+          "effects": {
+            "flags": {
+              "c5_family_dilemma": "autonomia"
+            }
+          }
+        },
+        {
+          "label": "Tem coisas que admiro na nossa família. Também quero ter espaço pra mudar.",
+          "speech": "Tem coisas que admiro na nossa família. Também quero ter espaço pra mudar.",
+          "to": "c5_origin_legado_decision_r2",
+          "important": true,
+          "effects": {
+            "flags": {
+              "c5_family_dilemma": "discordancia"
+            }
+          }
+        },
+        {
+          "label": "Eu gostaria de falar sobre isso sem comparar rankings.",
+          "speech": "Eu gostaria de falar sobre isso sem comparar rankings.",
+          "to": "c5_origin_legado_decision_r3",
+          "important": true,
+          "effects": {
+            "flags": {
+              "c5_family_dilemma": "conversa"
+            }
+          }
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_estrela_decision_r1": {
+      "id": "c5_origin_estrela_decision_r1",
+      "title": "Sem uma câmera por perto",
+      "text": "Familiar: — Entendo. A lembrança é minha também, mas a carreira é sua.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_estrela_gift"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_estrela_decision_r2": {
+      "id": "c5_origin_estrela_decision_r2",
+      "title": "Sem uma câmera por perto",
+      "text": "Familiar: — Então é isso que quero acompanhar. Não precisa ser a mesma história.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_estrela_gift"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_estrela_decision_r3": {
+      "id": "c5_origin_estrela_decision_r3",
+      "title": "Sem uma câmera por perto",
+      "text": "Familiar: — Certo. Não vou fazer promessas por você.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_estrela_gift"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_estrela_decision": {
+      "id": "c5_origin_estrela_decision",
+      "title": "Sem uma câmera por perto",
+      "text": "Uma visitante reconhece você de um antigo trabalho e pede uma fotografia. Seu familiar espera que a conversa termine antes de comentar.\n\nFamiliar: — Ainda me surpreende quando alguém lembra de você daquela época. Confesso que às vezes sinto falta daquilo.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Eu não quero voltar a ter a mesma vida só porque as pessoas lembram de mim.",
+          "speech": "Eu não quero voltar a ter a mesma vida só porque as pessoas lembram de mim.",
+          "to": "c5_origin_estrela_decision_r1",
+          "important": true,
+          "effects": {
+            "flags": {
+              "c5_family_dilemma": "autonomia"
+            }
+          }
+        },
+        {
+          "label": "Eu gosto de alguns trabalhos antigos, mas quero experimentar coisas novas.",
+          "speech": "Eu gosto de alguns trabalhos antigos, mas quero experimentar coisas novas.",
+          "to": "c5_origin_estrela_decision_r2",
+          "important": true,
+          "effects": {
+            "flags": {
+              "c5_family_dilemma": "discordancia"
+            }
+          }
+        },
+        {
+          "label": "Se um dia eu quiser voltar, quero que seja uma decisão minha.",
+          "speech": "Se um dia eu quiser voltar, quero que seja uma decisão minha.",
+          "to": "c5_origin_estrela_decision_r3",
+          "important": true,
+          "effects": {
+            "flags": {
+              "c5_family_dilemma": "conversa"
+            }
+          }
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_anti_decision_r1": {
+      "id": "c5_origin_anti_decision_r1",
+      "title": "Uma discordância familiar",
+      "text": "Familiar: — Eu sei. Não quero que nossa preocupação vire outra forma de pressão.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_anti_gift"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_anti_decision_r2": {
+      "id": "c5_origin_anti_decision_r2",
+      "title": "Uma discordância familiar",
+      "text": "Familiar: — Você tem razão. Me conta o que aconteceu na gala quando tiver tempo.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_anti_gift"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_anti_decision_r3": {
+      "id": "c5_origin_anti_decision_r3",
+      "title": "Uma discordância familiar",
+      "text": "Familiar: — Vamos conversar sobre elas com calma. Não precisa resolver tudo hoje.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_anti_gift"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_anti_decision": {
+      "id": "c5_origin_anti_decision",
+      "title": "Uma discordância familiar",
+      "text": "Seu familiar aponta o banner dos patrocinadores e baixa a voz.\n\nFamiliar: — Eu fico preocupado quando vejo o nome da Vought em tudo. Tenho medo de que você comece a achar normal coisas que antes questionava.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Eu posso tomar minhas decisões sem concordar com tudo que a Vought faz.",
+          "speech": "Eu posso tomar minhas decisões sem concordar com tudo que a Vought faz.",
+          "to": "c5_origin_anti_decision_r1",
+          "important": true,
+          "effects": {
+            "flags": {
+              "c5_family_dilemma": "autonomia"
+            }
+          }
+        },
+        {
+          "label": "Eu preciso que você escute minha experiência antes de julgar minhas escolhas.",
+          "speech": "Eu preciso que você escute minha experiência antes de julgar minhas escolhas.",
+          "to": "c5_origin_anti_decision_r2",
+          "important": true,
+          "effects": {
+            "flags": {
+              "c5_family_dilemma": "discordancia"
+            }
+          }
+        },
+        {
+          "label": "Também tenho dúvidas sobre o que a universidade faz.",
+          "speech": "Também tenho dúvidas sobre o que a universidade faz.",
+          "to": "c5_origin_anti_decision_r3",
+          "important": true,
+          "effects": {
+            "flags": {
+              "c5_family_dilemma": "conversa"
+            }
+          }
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_confidencial_decision_r1": {
+      "id": "c5_origin_confidencial_decision_r1",
+      "title": "Uma parte da história",
+      "text": "Responsável: — Posso fazer isso. Vamos marcar um dia sem a correria da visita.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_confidencial_gift"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_confidencial_decision_r2": {
+      "id": "c5_origin_confidencial_decision_r2",
+      "title": "Uma parte da história",
+      "text": "Responsável: — Entendo. Não vou tratar suas perguntas como se fossem inconvenientes.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_confidencial_gift"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_confidencial_decision_r3": {
+      "id": "c5_origin_confidencial_decision_r3",
+      "title": "Uma parte da história",
+      "text": "Responsável: — Tudo bem. Vou guardar o envelope com você.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_origin_confidencial_gift"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_origin_confidencial_decision": {
+      "id": "c5_origin_confidencial_decision",
+      "title": "Uma parte da história",
+      "text": "A pessoa responsável por você observa o envelope antigo e passa o polegar pelo canto do papel.\n\nResponsável: — Eu queria conseguir responder tudo o que você pergunta. Há registros daquela época que nunca vi. Posso te contar o que lembro, mas algumas coisas ainda estão em aberto.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Quero que você me conte o que sabe, mesmo que seja pouco.",
+          "speech": "Quero que você me conte o que sabe, mesmo que seja pouco.",
+          "to": "c5_origin_confidencial_decision_r1",
+          "important": true,
+          "effects": {
+            "flags": {
+              "c5_family_dilemma": "autonomia"
+            }
+          }
+        },
+        {
+          "label": "Eu fico frustrado quando encontro uma informação que ninguém consegue explicar.",
+          "speech": "Eu fico frustrado quando encontro uma informação que ninguém consegue explicar.",
+          "to": "c5_origin_confidencial_decision_r2",
+          "important": true,
+          "effects": {
+            "flags": {
+              "c5_family_dilemma": "discordancia"
+            }
+          }
+        },
+        {
+          "label": "Por hoje quero aproveitar sua visita. A gente conversa sobre isso outra hora.",
+          "speech": "Por hoje quero aproveitar sua visita. A gente conversa sobre isso outra hora.",
+          "to": "c5_origin_confidencial_decision_r3",
+          "important": true,
+          "effects": {
+            "flags": {
+              "c5_family_dilemma": "conversa"
+            }
+          }
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S7 · Ter · 10:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_games_r1": {
+      "id": "c5_party_games_r1",
+      "title": "Uma rodada sem prêmio",
+      "text": "Marcus: — Beleza. Se eu desenhar um quadrado, não vale dizer que é qualquer coisa.\n\nEnzo: — Essa é exatamente a estratégia que você usa.",
+      "people": [
+        "enzo",
+        "marcus"
+      ],
+      "choices": [
+        {
+          "label": "Voltar à festa",
+          "to": "c5_party_hub"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_games_r2": {
+      "id": "c5_party_games_r2",
+      "title": "Uma rodada sem prêmio",
+      "text": "Enzo: — Tá. Vou desenhar o cinema do campus.\n\nMarcus: — Parece uma caixa de cereal.\n\nEnzo: — É uma interpretação válida.",
+      "people": [
+        "enzo",
+        "marcus"
+      ],
+      "choices": [
+        {
+          "label": "Voltar à festa",
+          "to": "c5_party_hub"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_games": {
+      "id": "c5_party_games",
+      "title": "Uma rodada sem prêmio",
+      "text": "Enzo distribui cartões e Marcus tenta entender o desenho no verso.\n\nEnzo: — É um jogo de desenhar uma palavra sem falar.\n\nMarcus: — Se for pra desenhar, eu já perdi.",
+      "people": [
+        "enzo",
+        "marcus"
+      ],
+      "choices": [
+        {
+          "label": "Vamos começar com uma palavra fácil.",
+          "speech": "Vamos começar com uma palavra fácil.",
+          "to": "c5_party_games_r1",
+          "effects": {
+            "bonds": {
+              "enzo": 1
+            }
+          },
+          "memoryText119": "Durante a festa, você participou de uma rodada sem prêmio.",
+          "memoryPeople119": [
+            "enzo"
+          ]
+        },
+        {
+          "label": "Quero ver vocês dois jogando primeiro.",
+          "speech": "Quero ver vocês dois jogando primeiro.",
+          "to": "c5_party_games_r2",
+          "effects": {
+            "bonds": {
+              "marcus": 1
+            }
+          },
+          "memoryText119": "Durante a festa, você participou de uma rodada sem prêmio.",
+          "memoryPeople119": [
+            "marcus"
+          ]
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_music_r1": {
+      "id": "c5_party_music_r1",
+      "title": "O lado B da festa",
+      "text": "Kieran: — Uma faixa instrumental de uma banda independente.\n\nMila: — Boa. Depois escolho uma que dá pra cantar.",
+      "people": [
+        "kieran",
+        "mila"
+      ],
+      "choices": [
+        {
+          "label": "Voltar à festa",
+          "to": "c5_party_hub"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_music_r2": {
+      "id": "c5_party_music_r2",
+      "title": "O lado B da festa",
+      "text": "Mila: — É. A gente não tá montando uma prova de gosto musical.\n\nKieran: — Então eu aceito a sugestão.",
+      "people": [
+        "kieran",
+        "mila"
+      ],
+      "choices": [
+        {
+          "label": "Voltar à festa",
+          "to": "c5_party_hub"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_music": {
+      "id": "c5_party_music",
+      "title": "O lado B da festa",
+      "text": "Kieran mostra a Mila uma lista de músicas que levou para o jardim.\n\nKieran: — Eu tentei montar uma seleção que não parecesse trilha de publicidade.\n\nMila: — Então começa com alguma coisa que ninguém conhece.",
+      "people": [
+        "kieran",
+        "mila"
+      ],
+      "choices": [
+        {
+          "label": "Qual faixa vocês escolheriam?",
+          "speech": "Qual faixa vocês escolheriam?",
+          "to": "c5_party_music_r1",
+          "effects": {
+            "bonds": {
+              "kieran": 1
+            }
+          },
+          "memoryText119": "Durante a festa, você participou de o lado b da festa.",
+          "memoryPeople119": [
+            "kieran"
+          ]
+        },
+        {
+          "label": "Podem misturar os dois estilos.",
+          "speech": "Podem misturar os dois estilos.",
+          "to": "c5_party_music_r2",
+          "effects": {
+            "bonds": {
+              "mila": 1
+            }
+          },
+          "memoryText119": "Durante a festa, você participou de o lado b da festa.",
+          "memoryPeople119": [
+            "mila"
+          ]
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_table_r1": {
+      "id": "c5_party_table_r1",
+      "title": "A mesa de histórias",
+      "text": "Brenda: — Bolo de laranja. É a receita que mais funciona.\n\nSienna: — E eu faria uma mesa com cores de papelão e tecido, sem decoração cara.",
+      "people": [
+        "sienna",
+        "brenda"
+      ],
+      "choices": [
+        {
+          "label": "Voltar à festa",
+          "to": "c5_party_hub"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_table_r2": {
+      "id": "c5_party_table_r2",
+      "title": "A mesa de histórias",
+      "text": "Sienna: — Valeu. A luz veio das próprias lanternas do jardim.\n\nBrenda: — E sobrou biscoito. O verdadeiro sucesso.",
+      "people": [
+        "sienna",
+        "brenda"
+      ],
+      "choices": [
+        {
+          "label": "Voltar à festa",
+          "to": "c5_party_hub"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_table": {
+      "id": "c5_party_table",
+      "title": "A mesa de histórias",
+      "text": "Sienna rearranja os guardanapos enquanto Brenda confere os biscoitos.\n\nBrenda: — A primeira leva ficou feia, mas boa.\n\nSienna: — Então não precisa esconder. Eu prefiro fotos de comida que parecem comida.",
+      "people": [
+        "sienna",
+        "brenda"
+      ],
+      "choices": [
+        {
+          "label": "Qual receita vocês fariam numa próxima festa?",
+          "speech": "Qual receita vocês fariam numa próxima festa?",
+          "to": "c5_party_table_r1",
+          "effects": {
+            "bonds": {
+              "sienna": 1
+            }
+          },
+          "memoryText119": "Durante a festa, você participou de a mesa de histórias.",
+          "memoryPeople119": [
+            "sienna"
+          ]
+        },
+        {
+          "label": "Gostei de como ficou a mesa.",
+          "speech": "Gostei de como ficou a mesa.",
+          "to": "c5_party_table_r2",
+          "effects": {
+            "bonds": {
+              "brenda": 1
+            }
+          },
+          "memoryText119": "Durante a festa, você participou de a mesa de histórias.",
+          "memoryPeople119": [
+            "brenda"
+          ]
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_quiz_3_interest_maya": {
+      "id": "c5_duo_quiz_3_interest_maya",
+      "title": "Registro do vínculo",
+      "text": "A atividade de perguntas foi registrada como um momento de continuidade do interesse afetivo por Maya.",
+      "people": [
+        "maya",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_quiz_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_travel_3_interest_maya": {
+      "id": "c5_duo_travel_3_interest_maya",
+      "title": "Registro do vínculo",
+      "text": "A conversa sobre viagens e planos pessoais marcou a continuidade do interesse por Maya.",
+      "people": [
+        "maya",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_travel_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_duo_old_3_interest_clara": {
+      "id": "c5_duo_old_3_interest_clara",
+      "title": "Registro do vínculo",
+      "text": "A escuta da história de Clara foi registrada como uma aproximação afetiva, sem presumir reciprocidade.",
+      "people": [
+        "clara",
+        "matteo"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_duo_old_end"
+        }
+      ],
+      "stage": "CLUBE ESTUDANTIL",
+      "time": "S7 · Qua/Qui · 14:00",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_zoe_interest_otavio": {
+      "id": "c5_party_zoe_interest_otavio",
+      "title": "Registro do vínculo",
+      "text": "O trabalho compartilhado com Otávio durante a confraternização foi registrado como um novo momento do vínculo.",
+      "people": [
+        "zoe",
+        "otavio"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_party_zoe_end"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_maya_interest_luka": {
+      "id": "c5_party_maya_interest_luka",
+      "title": "Registro do vínculo",
+      "text": "A convivência durante a confraternização foi registrada como continuidade do interesse por Luka.",
+      "people": [
+        "maya",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_party_maya_end"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
+    },
+    "c5_party_maya_interest_maya": {
+      "id": "c5_party_maya_interest_maya",
+      "title": "Registro do vínculo",
+      "text": "A atividade de perguntas durante a festa marcou a continuidade do interesse por Maya.",
+      "people": [
+        "maya",
+        "luka"
+      ],
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_party_maya_end"
+        }
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 21:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás"
     }
   },
   "peerEvents119": {
@@ -66539,6 +84599,306 @@ window.GV_STORY = {
           1
         ]
       ]
+    ],
+    "c5_augusto_table": [
+      "Matteo apoiou o plano de Augusto sem ouvir Zoe.",
+      [
+        [
+          "matteo",
+          "zoe",
+          -6
+        ]
+      ]
+    ],
+    "c5_talent": [
+      "Matteo defendeu o comentário de Augusto sobre os projetos dos amigos.",
+      [
+        [
+          "otavio",
+          "matteo",
+          -5
+        ],
+        [
+          "clara",
+          "matteo",
+          -4
+        ],
+        [
+          "luka",
+          "matteo",
+          -2
+        ]
+      ]
+    ],
+    "c5_confront_luka": [
+      "Discordaram sobre o uso da mutação de Maya sem autorização.",
+      [
+        [
+          "luka",
+          "maya",
+          -5
+        ]
+      ]
+    ],
+    "c5_confront_otavio": [
+      "Discordaram sobre o uso da mutação de Maya sem autorização.",
+      [
+        [
+          "otavio",
+          "maya",
+          -4
+        ]
+      ]
+    ],
+    "c5_confront_clara": [
+      "Discordaram sobre o uso da mutação de Maya sem autorização.",
+      [
+        [
+          "clara",
+          "maya",
+          -8
+        ]
+      ]
+    ],
+    "c5_duo_child_end": [
+      "Concluíram juntos: De volta à infância.",
+      [
+        [
+          "clara",
+          "otavio",
+          2
+        ]
+      ]
+    ],
+    "c5_duo_quiz_end": [
+      "Concluíram juntos: Uma teoria absurda.",
+      [
+        [
+          "maya",
+          "luka",
+          2
+        ]
+      ]
+    ],
+    "c5_duo_art_end": [
+      "Concluíram juntos: O outro lado da imagem.",
+      [
+        [
+          "otavio",
+          "zoe",
+          3
+        ]
+      ]
+    ],
+    "c5_duo_custom_end": [
+      "Concluíram juntos: Gostos inesperados.",
+      [
+        [
+          "clara",
+          "zoe",
+          2
+        ]
+      ]
+    ],
+    "c5_duo_sport_end": [
+      "Concluíram juntos: Sem classificação.",
+      [
+        [
+          "matteo",
+          "luka",
+          2
+        ]
+      ]
+    ],
+    "c5_duo_travel_end": [
+      "Concluíram juntos: Uma tarde sem pressa.",
+      [
+        [
+          "maya",
+          "otavio",
+          2
+        ]
+      ]
+    ],
+    "c5_duo_old_end": [
+      "Concluíram juntos: Você ainda lembra?.",
+      [
+        [
+          "clara",
+          "matteo",
+          1
+        ]
+      ]
+    ],
+    "c5_duo_plans_end": [
+      "Concluíram juntos: Planos que são nossos.",
+      [
+        [
+          "zoe",
+          "maya",
+          2
+        ]
+      ]
+    ],
+    "c5_apology": [
+      "Otávio ouviu o pedido de desculpas, mas ainda precisava de espaço.",
+      [
+        [
+          "matteo",
+          "otavio",
+          1
+        ]
+      ]
+    ],
+    "c5_bea_report": [
+      "Matteo ouviu a família de Beatriz e reconheceu a preocupação de Zoe.",
+      [
+        [
+          "matteo",
+          "zoe",
+          2
+        ]
+      ]
+    ],
+    "c5_past": [
+      "Matteo explicou a pressão de Augusto na antiga apresentação.",
+      [
+        [
+          "clara",
+          "matteo",
+          2
+        ]
+      ]
+    ],
+    "c5_couple": [
+      "Zoe e Matteo discutiram sobre o peso das opiniões de Augusto.",
+      [
+        [
+          "zoe",
+          "matteo",
+          -4
+        ]
+      ]
+    ],
+    "c5_couple_after": [
+      "Matteo reconheceu o direito de Zoe escolher o próprio projeto.",
+      [
+        [
+          "zoe",
+          "matteo",
+          3
+        ]
+      ]
+    ],
+    "c5_sloane": [
+      "Clara e Maya divergiram sobre as novas responsabilidades no acompanhamento.",
+      [
+        [
+          "clara",
+          "maya",
+          -3
+        ]
+      ]
+    ],
+    "c5_party_dante_end": [
+      "Compartilharam uma atividade durante a confraternização.",
+      [
+        [
+          "dante",
+          "valerie",
+          2
+        ]
+      ]
+    ],
+    "c5_party_zoe_end": [
+      "Compartilharam uma atividade durante a confraternização.",
+      [
+        [
+          "zoe",
+          "otavio",
+          2
+        ]
+      ]
+    ],
+    "c5_party_maya_end": [
+      "Compartilharam uma atividade durante a confraternização.",
+      [
+        [
+          "maya",
+          "luka",
+          2
+        ]
+      ]
+    ],
+    "c5_otavio_past": [
+      "Otávio compartilhou parte de sua história e Luka ouviu.",
+      [
+        [
+          "luka",
+          "otavio",
+          3
+        ]
+      ]
+    ],
+    "c5_party_games_r1": [
+      "Compartilharam uma atividade na festa.",
+      [
+        [
+          "enzo",
+          "marcus",
+          1
+        ]
+      ]
+    ],
+    "c5_party_games_r2": [
+      "Compartilharam uma atividade na festa.",
+      [
+        [
+          "enzo",
+          "marcus",
+          1
+        ]
+      ]
+    ],
+    "c5_party_music_r1": [
+      "Compartilharam uma atividade na festa.",
+      [
+        [
+          "kieran",
+          "mila",
+          1
+        ]
+      ]
+    ],
+    "c5_party_music_r2": [
+      "Compartilharam uma atividade na festa.",
+      [
+        [
+          "kieran",
+          "mila",
+          1
+        ]
+      ]
+    ],
+    "c5_party_table_r1": [
+      "Compartilharam uma atividade na festa.",
+      [
+        [
+          "sienna",
+          "brenda",
+          1
+        ]
+      ]
+    ],
+    "c5_party_table_r2": [
+      "Compartilharam uma atividade na festa.",
+      [
+        [
+          "sienna",
+          "brenda",
+          1
+        ]
+      ]
     ]
   },
   "archive119": {
@@ -66565,6 +84925,30 @@ window.GV_STORY = {
         "desc": "Culinária e expectativas pessoais",
         "end": [
           "c3_act_matteo_close"
+        ]
+      },
+      {
+        "scene": "c5_duo_sport",
+        "title": "Sem classificação",
+        "desc": "Atividade em dupla",
+        "end": [
+          "c5_duo_sport_end"
+        ]
+      },
+      {
+        "scene": "c5_duo_old",
+        "title": "Você ainda lembra?",
+        "desc": "Atividade em dupla",
+        "end": [
+          "c5_duo_old_end"
+        ]
+      },
+      {
+        "scene": "c5_confide_matteo",
+        "title": "O que ele espera",
+        "desc": "Conversa sobre o passado e o futuro",
+        "end": [
+          "c5_confide_matteo_end"
         ]
       }
     ],
@@ -66599,6 +84983,38 @@ window.GV_STORY = {
         "desc": "Leitura e discussão de um conto",
         "end": [
           "c4_act_maya_end"
+        ]
+      },
+      {
+        "scene": "c5_duo_quiz",
+        "title": "Uma teoria absurda",
+        "desc": "Atividade em dupla",
+        "end": [
+          "c5_duo_quiz_end"
+        ]
+      },
+      {
+        "scene": "c5_duo_travel",
+        "title": "Uma tarde sem pressa",
+        "desc": "Atividade em dupla",
+        "end": [
+          "c5_duo_travel_end"
+        ]
+      },
+      {
+        "scene": "c5_duo_plans",
+        "title": "Planos que são nossos",
+        "desc": "Atividade em dupla",
+        "end": [
+          "c5_duo_plans_end"
+        ]
+      },
+      {
+        "scene": "c5_confide_maya",
+        "title": "Cartas guardadas",
+        "desc": "Conversa sobre o passado e o futuro",
+        "end": [
+          "c5_confide_maya_end"
         ]
       }
     ],
@@ -66641,6 +85057,38 @@ window.GV_STORY = {
         "desc": "Capas de discos e fotografias",
         "end": [
           "c4_clara_covers_end"
+        ]
+      },
+      {
+        "scene": "c5_duo_child",
+        "title": "De volta à infância",
+        "desc": "Atividade em dupla",
+        "end": [
+          "c5_duo_child_end"
+        ]
+      },
+      {
+        "scene": "c5_duo_custom",
+        "title": "Gostos inesperados",
+        "desc": "Atividade em dupla",
+        "end": [
+          "c5_duo_custom_end"
+        ]
+      },
+      {
+        "scene": "c5_duo_old",
+        "title": "Você ainda lembra?",
+        "desc": "Atividade em dupla",
+        "end": [
+          "c5_duo_old_end"
+        ]
+      },
+      {
+        "scene": "c5_confide_clara",
+        "title": "A cadeira vazia",
+        "desc": "Conversa sobre o passado e o futuro",
+        "end": [
+          "c5_confide_clara_end"
         ]
       }
     ],
@@ -66688,6 +85136,38 @@ window.GV_STORY = {
         "title": "Outro tipo de oportunidade",
         "desc": "Convite para oficina de roteiro",
         "end": []
+      },
+      {
+        "scene": "c5_duo_child",
+        "title": "De volta à infância",
+        "desc": "Atividade em dupla",
+        "end": [
+          "c5_duo_child_end"
+        ]
+      },
+      {
+        "scene": "c5_duo_art",
+        "title": "O outro lado da imagem",
+        "desc": "Atividade em dupla",
+        "end": [
+          "c5_duo_art_end"
+        ]
+      },
+      {
+        "scene": "c5_duo_travel",
+        "title": "Uma tarde sem pressa",
+        "desc": "Atividade em dupla",
+        "end": [
+          "c5_duo_travel_end"
+        ]
+      },
+      {
+        "scene": "c5_confide_otavio",
+        "title": "Depois de contar",
+        "desc": "Conversa sobre o passado e o futuro",
+        "end": [
+          "c5_confide_otavio_end"
+        ]
       }
     ],
     "zoe": [
@@ -66730,6 +85210,38 @@ window.GV_STORY = {
         "end": [
           "c4_zoe_room_talk_support",
           "c4_zoe_room_talk_wait"
+        ]
+      },
+      {
+        "scene": "c5_duo_art",
+        "title": "O outro lado da imagem",
+        "desc": "Atividade em dupla",
+        "end": [
+          "c5_duo_art_end"
+        ]
+      },
+      {
+        "scene": "c5_duo_custom",
+        "title": "Gostos inesperados",
+        "desc": "Atividade em dupla",
+        "end": [
+          "c5_duo_custom_end"
+        ]
+      },
+      {
+        "scene": "c5_duo_plans",
+        "title": "Planos que são nossos",
+        "desc": "Atividade em dupla",
+        "end": [
+          "c5_duo_plans_end"
+        ]
+      },
+      {
+        "scene": "c5_confide_zoe",
+        "title": "Um lugar vazio",
+        "desc": "Conversa sobre o passado e o futuro",
+        "end": [
+          "c5_confide_zoe_end"
         ]
       }
     ],
@@ -66778,6 +85290,30 @@ window.GV_STORY = {
         "desc": "Vôlei recreativo",
         "end": [
           "c4_sports_end"
+        ]
+      },
+      {
+        "scene": "c5_duo_quiz",
+        "title": "Uma teoria absurda",
+        "desc": "Atividade em dupla",
+        "end": [
+          "c5_duo_quiz_end"
+        ]
+      },
+      {
+        "scene": "c5_duo_sport",
+        "title": "Sem classificação",
+        "desc": "Atividade em dupla",
+        "end": [
+          "c5_duo_sport_end"
+        ]
+      },
+      {
+        "scene": "c5_confide_luka",
+        "title": "Mais que um placar",
+        "desc": "Conversa sobre o passado e o futuro",
+        "end": [
+          "c5_confide_luka_end"
         ]
       }
     ],
@@ -66953,6 +85489,34 @@ window.GV_STORY = {
       [
         "c3_maya_clara",
         "Clara questionou a influência de Caldwell nas decisões de Maya."
+      ],
+      [
+        "c5_duo_child_end",
+        "Clara e Otávio guardam histórias das brincadeiras que faziam no bairro com Luka."
+      ],
+      [
+        "c5_duo_custom_end",
+        "Clara e Zoe trabalharam juntas em uma jaqueta, mesmo com as divergências anteriores."
+      ],
+      [
+        "c5_duo_old_end",
+        "Clara e Matteo relembraram a apresentação juvenil, sem considerar o rompimento resolvido."
+      ],
+      [
+        "c5_past",
+        "Matteo admitiu que abandonou a apresentação por pressão do pai e escondeu sua decisão."
+      ],
+      [
+        "c5_confide_clara_end",
+        "Clara compartilhou lembranças e planos pessoais durante a confraternização."
+      ],
+      [
+        "c5_confide_clara_2_trusted",
+        "Quero. Minha mãe fez a gravação e eu vou pedir pra ela mandar sem cortar as partes em que errei."
+      ],
+      [
+        "c5_clara_mother",
+        "Clara preparou uma música para os pais; apenas sua mãe compareceu."
       ]
     ],
     "luka": [
@@ -66967,6 +85531,26 @@ window.GV_STORY = {
       [
         "c4_otavio_offer",
         "Luka ajudou a organizar a programação da oficina de roteiro."
+      ],
+      [
+        "c5_duo_quiz_end",
+        "Maya e Luka gostam de jogos de curiosidades e têm maneiras diferentes de lidar com a competição."
+      ],
+      [
+        "c5_duo_sport_end",
+        "Luka e Matteo conseguiram jogar sem transformar a atividade em uma disputa de ranking."
+      ],
+      [
+        "c5_confide_luka_end",
+        "Luka compartilhou lembranças e planos pessoais durante a confraternização."
+      ],
+      [
+        "c5_confide_luka_2_trusted",
+        "Essa sobre a antiga mostra. Eu escrevi quando ainda nem sabia o nome do Nicolas. Vou deixar você ler o resto depois."
+      ],
+      [
+        "c5_invest_debate",
+        "Luka comparou os registros de Nicolas e Beatriz com o grupo."
       ]
     ],
     "maya": [
@@ -66977,6 +85561,34 @@ window.GV_STORY = {
       [
         "c3_zoe_maya",
         "Maya ofereceu apoio à autonomia criativa de Zoe."
+      ],
+      [
+        "c5_duo_quiz_end",
+        "Maya e Luka gostam de jogos de curiosidades e têm maneiras diferentes de lidar com a competição."
+      ],
+      [
+        "c5_duo_travel_end",
+        "Maya e Otávio compartilharam lembranças de viagens e planos fora do campus."
+      ],
+      [
+        "c5_duo_plans_end",
+        "Maya e Zoe conversaram sobre projetos pessoais e independência criativa."
+      ],
+      [
+        "c5_confide_maya_end",
+        "Maya compartilhou lembranças e planos pessoais durante a confraternização."
+      ],
+      [
+        "c5_confide_maya_2_trusted",
+        "Uma vez. Era pra uma amiga. Ela guardou e me escreveu de volta. Acho que eu devia ter feito isso mais vezes."
+      ],
+      [
+        "c5_maya_clara",
+        "Maya tentou aliviar o sofrimento de Clara utilizando a mutação sem autorização."
+      ],
+      [
+        "c5_sloane",
+        "Maya recebeu um novo convite para discutir aplicações de sua mutação."
       ]
     ],
     "otavio": [
@@ -66991,6 +85603,38 @@ window.GV_STORY = {
       [
         "c4_otavio_offer",
         "Otávio recebeu um convite para uma oficina de roteiro."
+      ],
+      [
+        "c5_duo_child_end",
+        "Clara e Otávio guardam histórias das brincadeiras que faziam no bairro com Luka."
+      ],
+      [
+        "c5_duo_art_end",
+        "Zoe e Otávio descobriram interesses compartilhados na direção de arte."
+      ],
+      [
+        "c5_duo_travel_end",
+        "Maya e Otávio compartilharam lembranças de viagens e planos fora do campus."
+      ],
+      [
+        "c5_otavio_past",
+        "Otávio contou que um acidente do passado afetou sua confiança e o fez assumir responsabilidades demais."
+      ],
+      [
+        "c5_confide_otavio_end",
+        "Otávio compartilhou lembranças e planos pessoais durante a confraternização."
+      ],
+      [
+        "c5_confide_otavio_2_trusted",
+        "Alívio. Eu podia contar uma história sem precisar demonstrar minha mutação. Gostei disso desde o primeiro trabalho."
+      ],
+      [
+        "c5_talent",
+        "Otávio contestou a opinião de Augusto sobre projetos criativos."
+      ],
+      [
+        "c5_mothers_choice",
+        "A mãe de Otávio guardou os cartazes de seus primeiros filmes e do cinema improvisado da infância."
       ]
     ],
     "matteo": [
@@ -67001,6 +85645,34 @@ window.GV_STORY = {
       [
         "c4_past",
         "Matteo contou que Augusto havia ligado no dia da antiga apresentação."
+      ],
+      [
+        "c5_duo_sport_end",
+        "Luka e Matteo conseguiram jogar sem transformar a atividade em uma disputa de ranking."
+      ],
+      [
+        "c5_duo_old_end",
+        "Clara e Matteo relembraram a apresentação juvenil, sem considerar o rompimento resolvido."
+      ],
+      [
+        "c5_past",
+        "Matteo ainda guarda o convite da apresentação que havia combinado com Clara."
+      ],
+      [
+        "c5_confide_matteo_end",
+        "Matteo compartilhou lembranças e planos pessoais durante a confraternização."
+      ],
+      [
+        "c5_confide_matteo_2_trusted",
+        "Quando eu disse que queria cozinhar num evento de bairro. Ele ficou surpreso, mas apareceu. Queria que fosse mais vezes assim."
+      ],
+      [
+        "c5_augusto",
+        "Augusto Valença, pai de Matteo e super veterano Inferno, visitou Godolkin."
+      ],
+      [
+        "c5_matteo_talk",
+        "Matteo reconheceu que as expectativas de Augusto influenciam suas decisões."
       ]
     ],
     "zoe": [
@@ -67015,6 +85687,34 @@ window.GV_STORY = {
       [
         "c4_zoe_offer",
         "Zoe defendeu a autoria e o controle criativo do projeto."
+      ],
+      [
+        "c5_duo_art_end",
+        "Zoe e Otávio descobriram interesses compartilhados na direção de arte."
+      ],
+      [
+        "c5_duo_custom_end",
+        "Clara e Zoe trabalharam juntas em uma jaqueta, mesmo com as divergências anteriores."
+      ],
+      [
+        "c5_duo_plans_end",
+        "Maya e Zoe conversaram sobre projetos pessoais e independência criativa."
+      ],
+      [
+        "c5_confide_zoe_end",
+        "Zoe compartilhou lembranças e planos pessoais durante a confraternização."
+      ],
+      [
+        "c5_confide_zoe_2_trusted",
+        "Uma janela do dormitório que a Bea gostava de fotografar. Quero guardar a imagem até entender o que aconteceu."
+      ],
+      [
+        "c5_bea_report",
+        "A família de Beatriz não recebeu informações sobre seu destino."
+      ],
+      [
+        "c5_family_follow",
+        "Zoe confirmou que a família de Beatriz não sabe onde ela está."
       ]
     ],
     "beatriz": [

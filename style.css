@@ -1487,3 +1487,6 @@ p { line-height: 1.6; }
 
 /* V1.1.9: inline expandable chains, social history */
 .chain-list119{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin-top:14px}.chain-accordion119{min-width:0}.chain-accordion119 summary{cursor:pointer;position:relative;list-style:none;padding-right:44px}.chain-accordion119 summary::-webkit-details-marker{display:none}.chain-accordion119 summary:after{content:'+';position:absolute;right:16px;top:16px;color:var(--yellow);font-size:23px}.chain-accordion119[open] summary:after{content:'−'}.chain-accordion119 .butterfly-detail{margin:0;border-top:0;overflow-wrap:anywhere}.peer-event119{display:flex;gap:12px;justify-content:space-between;border-top:1px solid #3c3c40;padding:8px 0;font-size:.88rem}.peer-event119 .positive,.cp-metrics .positive{color:#54da88}.peer-event119 .negative,.cp-metrics .negative{color:#f87171}.cp-metrics>div>small{display:block;margin-top:6px;font-size:11px}
+
+/* V1.2.0 — Álbum */
+.album120-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}.album120-card{min-width:0}.album120-card h2{font-size:1.05rem;margin:8px 0}.album120-icon{background:#28221a;color:#e9ba24;border:1px solid #796632;display:grid;place-items:center;min-height:70px;font-size:2rem}.album120-card p{overflow-wrap:anywhere}
