@@ -255,3 +255,6 @@ Triagem das 1.791 cenas e revisão direcionada de 209 cenas. Ver REVISAO_NARRATI
 - Novos eventos de afinidade entre NPCs, descobertas, memórias, escolhas especiais e 12 conquistas (37 disponíveis). O álbum apresenta cartões descritivos com ícones; não contém fotografias novas.
 - Vínculos afetivos permanecem opcionais e consensuais. Os marcos de até +5 Romance são apresentados como resultados narrativos não imersivos, com alternativas de amizade.
 - Checkpoints, retrospectivas e migração do save anterior preservados. Consulte VALIDACAO_120.md para o escopo dos testes e limitações.
+
+## V1.2.1 — De volta para casa
+Cadastro opcional de nomes fictícios dos pais no início do Capítulo V (também aparece ao retomar uma visita familiar em andamento sem cadastro). Na origem confidencial, há campo para o responsável pela visita. Campos vazios usam o parentesco. Os nomes são salvos no perfil e preservados ao restaurar capítulos. As seis visitas familiares foram revistas, com reencontros, diálogos distintos e menos linguagem de relatório. Nenhuma escolha, pontuação, destino ou ID foi removido ou modificado. Os diálogos já registrados no histórico não são reescritos.

@@ -140,3 +140,8 @@ Separar linguagem de interface da fala dos personagens. Uma hipótese deve ser d
 - Vínculos afetivos: registrar reciprocidade, preservar amizade, recusa e autonomia; usar desfechos não imersivos. Não transformar pontuação em consentimento automático.
 - Encerrar a festa com compromissos concretos e pós-créditos com o nome escolhido pelo jogador. Preservar os resultados históricos dos capítulos anteriores.
 - Validação por grafo, simulações do motor e revisão direcionada não substitui leitura manual integral nem teste no Safari/Render.
+
+## V1.2.1 — Reencontros familiares
+- Nomes fictícios de mãe, pai e, quando a origem exigir, responsável: personalização no início do Capítulo V; usar os nomes nos cabeçalhos de fala e preservar no save e na restauração. Não exigir informação pessoal real.
+- Uma visita familiar começa pelo reencontro e pela convivência: saudade, perguntas espontâneas, humor e gestos familiares. Ranking, contratos e divergências surgem depois, quando houver contexto, e não como leitura de uma ficha.
+- Diferenciar as seis origens inclusive nas respostas, passeios e despedidas; preservar a visita do responsável na origem confidencial.
