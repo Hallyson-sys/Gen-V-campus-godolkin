@@ -117,3 +117,15 @@ Discordâncias entre NPCs devem possuir motivos reconhecíveis, falas individuai
 
 ### V1.1.7 — Definição de vínculos
 Contextualizar a decisão com uma conversa de amizade, separar interesse de reciprocidade e preservar caminhos de amizade e adiamento. Apresentar mudanças afetivas como desfechos narrativos não imersivos, sem trocar pontos ou consentimento por recompensas automáticas.
+
+
+## V1.1.8 — Voz narrativa
+Separar linguagem de interface da fala dos personagens. Uma hipótese deve ser discutida com perguntas e observações concretas, não com rótulos de classificação. Nas conversas, mostrar as respostas em vez de resumir o que foi dito. Encerrar capítulos com ações e consequências observáveis. Revisar exercícios opcionais e obrigatórios separadamente; manter a fala do jogador distinta do rótulo histórico. A triagem automática não substitui a leitura de percursos completos.
+
+
+## V1.1.9 — Vínculos e memória
+- Afinidades entre NPCs: acontecimentos visitados no prólogo e capítulos I–IV produzem deltas de afinidade nas duas direções; preservar alterações direcionais anteriores. Calcular uma vez por cena visitada, sem acumular por abrir fichas; reiniciar capítulo restaura as visitas anteriores.
+- Confiança, respeito, rivalidade e proximidade variam conforme escolhas contextualizadas. Registrar deltas no histórico e exibir a última alteração registrada; não reatribuir pontos do jogador retroativamente. Afinidade e Romance mantêm o balanceamento anterior.
+- Memórias descrevem acontecimentos vividos, não rótulos de botões. Recuperar registros antigos por identificador e rótulo histórico; não inferir reciprocidade, segredos ou cenas não vividas. Descobertas mostram atividades visitadas e fatos conhecidos, sem prometer desbloqueios não implementados.
+- Menu abre sem renderizar novamente a tela atual; cadeias expansíveis no próprio cartão. Status da ficha acompanha compromisso confirmado.
+- Revisar o contexto das primeiras escolhas de interesse sem acelerar o vínculo; manter consequências, alternativas de amizade e autonomia.

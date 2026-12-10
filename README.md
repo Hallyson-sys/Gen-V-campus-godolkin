@@ -233,3 +233,15 @@ Discussão de Zoe e Clara durante o vídeo da gala, com Matteo e Luka defendendo
 - Duas cenas novas; dezessete cenas existentes revisadas. Mantém os IDs, os efeitos e o retorno à gala. Sem cenas imersivas de intimidade.
 
 Validação direcionada: 45 percursos simulados, abrangendo 16 combinações da lista de interesses, seis estados por personagem, quatro saves já confirmados e a saída sem seleção. 1.791 cenas; 17 revisadas, duas novas. Não houve teste no Safari/Render.
+
+
+## V1.1.8 — Revisão narrativa
+Triagem das 1.791 cenas e revisão direcionada de 209 cenas. Ver REVISAO_NARRATIVA_118.md. Todos os destinos, condições, rótulos e efeitos foram preservados. Validação estrutural; falta jogatina manual integral.
+
+
+## V1.1.9 — Vínculos e memória
+- Afinidades entre NPCs: acontecimentos visitados no prólogo e capítulos I–IV produzem deltas de afinidade nas duas direções; preservar alterações direcionais anteriores. Calcular uma vez por cena visitada, sem acumular por abrir fichas; reiniciar capítulo restaura as visitas anteriores.
+- Confiança, respeito, rivalidade e proximidade variam conforme escolhas contextualizadas. Registrar deltas no histórico e exibir a última alteração registrada; não reatribuir pontos do jogador retroativamente. Afinidade e Romance mantêm o balanceamento anterior.
+- Memórias descrevem acontecimentos vividos, não rótulos de botões. Recuperar registros antigos por identificador e rótulo histórico; não inferir reciprocidade, segredos ou cenas não vividas. Descobertas mostram atividades visitadas e fatos conhecidos, sem prometer desbloqueios não implementados.
+- Menu abre sem renderizar novamente a tela atual; cadeias expansíveis no próprio cartão. Status da ficha acompanha compromisso confirmado.
+- Revisar o contexto das primeiras escolhas de interesse sem acelerar o vínculo; manter consequências, alternativas de amizade e autonomia.
