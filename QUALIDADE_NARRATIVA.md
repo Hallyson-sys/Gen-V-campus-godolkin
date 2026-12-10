@@ -160,3 +160,6 @@ Separar linguagem de interface da fala dos personagens. Uma hipótese deve ser d
 
 ## V1.2.6 — Continuidade recíproca das visitas
 - Retomar as notícias compartilhadas por telefone também pelos familiares dos NPCs. Dar espaço para resposta do personagem jogável e humor específico do interlocutor. Não inventar parentesco de visitantes ainda não identificado. Preservar o vínculo e a alternativa de amizade.
+
+### V1.2.7 — Falas em vez de relato indireto
+Quando o personagem jogável responde, explica ou relata um acontecimento relevante, escrever a fala real em uma linha `VOCÊ: — ...` (bloco azul), ou utilizar a fala da escolha quando ela efetivamente responde à pergunta. Não substituir com “você relata”, “você explica” ou “você concorda”. Se o jogador tiver escolhido apenas uma ação, a cena seguinte deve mostrar o diálogo correspondente. Responder perguntas relevantes antes de mudar de assunto, sem inventar decisões opcionais.

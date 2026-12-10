@@ -278,3 +278,6 @@ A apresentação familiar possui um breve desdobramento social com o personagem 
 ## V1.2.6 — Notícias de casa
 As visitas dos familiares de Clara, Luka, Maya e Otávio retomam as ligações da universidade em quatro conversas sociais exclusivas para o vínculo confirmado no Capítulo IV. Duas respostas por personagem, sem alteração de pontos ou de estado do vínculo. Os visitantes de Maya e Luka continuam sem parentesco específico estabelecido.
 Validação V1.2.6: 108 percursos direcionados (seis origens, dois pontos de entrada, quatro vínculos, ausência de compromisso, amizade e estado ambíguo), incluindo as duas respostas. Sintaxe e integridade do pacote verificadas; Safari/Render ainda não testados.
+
+### V1.2.7 — A voz do jogador
+Revisão direcionada de 30 cenas do Capítulo V. Os três caminhos de relato sobre Maya têm falas explícitas do jogador; visitas e almoço familiares recebem respostas contextualizadas. IDs, escolhas e efeitos preservados.

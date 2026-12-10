@@ -1,7 +1,7 @@
 window.GV_STORY = {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "1.2.6",
+    "version": "1.2.7",
     "chapter": "Prólogo + Capítulos I, II, III, IV e V",
     "start": "origem_roteador",
     "chapterId": "prologo",
@@ -67710,7 +67710,7 @@ window.GV_STORY = {
     "c5_origin_influente": {
       "id": "c5_origin_influente",
       "title": "Família influente",
-      "text": "Sua mãe abre os braços assim que reconhece você na recepção. Seu pai chega logo atrás, carregando uma pasta e duas garrafas de água.\n\n{MAE}: — Finalmente! Vem cá, tava morrendo de saudade. Como é que você tá?\n\nDepois do abraço, ela pergunta se você já tomou café. Seu pai coloca as garrafas sobre o balcão.\n\n{PAI}: — Trouxe uns cartões de gente que conheço. Mas depois a gente vê isso. Me conta, quer fazer esses contatos por conta própria ou prefere que eu te apresente?",
+      "text": "Sua mãe abre os braços assim que reconhece você na recepção. Seu pai chega logo atrás, carregando uma pasta e duas garrafas de água.\n\n{MAE}: — Finalmente! Vem cá, tava morrendo de saudade. Como é que você tá?\n\nDepois do abraço, ela aponta para a cafeteria.\n\n{MAE}: — Já tomou café?\n\nVOCÊ: — Tô bem, mãe. Que bom que vocês vieram. A gente pode comer alguma coisa daqui a pouco.\n\nSeu pai coloca as garrafas sobre o balcão.\n\n{PAI}: — Trouxe uns cartões de gente que conheço. Mas depois a gente vê isso. Me conta, quer fazer esses contatos por conta própria ou prefere que eu te apresente?",
       "people": [],
       "choices": [
         {
@@ -67771,7 +67771,7 @@ window.GV_STORY = {
     "c5_origin_influente_arena": {
       "id": "c5_origin_influente_arena",
       "title": "A sala de avaliação",
-      "text": "Na galeria da arena, sua mãe acompanha uma demonstração de luzes. Seu pai pergunta como Hart organiza as avaliações.\n\n{MAE}: — Nossa, então é aqui que vocês passam as tardes?\n\n{PAI}: — Parece bem mais puxado do que eu imaginava. Quero ouvir sobre o seu treino depois.",
+      "text": "Na galeria da arena, sua mãe acompanha uma demonstração de luzes.\n\n{MAE}: — Nossa, então é aqui que vocês passam as tardes?\n\nVOCÊ: — É um dos lugares onde a gente treina. Tem aula em outras salas também.\n\n{PAI}: — E como a professora sabe se vocês tão melhorando?\n\nVOCÊ: — A Hart acompanha os exercícios e mostra o que ainda precisa melhorar.\n\n{MAE}: — Ah, que bom. Não é só aquela lista de classificação, então.",
       "people": [],
       "choices": [
         {
@@ -67830,7 +67830,7 @@ window.GV_STORY = {
     "c5_origin_influente_garden": {
       "id": "c5_origin_influente_garden",
       "title": "Um banco à sombra",
-      "text": "Vocês se sentam perto de uma árvore. Sua mãe tira um pacote de biscoitos da bolsa.\n\n{MAE}: — Trouxe pra você. Lembra quando esquecia de levar lanche?\n\n{PAI}: — Dessa vez eu conferi a bolsa antes de sair.\n\nOs dois riem e perguntam como é dividir a rotina com os colegas.",
+      "text": "Vocês se sentam perto de uma árvore. Sua mãe tira um pacote de biscoitos da bolsa.\n\n{MAE}: — Trouxe pra você. Lembra quando esquecia de levar lanche?\n\n{PAI}: — Dessa vez eu conferi a bolsa antes de sair.\n\nOs dois riem.\n\n{MAE}: — E como tá sendo conviver com o pessoal daqui?\n\nVOCÊ: — Tem gente bem diferente de mim, mas já conheci pessoas legais.\n\n{PAI}: — É assim mesmo. Aos poucos você vai encontrando sua turma.",
       "people": [],
       "choices": [
         {
@@ -67909,7 +67909,7 @@ window.GV_STORY = {
     "c5_origin_comum": {
       "id": "c5_origin_comum",
       "title": "Família comum",
-      "text": "Sua mãe acena de longe e atravessa a recepção para abraçar você. Seu pai vem atrás dela, olhando admirado para o tamanho do prédio.\n\n{MAE}: — Que saudade! Como você tá? Tá comendo direitinho?\n\n{PAI}: — Deixa a pessoa respirar, mulher. Olha só esse lugar!\n\nSua mãe ajeita a alça da bolsa e sorri.\n\n{MAE}: — E aí, já se acostumou a morar longe ou ainda sente falta de casa?",
+      "text": "Sua mãe acena de longe e atravessa a recepção para abraçar você. Seu pai vem atrás dela, olhando admirado para o tamanho do prédio.\n\n{MAE}: — Que saudade! Como você tá? Tá comendo direitinho?\n\nVOCÊ: — Tô bem, mãe! Que saudade.\n\n{PAI}: — Deixa a pessoa respirar, mulher. Olha só esse lugar!\n\nSua mãe ajeita a alça da bolsa e sorri.\n\n{MAE}: — E aí, já se acostumou a morar longe ou ainda sente falta de casa?",
       "people": [],
       "choices": [
         {
@@ -67970,7 +67970,7 @@ window.GV_STORY = {
     "c5_origin_comum_arena": {
       "id": "c5_origin_comum_arena",
       "title": "A sala de avaliação",
-      "text": "Sua mãe para diante das arquibancadas e aponta para as projeções.\n\n{MAE}: — É desse tamanho mesmo que aparece nas fotos?\n\n{PAI}: — Pera, deixa eu tirar uma foto pra mostrar lá em casa.\n\nEle guarda o telefone quando a turma termina a demonstração e pergunta como é sua professora.",
+      "text": "Sua mãe para diante das arquibancadas e aponta para as projeções.\n\n{MAE}: — É desse tamanho mesmo que aparece nas fotos?\n\n{PAI}: — Pera, deixa eu tirar uma foto pra mostrar lá em casa.\n\nEle guarda o telefone quando a turma termina a demonstração.\n\n{PAI}: — E como é a professora de vocês?\n\nVOCÊ: — A Hart é exigente, mas explica o que a gente precisa melhorar.\n\n{MAE}: — Isso é bom. Eu prefiro professor que explica a professor que só dá nota.",
       "people": [],
       "choices": [
         {
@@ -68029,7 +68029,7 @@ window.GV_STORY = {
     "c5_origin_comum_garden": {
       "id": "c5_origin_comum_garden",
       "title": "Um banco à sombra",
-      "text": "Seu pai encontra um banco vazio e bate de leve no assento ao lado. Sua mãe tira da bolsa um lanche feito em casa.\n\n{MAE}: — Trouxe porque lembrei de você de manhã.\n\n{PAI}: — E porque ela não confia na comida da faculdade.\n\nEla dá uma risada e pergunta se você já fez algum amigo.",
+      "text": "Seu pai encontra um banco vazio e bate de leve no assento ao lado. Sua mãe tira da bolsa um lanche feito em casa.\n\n{MAE}: — Trouxe porque lembrei de você de manhã.\n\n{PAI}: — E porque ela não confia na comida da faculdade.\n\nEla dá uma risada.\n\n{MAE}: — E os amigos? Já fez algum por aqui?\n\nVOCÊ: — Já conheci bastante gente. Tem sempre alguém passando pelo pátio ou pelo refeitório.\n\n{MAE}: — Que bom! Quero conhecer esse pessoal depois.",
       "people": [],
       "choices": [
         {
@@ -68108,7 +68108,7 @@ window.GV_STORY = {
     "c5_origin_legado": {
       "id": "c5_origin_legado",
       "title": "Legado de super-heróis",
-      "text": "Seu pai chega usando uma jaqueta antiga de equipe. Antes que ele consiga dizer alguma coisa, sua mãe abraça você.\n\n{MAE}: — Ai, que saudade! Como foram essas primeiras semanas?\n\nUm estudante reconhece o emblema da jaqueta e seu pai acena discretamente.\n\n{PAI}: — Hoje eu vim visitar você, não dar entrevista. Mas me diz: tá gostando de estudar aqui? Tá conseguindo fazer as coisas do seu jeito?",
+      "text": "Seu pai chega usando uma jaqueta antiga de equipe. Antes que ele consiga dizer alguma coisa, sua mãe abraça você.\n\n{MAE}: — Ai, que saudade! Como foram essas primeiras semanas?\n\nVOCÊ: — Passaram voando, acredita? Tinha tanta coisa acontecendo que nem vi as semanas passarem.\n\nUm estudante reconhece o emblema da jaqueta e seu pai acena discretamente.\n\n{PAI}: — Hoje eu vim visitar você, não dar entrevista. Mas me diz: tá gostando de estudar aqui? Tá conseguindo fazer as coisas do seu jeito?",
       "people": [],
       "choices": [
         {
@@ -68169,7 +68169,7 @@ window.GV_STORY = {
     "c5_origin_legado_arena": {
       "id": "c5_origin_legado_arena",
       "title": "A sala de avaliação",
-      "text": "Seu pai reconhece a organização das arquibancadas, mas espera você explicar a aula de Hart.\n\n{PAI}: — No meu tempo era bem diferente. Vocês têm mais espaço pra experimentar.\n\n{MAE}: — E a professora é legal com vocês? Quero saber dessa parte também.",
+      "text": "Seu pai reconhece a organização das arquibancadas e observa a turma no centro da arena.\n\n{PAI}: — No meu tempo era bem diferente. Vocês têm mais espaço pra experimentar.\n\n{MAE}: — E a professora é legal com vocês? Quero saber dessa parte também.\n\nVOCÊ: — Ela cobra bastante da gente, mas acompanha os exercícios de perto.\n\n{PAI}: — Bom saber. Não dá pra aprender tudo sozinho.",
       "people": [],
       "choices": [
         {
@@ -68228,7 +68228,7 @@ window.GV_STORY = {
     "c5_origin_legado_garden": {
       "id": "c5_origin_legado_garden",
       "title": "Um banco à sombra",
-      "text": "No jardim, seu pai deixa a jaqueta dobrada ao lado do banco.\n\n{PAI}: — Sabe o que mais me surpreende? Ver você aqui por conta própria.\n\n{MAE}: — E ver que você tem vida fora daquelas avaliações. Conta um pouco do que faz quando não tem aula.",
+      "text": "No jardim, seu pai deixa a jaqueta dobrada ao lado do banco.\n\n{PAI}: — Sabe o que mais me surpreende? Ver você aqui por conta própria.\n\n{MAE}: — E ver que você tem vida fora daquelas avaliações. Conta um pouco do que faz quando não tem aula.\n\nVOCÊ: — Tem clubes, atividades e uns lugares tranquilos pra descansar. Dá pra fazer bastante coisa além das aulas.\n\n{PAI}: — Aproveita. Não precisa transformar cada tarde numa avaliação.",
       "people": [],
       "choices": [
         {
@@ -68307,7 +68307,7 @@ window.GV_STORY = {
     "c5_origin_estrela": {
       "id": "c5_origin_estrela",
       "title": "Ex-estrela juvenil",
-      "text": "Sua mãe aperta você num abraço na entrada. Seu pai chega logo depois com uma sacola de fotografias antigas.\n\n{MAE}: — Que saudade! Você parece tão à vontade por aqui. Como tá sendo?\n\n{PAI}: — Achei umas fotos daquela época das gravações. A gente mal tinha tempo de almoçar!\n\nEle mostra uma foto do camarim. Sua mãe olha por cima do ombro dele.\n\n{MAE}: — E agora, tá gostando de poder escolher o que faz? Sente falta daquela correria?",
+      "text": "Sua mãe aperta você num abraço na entrada. Seu pai chega logo depois com uma sacola de fotografias antigas.\n\n{MAE}: — Que saudade! Você parece tão à vontade por aqui. Como tá sendo?\n\nVOCÊ: — Tô me acostumando aos poucos. É bem diferente de antes.\n\n{PAI}: — Achei umas fotos daquela época das gravações. A gente mal tinha tempo de almoçar!\n\nEle mostra uma foto do camarim. Sua mãe olha por cima do ombro dele.\n\n{MAE}: — E agora, tá gostando de poder escolher o que faz? Sente falta daquela correria?",
       "people": [],
       "choices": [
         {
@@ -68368,7 +68368,7 @@ window.GV_STORY = {
     "c5_origin_estrela_arena": {
       "id": "c5_origin_estrela_arena",
       "title": "A sala de avaliação",
-      "text": "Uma projeção colorida termina no centro da arena. Seu pai aponta para as luzes e ri.\n\n{PAI}: — Nossa, se fosse no estúdio, ia levar metade do dia pra montar isso.\n\n{MAE}: — Mas aqui você tá aprendendo, né? Como são as aulas?",
+      "text": "Uma projeção colorida termina no centro da arena. Seu pai aponta para as luzes e ri.\n\n{PAI}: — Nossa, se fosse no estúdio, ia levar metade do dia pra montar isso.\n\n{MAE}: — Mas aqui você tá aprendendo, né? Como são as aulas?\n\nVOCÊ: — A Hart passa exercícios diferentes dependendo da mutação. Não é só fazer bonito na frente de uma câmera.\n\n{MAE}: — Que diferença, hein? Ainda bem que tem alguém ensinando de verdade.",
       "people": [],
       "choices": [
         {
@@ -68427,7 +68427,7 @@ window.GV_STORY = {
     "c5_origin_estrela_garden": {
       "id": "c5_origin_estrela_garden",
       "title": "Um banco à sombra",
-      "text": "Vocês encontram um banco longe do movimento. Sua mãe tira uma foto antiga da sacola e mostra um detalhe engraçado do cenário.\n\n{MAE}: — Olha esse sapato enorme que colocaram em você!\n\n{PAI}: — E lembra que ele vivia escapando?\n\nA lembrança arranca risadas antes de a conversa voltar aos planos atuais.",
+      "text": "Vocês encontram um banco longe do movimento. Sua mãe tira uma foto antiga da sacola e mostra um detalhe engraçado do cenário.\n\n{MAE}: — Olha esse sapato enorme que colocaram em você!\n\n{PAI}: — E lembra que ele vivia escapando?\n\nVOCÊ: — Nossa, eu tinha esquecido desse sapato!\n\nSua mãe vira a foto para o lado certo.\n\n{MAE}: — Eu guardava tudo. Até as fotos que saíam tremidas.\n\n{PAI}: — Pelo menos agora ninguém vai escolher seu sapato antes de você sair de casa.",
       "people": [],
       "choices": [
         {
@@ -68506,7 +68506,7 @@ window.GV_STORY = {
     "c5_origin_anti": {
       "id": "c5_origin_anti",
       "title": "Família anti-Vought",
-      "text": "Sua mãe reconhece você antes mesmo de passar pela mesa da recepção e abre os braços. Seu pai vem logo atrás, com uma sacola de coisas de casa.\n\n{MAE}: — Que saudade, meu amor! Vem cá. Como estão as coisas? Tá dormindo bem?\n\nEla abraça você. Seu pai sorri e entrega a sacola.\n\n{PAI}: — Trouxemos umas coisas que você gosta. Tua mãe quase encheu a mala inteira.\n\n{MAE}: — Ah, para! É a primeira vez que venho aqui. Quero saber de tudo.\n\nSeu pai olha de relance para o telão, onde passa uma propaganda da Vought.\n\n{PAI}: — Vi umas imagens daquela festa na televisão. Parecia que tava tudo maravilhoso aqui. É assim mesmo?",
+      "text": "Sua mãe reconhece você antes mesmo de passar pela mesa da recepção e abre os braços. Seu pai vem logo atrás, com uma sacola de coisas de casa.\n\n{MAE}: — Que saudade, meu amor! Vem cá. Como estão as coisas? Tá dormindo bem?\n\nEla abraça você.\n\nVOCÊ: — Tô bem, mãe. Ainda tô me acostumando com a rotina, mas tava com saudade de vocês.\n\nSeu pai sorri e entrega a sacola.\n\n{PAI}: — Trouxemos umas coisas que você gosta. Tua mãe quase encheu a mala inteira.\n\n{MAE}: — Ah, para! É a primeira vez que venho aqui. Quero saber de tudo.\n\nSeu pai olha de relance para o telão, onde passa uma propaganda da Vought.\n\n{PAI}: — Vi umas imagens daquela festa na televisão. Parecia que tava tudo maravilhoso aqui. É assim mesmo?",
       "people": [],
       "choices": [
         {
@@ -68567,7 +68567,7 @@ window.GV_STORY = {
     "c5_origin_anti_arena": {
       "id": "c5_origin_anti_arena",
       "title": "A sala de avaliação",
-      "text": "Da galeria pública, vocês assistem ao fim de uma aula. Sua mãe observa os estudantes recolhendo seus materiais.\n\n{MAE}: — É aqui que você aprende a controlar sua mutação? Que diferente!\n\n{PAI}: — Eu gosto de ver que tem uma professora acompanhando. Como é a Hart com vocês?\n\nOs dois escutam enquanto você explica a rotina das aulas.",
+      "text": "Da galeria pública, vocês assistem ao fim de uma aula. Sua mãe observa os estudantes recolhendo seus materiais.\n\n{MAE}: — É aqui que você aprende a controlar sua mutação? Que diferente!\n\n{PAI}: — Eu gosto de ver que tem uma professora acompanhando. Como é a Hart com vocês?\n\nVOCÊ: — Ela é exigente, mas explica os exercícios e acompanha o que a gente faz. Não é só competir pelo ranking.\n\n{PAI}: — Ah, menos mal. Gosto de saber que você tem espaço pra aprender.\n\n{MAE}: — Depois quero conhecer as outras salas também.",
       "people": [],
       "choices": [
         {
@@ -68626,7 +68626,7 @@ window.GV_STORY = {
     "c5_origin_anti_garden": {
       "id": "c5_origin_anti_garden",
       "title": "Um banco à sombra",
-      "text": "Sua mãe abre a sacola e oferece um biscoito enquanto vocês se acomodam num banco do jardim.\n\n{MAE}: — Esse aqui é o que você sempre pegava escondido antes do almoço.\n\n{PAI}: — Escondido nada. A gente ouvia a embalagem lá da sala.\n\nVocês riem. A conversa segue para os dias em casa e para as coisas que mudaram desde a matrícula.",
+      "text": "Sua mãe abre a sacola e oferece um biscoito enquanto vocês se acomodam num banco do jardim.\n\n{MAE}: — Esse aqui é o que você sempre pegava escondido antes do almoço.\n\n{PAI}: — Escondido nada. A gente ouvia a embalagem lá da sala.\n\nVOCÊ: — Ah, então vocês sabiam? Eu achava que tava disfarçando muito bem.\n\n{MAE}: — Sabia de tudo!\n\n{PAI}: — E agora ninguém disputa o último biscoito lá em casa. Tá até estranho.\n\nVocês riem enquanto dividem o lanche.",
       "people": [],
       "choices": [
         {
@@ -68643,7 +68643,7 @@ window.GV_STORY = {
     "c5_origin_anti_gift": {
       "id": "c5_origin_anti_gift",
       "title": "Uma lembrança de casa",
-      "text": "Antes do almoço, sua mãe procura um marcador de livro na bolsa.\n\n{MAE}: — Achei esse lá em casa. Você vivia deixando dentro dos livros da sala.\n\n{PAI}: — Eu quase coloquei de volta na estante. Ainda bem que ela lembrou.\n\nVocê guarda o marcador junto dos materiais. Sua mãe pergunta se vocês já podem ir almoçar.",
+      "text": "Antes do almoço, sua mãe procura um marcador de livro na bolsa.\n\n{MAE}: — Achei esse lá em casa. Você vivia deixando dentro dos livros da sala.\n\n{PAI}: — Eu quase coloquei de volta na estante. Ainda bem que ela lembrou.\n\nVOCÊ: — Nossa, eu achei que tinha perdido esse marcador. Valeu por trazer!\n\nVocê guarda a lembrança junto dos materiais.\n\n{MAE}: — Agora vamos almoçar?\n\nVOCÊ: — Vamos. Eu mostro o caminho.",
       "people": [],
       "choices": [
         {
@@ -68705,7 +68705,7 @@ window.GV_STORY = {
     "c5_origin_confidencial": {
       "id": "c5_origin_confidencial",
       "title": "Passado confidencial",
-      "text": "Na recepção, a pessoa que cuidou de você abre os braços e sorri ao reconhecer seu rosto. Depois do abraço, vocês se afastam da fila.\n\n{RESPONSAVEL}: — Que bom te ver! Eu trouxe umas coisas de casa. Antes de tudo: como você tá? Conseguiu fazer amigos?\n\nAo procurar um pacote na bolsa, surge um envelope antigo.\n\n{RESPONSAVEL}: — Achei aquela foto que você me perguntou. Se quiser, a gente pode olhar depois. Hoje eu queria mesmo conhecer o lugar onde você tá vivendo.",
+      "text": "Na recepção, a pessoa que cuidou de você abre os braços e sorri ao reconhecer seu rosto. Depois do abraço, vocês se afastam da fila.\n\n{RESPONSAVEL}: — Que bom te ver! Eu trouxe umas coisas de casa. Antes de tudo: como você tá? Conseguiu fazer amigos?\n\nVOCÊ: — Tô bem. Conheci bastante gente aqui, e ainda tô me acostumando com o campus.\n\nAo procurar um pacote na bolsa, surge um envelope antigo.\n\n{RESPONSAVEL}: — Achei aquela foto que você me perguntou. Se quiser, a gente pode olhar depois. Hoje eu queria mesmo conhecer o lugar onde você tá vivendo.",
       "people": [],
       "choices": [
         {
@@ -68766,7 +68766,7 @@ window.GV_STORY = {
     "c5_origin_confidencial_arena": {
       "id": "c5_origin_confidencial_arena",
       "title": "A sala de avaliação",
-      "text": "Na galeria pública, a pessoa que veio visitar você acompanha em silêncio o fim de uma demonstração.\n\n{RESPONSAVEL}: — Você lembra como era difícil entender essas coisas quando era criança? É bom ver que tem gente ensinando agora. Como são as aulas?",
+      "text": "Na galeria pública, a pessoa que veio visitar você acompanha em silêncio o fim de uma demonstração.\n\n{RESPONSAVEL}: — Você lembra como era difícil entender essas coisas quando era criança? É bom ver que tem gente ensinando agora. Como são as aulas?\n\nVOCÊ: — Tem exercícios pra gente entender melhor a própria mutação. A Hart acompanha de perto.\n\n{RESPONSAVEL}: — Fico contente de ouvir isso. Era difícil encontrar quem soubesse responder às nossas perguntas.",
       "people": [],
       "choices": [
         {
@@ -68825,7 +68825,7 @@ window.GV_STORY = {
     "c5_origin_confidencial_garden": {
       "id": "c5_origin_confidencial_garden",
       "title": "Um banco à sombra",
-      "text": "Vocês se acomodam num banco. A pessoa que veio visitar você tira um lanche da bolsa e deixa o envelope de lado.\n\n{RESPONSAVEL}: — Hoje eu quero ouvir as novidades daqui também. Você tem conseguido se divertir no meio dessa correria?",
+      "text": "Vocês se acomodam num banco. A pessoa que veio visitar você tira um lanche da bolsa e deixa o envelope de lado.\n\n{RESPONSAVEL}: — Hoje eu quero ouvir as novidades daqui também. Você tem conseguido se divertir no meio dessa correria?\n\nVOCÊ: — Tenho tentado. Tem bastante coisa pra fazer fora das aulas, e é bom conhecer gente nova.\n\n{RESPONSAVEL}: — Que bom. Eu queria que você tivesse espaço pra aproveitar tudo isso.",
       "people": [],
       "choices": [
         {
@@ -69084,27 +69084,27 @@ window.GV_STORY = {
       "dynamic": [
         {
           "origin": "influente",
-          "text": "{MAE}: — Aqueles são seus amigos? Me conta quem é quem.\n\n{PAI}: — E quem foi que te mostrou o campus quando chegou?\n\nVocês conversam sobre a rotina e os colegas enquanto terminam de almoçar."
+          "text": "{MAE}: — Aqueles ali são os estudantes que você comentou por telefone?\n\nVOCÊ: — Alguns deles, sim. A gente se encontra bastante nos intervalos.\n\n{PAI}: — Bom, então depois você me apresenta o pessoal com calma.\n\n{MAE}: — Depois do almoço. Agora deixa a comida esfriar não."
         },
         {
           "origin": "comum",
-          "text": "{MAE}: — Aqueles são seus amigos? Me conta quem é quem.\n\n{PAI}: — E quem foi que te mostrou o campus quando chegou?\n\nVocês conversam sobre a rotina e os colegas enquanto terminam de almoçar."
+          "text": "{MAE}: — Tem sempre esse movimento todo na hora do almoço?\n\nVOCÊ: — Quase sempre. Tem dia que a gente mal acha lugar.\n\n{PAI}: — Parece a fila do mercado no sábado.\n\n{MAE}: — Ah, para! Pelo menos hoje a gente conseguiu uma mesa."
         },
         {
           "origin": "legado",
-          "text": "{MAE}: — Aqueles são seus amigos? Me conta quem é quem.\n\n{PAI}: — E quem foi que te mostrou o campus quando chegou?\n\nVocês conversam sobre a rotina e os colegas enquanto terminam de almoçar."
+          "text": "{PAI}: — Vocês falam de ranking até na hora de comer?\n\nVOCÊ: — Depende do dia. Também tem muita conversa que não tem nada a ver com aula.\n\n{MAE}: — Ainda bem. Ninguém merece passar o almoço inteiro falando de trabalho."
         },
         {
           "origin": "estrela",
-          "text": "{MAE}: — Aqueles são seus amigos? Me conta quem é quem.\n\n{PAI}: — E quem foi que te mostrou o campus quando chegou?\n\nVocês conversam sobre a rotina e os colegas enquanto terminam de almoçar."
+          "text": "{MAE}: — Gostei daqui. É bom poder almoçar sem ficar correndo pra outro lugar.\n\nVOCÊ: — Pois é. A gente tem um intervalo antes das próximas atividades.\n\n{PAI}: — Nossa, então vou aproveitar e pedir sobremesa."
         },
         {
           "origin": "anti",
-          "text": "{MAE}: — Aqueles são seus amigos? Me conta quem é quem.\n\n{PAI}: — E quem foi que te mostrou o campus quando chegou?\n\nVocês conversam sobre a rotina e os colegas enquanto terminam de almoçar."
+          "text": "{PAI}: — Pelo menos aqui a gente consegue conversar sem aquele telão na frente.\n\nVOCÊ: — É, no refeitório tem bastante gente falando de outras coisas também.\n\n{MAE}: — Inclusive eu. Quero saber se o almoço daqui é tão bom quanto parece.\n\nEla prova a comida e volta a sorrir."
         },
         {
           "origin": "confidencial",
-          "text": "{RESPONSAVEL}: — Aqueles são seus amigos? Me conta quem é quem.\n\nVocês conversam sobre a rotina do campus enquanto terminam de almoçar."
+          "text": "{RESPONSAVEL}: — E você costuma almoçar aqui?\n\nVOCÊ: — Sim. É um dos lugares onde o pessoal se encontra entre as aulas.\n\n{RESPONSAVEL}: — Gostei de conhecer um pouco da sua rotina. Agora, me ajuda a escolher a sobremesa?"
         }
       ]
     },
@@ -69663,7 +69663,7 @@ window.GV_STORY = {
     "c5_tell_luka": {
       "id": "c5_tell_luka",
       "title": "O que você viu",
-      "text": "Luka ouve sem interromper.\n\nLuka: — Você tem certeza de que viu ela sem a luva?\n\nVocê relata apenas o que viu.\n\nLuka: — Tá. Vou perguntar pra Maya. Não vou espalhar isso pelo campus.",
+      "text": "Você encontra Luka perto de um banco do pátio. Ele guarda o celular quando vê sua expressão.\n\nLuka: — Que foi? Aconteceu alguma coisa?\n\nVOCÊ: — É sobre a Clara. Eu vi a Maya tentando acalmar ela. Depois disso, a Clara mudou de humor de uma hora pra outra.\n\nLuka: — Você tem certeza de que viu ela sem a luva?\n\nVOCÊ: — Tenho. Vi a mão da Maya sem a luva e a Clara ficou tranquila logo depois. A Maya me disse que só queria ajudar.\n\nLuka franze a testa.\n\nLuka: — Putz... Tá. Vou perguntar pra Maya. Não vou espalhar isso pelo campus.",
       "people": [
         "luka"
       ],
@@ -69724,7 +69724,7 @@ window.GV_STORY = {
     "c5_tell_otavio": {
       "id": "c5_tell_otavio",
       "title": "O que você viu",
-      "text": "Otávio deixa a sacola da mostra sobre um banco.\n\nOtávio: — Isso é sério. Não quero tirar conclusão antes de ouvir a Maya. Mas a Clara precisa poder decidir por ela mesma.",
+      "text": "Otávio deixa a sacola da mostra sobre um banco.\n\nOtávio: — O que aconteceu? Você parece preocupado com alguma coisa.\n\nVOCÊ: — A Clara tava muito mal por causa do pai. Eu vi a Maya sem a luva, e a Clara ficou tranquila de repente. A Maya disse que queria ajudar.\n\nOtávio: — Caramba. A Clara sabe disso?\n\nVOCÊ: — Não sei. Ela foi procurar a mãe logo depois.\n\nOtávio olha na direção da área de convivência.\n\nOtávio: — Vou falar com a Maya. Não quero tirar conclusão antes de ouvir ela. Mas a Clara precisa saber o que aconteceu.",
       "people": [
         "otavio"
       ],
@@ -69785,7 +69785,7 @@ window.GV_STORY = {
     "c5_tell_clara": {
       "id": "c5_tell_clara",
       "title": "O que você viu",
-      "text": "Clara demora a responder.\n\nClara: — Espera. A Maya fez o quê?\n\nVocê explica o que presenciou. Clara olha para as próprias mãos e pede que Maya venha conversar.",
+      "text": "Você encontra Clara perto do pátio, enquanto a mãe dela consulta o programa das apresentações.\n\nVOCÊ: — Clara, tem uma coisa sobre a conversa que você teve com a Maya que eu acho que você precisa saber.\n\nClara: — Que coisa?\n\nVOCÊ: — Eu vi a Maya sem a luva. Você ficou bem mais tranquila de repente, e depois ela me disse que só queria que você parasse de sofrer.\n\nClara demora a responder.\n\nClara: — Espera. Você tá dizendo que ela usou o poder em mim?\n\nVOCÊ: — Foi o que pareceu. Eu não ouvi você pedir pra ela fazer isso.\n\nClara olha para as próprias mãos.\n\nClara: — Quero ouvir isso da boca dela. Você vem comigo?\n\nVOCÊ: — Claro.\n\nClara avisa a mãe de que já volta, e vocês seguem para a área de convivência.",
       "people": [
         "clara"
       ],
@@ -69846,7 +69846,7 @@ window.GV_STORY = {
     "c5_keep": {
       "id": "c5_keep",
       "title": "O corredor vazio",
-      "text": "Você volta ao pátio. Maya ainda está na área de convivência e Clara conversa com a mãe. A situação permanece sem esclarecimento.\n\nOtávio: — A cantina ainda tá aberta. Vamos comer alguma coisa?",
+      "text": "Você volta ao pátio. Maya ainda está na área de convivência e Clara conversa com a mãe. A situação permanece sem esclarecimento.\n\nOtávio: — A cantina ainda tá aberta. Vamos comer alguma coisa?\n\nVOCÊ: — Vamos. Acho que preciso comer alguma coisa também.\n\nOtávio aponta o caminho da cantina e vocês seguem pelo pátio.",
       "people": [
         "otavio"
       ],
@@ -73023,7 +73023,7 @@ window.GV_STORY = {
     "c5_support_clara": {
       "id": "c5_support_clara",
       "title": "Um momento de escuta",
-      "text": "Clara espera você responder antes de continuar.\n\nClara: — Quer falar de como foi a visita? Eu sei que às vezes a família dá mais trabalho que as aulas.",
+      "text": "Clara se senta no banco ao lado e apoia a bolsa no colo.\n\nClara: — Quer falar de como foi a visita? Eu sei que às vezes a família dá mais trabalho que as aulas.",
       "people": [
         "clara"
       ],
@@ -73113,7 +73113,7 @@ window.GV_STORY = {
     "c5_support_luka": {
       "id": "c5_support_luka",
       "title": "Um momento de escuta",
-      "text": "Luka espera você responder antes de continuar.\n\nLuka: — Como foi a visita? Eu fiquei tão ocupado tentando ajudar o pessoal que nem perguntei.",
+      "text": "Luka fecha o caderno e puxa uma cadeira.\n\nLuka: — Como foi a visita? Eu fiquei tão ocupado tentando ajudar o pessoal que nem perguntei.",
       "people": [
         "luka"
       ],
@@ -73203,7 +73203,7 @@ window.GV_STORY = {
     "c5_support_maya": {
       "id": "c5_support_maya",
       "title": "Um momento de escuta",
-      "text": "Maya espera você responder antes de continuar.\n\nMaya: — Você conseguiu conversar com quem veio te visitar? Não precisa me contar nada que prefira guardar.",
+      "text": "Maya fecha o livro e guarda o marcador.\n\nMaya: — Você conseguiu conversar com quem veio te visitar? Não precisa me contar nada que prefira guardar.",
       "people": [
         "maya"
       ],
@@ -73293,7 +73293,7 @@ window.GV_STORY = {
     "c5_support_otavio": {
       "id": "c5_support_otavio",
       "title": "Um momento de escuta",
-      "text": "Otávio deixa a caixa de materiais de lado e espera você responder.\n\nOtávio: — Todo mundo falou da própria família. Queria saber como você ficou depois da visita.",
+      "text": "Otávio deixa a caixa de materiais de lado e puxa um banco.\n\nOtávio: — Todo mundo falou da própria família. Queria saber como você ficou depois da visita.",
       "people": [
         "otavio"
       ],
@@ -73383,7 +73383,7 @@ window.GV_STORY = {
     "c5_support_matteo": {
       "id": "c5_support_matteo",
       "title": "Um momento de escuta",
-      "text": "Matteo espera você responder antes de continuar.\n\nMatteo: — Eu falei demais do meu pai essa semana. E a sua visita, como foi?",
+      "text": "Matteo se afasta do mural e encosta no banco.\n\nMatteo: — Eu falei demais do meu pai essa semana. E a sua visita, como foi?",
       "people": [
         "matteo"
       ],
@@ -73473,7 +73473,7 @@ window.GV_STORY = {
     "c5_support_zoe": {
       "id": "c5_support_zoe",
       "title": "Um momento de escuta",
-      "text": "Zoe espera você responder antes de continuar.\n\nZoe: — A semana foi uma confusão. Você teve tempo de conversar com a sua família?",
+      "text": "Zoe guarda o celular e se aproxima.\n\nZoe: — A semana foi uma confusão. Você teve tempo de conversar com a sua família?",
       "people": [
         "zoe"
       ],
