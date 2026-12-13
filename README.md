@@ -281,3 +281,10 @@ Validação V1.2.6: 108 percursos direcionados (seis origens, dois pontos de ent
 
 ### V1.2.7 — A voz do jogador
 Revisão direcionada de 30 cenas do Capítulo V. Os três caminhos de relato sobre Maya têm falas explícitas do jogador; visitas e almoço familiares recebem respostas contextualizadas. IDs, escolhas e efeitos preservados.
+
+## V1.2.8 — Tempo para conversar
+- 74 cenas adicionais, 35 cenas anteriores modificadas; 2.600 cenas e 4.483 escolhas ao todo.
+- Seis conversas de apoio ampliadas; encontro de Clara e Matteo com abertura gradual e respostas mais extensas; revelação obrigatória de Otávio contextualizada.
+- Quatro sequências de convivência na festa com cinco escolhas cada; marco de +5 Romance e +2 afinidade preservado, sem reconfirmar vínculo nem duplicar ganhos. Alternativa de amizade mantida.
+- Decisões importantes recolhidas ao abrir a aba; listas expandidas sem rolagem interna.
+- 155 percursos direcionados simulados (128 combinações da festa, 18 de apoio, 8 de Clara/Matteo e Otávio, 1 amizade), verificações adicionais de visibilidade, recompensa já registrada e HTML recolhido. Sem validação manual no Safari/Render ou migração integral de save real nesta revisão.

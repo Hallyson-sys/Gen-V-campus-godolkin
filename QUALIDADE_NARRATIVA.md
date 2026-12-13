@@ -163,3 +163,10 @@ Separar linguagem de interface da fala dos personagens. Uma hipótese deve ser d
 
 ### V1.2.7 — Falas em vez de relato indireto
 Quando o personagem jogável responde, explica ou relata um acontecimento relevante, escrever a fala real em uma linha `VOCÊ: — ...` (bloco azul), ou utilizar a fala da escolha quando ela efetivamente responde à pergunta. Não substituir com “você relata”, “você explica” ou “você concorda”. Se o jogador tiver escolhido apenas uma ação, a cena seguinte deve mostrar o diálogo correspondente. Responder perguntas relevantes antes de mudar de assunto, sem inventar decisões opcionais.
+
+## V1.2.8 — Contexto antes das confidências
+- Reencontros difíceis começam com cumprimento, hesitação e assunto que justifica a conversa; não iniciar diretamente por uma revelação.
+- O desabafo deve nascer de algo observado na cena, com espaço para escuta e respostas reais dos presentes.
+- Momentos de apoio desenvolvem os dois lados da amizade e respeitam a possibilidade de adiar a conversa.
+- Separar as recompensas da narração. Os vínculos confirmados são reconhecidos no contexto social, com escolhas próprias e desfechos afetivos não imersivos; não exigir nova confirmação do relacionamento.
+- Decisões importantes: grupos recolhidos inicialmente, expansão no próprio cartão, sem rolagem interna.

@@ -1490,3 +1490,6 @@ p { line-height: 1.6; }
 
 /* V1.2.0 — Álbum */
 .album120-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px}.album120-card{min-width:0}.album120-card h2{font-size:1.05rem;margin:8px 0}.album120-icon{background:#28221a;color:#e9ba24;border:1px solid #796632;display:grid;place-items:center;min-height:70px;font-size:2rem}.album120-card p{overflow-wrap:anywhere}
+
+/* V1.2.8: decisões recolhidas; sem rolagem interna da lista. */
+.decisions128 .history {max-height:none; overflow:visible;}

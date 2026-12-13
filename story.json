@@ -1,7 +1,7 @@
 {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "1.2.7",
+    "version": "1.2.8",
     "chapter": "Prólogo + Capítulos I, II, III, IV e V",
     "start": "origem_roteador",
     "chapterId": "prologo",
@@ -72894,7 +72894,7 @@
     "c5_player_support": {
       "id": "c5_player_support",
       "title": "E você?",
-      "text": "Depois de uma semana cheia de histórias familiares, alguém do grupo percebe que você também teve muito sobre o que pensar. Você pode conversar ou reservar um momento para si.",
+      "text": "Você sai da cantina e reconhece alguém do grupo perto do caminho dos jardins.",
       "people": [],
       "choices": [
         {
@@ -72943,56 +72943,62 @@
             "key": "c5_supporter",
             "value": "clara"
           },
-          "text": "Clara: — Ei, tem um minuto? Queria saber como foi sua semana."
+          "text": "Clara: — Ei, quer fugir um pouco dessa muvuca?"
         },
         {
           "equals": {
             "key": "c5_supporter",
             "value": "luka"
           },
-          "text": "Luka: — Ei, tem um minuto? Queria saber como foi sua semana."
+          "text": "Luka: — Tem um minuto? Tô indo pro jardim."
         },
         {
           "equals": {
             "key": "c5_supporter",
             "value": "maya"
           },
-          "text": "Maya: — Ei, tem um minuto? Queria saber como foi sua semana."
+          "text": "Maya: — Posso fazer companhia um pouquinho?"
         },
         {
           "equals": {
             "key": "c5_supporter",
             "value": "otavio"
           },
-          "text": "Otávio: — Ei, tem um minuto? Queria saber como foi sua semana."
+          "text": "Otávio: — Ei, já conseguiu descansar depois da visita?"
         },
         {
           "equals": {
             "key": "c5_supporter",
             "value": "matteo"
           },
-          "text": "Matteo: — Ei, tem um minuto? Queria saber como foi sua semana."
+          "text": "Matteo: — E aí? Você tem um minuto?"
         },
         {
           "equals": {
             "key": "c5_supporter",
             "value": "zoe"
           },
-          "text": "Zoe: — Ei, tem um minuto? Queria saber como foi sua semana."
+          "text": "Zoe: — Oi. Quer dar uma volta comigo pelo jardim?"
         }
       ]
     },
     "c5_support_clara_r1": {
       "id": "c5_support_clara_r1",
       "title": "Um momento de escuta",
-      "text": "Clara: — Tá. Não precisa fingir que foi perfeito só porque tinha foto de família.",
+      "text": "Clara: — Sei como é. Fiquei esperando meu pai aparecer e acabei descontando a irritação até em quem não tinha nada a ver.\n\nPor um momento, o barulho das conversas perto da cantina diminui.",
       "people": [
         "clara"
       ],
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c5_free2"
+          "label": "Você conseguiu aproveitar o tempo com sua mãe?",
+          "speech": "Você conseguiu aproveitar o tempo com sua mãe?",
+          "to": "c5_support_clara_128_more"
+        },
+        {
+          "label": "Não precisa fingir que tá tudo bem só pra não preocupar os outros.",
+          "speech": "Não precisa fingir que tá tudo bem só pra não preocupar os outros.",
+          "to": "c5_support_clara_128_other"
         }
       ],
       "stage": "JARDINS",
@@ -73004,7 +73010,7 @@
     "c5_support_clara_r2": {
       "id": "c5_support_clara_r2",
       "title": "Um momento de escuta",
-      "text": "Clara: — Beleza. Se quiser conversar depois, eu vou estar no ensaio.",
+      "text": "Clara: — Beleza. Não vou ficar fazendo interrogatório.\n\nClara: — Vou passar no ensaio. Se quiser um pouco de barulho em vez de conversa, aparece lá.\n\nVocês se despedem antes de voltar às atividades.",
       "people": [
         "clara"
       ],
@@ -73023,15 +73029,15 @@
     "c5_support_clara": {
       "id": "c5_support_clara",
       "title": "Um momento de escuta",
-      "text": "Clara se senta no banco ao lado e apoia a bolsa no colo.\n\nClara: — Quer falar de como foi a visita? Eu sei que às vezes a família dá mais trabalho que as aulas.",
+      "text": "Clara chega com dois copos de água e aponta para o banco.\n\nClara: — Posso sentar? Eu tô fugindo um pouco daquela muvuca das famílias. E você, como ficou depois de ontem?",
       "people": [
         "clara"
       ],
       "choices": [
         {
-          "label": "Foi uma semana intensa. Obrigado por perguntar.",
+          "label": "Eu tô até agora tentando entender algumas coisas que ouvi.",
           "to": "c5_support_clara_r1",
-          "speech": "Foi uma semana intensa. Obrigado por perguntar.",
+          "speech": "Eu tô até agora tentando entender algumas coisas que ouvi.",
           "effects": {
             "bonds": {
               "clara": 2
@@ -73047,6 +73053,9 @@
           "memoryText119": "Clara perguntou como foi sua visita familiar.",
           "memoryPeople119": [
             "clara"
+          ],
+          "legacyLabels": [
+            "Foi uma semana intensa. Obrigado por perguntar."
           ]
         },
         {
@@ -73075,14 +73084,20 @@
     "c5_support_luka_r1": {
       "id": "c5_support_luka_r1",
       "title": "Um momento de escuta",
-      "text": "Luka: — Valeu por me contar. Eu também fico tentando fazer tudo parecer mais simples do que é.",
+      "text": "Luka: — Entendo. Eu passei a manhã tentando acertar todos os horários e esqueci de aproveitar metade da visita.\n\nPor um momento, o barulho das conversas perto da cantina diminui.",
       "people": [
         "luka"
       ],
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c5_free2"
+          "label": "Você fica muito preocupado em fazer tudo dar certo?",
+          "speech": "Você fica muito preocupado em fazer tudo dar certo?",
+          "to": "c5_support_luka_128_more"
+        },
+        {
+          "label": "Às vezes ajuda só ter alguém por perto.",
+          "speech": "Às vezes ajuda só ter alguém por perto.",
+          "to": "c5_support_luka_128_other"
         }
       ],
       "stage": "JARDINS",
@@ -73094,7 +73109,7 @@
     "c5_support_luka_r2": {
       "id": "c5_support_luka_r2",
       "title": "Um momento de escuta",
-      "text": "Luka: — Certo. Vou te deixar aproveitar o intervalo.",
+      "text": "Luka: — Tranquilo. Não precisa me dar um relatório da visita.\n\nLuka: — Vou guardar o caderno e buscar água. Depois a gente se vê.\n\nVocês se despedem antes de voltar às atividades.",
       "people": [
         "luka"
       ],
@@ -73113,15 +73128,15 @@
     "c5_support_luka": {
       "id": "c5_support_luka",
       "title": "Um momento de escuta",
-      "text": "Luka fecha o caderno e puxa uma cadeira.\n\nLuka: — Como foi a visita? Eu fiquei tão ocupado tentando ajudar o pessoal que nem perguntei.",
+      "text": "Luka fecha o caderno ao ver você perto do jardim.\n\nLuka: — Eu ia ficar aqui mais uns minutos. Como foi ver sua família? Nem consegui te perguntar ontem.",
       "people": [
         "luka"
       ],
       "choices": [
         {
-          "label": "Foi uma semana intensa. Obrigado por perguntar.",
+          "label": "Foi bom ver gente de casa, mas ainda tô pensando no que aconteceu.",
           "to": "c5_support_luka_r1",
-          "speech": "Foi uma semana intensa. Obrigado por perguntar.",
+          "speech": "Foi bom ver gente de casa, mas ainda tô pensando no que aconteceu.",
           "effects": {
             "bonds": {
               "luka": 2
@@ -73137,6 +73152,9 @@
           "memoryText119": "Luka perguntou como foi sua visita familiar.",
           "memoryPeople119": [
             "luka"
+          ],
+          "legacyLabels": [
+            "Foi uma semana intensa. Obrigado por perguntar."
           ]
         },
         {
@@ -73165,14 +73183,20 @@
     "c5_support_maya_r1": {
       "id": "c5_support_maya_r1",
       "title": "Um momento de escuta",
-      "text": "Maya: — Obrigada por confiar em mim. Não vou tentar decidir o que você devia sentir.",
+      "text": "Maya: — Tem conversa que continua na cabeça muito depois de acabar. Eu fico ensaiando respostas que nem vou usar.\n\nPor um momento, o barulho das conversas perto da cantina diminui.",
       "people": [
         "maya"
       ],
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c5_free2"
+          "label": "Você escreve quando fica assim?",
+          "speech": "Você escreve quando fica assim?",
+          "to": "c5_support_maya_128_more"
+        },
+        {
+          "label": "Não acho que a gente precise resolver tudo hoje.",
+          "speech": "Não acho que a gente precise resolver tudo hoje.",
+          "to": "c5_support_maya_128_other"
         }
       ],
       "stage": "JARDINS",
@@ -73184,7 +73208,7 @@
     "c5_support_maya_r2": {
       "id": "c5_support_maya_r2",
       "title": "Um momento de escuta",
-      "text": "Maya: — Claro. Se quiser só companhia, a gente pode ficar aqui.",
+      "text": "Maya: — Claro. Tem coisa que a gente precisa de um tempo pra pensar.\n\nMaya: — Vou devolver esse livro antes que a Eleanor me cobre. A gente se vê mais tarde.\n\nVocês se despedem antes de voltar às atividades.",
       "people": [
         "maya"
       ],
@@ -73203,15 +73227,15 @@
     "c5_support_maya": {
       "id": "c5_support_maya",
       "title": "Um momento de escuta",
-      "text": "Maya fecha o livro e guarda o marcador.\n\nMaya: — Você conseguiu conversar com quem veio te visitar? Não precisa me contar nada que prefira guardar.",
+      "text": "Maya tira um marcador de dentro do livro e o guarda.\n\nMaya: — Ei, posso fazer companhia? Como foi reencontrar sua família?",
       "people": [
         "maya"
       ],
       "choices": [
         {
-          "label": "Foi uma semana intensa. Obrigado por perguntar.",
+          "label": "Foi bom conversar, mas tem umas coisas que ainda não sei como resolver.",
           "to": "c5_support_maya_r1",
-          "speech": "Foi uma semana intensa. Obrigado por perguntar.",
+          "speech": "Foi bom conversar, mas tem umas coisas que ainda não sei como resolver.",
           "effects": {
             "bonds": {
               "maya": 2
@@ -73227,6 +73251,9 @@
           "memoryText119": "Maya perguntou como foi sua visita familiar.",
           "memoryPeople119": [
             "maya"
+          ],
+          "legacyLabels": [
+            "Foi uma semana intensa. Obrigado por perguntar."
           ]
         },
         {
@@ -73255,14 +73282,20 @@
     "c5_support_otavio_r1": {
       "id": "c5_support_otavio_r1",
       "title": "Um momento de escuta",
-      "text": "Otávio: — Entendi. Às vezes a gente precisa que alguém só escute.",
+      "text": "Otávio: — Nossa, imagino. A minha mãe trouxe uma pasta inteira de cartazes. Foi engraçado, mas também me fez lembrar de muita coisa.\n\nPor um momento, o barulho das conversas perto da cantina diminui.",
       "people": [
         "otavio"
       ],
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c5_free2"
+          "label": "Você sentia falta dessas coisas de casa?",
+          "speech": "Você sentia falta dessas coisas de casa?",
+          "to": "c5_support_otavio_128_more"
+        },
+        {
+          "label": "Você também merece ter um tempo sem trabalho.",
+          "speech": "Você também merece ter um tempo sem trabalho.",
+          "to": "c5_support_otavio_128_other"
         }
       ],
       "stage": "JARDINS",
@@ -73274,7 +73307,7 @@
     "c5_support_otavio_r2": {
       "id": "c5_support_otavio_r2",
       "title": "Um momento de escuta",
-      "text": "Otávio: — Sem problema. Vou devolver esses materiais e te encontro no almoço.",
+      "text": "Otávio: — Sem problema. Eu só queria saber se você tava bem.\n\nOtávio: — Preciso devolver essa caixa antes de fechar a sala. Valeu pela conversa.\n\nVocês se despedem antes de voltar às atividades.",
       "people": [
         "otavio"
       ],
@@ -73293,15 +73326,15 @@
     "c5_support_otavio": {
       "id": "c5_support_otavio",
       "title": "Um momento de escuta",
-      "text": "Otávio deixa a caixa de materiais de lado e puxa um banco.\n\nOtávio: — Todo mundo falou da própria família. Queria saber como você ficou depois da visita.",
+      "text": "Otávio deixa a caixa de materiais junto ao banco.\n\nOtávio: — Ei, tudo bem? A gente falou tanto da minha mãe e dos pais do pessoal que nem perguntei como foi a sua visita.",
       "people": [
         "otavio"
       ],
       "choices": [
         {
-          "label": "Foi uma semana intensa. Obrigado por perguntar.",
+          "label": "Foi uma mistura de saudade com um monte de assunto difícil.",
           "to": "c5_support_otavio_r1",
-          "speech": "Foi uma semana intensa. Obrigado por perguntar.",
+          "speech": "Foi uma mistura de saudade com um monte de assunto difícil.",
           "effects": {
             "bonds": {
               "otavio": 2
@@ -73317,6 +73350,9 @@
           "memoryText119": "Otávio perguntou como foi sua visita familiar.",
           "memoryPeople119": [
             "otavio"
+          ],
+          "legacyLabels": [
+            "Foi uma semana intensa. Obrigado por perguntar."
           ]
         },
         {
@@ -73345,14 +73381,20 @@
     "c5_support_matteo_r1": {
       "id": "c5_support_matteo_r1",
       "title": "Um momento de escuta",
-      "text": "Matteo: — Obrigado por contar. Acho que eu tava tão preocupado com o meu pai que esqueci de perguntar.",
+      "text": "Matteo: — Sei bem como é. Meu pai foi embora da mesa e eu ainda fiquei pensando no que ele tinha dito.\n\nPor um momento, o barulho das conversas perto da cantina diminui.",
       "people": [
         "matteo"
       ],
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c5_free2"
+          "label": "Você consegue esquecer um pouco as expectativas dele quando tá com o pessoal?",
+          "speech": "Você consegue esquecer um pouco as expectativas dele quando tá com o pessoal?",
+          "to": "c5_support_matteo_128_more"
+        },
+        {
+          "label": "Talvez você precise de mais momentos assim.",
+          "speech": "Talvez você precise de mais momentos assim.",
+          "to": "c5_support_matteo_128_other"
         }
       ],
       "stage": "JARDINS",
@@ -73364,7 +73406,7 @@
     "c5_support_matteo_r2": {
       "id": "c5_support_matteo_r2",
       "title": "Um momento de escuta",
-      "text": "Matteo: — Tá certo. Não vou ficar fazendo pergunta.",
+      "text": "Matteo: — Tá certo. Foi mal se eu peguei uma hora ruim.\n\nMatteo: — Vou buscar alguma coisa na cantina. Até mais.\n\nVocês se despedem antes de voltar às atividades.",
       "people": [
         "matteo"
       ],
@@ -73383,15 +73425,15 @@
     "c5_support_matteo": {
       "id": "c5_support_matteo",
       "title": "Um momento de escuta",
-      "text": "Matteo se afasta do mural e encosta no banco.\n\nMatteo: — Eu falei demais do meu pai essa semana. E a sua visita, como foi?",
+      "text": "Matteo se aproxima do banco, com o telefone guardado no bolso.\n\nMatteo: — E aí? Posso ficar aqui um pouco? Eu falei tanto do meu pai esses dias que nem perguntei como foi a sua visita.",
       "people": [
         "matteo"
       ],
       "choices": [
         {
-          "label": "Foi uma semana intensa. Obrigado por perguntar.",
+          "label": "Foi bom reencontrar minha família. Só que algumas conversas ficaram na cabeça.",
           "to": "c5_support_matteo_r1",
-          "speech": "Foi uma semana intensa. Obrigado por perguntar.",
+          "speech": "Foi bom reencontrar minha família. Só que algumas conversas ficaram na cabeça.",
           "effects": {
             "bonds": {
               "matteo": 2
@@ -73407,6 +73449,9 @@
           "memoryText119": "Matteo perguntou como foi sua visita familiar.",
           "memoryPeople119": [
             "matteo"
+          ],
+          "legacyLabels": [
+            "Foi uma semana intensa. Obrigado por perguntar."
           ]
         },
         {
@@ -73435,14 +73480,20 @@
     "c5_support_zoe_r1": {
       "id": "c5_support_zoe_r1",
       "title": "Um momento de escuta",
-      "text": "Zoe: — Entendi. É bom ter alguém que lembre que a gente tem vida além do campus.",
+      "text": "Zoe: — Eu entendo. Essa semana eu queria conseguir conversar com alguém sem que tudo virasse uma discussão de carreira.\n\nPor um momento, o barulho das conversas perto da cantina diminui.",
       "people": [
         "zoe"
       ],
       "choices": [
         {
-          "label": "Continuar",
-          "to": "c5_free2"
+          "label": "O que você gosta de fazer quando ninguém tá te cobrando nada?",
+          "speech": "O que você gosta de fazer quando ninguém tá te cobrando nada?",
+          "to": "c5_support_zoe_128_more"
+        },
+        {
+          "label": "Faz bem ter alguma coisa que seja só sua.",
+          "speech": "Faz bem ter alguma coisa que seja só sua.",
+          "to": "c5_support_zoe_128_other"
         }
       ],
       "stage": "JARDINS",
@@ -73454,7 +73505,7 @@
     "c5_support_zoe_r2": {
       "id": "c5_support_zoe_r2",
       "title": "Um momento de escuta",
-      "text": "Zoe: — Tudo bem. Vou procurar a Sienna depois, se quiser aparecer.",
+      "text": "Zoe: — Claro. A gente conversa quando você tiver vontade.\n\nZoe: — Vou encontrar a Sienna mais tarde. Valeu por ficar aqui um pouco.\n\nVocês se despedem antes de voltar às atividades.",
       "people": [
         "zoe"
       ],
@@ -73473,15 +73524,15 @@
     "c5_support_zoe": {
       "id": "c5_support_zoe",
       "title": "Um momento de escuta",
-      "text": "Zoe guarda o celular e se aproxima.\n\nZoe: — A semana foi uma confusão. Você teve tempo de conversar com a sua família?",
+      "text": "Zoe fecha a conversa no celular e se aproxima do banco.\n\nZoe: — Oi. Tô dando uma volta pra esfriar a cabeça. E a sua família, como foi a visita?",
       "people": [
         "zoe"
       ],
       "choices": [
         {
-          "label": "Foi uma semana intensa. Obrigado por perguntar.",
+          "label": "Foi bom ver gente de casa. Também teve coisa que me deixou pensando.",
           "to": "c5_support_zoe_r1",
-          "speech": "Foi uma semana intensa. Obrigado por perguntar.",
+          "speech": "Foi bom ver gente de casa. Também teve coisa que me deixou pensando.",
           "effects": {
             "bonds": {
               "zoe": 2
@@ -73497,6 +73548,9 @@
           "memoryText119": "Zoe perguntou como foi sua visita familiar.",
           "memoryPeople119": [
             "zoe"
+          ],
+          "legacyLabels": [
+            "Foi uma semana intensa. Obrigado por perguntar."
           ]
         },
         {
@@ -78081,7 +78135,7 @@
     "c5_past_r1": {
       "id": "c5_past_r1",
       "title": "O convite antigo",
-      "text": "Matteo: — Eu sei. Não espero que ela esqueça.\n\nClara: — Ótimo. Porque hoje eu não tô disposta a fingir que foi pouca coisa.",
+      "text": "Matteo: — Eu sei. Não espero que ela esqueça.\n\nClara: — Ótimo. Porque hoje eu não tô disposta a fingir que foi pouca coisa.\n\nMatteo: — Eu não devia ter te deixado sem resposta. Mesmo se eu fosse pra reunião, podia ter te avisado.\n\nClara: — Podia. E podia ter me procurado no dia seguinte.\n\nMatteo: — Podia. Desculpa, Clara.\n\nClara olha para o papel e balança a cabeça.\n\nClara: — Eu ouvi. Só não consigo aceitar isso agora.\n\nMatteo guarda o convite e se despede. Clara fica perto do mural por mais um instante.",
       "people": [
         "clara",
         "matteo"
@@ -78101,7 +78155,7 @@
     "c5_past_r2": {
       "id": "c5_past_r2",
       "title": "O convite antigo",
-      "text": "Clara: — Eu ouvi. Só não tenho resposta pra isso hoje.\n\nMatteo: — Tá. Eu vou parar de insistir.",
+      "text": "Clara: — Eu ouvi. Só não tenho resposta pra isso hoje.\n\nMatteo: — Tá. Eu vou parar de insistir.\n\nClara: — É que você fala desse dia como se a gente tivesse brigado por uma apresentação. Era a nossa amizade, cara.\n\nMatteo: — Eu sei. Sinto falta de poder falar com você sem ficar ensaiando antes.\n\nClara: — Eu também sentia. Mas não dá pra voltar como se nada tivesse acontecido.\n\nMatteo: — Tá. Desculpa por ter demorado tanto.\n\nClara: — Preciso de um tempo.\n\nEle guarda o convite. Clara se despede e segue pelo pátio. Você vê Matteo caminhar em direção à cantina.",
       "people": [
         "clara",
         "matteo"
@@ -78121,7 +78175,7 @@
     "c5_past_r3": {
       "id": "c5_past_r3",
       "title": "O convite antigo",
-      "text": "Matteo: — Eu sei que parece simples. Mas você tem razão sobre aquela escolha. Foi minha.\n\nClara: — Pelo menos agora você tá falando isso.",
+      "text": "Matteo: — Eu sei que parece simples. Mas você tem razão sobre aquela escolha. Foi minha.\n\nClara: — Pelo menos agora você tá falando isso.\n\nMatteo: — Eu passei muito tempo achando que admitir ia parecer que eu tinha decepcionado todo mundo.\n\nClara: — E enquanto isso você nem lembrava de perguntar como eu tava.\n\nMatteo: — Eu devia ter perguntado. Desculpa.\n\nClara: — Não tô pronta pra resolver isso hoje.\n\nMatteo guarda o convite e se afasta, sem insistir.",
       "people": [
         "clara",
         "matteo"
@@ -78141,7 +78195,7 @@
     "c5_past": {
       "id": "c5_past",
       "title": "O convite antigo",
-      "text": "Matteo encontra Clara perto do mural e tira do bolso um convite dobrado.\n\nMatteo: — Eu ainda tenho o meu. Aquele dia da apresentação, meu pai disse que a reunião da Vought era a única chance que eu ia ter.\n\nClara: — E você me deixou esperando sem falar nada.\n\nMatteo: — Eu sabia que você ia me mandar pro inferno se eu dissesse que tinha aceitado. Fiquei com vergonha de admitir que tava fazendo aquilo por causa dele.\n\nClara: — Não foi só a apresentação, Matteo. Você sumiu depois. Eu fiquei tentando entender o que tinha feito de errado.\n\nMatteo: — Você não tinha feito nada.",
+      "text": "Você e Clara estão perto do mural quando Matteo se aproxima. Ele para a poucos passos de vocês, com um papel dobrado na mão.\n\nMatteo: — Oi... e aí?\n\nClara: — Oi.\n\nEle olha para o mural, como se estivesse procurando alguma coisa entre os avisos. Clara espera.\n\nMatteo: — Tiraram aquele cartaz da mostra antiga. Você lembra do convite que a gente tinha?\n\nClara: — Lembro. Por quê?\n\nMatteo desdobra o papel. O convite está amassado nos cantos.\n\nMatteo: — Eu ainda tenho o meu. Encontrei quando tava organizando umas coisas antes da visita do meu pai.\n\nClara: — Você guardou isso?\n\nMatteo: — Guardei. Aquele dia da apresentação, meu pai disse que a reunião da Vought era a única chance que eu ia ter.\n\nClara: — E você me deixou esperando sem falar nada. Eu fiquei lá com tudo pronto.\n\nMatteo: — Eu sabia que você ia me mandar pro inferno se eu dissesse que tinha aceitado. Fiquei com vergonha de admitir que tava fazendo aquilo por causa dele.\n\nClara: — Não foi só a apresentação, Matteo. Você sumiu depois. Eu fiquei tentando entender o que tinha feito de errado.\n\nMatteo: — Você não tinha feito nada. Eu que não sabia como voltar e conversar com você.\n\nClara: — Você teve um monte de chance. Não precisava esperar até agora.\n\nMatteo dobra o convite novamente, mas não o guarda.",
       "people": [
         "clara",
         "matteo"
@@ -80050,7 +80104,7 @@
     "c5_otavio_past_r1": {
       "id": "c5_otavio_past_r1",
       "title": "O que ele nunca contou",
-      "text": "Otávio: — Valeu por ouvir. Não quero que o assunto tome conta da noite. Só queria parar de guardar tudo sozinho.\n\nLuka: — E a gente pode perguntar como você tá antes de começar a despejar problema em cima de você.",
+      "text": "Otávio: — Valeu por ouvir. Eu tava enrolando pra contar isso fazia um tempo.\n\nLuka: — Eu queria ter perguntado naquela época. Achei que você só queria ficar em casa.\n\nOtávio: — Eu provavelmente ia dizer que tava tudo bem. Não sabia falar disso.\n\nMaya: — Ainda bem que hoje você conseguiu.\n\nOtávio: — É. E eu não quero que vocês fiquem pisando em ovos comigo agora, tá?\n\nZoe: — Então começa deixando a gente ajudar com essas caixas depois.\n\nOtávio: — Fechado. Essa eu consigo fazer.\n\nEle volta a pegar a câmera e mostra a fotografia que tinha separado antes da conversa.",
       "people": [
         "otavio",
         "luka",
@@ -80072,7 +80126,7 @@
     "c5_otavio_past_r2": {
       "id": "c5_otavio_past_r2",
       "title": "O que ele nunca contou",
-      "text": "Otávio: — Tô tentando aprender isso. É mais difícil do que parece.\n\nMaya: — Você também pode pedir ajuda.\n\nOtávio: — É. Vou tentar lembrar.",
+      "text": "Otávio: — Tô tentando aprender isso. Na hora eu sempre acho que, se não fizer, vai sobrar pra alguém.\n\nLuka: — Cara, lembra da oficina? Eu podia ter ajudado antes, se você tivesse pedido.\n\nOtávio: — Lembro. E eu devia ter falado que tava cansado em vez de brigar contigo.\n\nMaya: — Você pode pedir ajuda antes de chegar nesse ponto.\n\nOtávio: — Vou tentar. Começando por deixar vocês escolherem o que guardar depois.\n\nZoe: — Finalmente! Já tava achando que ia levar tudo sozinho.\n\nOtávio sorri e vira a câmera para mostrar as próximas fotos.",
       "people": [
         "otavio",
         "luka",
@@ -80094,7 +80148,7 @@
     "c5_otavio_past_r3": {
       "id": "c5_otavio_past_r3",
       "title": "O que ele nunca contou",
-      "text": "Otávio: — Obrigado. Era isso que eu queria contar. Agora quero ver as fotos que ficaram engraçadas.\n\nZoe: — Tem uma em que o Dante tá tentando abrir a caixa de biscoito.",
+      "text": "Otávio: — Obrigado. Era isso que eu queria contar. Não quero entrar em mais detalhes hoje.\n\nLuka: — Tranquilo. Valeu por falar com a gente.\n\nMaya: — A gente pode voltar pras fotos, se você quiser.\n\nOtávio: — Quero. Tem uma do Dante que eu preciso mostrar.\n\nZoe: — Aquela da caixa de biscoito?\n\nOtávio: — Essa mesmo.\n\nO grupo volta a olhar as imagens, sem insistir no assunto.",
       "people": [
         "otavio",
         "luka",
@@ -80116,7 +80170,7 @@
     "c5_otavio_past": {
       "id": "c5_otavio_past",
       "title": "O que ele nunca contou",
-      "text": "Otávio revisa as fotografias com Luka. Uma delas mostra as mãos de várias pessoas sobre a mesa, entre peças de jogo e copos.\n\nOtávio: — Minha mãe ficou feliz de ver o curta. Faz tempo que eu não via ela assim.\n\nLuka: — Ela me contou que guardou todos os cartazes.\n\nOtávio: — É. Depois do acidente eu parei de fazer um monte de coisa. Achei que, se ficasse sempre cuidando de todo mundo, ia conseguir evitar que alguma coisa ruim acontecesse de novo.\n\nEle pousa a câmera.\n\nOtávio: — Eu era mais novo. Alguém próximo ficou gravemente ferido num incidente em que minha mutação se manifestou. Eu tentei ajudar e não consegui. Durante muito tempo achei que tinha sido culpa minha.\n\nLuka: — Eu lembro de você parar de sair com a gente.\n\nOtávio: — Pois é. Eu não falava disso. Só queria que vocês soubessem por que às vezes fico tão preocupado.",
+      "text": "Você está perto da mesa de jogos com Otávio, Luka, Maya e Zoe. Otávio passa as fotografias na câmera e mostra uma em que Dante quase derrubou a caixa de cartões.\n\nOtávio: — Essa aqui vai direto pro arquivo das vergonhas.\n\nLuka: — Se você apagar a minha, eu deixo.\n\nOtávio ri. Quando aparece uma foto da visita das famílias, ele fica alguns segundos olhando para a tela.\n\nLuka: — Ei, tudo bem? Você ficou quieto do nada.\n\nOtávio: — Tô bem. É só que essa semana me fez lembrar de umas coisas. Posso desabafar um pouco com vocês?\n\nVOCÊ: — Claro, Otávio. Se quiser falar, a gente escuta.\n\nMaya: — Sem pressa.\n\nOtávio: — Minha mãe ficou tão feliz de ver o curta. Faz tempo que eu não via ela assim. Eu tinha parado de fazer um monte de coisa que gostava.\n\nLuka: — Foi naquela época que você sumiu dos nossos encontros?\n\nOtávio: — Foi. Depois do acidente. Eu era mais novo. Uma pessoa próxima se machucou muito quando minha mutação se manifestou. Tentei ajudar, mas não consegui.\n\nEle pousa a câmera e olha para os cartões espalhados na mesa.\n\nOtávio: — Por muito tempo eu achei que devia ter conseguido evitar aquilo. Parei de sair, de filmar, de fazer um monte de coisa.\n\nLuka: — Eu lembro de mandar mensagem e você sempre dizer que tava ocupado. Eu não sabia o que tava acontecendo.\n\nOtávio: — Eu não sabia como explicar. Acho que fiquei com medo de falhar com alguém de novo. Aí comecei a querer cuidar de tudo e de todo mundo.\n\nZoe: — Deve ter sido difícil carregar isso sozinho.\n\nOtávio: — Foi. E às vezes eu nem percebo quando tô fazendo a mesma coisa aqui. Só queria que vocês entendessem por que eu fico tão preocupado.",
       "people": [
         "otavio",
         "luka",
@@ -80209,28 +80263,40 @@
     "c5_bond_gate": {
       "id": "c5_bond_gate",
       "title": "Vínculos importantes",
-      "text": "A noite já está mais tranquila. O grupo reserva um momento para reconhecer as amizades e compromissos que se desenvolveram ao longo do semestre.",
+      "text": "As luzes continuam acesas entre as árvores. Alguns estudantes estão recolhendo os jogos, enquanto outros ainda conversam perto das mesas. Ainda dá tempo de ficar mais um pouco com o pessoal.",
       "people": [],
       "choices": [
         {
-          "label": "Registrar um momento especial com Clara",
+          "label": "Passar mais um tempo com Clara",
           "to": "c5_bond_clara",
-          "c5_bond": "clara"
+          "c5_bond": "clara",
+          "legacyLabels": [
+            "Registrar um momento especial com Clara"
+          ]
         },
         {
-          "label": "Registrar um momento especial com Luka",
+          "label": "Passar mais um tempo com Luka",
           "to": "c5_bond_luka",
-          "c5_bond": "luka"
+          "c5_bond": "luka",
+          "legacyLabels": [
+            "Registrar um momento especial com Luka"
+          ]
         },
         {
-          "label": "Registrar um momento especial com Maya",
+          "label": "Passar mais um tempo com Maya",
           "to": "c5_bond_maya",
-          "c5_bond": "maya"
+          "c5_bond": "maya",
+          "legacyLabels": [
+            "Registrar um momento especial com Maya"
+          ]
         },
         {
-          "label": "Registrar um momento especial com Otávio",
+          "label": "Passar mais um tempo com Otávio",
           "to": "c5_bond_otavio",
-          "c5_bond": "otavio"
+          "c5_bond": "otavio",
+          "legacyLabels": [
+            "Registrar um momento especial com Otávio"
+          ]
         },
         {
           "label": "Celebrar as amizades do grupo",
@@ -80245,47 +80311,21 @@
     },
     "c5_bond_clara": {
       "id": "c5_bond_clara",
-      "title": "Um vínculo especial",
-      "text": "Registro da história: Clara e o par já haviam confirmado seu compromisso. A confraternização oferece um marco de continuidade após uma semana difícil.",
+      "title": "Mais um pouco de festa",
+      "text": "Clara ajeita a caixa de discos perto da mesa onde o grupo está reunido.\n\nClara: — A playlist de hoje escapou de ter umas músicas horrorosas. Alguém tinha que salvar essa festa.",
       "people": [
         "clara"
       ],
       "choices": [
         {
-          "label": "Registrar o marco do relacionamento",
-          "to": "c5_confide_gate",
-          "c5_interest": {
-            "id": "clara",
-            "points": 5
-          },
-          "c5_bond": "clara",
-          "effects": {
-            "bonds": {
-              "clara": 2
-            },
-            "flags": {
-              "c5_bond_milestone": "clara"
-            }
-          },
-          "social": {
-            "clara": {
-              "trust": 2,
-              "closeness": 2
-            }
-          },
-          "memoryText119": "O relacionamento confirmado com Clara ganhou um novo marco durante a confraternização.",
-          "memoryPeople119": [
-            "clara"
-          ],
-          "c5_chain": [
-            "commitments4",
-            "Compromissos do coração",
-            "O vínculo confirmado com Clara continuou durante a Semana das Famílias."
-          ]
+          "label": "Qual foi a melhor música da noite?",
+          "speech": "Qual foi a melhor música da noite?",
+          "to": "c5_bond_clara_a"
         },
         {
-          "label": "Continuar sem registrar um marco",
-          "to": "c5_confide_gate"
+          "label": "Você escolheu todas as músicas?",
+          "speech": "Você escolheu todas as músicas?",
+          "to": "c5_bond_clara_b"
         }
       ],
       "stage": "JARDINS",
@@ -80296,47 +80336,21 @@
     },
     "c5_bond_luka": {
       "id": "c5_bond_luka",
-      "title": "Um vínculo especial",
-      "text": "Registro da história: o relacionamento confirmado de Luka continua, com espaço para os interesses individuais e o respeito pelas diferenças.",
+      "title": "Mais um pouco de festa",
+      "text": "Luka organiza os cartões de jogo na mesa do jardim.\n\nLuka: — Finalmente um jogo que não acaba em relatório. Mas a pergunta do Dante foi sacanagem.",
       "people": [
         "luka"
       ],
       "choices": [
         {
-          "label": "Registrar o marco do relacionamento",
-          "to": "c5_confide_gate",
-          "c5_interest": {
-            "id": "luka",
-            "points": 5
-          },
-          "c5_bond": "luka",
-          "effects": {
-            "bonds": {
-              "luka": 2
-            },
-            "flags": {
-              "c5_bond_milestone": "luka"
-            }
-          },
-          "social": {
-            "luka": {
-              "trust": 2,
-              "closeness": 2
-            }
-          },
-          "memoryText119": "O relacionamento confirmado com Luka ganhou um novo marco durante a confraternização.",
-          "memoryPeople119": [
-            "luka"
-          ],
-          "c5_chain": [
-            "commitments4",
-            "Compromissos do coração",
-            "O vínculo confirmado com Luka continuou durante a Semana das Famílias."
-          ]
+          "label": "Qual pergunta você achou injusta?",
+          "speech": "Qual pergunta você achou injusta?",
+          "to": "c5_bond_luka_a"
         },
         {
-          "label": "Continuar sem registrar um marco",
-          "to": "c5_confide_gate"
+          "label": "Você gostou do jogo?",
+          "speech": "Você gostou do jogo?",
+          "to": "c5_bond_luka_b"
         }
       ],
       "stage": "JARDINS",
@@ -80347,47 +80361,21 @@
     },
     "c5_bond_maya": {
       "id": "c5_bond_maya",
-      "title": "Um vínculo especial",
-      "text": "Registro da história: o vínculo confirmado de Maya continua sendo uma escolha mútua, sem confundir afeto com controle.",
+      "title": "Mais um pouco de festa",
+      "text": "Maya recolhe os papéis usados no jogo perto da mesa.\n\nMaya: — Tem uma pergunta aqui que o Luka escreveu com três respostas certas. Vou reclamar até amanhã.",
       "people": [
         "maya"
       ],
       "choices": [
         {
-          "label": "Registrar o marco do relacionamento",
-          "to": "c5_confide_gate",
-          "c5_interest": {
-            "id": "maya",
-            "points": 5
-          },
-          "c5_bond": "maya",
-          "effects": {
-            "bonds": {
-              "maya": 2
-            },
-            "flags": {
-              "c5_bond_milestone": "maya"
-            }
-          },
-          "social": {
-            "maya": {
-              "trust": 2,
-              "closeness": 2
-            }
-          },
-          "memoryText119": "O relacionamento confirmado com Maya ganhou um novo marco durante a confraternização.",
-          "memoryPeople119": [
-            "maya"
-          ],
-          "c5_chain": [
-            "commitments4",
-            "Compromissos do coração",
-            "O vínculo confirmado com Maya continuou durante a Semana das Famílias."
-          ]
+          "label": "Qual era a pergunta?",
+          "speech": "Qual era a pergunta?",
+          "to": "c5_bond_maya_a"
         },
         {
-          "label": "Continuar sem registrar um marco",
-          "to": "c5_confide_gate"
+          "label": "Você gostou da brincadeira?",
+          "speech": "Você gostou da brincadeira?",
+          "to": "c5_bond_maya_b"
         }
       ],
       "stage": "JARDINS",
@@ -80398,47 +80386,21 @@
     },
     "c5_bond_otavio": {
       "id": "c5_bond_otavio",
-      "title": "Um vínculo especial",
-      "text": "Registro da história: Otávio e o par confirmaram a importância dos compromissos compartilhados ao longo do semestre.",
+      "title": "Mais um pouco de festa",
+      "text": "Otávio confere as imagens da noite com Zoe perto da mesa. Zoe vai buscar uma caixa e ele deixa a câmera sobre a toalha.\n\nOtávio: — Acho que consegui passar metade da festa sem ficar atrás dessa câmera. Um recorde pessoal.",
       "people": [
         "otavio"
       ],
       "choices": [
         {
-          "label": "Registrar o marco do relacionamento",
-          "to": "c5_confide_gate",
-          "c5_interest": {
-            "id": "otavio",
-            "points": 5
-          },
-          "c5_bond": "otavio",
-          "effects": {
-            "bonds": {
-              "otavio": 2
-            },
-            "flags": {
-              "c5_bond_milestone": "otavio"
-            }
-          },
-          "social": {
-            "otavio": {
-              "trust": 2,
-              "closeness": 2
-            }
-          },
-          "memoryText119": "O relacionamento confirmado com Otávio ganhou um novo marco durante a confraternização.",
-          "memoryPeople119": [
-            "otavio"
-          ],
-          "c5_chain": [
-            "commitments4",
-            "Compromissos do coração",
-            "O vínculo confirmado com Otávio continuou durante a Semana das Famílias."
-          ]
+          "label": "Qual foi a melhor parte da festa pra você?",
+          "speech": "Qual foi a melhor parte da festa pra você?",
+          "to": "c5_bond_otavio_a"
         },
         {
-          "label": "Continuar sem registrar um marco",
-          "to": "c5_confide_gate"
+          "label": "Você gostou de não precisar filmar tudo?",
+          "speech": "Você gostou de não precisar filmar tudo?",
+          "to": "c5_bond_otavio_b"
         }
       ],
       "stage": "JARDINS",
@@ -80471,7 +80433,7 @@
     "c5_confide_gate": {
       "id": "c5_confide_gate",
       "title": "Antes de ir embora",
-      "text": "Há tempo para uma conversa particular antes de recolher os materiais. Se Clara ou Matteo não estiverem no jardim, é possível conversar por telefone, se estiverem disponíveis.",
+      "text": "Zoe começa a separar as caixas vazias, enquanto Luka procura a tampa do jogo. Ainda há tempo antes de todo mundo ir embora.",
       "people": [],
       "choices": [
         {
@@ -80503,7 +80465,23 @@
       "time": "S8 · Sáb · 22:30",
       "place": "patio",
       "chapterId": "cap5",
-      "chapterTitle": "Capítulo V — O que ficou para trás"
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c5_attend_clara",
+            "value": false
+          },
+          "text": "Clara não veio ao jardim. O contato dela continua no seu celular."
+        },
+        {
+          "equals": {
+            "key": "c5_attend_matteo",
+            "value": false
+          },
+          "text": "Matteo não está na festa. Você ainda pode tentar ligar para ele."
+        }
+      ]
     },
     "c5_confide_clara_r1": {
       "id": "c5_confide_clara_r1",
@@ -83193,7 +83171,7 @@
     "c5_past_special4": {
       "id": "c5_past_special4",
       "title": "O convite antigo",
-      "text": "Clara: — Tá. Só não quero contar a mesma história pela décima vez.\n\nMatteo: — Eu vou deixar você terminar.",
+      "text": "Clara: — Tá. Só não quero contar a mesma história pela décima vez.\n\nMatteo: — Eu vou deixar você terminar.\n\nClara: — Eu lembro de ficar esperando uma mensagem. E depois de ver você em foto daquela reunião.\n\nMatteo: — Eu lembro de ter olhado o telefone e decidido que ia responder depois. Foi uma péssima decisão.\n\nClara: — É. Foi.\n\nMatteo: — Desculpa.\n\nClara guarda o celular e avisa que precisa ir. Matteo não tenta impedir.",
       "people": [
         "clara",
         "matteo"
@@ -83276,7 +83254,7 @@
     "c5_otavio_past_special4": {
       "id": "c5_otavio_past_special4",
       "title": "O que ele nunca contou",
-      "text": "Otávio: — Eu não sabia que era tão visível. Valeu por ter perguntado como eu tava antes de hoje.\n\nLuka: — E agora deixa a gente ajudar a guardar as caixas.",
+      "text": "Otávio: — Eu não sabia que era tão visível. Acho que eu me acostumei a fazer isso.\n\nLuka: — Lembra quando você resolveu pegar todos os trabalhos da equipe de uma vez?\n\nOtávio: — Lembro. Foi uma ideia horrível.\n\nMaya: — E a gente também podia ter perguntado antes de deixar você fazer tudo.\n\nOtávio: — Valeu. É bom ouvir isso.\n\nLuka: — Então deixa a gente ajudar a guardar as caixas hoje.\n\nOtávio: — Tá bom, tá bom. Já entendi.\n\nEle pega a câmera e volta a mostrar as fotos.",
       "people": [
         "otavio",
         "luka",
@@ -86829,6 +86807,1640 @@
         {
           "label": "Continuar",
           "to": "c5_augusto_table"
+        }
+      ]
+    },
+    "c5_support_clara_128_more": {
+      "title": "Um momento de escuta",
+      "people": [
+        "clara"
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_support_clara_128_more",
+      "text": "Clara: — Consegui. Ela me fez rir contando de uma vizinha que ainda pergunta se eu tô tocando guitarra. Fiquei feliz de ouvir isso.\n\nVOCÊ: — Não sabia que isso tinha tanta importância pra você.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_support_clara_128_finish"
+        }
+      ]
+    },
+    "c5_support_clara_128_other": {
+      "title": "Um momento de escuta",
+      "people": [
+        "clara"
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_support_clara_128_other",
+      "text": "Clara: — Pois é. Eu tô tentando parar de fazer isso também. Às vezes sai uma piada antes de eu conseguir falar sério.\n\nVOCÊ: — Valeu por me ouvir também.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_support_clara_128_finish"
+        }
+      ]
+    },
+    "c5_support_clara_128_finish": {
+      "title": "Um momento de escuta",
+      "people": [
+        "clara"
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_support_clara_128_finish",
+      "text": "Clara: — Vou passar no ensaio. Se quiser um pouco de barulho em vez de conversa, aparece lá.\n\nVocês deixam o banco e seguem em direções diferentes.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free2"
+        }
+      ]
+    },
+    "c5_support_luka_128_more": {
+      "title": "Um momento de escuta",
+      "people": [
+        "luka"
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_support_luka_128_more",
+      "text": "Luka: — Pra caramba. Se um plano muda, eu já quero fazer outro. Aí percebo que nem sempre o pessoal precisava de um plano.\n\nVOCÊ: — Não sabia que isso tinha tanta importância pra você.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_support_luka_128_finish"
+        }
+      ]
+    },
+    "c5_support_luka_128_other": {
+      "title": "Um momento de escuta",
+      "people": [
+        "luka"
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_support_luka_128_other",
+      "text": "Luka: — É. Acho que tô aprendendo isso. Pelo menos hoje não trouxe uma lista de tarefas pra essa conversa.\n\nVOCÊ: — Valeu por me ouvir também.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_support_luka_128_finish"
+        }
+      ]
+    },
+    "c5_support_luka_128_finish": {
+      "title": "Um momento de escuta",
+      "people": [
+        "luka"
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_support_luka_128_finish",
+      "text": "Luka: — Vou guardar o caderno e buscar água. Depois a gente se vê.\n\nVocês deixam o banco e seguem em direções diferentes.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free2"
+        }
+      ]
+    },
+    "c5_support_maya_128_more": {
+      "title": "Um momento de escuta",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_support_maya_128_more",
+      "text": "Maya: — Escrevo. Nem sempre é uma história, às vezes é só uma frase que eu precisava tirar da cabeça.\n\nVOCÊ: — Não sabia que isso tinha tanta importância pra você.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_support_maya_128_finish"
+        }
+      ]
+    },
+    "c5_support_maya_128_other": {
+      "title": "Um momento de escuta",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_support_maya_128_other",
+      "text": "Maya: — Eu também não. Acho que tem dias em que eu só preciso aceitar que não tenho uma resposta.\n\nVOCÊ: — Valeu por me ouvir também.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_support_maya_128_finish"
+        }
+      ]
+    },
+    "c5_support_maya_128_finish": {
+      "title": "Um momento de escuta",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_support_maya_128_finish",
+      "text": "Maya: — Vou devolver esse livro antes que a Eleanor me cobre. A gente se vê mais tarde.\n\nVocês deixam o banco e seguem em direções diferentes.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free2"
+        }
+      ]
+    },
+    "c5_support_otavio_128_more": {
+      "title": "Um momento de escuta",
+      "people": [
+        "otavio"
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_support_otavio_128_more",
+      "text": "Otávio: — Muito. Até do barulho da televisão quando eu tava tentando editar alguma coisa. Aqui, quando termino um trabalho, parece que sempre tem outro esperando.\n\nVOCÊ: — Não sabia que isso tinha tanta importância pra você.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_support_otavio_128_finish"
+        }
+      ]
+    },
+    "c5_support_otavio_128_other": {
+      "title": "Um momento de escuta",
+      "people": [
+        "otavio"
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_support_otavio_128_other",
+      "text": "Otávio: — Eu sei. Hoje eu até consegui deixar a câmera guardada por um tempo. Minha mãe ficou toda contente de me ver sem correr.\n\nVOCÊ: — Valeu por me ouvir também.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_support_otavio_128_finish"
+        }
+      ]
+    },
+    "c5_support_otavio_128_finish": {
+      "title": "Um momento de escuta",
+      "people": [
+        "otavio"
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_support_otavio_128_finish",
+      "text": "Otávio: — Preciso devolver essa caixa antes de fechar a sala. Valeu pela conversa.\n\nVocês deixam o banco e seguem em direções diferentes.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free2"
+        }
+      ]
+    },
+    "c5_support_matteo_128_more": {
+      "title": "Um momento de escuta",
+      "people": [
+        "matteo"
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_support_matteo_128_more",
+      "text": "Matteo: — Às vezes. Quando tô cozinhando, por exemplo. Ninguém fica perguntando qual é meu próximo contrato se o pão tá queimando.\n\nVOCÊ: — Não sabia que isso tinha tanta importância pra você.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_support_matteo_128_finish"
+        }
+      ]
+    },
+    "c5_support_matteo_128_other": {
+      "title": "Um momento de escuta",
+      "people": [
+        "matteo"
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_support_matteo_128_other",
+      "text": "Matteo: — É. Eu gosto de cozinhar porque a ideia foi minha, sabe? Não porque alguém me disse que ia ficar bonito numa campanha.\n\nVOCÊ: — Valeu por me ouvir também.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_support_matteo_128_finish"
+        }
+      ]
+    },
+    "c5_support_matteo_128_finish": {
+      "title": "Um momento de escuta",
+      "people": [
+        "matteo"
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_support_matteo_128_finish",
+      "text": "Matteo: — Vou buscar alguma coisa na cantina. Até mais.\n\nVocês deixam o banco e seguem em direções diferentes.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free2"
+        }
+      ]
+    },
+    "c5_support_zoe_128_more": {
+      "title": "Um momento de escuta",
+      "people": [
+        "zoe"
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_support_zoe_128_more",
+      "text": "Zoe: — Eu gosto de andar sem destino e fotografar coisas que nem postaria. Uma janela, uma sombra, qualquer coisa. Nem tudo tem que virar trabalho.\n\nVOCÊ: — Não sabia que isso tinha tanta importância pra você.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_support_zoe_128_finish"
+        }
+      ]
+    },
+    "c5_support_zoe_128_other": {
+      "title": "Um momento de escuta",
+      "people": [
+        "zoe"
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_support_zoe_128_other",
+      "text": "Zoe: — Pois é. Eu tava esquecendo disso. Até guardei umas fotos só pra mim, sem editar nada.\n\nVOCÊ: — Valeu por me ouvir também.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_support_zoe_128_finish"
+        }
+      ]
+    },
+    "c5_support_zoe_128_finish": {
+      "title": "Um momento de escuta",
+      "people": [
+        "zoe"
+      ],
+      "stage": "JARDINS",
+      "time": "S7 · Qua · 17:15",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_support_zoe_128_finish",
+      "text": "Zoe: — Vou encontrar a Sienna mais tarde. Valeu por ficar aqui um pouco.\n\nVocês deixam o banco e seguem em direções diferentes.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_free2"
+        }
+      ]
+    },
+    "c5_bond_clara_a": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "clara"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_clara_a",
+      "text": "Clara: — Aquela que tocou antes do jogo. Fazia tempo que eu não ouvia.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_clara_128_2"
+        }
+      ]
+    },
+    "c5_bond_clara_b": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "clara"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_clara_b",
+      "text": "Clara: — Quase. O pessoal sugeriu duas que eu nem conhecia.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_clara_128_2"
+        }
+      ]
+    },
+    "c5_bond_clara_128_2": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "clara"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_clara_128_2",
+      "text": "Ela mostra a capa de um disco no celular.\n\nClara: — Minha mãe lembra dessa banda. Ela ouvia quando eu era pequena.",
+      "choices": [
+        {
+          "label": "O que sua mãe achou da visita?",
+          "speech": "O que sua mãe achou da visita?",
+          "to": "c5_bond_clara_128_2_a"
+        },
+        {
+          "label": "Essa banda ainda existe?",
+          "speech": "Essa banda ainda existe?",
+          "to": "c5_bond_clara_128_2_b"
+        }
+      ]
+    },
+    "c5_bond_clara_128_2_a": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "clara"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_clara_128_2_a",
+      "text": "Clara: — Ela gostou de conhecer o pessoal. Acho que precisava sair um pouco de casa também.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_clara_128_3"
+        }
+      ]
+    },
+    "c5_bond_clara_128_2_b": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "clara"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_clara_128_2_b",
+      "text": "Clara: — Existe, mas muda de formação toda hora. Nem eu acompanho direito.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_clara_128_3"
+        }
+      ]
+    },
+    "c5_bond_clara_128_3": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "clara"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_clara_128_3",
+      "text": "Clara guarda o celular e olha para as luzes no jardim.\n\nClara: — Hoje foi bem melhor do que eu esperava. Achei que ia ficar todo mundo discutindo.",
+      "choices": [
+        {
+          "label": "Também gostei de ver o pessoal mais tranquilo.",
+          "speech": "Também gostei de ver o pessoal mais tranquilo.",
+          "to": "c5_bond_clara_128_3_a"
+        },
+        {
+          "label": "Foi bom a gente ter chamado os outros estudantes.",
+          "speech": "Foi bom a gente ter chamado os outros estudantes.",
+          "to": "c5_bond_clara_128_3_b"
+        }
+      ]
+    },
+    "c5_bond_clara_128_3_a": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "clara"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_clara_128_3_a",
+      "text": "Clara: — É. Não tô dizendo que esqueci as coisas, mas hoje deu pra respirar.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_clara_128_4"
+        }
+      ]
+    },
+    "c5_bond_clara_128_3_b": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "clara"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_clara_128_3_b",
+      "text": "Clara: — O Dante quase virou a festa num campeonato, mas até ele sossegou.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_clara_128_4"
+        }
+      ]
+    },
+    "c5_bond_clara_128_4": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "clara"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_clara_128_4",
+      "text": "Ela encontra uma fotografia que Zoe deixou na mesa.\n\nClara: — A Zoe conseguiu tirar essa sem ninguém perceber. Pelo menos ninguém tá fazendo pose.",
+      "choices": [
+        {
+          "label": "Essa merece entrar no álbum.",
+          "speech": "Essa merece entrar no álbum.",
+          "to": "c5_bond_clara_128_4_a"
+        },
+        {
+          "label": "A gente podia pedir uma cópia pra Zoe.",
+          "speech": "A gente podia pedir uma cópia pra Zoe.",
+          "to": "c5_bond_clara_128_4_b"
+        }
+      ]
+    },
+    "c5_bond_clara_128_4_a": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "clara"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_clara_128_4_a",
+      "text": "Clara: — Concordo. É melhor que aquelas fotos horrorosas do portal.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_clara_128_5"
+        }
+      ]
+    },
+    "c5_bond_clara_128_4_b": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "clara"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_clara_128_4_b",
+      "text": "Clara: — Boa. Quero guardar uma também, antes que ela esqueça.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_clara_128_5"
+        }
+      ]
+    },
+    "c5_bond_clara_128_5": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "clara"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_clara_128_5",
+      "text": "Clara coloca a fotografia de volta junto às outras.\n\nClara: — Vou separar umas gravações pra mostrar ao pessoal outro dia.",
+      "choices": [
+        {
+          "label": "Guardar a lembrança da noite",
+          "to": "c5_bond_clara_128_5_a",
+          "c5_interest": {
+            "id": "clara",
+            "points": 5
+          },
+          "c5_bond": "clara",
+          "effects": {
+            "bonds": {
+              "clara": 2
+            },
+            "flags": {
+              "c5_bond_milestone": "clara"
+            }
+          },
+          "social": {
+            "clara": {
+              "trust": 2,
+              "closeness": 2
+            }
+          },
+          "memoryText119": "A lembrança da confraternização com Clara foi guardada.",
+          "memoryPeople119": [
+            "clara"
+          ],
+          "c5_chain": [
+            "commitments4",
+            "Compromissos do coração",
+            "O vínculo confirmado com Clara continuou durante a Semana das Famílias."
+          ],
+          "legacyLabels": [
+            "Registrar o marco do relacionamento"
+          ],
+          "c5_missing": "c5_bond_milestone"
+        },
+        {
+          "label": "Voltar ao grupo sem guardar uma lembrança",
+          "to": "c5_bond_clara_128_5_b",
+          "legacyLabels": [
+            "Continuar sem registrar um marco"
+          ]
+        }
+      ]
+    },
+    "c5_bond_clara_128_5_a": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "clara"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_clara_128_5_a",
+      "text": "Clara anota o nome da gravação para compartilhar depois.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_gate"
+        }
+      ]
+    },
+    "c5_bond_clara_128_5_b": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "clara"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_clara_128_5_b",
+      "text": "Clara recolhe a caixa de discos e volta à mesa.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_gate"
+        }
+      ]
+    },
+    "c5_bond_luka_a": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "luka"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_luka_a",
+      "text": "Luka: — Aquela sobre o filme. Não tinha como adivinhar um título inventado pelo Otávio.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_luka_128_2"
+        }
+      ]
+    },
+    "c5_bond_luka_b": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "luka"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_luka_b",
+      "text": "Luka: — Gostei. Principalmente quando o Dante errou a própria pergunta.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_luka_128_2"
+        }
+      ]
+    },
+    "c5_bond_luka_128_2": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "luka"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_luka_128_2",
+      "text": "Ele coloca os cartões errados num monte separado.\n\nLuka: — Vou guardar isso. Dá pra inventar uma versão melhor depois.",
+      "choices": [
+        {
+          "label": "Você sempre gostou desses jogos?",
+          "speech": "Você sempre gostou desses jogos?",
+          "to": "c5_bond_luka_128_2_a"
+        },
+        {
+          "label": "Podia fazer perguntas sobre os professores.",
+          "speech": "Podia fazer perguntas sobre os professores.",
+          "to": "c5_bond_luka_128_2_b"
+        }
+      ]
+    },
+    "c5_bond_luka_128_2_a": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "luka"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_luka_128_2_a",
+      "text": "Luka: — Desde pequeno. Eu fazia lista até dos jogos que perdia. Era insuportável, eu sei.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_luka_128_3"
+        }
+      ]
+    },
+    "c5_bond_luka_128_2_b": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "luka"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_luka_128_2_b",
+      "text": "Luka: — Hart ia ganhar disparado na categoria de olhar que dá medo.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_luka_128_3"
+        }
+      ]
+    },
+    "c5_bond_luka_128_3": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "luka"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_luka_128_3",
+      "text": "Luka olha para os colegas reunidos perto das luzes.\n\nLuka: — É estranho ver todo mundo aqui depois daquela semana.",
+      "choices": [
+        {
+          "label": "Foi bom não precisar competir hoje.",
+          "speech": "Foi bom não precisar competir hoje.",
+          "to": "c5_bond_luka_128_3_a"
+        },
+        {
+          "label": "Você acha que o grupo tá melhor?",
+          "speech": "Você acha que o grupo tá melhor?",
+          "to": "c5_bond_luka_128_3_b"
+        }
+      ]
+    },
+    "c5_bond_luka_128_3_a": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "luka"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_luka_128_3_a",
+      "text": "Luka: — Foi. Até eu consegui esquecer o ranking por umas horas.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_luka_128_4"
+        }
+      ]
+    },
+    "c5_bond_luka_128_3_b": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "luka"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_luka_128_3_b",
+      "text": "Luka: — Acho que ainda tem coisa pra conversar. Mas hoje ninguém precisou fingir que tava tudo resolvido.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_luka_128_4"
+        }
+      ]
+    },
+    "c5_bond_luka_128_4": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "luka"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_luka_128_4",
+      "text": "Ele mostra uma foto dos cartões espalhados pela mesa.\n\nLuka: — Olha a cara do Dante nessa foto. Ele achou que tinha acertado.",
+      "choices": [
+        {
+          "label": "Essa tem que entrar no álbum.",
+          "speech": "Essa tem que entrar no álbum.",
+          "to": "c5_bond_luka_128_4_a"
+        },
+        {
+          "label": "Pede uma cópia ao Otávio depois.",
+          "speech": "Pede uma cópia ao Otávio depois.",
+          "to": "c5_bond_luka_128_4_b"
+        }
+      ]
+    },
+    "c5_bond_luka_128_4_a": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "luka"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_luka_128_4_a",
+      "text": "Luka: — Com certeza. Vou usar como prova na próxima rodada.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_luka_128_5"
+        }
+      ]
+    },
+    "c5_bond_luka_128_4_b": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "luka"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_luka_128_4_b",
+      "text": "Luka: — Boa. Ele deve ter uma versão sem o meu dedo na frente.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_luka_128_5"
+        }
+      ]
+    },
+    "c5_bond_luka_128_5": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "luka"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_luka_128_5",
+      "text": "Luka junta os cartões e separa os que pretende trazer de novo.\n\nLuka: — Na próxima eu vou escrever perguntas que tenham resposta de verdade.",
+      "choices": [
+        {
+          "label": "Guardar a lembrança da noite",
+          "to": "c5_bond_luka_128_5_a",
+          "c5_interest": {
+            "id": "luka",
+            "points": 5
+          },
+          "c5_bond": "luka",
+          "effects": {
+            "bonds": {
+              "luka": 2
+            },
+            "flags": {
+              "c5_bond_milestone": "luka"
+            }
+          },
+          "social": {
+            "luka": {
+              "trust": 2,
+              "closeness": 2
+            }
+          },
+          "memoryText119": "A lembrança da confraternização com Luka foi guardada.",
+          "memoryPeople119": [
+            "luka"
+          ],
+          "c5_chain": [
+            "commitments4",
+            "Compromissos do coração",
+            "O vínculo confirmado com Luka continuou durante a Semana das Famílias."
+          ],
+          "legacyLabels": [
+            "Registrar o marco do relacionamento"
+          ],
+          "c5_missing": "c5_bond_milestone"
+        },
+        {
+          "label": "Voltar ao grupo sem guardar uma lembrança",
+          "to": "c5_bond_luka_128_5_b",
+          "legacyLabels": [
+            "Continuar sem registrar um marco"
+          ]
+        }
+      ]
+    },
+    "c5_bond_luka_128_5_a": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "luka"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_luka_128_5_a",
+      "text": "Luka separa os cartões usados na rodada para o álbum.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_gate"
+        }
+      ]
+    },
+    "c5_bond_luka_128_5_b": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "luka"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_luka_128_5_b",
+      "text": "Luka fecha a caixa e volta para ajudar o pessoal.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_gate"
+        }
+      ]
+    },
+    "c5_bond_maya_a": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_maya_a",
+      "text": "Maya: — Era sobre livros adaptados pro cinema. Ele esqueceu que mais de uma alternativa existia.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_maya_128_2"
+        }
+      ]
+    },
+    "c5_bond_maya_b": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_maya_b",
+      "text": "Maya: — Gostei. Fazia tempo que eu não ria tanto de uma resposta errada.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_maya_128_2"
+        }
+      ]
+    },
+    "c5_bond_maya_128_2": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_maya_128_2",
+      "text": "Ela encontra um cartão em branco e faz um pequeno desenho no canto.\n\nMaya: — Eu gostava de inventar jogos de palavras quando era criança.",
+      "choices": [
+        {
+          "label": "Que tipo de jogo?",
+          "speech": "Que tipo de jogo?",
+          "to": "c5_bond_maya_128_2_a"
+        },
+        {
+          "label": "Você ainda escreve essas coisas?",
+          "speech": "Você ainda escreve essas coisas?",
+          "to": "c5_bond_maya_128_2_b"
+        }
+      ]
+    },
+    "c5_bond_maya_128_2_a": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_maya_128_2_a",
+      "text": "Maya: — A gente escolhia três palavras e inventava uma história em cinco minutos. Saía cada absurdo.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_maya_128_3"
+        }
+      ]
+    },
+    "c5_bond_maya_128_2_b": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_maya_128_2_b",
+      "text": "Maya: — Às vezes. Tenho um caderno cheio de começo de história que nunca terminei.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_maya_128_3"
+        }
+      ]
+    },
+    "c5_bond_maya_128_3": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_maya_128_3",
+      "text": "Maya observa as luzes entre as árvores.\n\nMaya: — A semana foi estranha. Hoje deu pra pensar em outras coisas.",
+      "choices": [
+        {
+          "label": "Foi bom ter uma noite mais leve.",
+          "speech": "Foi bom ter uma noite mais leve.",
+          "to": "c5_bond_maya_128_3_a"
+        },
+        {
+          "label": "A gente podia fazer outra reunião assim.",
+          "speech": "A gente podia fazer outra reunião assim.",
+          "to": "c5_bond_maya_128_3_b"
+        }
+      ]
+    },
+    "c5_bond_maya_128_3_a": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_maya_128_3_a",
+      "text": "Maya: — Foi. Eu precisava lembrar que a universidade não é só aula e avaliação.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_maya_128_4"
+        }
+      ]
+    },
+    "c5_bond_maya_128_3_b": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_maya_128_3_b",
+      "text": "Maya: — Podia. Talvez com um jogo em que o Luka não possa escrever as perguntas sozinho.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_maya_128_4"
+        }
+      ]
+    },
+    "c5_bond_maya_128_4": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_maya_128_4",
+      "text": "Maya separa os cartões que os estudantes desenharam.\n\nMaya: — Quero guardar esse aqui. A Valerie desenhou um gato muito torto.",
+      "choices": [
+        {
+          "label": "Isso merece entrar no álbum.",
+          "speech": "Isso merece entrar no álbum.",
+          "to": "c5_bond_maya_128_4_a"
+        },
+        {
+          "label": "A Valerie devia assinar a obra.",
+          "speech": "A Valerie devia assinar a obra.",
+          "to": "c5_bond_maya_128_4_b"
+        }
+      ]
+    },
+    "c5_bond_maya_128_4_a": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_maya_128_4_a",
+      "text": "Maya: — Sim! Vou pedir pra Zoe fotografar antes de guardar.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_maya_128_5"
+        }
+      ]
+    },
+    "c5_bond_maya_128_4_b": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_maya_128_4_b",
+      "text": "Maya: — Vou falar pra ela. Vai virar uma exposição de arte moderna.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_maya_128_5"
+        }
+      ]
+    },
+    "c5_bond_maya_128_5": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_maya_128_5",
+      "text": "Ela empilha os cartões junto aos guardanapos.\n\nMaya: — Vou mostrar uma das minhas histórias pro pessoal outro dia.",
+      "choices": [
+        {
+          "label": "Guardar a lembrança da noite",
+          "to": "c5_bond_maya_128_5_a",
+          "c5_interest": {
+            "id": "maya",
+            "points": 5
+          },
+          "c5_bond": "maya",
+          "effects": {
+            "bonds": {
+              "maya": 2
+            },
+            "flags": {
+              "c5_bond_milestone": "maya"
+            }
+          },
+          "social": {
+            "maya": {
+              "trust": 2,
+              "closeness": 2
+            }
+          },
+          "memoryText119": "A lembrança da confraternização com Maya foi guardada.",
+          "memoryPeople119": [
+            "maya"
+          ],
+          "c5_chain": [
+            "commitments4",
+            "Compromissos do coração",
+            "O vínculo confirmado com Maya continuou durante a Semana das Famílias."
+          ],
+          "legacyLabels": [
+            "Registrar o marco do relacionamento"
+          ],
+          "c5_missing": "c5_bond_milestone"
+        },
+        {
+          "label": "Voltar ao grupo sem guardar uma lembrança",
+          "to": "c5_bond_maya_128_5_b",
+          "legacyLabels": [
+            "Continuar sem registrar um marco"
+          ]
+        }
+      ]
+    },
+    "c5_bond_maya_128_5_a": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_maya_128_5_a",
+      "text": "Maya separa o cartão desenhado para lembrar da confraternização.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_gate"
+        }
+      ]
+    },
+    "c5_bond_maya_128_5_b": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_maya_128_5_b",
+      "text": "Maya leva os cartões à mesa principal.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_gate"
+        }
+      ]
+    },
+    "c5_bond_otavio_a": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "otavio"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_otavio_a",
+      "text": "Otávio: — O jogo de perguntas. Especialmente quando o Luka percebeu que a pergunta dele tava errada.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_otavio_128_2"
+        }
+      ]
+    },
+    "c5_bond_otavio_b": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "otavio"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_otavio_b",
+      "text": "Otávio: — Gostei. Dessa vez eu consegui ouvir as histórias sem ficar pensando no enquadramento.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_otavio_128_2"
+        }
+      ]
+    },
+    "c5_bond_otavio_128_2": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "otavio"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_otavio_128_2",
+      "text": "Ele abre a fotografia do grupo em que alguns estudantes estão rindo.\n\nOtávio: — Minha mãe ia adorar essa. Ela sempre pede foto do pessoal daqui.",
+      "choices": [
+        {
+          "label": "Ela gostou de conhecer o campus?",
+          "speech": "Ela gostou de conhecer o campus?",
+          "to": "c5_bond_otavio_128_2_a"
+        },
+        {
+          "label": "Você costuma mandar fotos pra casa?",
+          "speech": "Você costuma mandar fotos pra casa?",
+          "to": "c5_bond_otavio_128_2_b"
+        }
+      ]
+    },
+    "c5_bond_otavio_128_2_a": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "otavio"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_otavio_128_2_a",
+      "text": "Otávio: — Gostou. Ela ficou um tempão falando da sala de edição, como se tivesse visitado um estúdio de Hollywood.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_otavio_128_3"
+        }
+      ]
+    },
+    "c5_bond_otavio_128_2_b": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "otavio"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_otavio_128_2_b",
+      "text": "Otávio: — Mando. Às vezes esqueço, aí ela cobra por telefone. Hoje tem material pra compensar.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_otavio_128_3"
+        }
+      ]
+    },
+    "c5_bond_otavio_128_3": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "otavio"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_otavio_128_3",
+      "text": "Otávio deixa a câmera de lado e observa o movimento perto das árvores.\n\nOtávio: — Depois da conversa de hoje, eu achei que ia ficar meio sem graça voltar pro jogo. Ainda bem que não ficou.",
+      "choices": [
+        {
+          "label": "Foi importante ter espaço pra você falar.",
+          "speech": "Foi importante ter espaço pra você falar.",
+          "to": "c5_bond_otavio_128_3_a"
+        },
+        {
+          "label": "Foi bom conseguir aproveitar a festa depois.",
+          "speech": "Foi bom conseguir aproveitar a festa depois.",
+          "to": "c5_bond_otavio_128_3_b"
+        }
+      ]
+    },
+    "c5_bond_otavio_128_3_a": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "otavio"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_otavio_128_3_a",
+      "text": "Otávio: — Foi. Valeu por não fazer um interrogatório. Eu tava precisando contar no meu tempo.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_otavio_128_4"
+        }
+      ]
+    },
+    "c5_bond_otavio_128_3_b": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "otavio"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_otavio_128_3_b",
+      "text": "Otávio: — É. Eu não queria que o resto da noite girasse em torno disso.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_otavio_128_4"
+        }
+      ]
+    },
+    "c5_bond_otavio_128_4": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "otavio"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_otavio_128_4",
+      "text": "Ele encontra uma foto em que o grupo está arrumando as mesas.\n\nOtávio: — Essa aqui parece um daqueles finais de filme em que todo mundo tá fazendo uma coisa diferente.",
+      "choices": [
+        {
+          "label": "Essa devia entrar no álbum.",
+          "speech": "Essa devia entrar no álbum.",
+          "to": "c5_bond_otavio_128_4_a"
+        },
+        {
+          "label": "Pede uma cópia pra Zoe também.",
+          "speech": "Pede uma cópia pra Zoe também.",
+          "to": "c5_bond_otavio_128_4_b"
+        }
+      ]
+    },
+    "c5_bond_otavio_128_4_a": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "otavio"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_otavio_128_4_a",
+      "text": "Otávio: — Boa. Tem todo mundo que tava perto da mesa, sem pose nem nada.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_otavio_128_5"
+        }
+      ]
+    },
+    "c5_bond_otavio_128_4_b": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "otavio"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_otavio_128_4_b",
+      "text": "Otávio: — Vou mandar pra ela. Aposto que vai querer mexer na cor antes.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_bond_otavio_128_5"
+        }
+      ]
+    },
+    "c5_bond_otavio_128_5": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "otavio"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_otavio_128_5",
+      "text": "Otávio seleciona algumas imagens para mostrar aos amigos.\n\nOtávio: — Amanhã eu organizo as fotos e mando pro grupo. Prometo que não vou inventar um curta com elas.",
+      "choices": [
+        {
+          "label": "Guardar a lembrança da noite",
+          "to": "c5_bond_otavio_128_5_a",
+          "c5_interest": {
+            "id": "otavio",
+            "points": 5
+          },
+          "c5_bond": "otavio",
+          "effects": {
+            "bonds": {
+              "otavio": 2
+            },
+            "flags": {
+              "c5_bond_milestone": "otavio"
+            }
+          },
+          "social": {
+            "otavio": {
+              "trust": 2,
+              "closeness": 2
+            }
+          },
+          "memoryText119": "A lembrança da confraternização com Otávio foi guardada.",
+          "memoryPeople119": [
+            "otavio"
+          ],
+          "c5_chain": [
+            "commitments4",
+            "Compromissos do coração",
+            "O vínculo confirmado com Otávio continuou durante a Semana das Famílias."
+          ],
+          "legacyLabels": [
+            "Registrar o marco do relacionamento"
+          ],
+          "c5_missing": "c5_bond_milestone"
+        },
+        {
+          "label": "Voltar ao grupo sem guardar uma lembrança",
+          "to": "c5_bond_otavio_128_5_b",
+          "legacyLabels": [
+            "Continuar sem registrar um marco"
+          ]
+        }
+      ]
+    },
+    "c5_bond_otavio_128_5_a": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "otavio"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_otavio_128_5_a",
+      "text": "Otávio marca a imagem para enviar junto às outras lembranças da festa.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_gate"
+        }
+      ]
+    },
+    "c5_bond_otavio_128_5_b": {
+      "title": "Mais um pouco de festa",
+      "people": [
+        "otavio"
+      ],
+      "stage": "JARDINS",
+      "time": "S8 · Sáb · 22:05",
+      "place": "patio",
+      "chapterId": "cap5",
+      "chapterTitle": "Capítulo V — O que ficou para trás",
+      "id": "c5_bond_otavio_128_5_b",
+      "text": "Otávio guarda a câmera e volta para ajudar com as caixas.",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c5_confide_gate"
         }
       ]
     }
