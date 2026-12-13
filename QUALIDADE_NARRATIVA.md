@@ -170,3 +170,12 @@ Quando o personagem jogável responde, explica ou relata um acontecimento releva
 - Momentos de apoio desenvolvem os dois lados da amizade e respeitam a possibilidade de adiar a conversa.
 - Separar as recompensas da narração. Os vínculos confirmados são reconhecidos no contexto social, com escolhas próprias e desfechos afetivos não imersivos; não exigir nova confirmação do relacionamento.
 - Decisões importantes: grupos recolhidos inicialmente, expansão no próprio cartão, sem rolagem interna.
+
+## V1.3.0 — Horas perdidas
+- As lacunas de memória são eventos ficcionais da narrativa: não apagar dados do save, conquistas ou histórico real do jogador. Fragmentos devem ser desbloqueados por acontecimentos visitados e não por cliques na interface do Diário.
+- A descoberta sobre Clara deve reconhecer as três rotas de revelação do Capítulo V e a alternativa de silêncio. Luka só pode falar de algo que conhecia ou acabou de ouvir. Se Clara não foi informada antes, ela também questiona o silêncio do personagem jogável, com repercussões de confiança; não confundir essa reação com a rota na qual ela já conhecia o ocorrido.
+- Dar contexto ao passado de Otávio, permitir a decisão de acompanhar ou não sua conversa com Sloane, manter o acidente como acontecimento real e não tratar lembranças incompletas como prova de todos os detalhes.
+- Diferenciar o primeiro confronto com Maya do posterior à recuperação parcial. Não equiparar compreensão a perdão. Clara e Maya podem ficar afastadas das reuniões sem desaparecer do campus. Mostrar divergências, motivos e próximos passos de cada integrante.
+- Manter a recuperação sobrenatural não operacional e voluntária; a alternativa de não participar preserva a narrativa principal. As memórias não substituem a confirmação documental dos fatos do F-01.
+- Preservar vínculos confirmados, alternativas de amizade, apoio individual, autonomia e desfechos afetivos não imersivos. Não pedir outra confirmação automática do relacionamento.
+- O teste do motor não substitui uma leitura manual de todas as ramificações ou a validação em Safari/Render.

@@ -1493,3 +1493,6 @@ p { line-height: 1.6; }
 
 /* V1.2.8: decisões recolhidas; sem rolagem interna da lista. */
 .decisions128 .history {max-height:none; overflow:visible;}
+
+/* VI — Ecos do passado */
+.c6-echo{border-color:#765b92;box-shadow:0 0 25px #765b922b}.c6-echo .story-scroll{background:#17121d}.c6-echo .line.spoken:not(.protagonist-line){border-left-color:#b49aca}.c6-echo .line.spoken:not(.protagonist-line) strong{color:#c7a3f5}

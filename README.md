@@ -288,3 +288,13 @@ Revisão direcionada de 30 cenas do Capítulo V. Os três caminhos de relato sob
 - Quatro sequências de convivência na festa com cinco escolhas cada; marco de +5 Romance e +2 afinidade preservado, sem reconfirmar vínculo nem duplicar ganhos. Alternativa de amizade mantida.
 - Decisões importantes recolhidas ao abrir a aba; listas expandidas sem rolagem interna.
 - 155 percursos direcionados simulados (128 combinações da festa, 18 de apoio, 8 de Clara/Matteo e Otávio, 1 amizade), verificações adicionais de visibilidade, recompensa já registrada e HTML recolhido. Sem validação manual no Safari/Render ou migração integral de save real nesta revisão.
+
+## V1.3.0 — Capítulo VI: Horas perdidas
+- Capítulo VI disponível ao terminar o V ou em Capítulos. As 2.600 cenas anteriores permanecem idênticas; foram acrescentadas 597 cenas (3.197 no total). A história segue até a confirmação pós-créditos de Nicolas, preparando o Capítulo VII, ainda bloqueado.
+- Oito atos: rotina, convocação e seis origens, investigação com Elias, duas lacunas, falso suspeito e reconstrução, confronto de Otávio/Sloane/Luka, revelação de Maya e sete memórias, consequências e divisão do grupo.
+- Quatro rotas condicionais para o episódio de Clara da Semana das Famílias, incluindo a revelação tardia por Luka e respostas com efeitos na confiança. Se Luka não sabia anteriormente, ele só comenta depois de ouvir a confirmação de Maya ou Otávio.
+- Três períodos livres, oito atividades em dupla, onze mutações e exercícios de controle/expansão, sem liberar o Nível IV.
+- Diário: seis fragmentos possíveis (cinco se não houver um compromisso pessoal salvo), mensagens, Reações em Cadeia, dez conquistas, registros nas fichas, ranking e resumo do capítulo. As memórias recuperadas não removem dados do save.
+- Quatro vínculos confirmados reconhecidos no desfecho de apoio, com cinco etapas de escolha, amizade alternativa, espaço individual e sem nova confirmação obrigatória. Interações afetivas em resumo não imersivo; sem intimidade encenada.
+- Compatibilidade estrutural com saves V1.2.8: mesmas chaves, IDs anteriores e checkpoints. Recomenda-se exportar a partida antes de atualizar.
+- Validação: 24 percursos completos, 3.567 transições; 33 percursos de treinamento, 14 de atividades e round-trip do save no motor simulado. Não foi realizado teste manual no Safari, no Render ou com um save real do usuário. A meta de 700–850 cenas e a duração de 75–90 minutos não foram atingidas/verificadas nesta entrega. A revisão textual foi direcionada às sequências centrais; não equivale à leitura manual de todas as combinações.
