@@ -298,3 +298,14 @@ Revisão direcionada de 30 cenas do Capítulo V. Os três caminhos de relato sob
 - Quatro vínculos confirmados reconhecidos no desfecho de apoio, com cinco etapas de escolha, amizade alternativa, espaço individual e sem nova confirmação obrigatória. Interações afetivas em resumo não imersivo; sem intimidade encenada.
 - Compatibilidade estrutural com saves V1.2.8: mesmas chaves, IDs anteriores e checkpoints. Recomenda-se exportar a partida antes de atualizar.
 - Validação: 24 percursos completos, 3.567 transições; 33 percursos de treinamento, 14 de atividades e round-trip do save no motor simulado. Não foi realizado teste manual no Safari, no Render ou com um save real do usuário. A meta de 700–850 cenas e a duração de 75–90 minutos não foram atingidas/verificadas nesta entrega. A revisão textual foi direcionada às sequências centrais; não equivale à leitura manual de todas as combinações.
+
+## V1.3.1 — A confiança quebrada
+
+- 159 cenas novas; 68 cenas anteriores alteradas; 3356 cenas e 5573 escolhas no total.
+- 2.600 cenas de Prólogo a Capítulo V idênticas à V1.3.0; todos os IDs anteriores preservados; nenhum destino ausente.
+- 192 percursos de diálogo inicial (6 pessoas × 32 combinações) e 120 percursos de memória (6 personagens × 16 e 6 origens × 4) verificados estruturalmente.
+- Os 22 resultados das demonstrações da quinta-feira encaminham para o encontro antes da lacuna. O caminho principal após a revelação segue a discussão e os documentos, sem menu de convivência tardia.
+- Revelação de Otávio sobre Sloane e discussão com Luka preservadas integralmente; ecos de seu passado ampliados sem revelar participação no encobrimento.
+- Novas escolhas e cenas da revelação de Maya, quatro históricos de Clara mantidos. Explicações sobre o registro de Nicolas separam evidência, hipótese e lacunas.
+- Vínculos confirmados reconhecidos em resumo afetivo não imersivo; sem beijo ou intimidade encenada. Recompensa antecipada de +3 romance, apenas para vínculo confirmado e sem duplicação.
+- Testes de grafo não equivalem a playtest completo no navegador. Não testado no Safari/Render ou com save real. Para revisitar cenas anteriores, exportar save e reiniciar Capítulo VI pelo checkpoint.

@@ -179,3 +179,9 @@ Quando o personagem jogável responde, explica ou relata um acontecimento releva
 - Manter a recuperação sobrenatural não operacional e voluntária; a alternativa de não participar preserva a narrativa principal. As memórias não substituem a confirmação documental dos fatos do F-01.
 - Preservar vínculos confirmados, alternativas de amizade, apoio individual, autonomia e desfechos afetivos não imersivos. Não pedir outra confirmação automática do relacionamento.
 - O teste do motor não substitui uma leitura manual de todas as ramificações ou a validação em Safari/Render.
+
+## V1.3.1 — Clareza e consequência
+- Situar encontros cotidianos antes da ruptura. Depois dela, respeitar afastamentos e conflitos, sem voltar à normalidade automaticamente.
+- Revelações com reação individual, respostas concretas, responsabilidade e consequências; não antecipar segredos reservados.
+- Investigações distinguem o que foi comprovado, o que se suspeita e o que ainda falta descobrir.
+- Memórias dramatizam acontecimentos e suas consequências, sem confundir lembrança com prova documental.
