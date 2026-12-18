@@ -1,3 +1,29 @@
+# Gen V · Campus Godolkin — V1.3.2
+
+## Como jogar
+
+Extraia o ZIP e mantenha os arquivos juntos na raiz. Abra `index.html` ou use o mesmo endereço onde já joga. A campanha inclui o prólogo e os capítulos I a VI. A abertura do VII está disponível como prévia.
+
+Exporte uma cópia da partida antes de trocar a versão. Os saves do navegador dependem do endereço e do dispositivo. Ao mudar de endereço, use a importação do JSON. A versão mantém a chave dos slots anteriores.
+
+## Capítulo VI · Horas perdidas
+
+- As atividades com os colegas acontecem antes da primeira lacuna. Quem já passou da nova terça-feira em uma partida anterior ainda pode treinar e descansar no intervalo antigo.
+- Na quinta, em **Um intervalo só nosso**, escolha alguém para conversar. O encontro a sós depois da aula pode ser com o par confirmado na gala, mesmo que o intervalo tenha sido com outra pessoa. Também dá para ir direto ao encontro. O beijo é opcional e não rende pontos extras.
+- Na sexta depois da discussão, confira a mensagem do seu par para conversar sobre o que mudou. O contato não apaga a reação de Clara nem desfaz a ruptura.
+- O Arquivo F-01 reúne documentos, imagens, depoimentos e perguntas à medida que as pistas aparecem. O próximo passo escolhido no sábado orienta a prévia.
+- Para rever o VI, exporte o save e use **Capítulos → Recomeçar capítulo** se houver um checkpoint. Essa opção volta ao início do VI e substitui o progresso posterior do slot ativo. Quando houver um slot livre, a confirmação oferece salvar uma cópia.
+
+## Capítulo VII · O sexto nome
+
+Depois de concluir o VI, escolha **Jogar a prévia do capítulo VII** no resumo ou abra **Capítulos → 07**. Uma partida já concluída na V1.3.1 dá acesso direto. O primeiro trecho acompanha as consequências da separação do grupo e a investigação de uma pista do observatório.
+
+A prévia permite voltar uma cena e experimentar respostas diferentes. Suas escolhas duram apenas durante a prévia. Sair ou recarregar devolve o acesso à partida principal, que permanece no fim do VI. O restante do VII continua em produção.
+
+As notas de versões anteriores descrevem lançamentos históricos. As orientações acima valem para esta edição.
+
+---
+
 # GEN V: Campus Godolkin — V1.1.6
 
 Correção de diálogos nos períodos livres e na gala. Consulte o histórico de alterações abaixo.

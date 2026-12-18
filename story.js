@@ -1,8 +1,8 @@
 window.GV_STORY = {
   "meta": {
     "game": "Gen V: Campus Godolkin",
-    "version": "1.3.1",
-    "chapter": "Prólogo + Capítulos I, II, III, IV, V e VI",
+    "version": "1.3.2",
+    "chapter": "Prólogo e capítulos I a VI + prévia de VII",
     "start": "origem_roteador",
     "chapterId": "prologo",
     "chapterTitle": "Prólogo"
@@ -92117,33 +92117,9 @@ window.GV_STORY = {
     "c6_free3": {
       "id": "c6_free3",
       "title": "Período livre",
-      "text": "A terça-feira da segunda semana tem um intervalo antes de retomar os documentos. Os colegas estão tentando manter uma rotina normal; há tempo para até duas atividades.",
+      "text": "Na terça, Hart abre o pavilhão antes da reunião. Você pode treinar um pouco ou descansar até a hora de voltar à biblioteca.",
       "people": [],
       "choices": [
-        {
-          "label": "Uma tarde de improviso · Clara e Otávio",
-          "to": "c6_act_improv_1",
-          "c6_pick": "free3",
-          "once": "c6_act_improv_1"
-        },
-        {
-          "label": "Além das páginas · Maya e Valerie",
-          "to": "c6_act_pages_1",
-          "c6_pick": "free3",
-          "once": "c6_act_pages_1"
-        },
-        {
-          "label": "Entre amigos e adversários · Luka e Dante",
-          "to": "c6_act_dante_1",
-          "c6_pick": "free3",
-          "once": "c6_act_dante_1"
-        },
-        {
-          "label": "Longe dos holofotes · Zoe e Sienna",
-          "to": "c6_act_sienna_1",
-          "c6_pick": "free3",
-          "once": "c6_act_sienna_1"
-        },
         {
           "label": "Treinamento complementar · Prof. Hart",
           "to": "c6_train_gate3",
@@ -92162,7 +92138,7 @@ window.GV_STORY = {
         },
         {
           "label": "Encerrar período livre",
-          "to": "c6_second_gap"
+          "to": "c6_convivencia132"
         }
       ],
       "stage": "PÁTIO CENTRAL",
@@ -94069,7 +94045,7 @@ window.GV_STORY = {
     "c6_train_3_hemocinese": {
       "id": "c6_train_3_hemocinese",
       "title": "Exercício de controle",
-      "text": "Hart reduz a intensidade da simulação e apresenta figuras carmesins.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Prefiro focar no controle.\n\nHart: — Perfeito. Você pode interromper se estiver cansado.",
+      "text": "Hart reduz a intensidade da simulação e apresenta figuras carmesins.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Vou começar pelo controle.\n\nHart: — Perfeito. Se cansar, pode parar.",
       "people": [],
       "choices": [
         {
@@ -94145,7 +94121,7 @@ window.GV_STORY = {
     "c6_train_3_superforca": {
       "id": "c6_train_3_superforca",
       "title": "Exercício de controle",
-      "text": "Hart reduz a intensidade da simulação e apresenta blocos de espuma encantada.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Prefiro focar no controle.\n\nHart: — Perfeito. Você pode interromper se estiver cansado.",
+      "text": "Hart reduz a intensidade da simulação e apresenta blocos de espuma encantada.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Vou começar pelo controle.\n\nHart: — Perfeito. Se cansar, pode parar.",
       "people": [],
       "choices": [
         {
@@ -94221,7 +94197,7 @@ window.GV_STORY = {
     "c6_train_3_tecnopatia": {
       "id": "c6_train_3_tecnopatia",
       "title": "Exercício de controle",
-      "text": "Hart reduz a intensidade da simulação e apresenta orbes digitais da simulação.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Prefiro focar no controle.\n\nHart: — Perfeito. Você pode interromper se estiver cansado.",
+      "text": "Hart reduz a intensidade da simulação e apresenta orbes digitais da simulação.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Vou começar pelo controle.\n\nHart: — Perfeito. Se cansar, pode parar.",
       "people": [],
       "choices": [
         {
@@ -94297,7 +94273,7 @@ window.GV_STORY = {
     "c6_train_3_telecinese": {
       "id": "c6_train_3_telecinese",
       "title": "Exercício de controle",
-      "text": "Hart reduz a intensidade da simulação e apresenta esferas flutuantes.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Prefiro focar no controle.\n\nHart: — Perfeito. Você pode interromper se estiver cansado.",
+      "text": "Hart reduz a intensidade da simulação e apresenta esferas flutuantes.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Vou começar pelo controle.\n\nHart: — Perfeito. Se cansar, pode parar.",
       "people": [],
       "choices": [
         {
@@ -94373,7 +94349,7 @@ window.GV_STORY = {
     "c6_train_3_troca_corpo": {
       "id": "c6_train_3_troca_corpo",
       "title": "Exercício de controle",
-      "text": "Hart reduz a intensidade da simulação e apresenta espelhos de formas.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Prefiro focar no controle.\n\nHart: — Perfeito. Você pode interromper se estiver cansado.",
+      "text": "Hart reduz a intensidade da simulação e apresenta espelhos de formas.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Vou começar pelo controle.\n\nHart: — Perfeito. Se cansar, pode parar.",
       "people": [],
       "choices": [
         {
@@ -94449,7 +94425,7 @@ window.GV_STORY = {
     "c6_train_3_eletrocinese": {
       "id": "c6_train_3_eletrocinese",
       "title": "Exercício de controle",
-      "text": "Hart reduz a intensidade da simulação e apresenta estrelas luminosas.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Prefiro focar no controle.\n\nHart: — Perfeito. Você pode interromper se estiver cansado.",
+      "text": "Hart reduz a intensidade da simulação e apresenta estrelas luminosas.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Vou começar pelo controle.\n\nHart: — Perfeito. Se cansar, pode parar.",
       "people": [],
       "choices": [
         {
@@ -94525,7 +94501,7 @@ window.GV_STORY = {
     "c6_train_3_umbracinese": {
       "id": "c6_train_3_umbracinese",
       "title": "Exercício de controle",
-      "text": "Hart reduz a intensidade da simulação e apresenta silhuetas de sombra.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Prefiro focar no controle.\n\nHart: — Perfeito. Você pode interromper se estiver cansado.",
+      "text": "Hart reduz a intensidade da simulação e apresenta silhuetas de sombra.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Vou começar pelo controle.\n\nHart: — Perfeito. Se cansar, pode parar.",
       "people": [],
       "choices": [
         {
@@ -94601,7 +94577,7 @@ window.GV_STORY = {
     "c6_train_3_criocinese": {
       "id": "c6_train_3_criocinese",
       "title": "Exercício de controle",
-      "text": "Hart reduz a intensidade da simulação e apresenta flores de cristal fictício.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Prefiro focar no controle.\n\nHart: — Perfeito. Você pode interromper se estiver cansado.",
+      "text": "Hart reduz a intensidade da simulação e apresenta flores de cristal fictício.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Vou começar pelo controle.\n\nHart: — Perfeito. Se cansar, pode parar.",
       "people": [],
       "choices": [
         {
@@ -94677,7 +94653,7 @@ window.GV_STORY = {
     "c6_train_3_campos_forca": {
       "id": "c6_train_3_campos_forca",
       "title": "Exercício de controle",
-      "text": "Hart reduz a intensidade da simulação e apresenta cúpulas de luz.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Prefiro focar no controle.\n\nHart: — Perfeito. Você pode interromper se estiver cansado.",
+      "text": "Hart reduz a intensidade da simulação e apresenta cúpulas de luz.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Vou começar pelo controle.\n\nHart: — Perfeito. Se cansar, pode parar.",
       "people": [],
       "choices": [
         {
@@ -94753,7 +94729,7 @@ window.GV_STORY = {
     "c6_train_3_duplicacao": {
       "id": "c6_train_3_duplicacao",
       "title": "Exercício de controle",
-      "text": "Hart reduz a intensidade da simulação e apresenta estações de desenho.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Prefiro focar no controle.\n\nHart: — Perfeito. Você pode interromper se estiver cansado.",
+      "text": "Hart reduz a intensidade da simulação e apresenta estações de desenho.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Vou começar pelo controle.\n\nHart: — Perfeito. Se cansar, pode parar.",
       "people": [],
       "choices": [
         {
@@ -94829,7 +94805,7 @@ window.GV_STORY = {
     "c6_train_3_ilusionismo": {
       "id": "c6_train_3_ilusionismo",
       "title": "Exercício de controle",
-      "text": "Hart reduz a intensidade da simulação e apresenta paisagem de jardim.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Prefiro focar no controle.\n\nHart: — Perfeito. Você pode interromper se estiver cansado.",
+      "text": "Hart reduz a intensidade da simulação e apresenta paisagem de jardim.\n\nHart: — Você parece com a cabeça em outro lugar. Vamos trabalhar só com uma etapa que conhece.\n\nVOCÊ: — Vou começar pelo controle.\n\nHart: — Perfeito. Se cansar, pode parar.",
       "people": [],
       "choices": [
         {
@@ -94959,7 +94935,7 @@ window.GV_STORY = {
     "c6_caldwell": {
       "id": "c6_caldwell",
       "title": "Uma convocação",
-      "text": "Na terça de manhã, Audrey encontra você na saída da aula e pede que passe pelo gabinete. Caldwell está perto da janela, com duas xícaras sobre a mesa.\n\nCaldwell: — Bom dia, {NOME}. Quer água?\n\nVOCÊ: — Obrigado. A Audrey disse que o senhor queria conversar.\n\nCaldwell: — Queria, sim. Tenho acompanhado seus resultados. Você parece ter encontrado seu lugar aqui.\n\nEle indica uma cadeira.\n\nCaldwell: — Como tem sido a vida em Godolkin? De verdade, sem entrevista.",
+      "text": "Na terça de manhã, Audrey encontra você na saída da aula e pede que passe pelo gabinete. Caldwell está perto da janela, com duas xícaras sobre a mesa.\n\nCaldwell: — Bom dia, {NOME}. Quer água?\n\nVOCÊ: — Quero, sim. A Audrey disse que o senhor queria conversar.\n\nCaldwell: — Queria, sim. Tenho acompanhado seus resultados. Você parece ter encontrado seu lugar aqui.\n\nEle indica uma cadeira.\n\nCaldwell: — Como tem sido a vida em Godolkin? De verdade, sem entrevista.",
       "people": [],
       "choices": [
         {
@@ -95645,7 +95621,7 @@ window.GV_STORY = {
       "choices": [
         {
           "label": "Continuar",
-          "to": "c6_free2"
+          "to": "c6_clubes_terca"
         }
       ],
       "stage": "SALA DE SLOANE",
@@ -95658,7 +95634,7 @@ window.GV_STORY = {
     "c6_meeting": {
       "id": "c6_meeting",
       "title": "Perto demais",
-      "text": "Na quarta-feira, depois dos clubes, Luka reúne os amigos na biblioteca. Ele deixou seis cópias do documento sobre o F-01 na mesa.\n\nLuka: — Antes de falar com o Elias, vamos decidir o que perguntar.\n\nZoe: — Quero saber se as avaliações continuaram depois da transferência. Se continuaram, talvez a Bea tenha passado por isso também.\n\nMatteo: — Não dá pra colocar os dois casos no mesmo saco sem saber. Mas é uma boa pergunta.\n\nClara: — E quem assinou os registros?\n\nOtávio: — Melhor começar com datas. Se tiver diferença, a gente pergunta o que significa.\n\nMaya: — E se ele não quiser falar?\n\nVOCÊ: — A gente respeita. Não adianta pressionar alguém que veio ajudar.",
+      "text": "Na quarta-feira, depois dos clubes, Luka reúne os amigos na biblioteca. Ele deixou seis cópias do documento sobre o F-01 na mesa.\n\nLuka: — Antes de falar com o Elias, vamos decidir o que perguntar.\n\nZoe: — Quero saber se as avaliações continuaram depois da transferência. Se continuaram, talvez a Bea tenha passado por isso também.\n\nMatteo: — Não dá pra colocar os dois casos no mesmo saco sem saber. Mas é uma boa pergunta.\n\nClara: — E quem assinou os registros?\n\nOtávio: — Eu perguntaria o que acontecia lá dentro. Porque “avaliação especial” pode ser qualquer coisa.\n\nMaya: — E se ele não quiser falar?\n\nVOCÊ: — A gente respeita. Não adianta pressionar alguém que veio ajudar.",
       "people": [
         "clara",
         "luka",
@@ -95682,7 +95658,7 @@ window.GV_STORY = {
     "c6_plan_r1": {
       "id": "c6_plan_r1",
       "title": "Perguntas para Elias",
-      "text": "Luka: — Certo. Vou colocar as duas datas lado a lado.\n\nZoe: — Depois a gente pergunta sobre a Bea.",
+      "text": "Luka: — É. Se continuaram chamando o cara pra prova, alguém teve que ver ele.\n\nZoe: — E se ele responder isso, eu pergunto da Bea.",
       "people": [
         "clara",
         "luka",
@@ -95706,7 +95682,7 @@ window.GV_STORY = {
     "c6_plan_r2": {
       "id": "c6_plan_r2",
       "title": "Perguntas para Elias",
-      "text": "Zoe: — Obrigada. Não quero mostrar a parte particular da carta, só a data.\n\nMatteo: — Tá. Eu posso perguntar o que aquele código significa.",
+      "text": "Zoe: — A mãe dela recebeu um aviso de afastamento. Eu queria saber se o Elias já viu algum parecido.\n\nVOCÊ: — Deixa o envelope com você. Eu pergunto.",
       "people": [
         "clara",
         "luka",
@@ -95754,7 +95730,7 @@ window.GV_STORY = {
     "c6_plan": {
       "id": "c6_plan",
       "title": "Perguntas para Elias",
-      "text": "Luka risca o título de uma coluna e escreve “datas”.\n\nLuka: — Qual dessas perguntas vem primeiro?\n\nZoe abre o envelope com a comunicação que recebeu da família.\n\nMatteo: — A gente tem que aproveitar o tempo que ele tiver.",
+      "text": "Luka empurra o caderno pra você. Na primeira folha, o nome de Nicolas está cercado de pontos de interrogação.\n\nLuka: — Se o Elias só puder responder uma coisa, o que você quer saber?\n\nZoe segura o envelope que recebeu da família de Beatriz. Ela tinha começado a abrir e parou no meio.\n\nMatteo: — A gente pode perguntar sem mostrar a carta, amor.",
       "people": [
         "clara",
         "luka",
@@ -95765,9 +95741,9 @@ window.GV_STORY = {
       ],
       "choices": [
         {
-          "label": "Vamos começar pela data da transferência de Nicolas.",
+          "label": "Eu quero saber o que aconteceu com o Nicolas depois que ele saiu do ranking.",
           "to": "c6_plan_r1",
-          "speech": "Vamos começar pela data da transferência de Nicolas.",
+          "speech": "Eu quero saber o que aconteceu com o Nicolas depois que ele saiu do ranking.",
           "effects": {
             "bonds": {
               "luka": 1
@@ -95816,7 +95792,7 @@ window.GV_STORY = {
     "c6_elias": {
       "id": "c6_elias",
       "title": "O retorno de Elias",
-      "text": "Elias chega com uma mochila e pede licença antes de puxar uma cadeira.\n\nElias: — Foi mal a demora. Tive prova. O que vocês queriam?\n\nLuka: — Você falou que participou das avaliações antigas com o Nicolas. A gente achou o nome do programa no catálogo.\n\nElias observa a folha.\n\nElias: — F-01. Sim. Tinha esse código na lista das apresentações.\n\nZoe: — E depois que o programa terminou?\n\nElias: — Eu saí antes. Mas as avaliações não pararam de uma vez. Tinha gente que continuava recebendo convocação.\n\nMatteo: — Nicolas era uma dessas pessoas?\n\nElias: — Não sei por quanto tempo. Posso confirmar que ele ainda recebeu um resultado depois da data que aparece como transferência. Eu vi o registro na consulta da mostra.\n\nClara: — Você tem certeza da data?\n\nElias: — Tenho a cópia pública do resultado. Trouxe porque a Eleanor pediu.",
+      "text": "Elias chega com uma mochila e pede licença antes de puxar uma cadeira.\n\nElias: — Foi mal a demora. Tive prova. O que vocês queriam?",
       "people": [
         "clara",
         "luka",
@@ -95835,7 +95811,31 @@ window.GV_STORY = {
       "time": "S9 · Qua · 16:45",
       "place": "library",
       "chapterId": "cap6",
-      "chapterTitle": "Capítulo VI — Horas perdidas"
+      "chapterTitle": "Capítulo VI — Horas perdidas",
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c6_priority",
+            "value": "nicolas"
+          },
+          "text": "VOCÊ: — Você chegou a ver o Nicolas depois que tiraram ele do ranking?\n\nElias: — Pessoalmente, não. Mas eu vi o resultado de uma avaliação dele quando fui consultar os registros da mostra.\n\nLuka: — Como assim? Ele fez prova depois de sair?\n\nElias: — Foi isso que me fez pedir uma cópia."
+        },
+        {
+          "equals": {
+            "key": "c6_priority",
+            "value": "bea"
+          },
+          "text": "VOCÊ: — Quando você parou de ir às avaliações, mandaram um aviso de afastamento pra sua família?\n\nElias: — Não. Eu entreguei um pedido, eles carimbaram e eu voltei pra aula. Por quê?\n\nZoe: — Porque a família da Bea recebeu um. E ninguém sabe onde ela tá.\n\nElias: — Caramba. Eu queria conseguir te dizer que foi igual comigo, Zoe. A única coisa que eu encontrei foi sobre o Nicolas."
+        },
+        {
+          "equals": {
+            "key": "c6_priority",
+            "value": "coord"
+          },
+          "text": "VOCÊ: — Quem mandava nas avaliações? Tinha alguém pra quem você podia ligar se quisesse sair?\n\nElias: — Essa era a pior parte. Eu falava com um professor diferente toda vez. Quando resolvi sair, fui direto à secretaria.\n\nOtávio: — E o Nicolas?\n\nElias: — O nome dele continuou aparecendo nos resultados. Inclusive depois da transferência."
+        }
+      ],
+      "textAfterDynamic": "Elias abre uma pasta. No cabeçalho da primeira folha, você reconhece o código F-01.\n\nElias: — Vocês tavam procurando alguém que tivesse recebido uma convocação depois que o programa acabou, né? O que eu tenho aqui é o resultado.\n\nEle chama Eleanor, que passa pelo corredor empurrando um carrinho de livros."
     },
     "c6_evidence_r1": {
       "id": "c6_evidence_r1",
@@ -95912,7 +95912,7 @@ window.GV_STORY = {
     "c6_evidence": {
       "id": "c6_evidence",
       "title": "Duas datas",
-      "text": "Elias entrega o documento a Eleanor, que confere o cabeçalho antes de colocá-lo sobre a mesa.\n\nEleanor: — É um boletim de resultado, não uma ficha médica. Posso confirmar a data.\n\nLuka aponta a data posterior à transferência.\n\nLuka: — Então o comunicado não bate com o boletim.\n\nMatteo: — Pode ser que o resultado tenha sido publicado atrasado.\n\nElias: — Nesse caso, a data é da atividade. Tem outra coluna para publicação.\n\nZoe: — E não tem o nome da Bea?\n\nEleanor: — Este é de uma turma anterior, querida.",
+      "text": "Eleanor puxa uma cadeira. Elias abre o boletim de Nicolas, com o nome da disciplina e a nota da avaliação cobertos por uma tarja.\n\nMatteo: — Quando eu troquei de turma, demoraram um mês pra lançar minhas notas. E se foi isso?\n\nVOCÊ: — Também pensei nisso. Como é que a gente descobre?\n\nEleanor: — Compara essas duas colunas aqui embaixo. A primeira é de quando ele fez a atividade. A outra é de quando lançaram a nota.\n\nLuka: — As duas são de depois da transferência.\n\nZoe: — E a Bea? Tem alguma folha dela?\n\nEleanor: — Esse boletim é de uma turma anterior, querida.",
       "people": [
         "clara",
         "luka",
@@ -95952,9 +95952,9 @@ window.GV_STORY = {
           "important": true
         },
         {
-          "label": "Elias, obrigado por ter vindo. A gente não vai colocar seu nome em nenhuma acusação.",
+          "label": "Valeu por vir, Elias. A gente vai tomar cuidado com o seu nome.",
           "to": "c6_evidence_r3",
-          "speech": "Elias, obrigado por ter vindo. A gente não vai colocar seu nome em nenhuma acusação.",
+          "speech": "Valeu por vir, Elias. A gente vai tomar cuidado com o seu nome.",
           "effects": {
             "bonds": {
               "otavio": 1
@@ -96107,14 +96107,17 @@ window.GV_STORY = {
       ],
       "choices": [
         {
-          "label": "Vou trabalhar com o que já consigo fazer. ",
+          "label": "Vou trabalhar com o que já consigo fazer.",
           "to": "c6_show_hemocinese_r1",
-          "speech": "Vou trabalhar com o que já consigo fazer. ",
+          "speech": "Vou trabalhar com o que já consigo fazer.",
           "stats190": {
             "xp": 18,
             "dominio": 2,
             "academico": 1
-          }
+          },
+          "legacyLabels": [
+            "Vou trabalhar com o que já consigo fazer. "
+          ]
         },
         {
           "label": "Quero acrescentar uma segunda forma.",
@@ -96181,14 +96184,17 @@ window.GV_STORY = {
       ],
       "choices": [
         {
-          "label": "Vou trabalhar com o que já consigo fazer. ",
+          "label": "Vou trabalhar com o que já consigo fazer.",
           "to": "c6_show_superforca_r1",
-          "speech": "Vou trabalhar com o que já consigo fazer. ",
+          "speech": "Vou trabalhar com o que já consigo fazer.",
           "stats190": {
             "xp": 18,
             "dominio": 2,
             "academico": 1
-          }
+          },
+          "legacyLabels": [
+            "Vou trabalhar com o que já consigo fazer. "
+          ]
         },
         {
           "label": "Quero acrescentar uma segunda forma.",
@@ -96255,14 +96261,17 @@ window.GV_STORY = {
       ],
       "choices": [
         {
-          "label": "Vou trabalhar com o que já consigo fazer. ",
+          "label": "Vou trabalhar com o que já consigo fazer.",
           "to": "c6_show_tecnopatia_r1",
-          "speech": "Vou trabalhar com o que já consigo fazer. ",
+          "speech": "Vou trabalhar com o que já consigo fazer.",
           "stats190": {
             "xp": 18,
             "dominio": 2,
             "academico": 1
-          }
+          },
+          "legacyLabels": [
+            "Vou trabalhar com o que já consigo fazer. "
+          ]
         },
         {
           "label": "Quero acrescentar uma segunda forma.",
@@ -96329,14 +96338,17 @@ window.GV_STORY = {
       ],
       "choices": [
         {
-          "label": "Vou trabalhar com o que já consigo fazer. ",
+          "label": "Vou trabalhar com o que já consigo fazer.",
           "to": "c6_show_telecinese_r1",
-          "speech": "Vou trabalhar com o que já consigo fazer. ",
+          "speech": "Vou trabalhar com o que já consigo fazer.",
           "stats190": {
             "xp": 18,
             "dominio": 2,
             "academico": 1
-          }
+          },
+          "legacyLabels": [
+            "Vou trabalhar com o que já consigo fazer. "
+          ]
         },
         {
           "label": "Quero acrescentar uma segunda forma.",
@@ -96403,14 +96415,17 @@ window.GV_STORY = {
       ],
       "choices": [
         {
-          "label": "Vou trabalhar com o que já consigo fazer. ",
+          "label": "Vou trabalhar com o que já consigo fazer.",
           "to": "c6_show_troca_corpo_r1",
-          "speech": "Vou trabalhar com o que já consigo fazer. ",
+          "speech": "Vou trabalhar com o que já consigo fazer.",
           "stats190": {
             "xp": 18,
             "dominio": 2,
             "academico": 1
-          }
+          },
+          "legacyLabels": [
+            "Vou trabalhar com o que já consigo fazer. "
+          ]
         },
         {
           "label": "Quero acrescentar uma segunda forma.",
@@ -96477,14 +96492,17 @@ window.GV_STORY = {
       ],
       "choices": [
         {
-          "label": "Vou trabalhar com o que já consigo fazer. ",
+          "label": "Vou trabalhar com o que já consigo fazer.",
           "to": "c6_show_eletrocinese_r1",
-          "speech": "Vou trabalhar com o que já consigo fazer. ",
+          "speech": "Vou trabalhar com o que já consigo fazer.",
           "stats190": {
             "xp": 18,
             "dominio": 2,
             "academico": 1
-          }
+          },
+          "legacyLabels": [
+            "Vou trabalhar com o que já consigo fazer. "
+          ]
         },
         {
           "label": "Quero acrescentar uma segunda forma.",
@@ -96551,14 +96569,17 @@ window.GV_STORY = {
       ],
       "choices": [
         {
-          "label": "Vou trabalhar com o que já consigo fazer. ",
+          "label": "Vou trabalhar com o que já consigo fazer.",
           "to": "c6_show_umbracinese_r1",
-          "speech": "Vou trabalhar com o que já consigo fazer. ",
+          "speech": "Vou trabalhar com o que já consigo fazer.",
           "stats190": {
             "xp": 18,
             "dominio": 2,
             "academico": 1
-          }
+          },
+          "legacyLabels": [
+            "Vou trabalhar com o que já consigo fazer. "
+          ]
         },
         {
           "label": "Quero acrescentar uma segunda forma.",
@@ -96625,14 +96646,17 @@ window.GV_STORY = {
       ],
       "choices": [
         {
-          "label": "Vou trabalhar com o que já consigo fazer. ",
+          "label": "Vou trabalhar com o que já consigo fazer.",
           "to": "c6_show_criocinese_r1",
-          "speech": "Vou trabalhar com o que já consigo fazer. ",
+          "speech": "Vou trabalhar com o que já consigo fazer.",
           "stats190": {
             "xp": 18,
             "dominio": 2,
             "academico": 1
-          }
+          },
+          "legacyLabels": [
+            "Vou trabalhar com o que já consigo fazer. "
+          ]
         },
         {
           "label": "Quero acrescentar uma segunda forma.",
@@ -96699,14 +96723,17 @@ window.GV_STORY = {
       ],
       "choices": [
         {
-          "label": "Vou trabalhar com o que já consigo fazer. ",
+          "label": "Vou trabalhar com o que já consigo fazer.",
           "to": "c6_show_campos_forca_r1",
-          "speech": "Vou trabalhar com o que já consigo fazer. ",
+          "speech": "Vou trabalhar com o que já consigo fazer.",
           "stats190": {
             "xp": 18,
             "dominio": 2,
             "academico": 1
-          }
+          },
+          "legacyLabels": [
+            "Vou trabalhar com o que já consigo fazer. "
+          ]
         },
         {
           "label": "Quero acrescentar uma segunda forma.",
@@ -96773,14 +96800,17 @@ window.GV_STORY = {
       ],
       "choices": [
         {
-          "label": "Vou trabalhar com o que já consigo fazer. ",
+          "label": "Vou trabalhar com o que já consigo fazer.",
           "to": "c6_show_duplicacao_r1",
-          "speech": "Vou trabalhar com o que já consigo fazer. ",
+          "speech": "Vou trabalhar com o que já consigo fazer.",
           "stats190": {
             "xp": 18,
             "dominio": 2,
             "academico": 1
-          }
+          },
+          "legacyLabels": [
+            "Vou trabalhar com o que já consigo fazer. "
+          ]
         },
         {
           "label": "Quero acrescentar uma segunda forma.",
@@ -96847,14 +96877,17 @@ window.GV_STORY = {
       ],
       "choices": [
         {
-          "label": "Vou trabalhar com o que já consigo fazer. ",
+          "label": "Vou trabalhar com o que já consigo fazer.",
           "to": "c6_show_ilusionismo_r1",
-          "speech": "Vou trabalhar com o que já consigo fazer. ",
+          "speech": "Vou trabalhar com o que já consigo fazer.",
           "stats190": {
             "xp": 18,
             "dominio": 2,
             "academico": 1
-          }
+          },
+          "legacyLabels": [
+            "Vou trabalhar com o que já consigo fazer. "
+          ]
         },
         {
           "label": "Quero acrescentar uma segunda forma.",
@@ -96877,7 +96910,7 @@ window.GV_STORY = {
     "c6_night_meet": {
       "id": "c6_night_meet",
       "title": "Perto do fim do dia",
-      "text": "Depois das aulas, você chega à mesa reservada por Luka. Otávio está fechando a bolsa da câmera. Zoe traz a cópia do boletim.\n\nLuka: — Vamos terminar isso hoje. Amanhã quero levar a pergunta para Eleanor.\n\nMaya: — Vocês vão ficar aqui até tarde?\n\nClara: — Até a gente terminar. Por quê?\n\nMaya: — Nada. Só queria saber.\n\nMatteo: — Se acabar cedo, a cantina ainda tá aberta.\n\nVOCÊ: — Primeiro a gente confere os documentos.\n\nLuka abre a pasta. Há um anexo referente a uma avaliação adicional.\n\nOtávio: — Espera. Olha essa referência aqui...",
+      "text": "Às seis e vinte, você chega à mesa reservada por Luka. Otávio está fechando a bolsa da câmera. Zoe traz a cópia do boletim.\n\nZoe: — Eleanor deixou a gente consultar os anexos. Pedi uma cópia pra levar pra sala de convivência.\n\nLuka: — Se a gente achar o nome dele, amanhã eu volto pra falar com ela.\n\nMaya: — Vocês vão ficar aqui até tarde?\n\nClara: — Por quê? Tem alguma coisa pra fazer?\n\nMaya: — Não. Só queria saber.\n\nLuka abre a pasta. Otávio para de mexer na câmera e se inclina por cima do seu ombro.\n\nOtávio: — Espera. Aquilo do lado do nome dele é uma…",
       "people": [
         "clara",
         "luka",
@@ -96901,7 +96934,7 @@ window.GV_STORY = {
     "c6_wake": {
       "id": "c6_wake",
       "title": "Sexta-feira",
-      "text": "O celular toca sobre a mesa ao lado da cama. A claridade atravessa a cortina. Você demora a reconhecer o horário.\n\nA última mensagem de Luka diz: “Você tá acordado?” Há outra de Zoe, perguntando por que ninguém apareceu na cantina.\n\nVOCÊ: — Ué...\n\nVocê procura a pasta da biblioteca. Ela não está onde costuma ficar.",
+      "text": "O celular toca sobre a mesa ao lado da cama. A claridade atravessa a cortina. Você demora a reconhecer o horário.\n\nA última mensagem de Luka diz: “Já acordou?” Há outra de Zoe, perguntando por que ninguém apareceu na cantina.\n\nVOCÊ: — Ué...\n\nVocê procura a pasta azul. Puxa a mochila da cadeira, esvazia os bolsos. Nada.",
       "people": [],
       "choices": [
         {
@@ -96914,7 +96947,37 @@ window.GV_STORY = {
       "place": "single",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
-      "c6_gap": true
+      "c6_gap": true,
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c6_date132",
+            "value": "clara"
+          },
+          "text": "Um pedacinho de papel pautado cai do seu bolso. Duas notas desenhadas de caneta preta. Você lembra até do jeito que Clara disse “primeira fila”. Da saída da biblioteca, nem um segundo."
+        },
+        {
+          "equals": {
+            "key": "c6_date132",
+            "value": "luka"
+          },
+          "text": "Na folha de aula, um quadradinho azul. Você lembra dos dois sucos e do barulho da rede se soltando. Da reunião que veio logo depois, quase nada."
+        },
+        {
+          "equals": {
+            "key": "c6_date132",
+            "value": "maya"
+          },
+          "text": "O papel dobrado em quatro ainda está no seu bolso. A primeira frase te faz sorrir. Você lembra de cada palavra do bilhete de Maya. Tenta lembrar da última coisa que ela disse na biblioteca e não consegue."
+        },
+        {
+          "equals": {
+            "key": "c6_date132",
+            "value": "otavio"
+          },
+          "text": "Tem uma fita na capa do seu caderno. “11 segundos.” Você lembra da banda errando o refrão, da cadeira, da letra de Otávio. Vira a página e encontra anotações que não se lembra de ter feito."
+        }
+      ]
     },
     "c6_pov_zoe": {
       "id": "c6_pov_zoe",
@@ -97098,7 +97161,7 @@ window.GV_STORY = {
     "c6_promise_gate": {
       "id": "c6_promise_gate",
       "title": "Um compromisso esquecido",
-      "text": "No fim de semana, as perguntas continuam sem resposta. Na segunda-feira, uma mensagem antiga chama sua atenção. Você confere a conversa do fim da Semana das Famílias.",
+      "text": "No fim de semana, as perguntas continuam sem resposta. Na segunda-feira, Luka sugere procurar nas conversas de quinta à noite alguma coisa que vocês tenham esquecido de fazer.",
       "people": [],
       "choices": [
         {
@@ -97132,7 +97195,7 @@ window.GV_STORY = {
           "c6_confidant": "zoe"
         },
         {
-          "label": "Conferir as mensagens do grupo",
+          "label": "Ler a conversa de quinta",
           "to": "c6_promise_none",
           "c6_confidant": "none"
         }
@@ -97146,7 +97209,7 @@ window.GV_STORY = {
     "c6_promise_clara_r1": {
       "id": "c6_promise_clara_r1",
       "title": "O que ficou combinado",
-      "text": "Clara: — Falei. Ela confirmou. Só não lembro onde deixei o arquivo.",
+      "text": "Clara: — Quero. Só bota o fone. Não quero a escola inteira ouvindo a voz da minha mãe.\n\nNo fim do áudio, por cima dos aplausos, alguém pede espaço pra passar com uma câmera.",
       "people": [
         "clara"
       ],
@@ -97156,16 +97219,16 @@ window.GV_STORY = {
           "to": "c6_photo"
         }
       ],
-      "stage": "ÁREA DE CONVIVÊNCIA",
+      "stage": "SALA DE MÚSICA",
       "time": "S10 · Seg · 09:00",
-      "place": "single",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas"
     },
     "c6_promise_clara_r2": {
       "id": "c6_promise_clara_r2",
       "title": "O que ficou combinado",
-      "text": "Clara: — Eu sei. É que eu não costumo esquecer essas coisas.",
+      "text": "Clara: — Pode. Corta até eu contar quatro. Deixa a parte em que ela grita meu nome, tá?\n\nNo fim do áudio, por cima dos aplausos, alguém pede espaço pra passar com uma câmera.",
       "people": [
         "clara"
       ],
@@ -97175,24 +97238,24 @@ window.GV_STORY = {
           "to": "c6_photo"
         }
       ],
-      "stage": "ÁREA DE CONVIVÊNCIA",
+      "stage": "SALA DE MÚSICA",
       "time": "S10 · Seg · 09:00",
-      "place": "single",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas"
     },
     "c6_promise_clara": {
       "id": "c6_promise_clara",
       "title": "O que ficou combinado",
-      "text": "Clara encontra você perto da sala de música.\n\nClara: — Você lembra daquela gravação que eu ia procurar com a minha mãe? Achei uma mensagem dizendo que eu tinha encontrado. Mas não mandei nada.",
+      "text": "No corredor da sala de música, Clara aperta o play num áudio de quinta à noite. É a sua voz.\n\nVOCÊ: — Se sua mãe achou a gravação da mostra, traz amanhã antes da aula. Eu te ajudo a cortar o começo.\n\nClara: — Achei o arquivo no meu e-mail. Na sexta nem lembrei disso. Nem você.\n\nVOCÊ: — O que tem no começo?\n\nClara: — Minha mãe falando pro meu pai que guardou um lugar pra ele. Eu queria tirar isso antes de mandar pro grupo.",
       "people": [
         "clara"
       ],
       "choices": [
         {
-          "label": "Você chegou a falar com sua mãe depois da festa?",
+          "label": "Você quer que eu fique com você pra ouvir agora?",
           "to": "c6_promise_clara_r1",
-          "speech": "Você chegou a falar com sua mãe depois da festa?",
+          "speech": "Você quer que eu fique com você pra ouvir agora?",
           "effects": {
             "bonds": {
               "clara": 1
@@ -97202,9 +97265,9 @@ window.GV_STORY = {
           "c6_fragment": "promessa"
         },
         {
-          "label": "Não precisa achar a gravação agora.",
+          "label": "Posso cortar pra você sem te fazer ouvir de novo.",
           "to": "c6_promise_clara_r2",
-          "speech": "Não precisa achar a gravação agora.",
+          "speech": "Posso cortar pra você sem te fazer ouvir de novo.",
           "effects": {
             "bonds": {
               "clara": 1
@@ -97214,16 +97277,16 @@ window.GV_STORY = {
           "c6_fragment": "promessa"
         }
       ],
-      "stage": "ÁREA DE CONVIVÊNCIA",
+      "stage": "SALA DE MÚSICA",
       "time": "S10 · Seg · 09:00",
-      "place": "single",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas"
     },
     "c6_promise_luka_r1": {
       "id": "c6_promise_luka_r1",
       "title": "O que ficou combinado",
-      "text": "Luka: — Tá. Eu quero saber onde a minha lembrança para de bater com a página.",
+      "text": "Luka: — Te dou. E, se você achar o caminho de novo, desenha. Eu quero poder olhar depois.\n\nLuka guarda a folha. O telefone dele vibra. Otávio quer mostrar uma foto.",
       "people": [
         "luka"
       ],
@@ -97233,16 +97296,16 @@ window.GV_STORY = {
           "to": "c6_photo"
         }
       ],
-      "stage": "ÁREA DE CONVIVÊNCIA",
+      "stage": "BIBLIOTECA",
       "time": "S10 · Seg · 09:00",
-      "place": "single",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas"
     },
     "c6_promise_luka_r2": {
       "id": "c6_promise_luka_r2",
       "title": "O que ficou combinado",
-      "text": "Luka: — É difícil. Eu odeio não saber explicar uma coisa.",
+      "text": "Luka: — É o que mais me assusta. Eu nem tava pensando no Nicolas quando te mandei essa página.\n\nLuka guarda a folha. O telefone dele vibra. Otávio quer mostrar uma foto.",
       "people": [
         "luka"
       ],
@@ -97252,24 +97315,24 @@ window.GV_STORY = {
           "to": "c6_photo"
         }
       ],
-      "stage": "ÁREA DE CONVIVÊNCIA",
+      "stage": "BIBLIOTECA",
       "time": "S10 · Seg · 09:00",
-      "place": "single",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas"
     },
     "c6_promise_luka": {
       "id": "c6_promise_luka",
       "title": "O que ficou combinado",
-      "text": "Luka abre o caderno na página de segunda-feira.\n\nLuka: — Eu tinha combinado de trazer isso na semana passada. Olha a mensagem. Escrevi que ia terminar de conferir as datas na quinta e não lembro de ter feito.",
+      "text": "Luka põe o caderno na mesa. No meio de duas páginas, uma folha dobrada com metade de um labirinto desenhado.\n\nLuka: — Lembra do jogo que eu ia terminar depois da festa? Na segunda eu trouxe o caderno pra biblioteca. A gente ficou uma semana tentando sair daqui.\n\nEle aponta o centro da folha e te mostra uma mensagem sua de quinta à noite.\n\nVOCÊ: — Descobri a saída. Me espera na cantina depois da reunião que eu te mostro.\n\nLuka: — Sei que é uma coisa besta, mas eu não lembro nem de ter lido isso.",
       "people": [
         "luka"
       ],
       "choices": [
         {
-          "label": "Vamos conferir juntos o que você escreveu.",
+          "label": "A gente pode começar daqui. Me dá o lápis?",
           "to": "c6_promise_luka_r1",
-          "speech": "Vamos conferir juntos o que você escreveu.",
+          "speech": "A gente pode começar daqui. Me dá o lápis?",
           "effects": {
             "bonds": {
               "luka": 1
@@ -97279,9 +97342,9 @@ window.GV_STORY = {
           "c6_fragment": "promessa"
         },
         {
-          "label": "Não precisa fingir que lembra.",
+          "label": "Você não acha estranho a gente ter esquecido até isso?",
           "to": "c6_promise_luka_r2",
-          "speech": "Não precisa fingir que lembra.",
+          "speech": "Você não acha estranho a gente ter esquecido até isso?",
           "effects": {
             "bonds": {
               "luka": 1
@@ -97291,16 +97354,16 @@ window.GV_STORY = {
           "c6_fragment": "promessa"
         }
       ],
-      "stage": "ÁREA DE CONVIVÊNCIA",
+      "stage": "BIBLIOTECA",
       "time": "S10 · Seg · 09:00",
-      "place": "single",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas"
     },
     "c6_promise_maya_r1": {
       "id": "c6_promise_maya_r1",
       "title": "O que ficou combinado",
-      "text": "Maya: — Quero. Parece que eu tô lendo uma coisa escrita por outra pessoa.",
+      "text": "Maya: — Quero. Mas posso reler antes? Tem uma coisa no final que eu queria mudar.\n\nO telefone de Maya vibra. Otávio pede que todos se encontrem na convivência.",
       "people": [
         "maya"
       ],
@@ -97310,16 +97373,16 @@ window.GV_STORY = {
           "to": "c6_photo"
         }
       ],
-      "stage": "ÁREA DE CONVIVÊNCIA",
+      "stage": "BIBLIOTECA",
       "time": "S10 · Seg · 09:00",
-      "place": "single",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas"
     },
     "c6_promise_maya_r2": {
       "id": "c6_promise_maya_r2",
       "title": "O que ficou combinado",
-      "text": "Maya: — Obrigada. Acho que preciso de um tempo.",
+      "text": "Maya: — Porque, quando você chegou, parecia que nem sabia que a gente tinha combinado. Eu… fiquei com medo de perguntar.\n\nO telefone de Maya vibra. Otávio pede que todos se encontrem na convivência.",
       "people": [
         "maya"
       ],
@@ -97329,24 +97392,24 @@ window.GV_STORY = {
           "to": "c6_photo"
         }
       ],
-      "stage": "ÁREA DE CONVIVÊNCIA",
+      "stage": "BIBLIOTECA",
       "time": "S10 · Seg · 09:00",
-      "place": "single",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas"
     },
     "c6_promise_maya": {
       "id": "c6_promise_maya",
       "title": "O que ficou combinado",
-      "text": "Maya encontra um texto no caderno, marcado com a data da quinta-feira.\n\nMaya: — Eu tinha dito que ia terminar esse conto. Terminei. Mas não lembro de escrever o final.",
+      "text": "Você encontra Maya devolvendo um livro e mostra a ela uma conversa de quinta à noite.\n\nMaya: — Terminei aquele conto. Ainda quer ler?\n\nVOCÊ: — Quero. Deixa no escaninho que eu passo depois da reunião.\n\nEla tira da mochila um envelope com seu nome. A aba está fechada.\n\nVOCÊ: — Eu te deixei esperando?\n\nMaya: — Por um tempo. Depois eu peguei de volta.\n\nVOCÊ: — Você lembra de ter voltado aqui?\n\nMaya passa o dedo na aba do envelope.\n\nMaya: — Lembro do envelope.",
       "people": [
         "maya"
       ],
       "choices": [
         {
-          "label": "Você quer ler de novo antes de decidir se mostra?",
+          "label": "Eu queria ler. Você ainda quer me mostrar?",
           "to": "c6_promise_maya_r1",
-          "speech": "Você quer ler de novo antes de decidir se mostra?",
+          "speech": "Eu queria ler. Você ainda quer me mostrar?",
           "effects": {
             "bonds": {
               "maya": 1
@@ -97356,9 +97419,9 @@ window.GV_STORY = {
           "c6_fragment": "promessa"
         },
         {
-          "label": "A decisão de mostrar continua sendo sua.",
+          "label": "Por que você não me cobrou na sexta?",
           "to": "c6_promise_maya_r2",
-          "speech": "A decisão de mostrar continua sendo sua.",
+          "speech": "Por que você não me cobrou na sexta?",
           "effects": {
             "bonds": {
               "maya": 1
@@ -97368,16 +97431,16 @@ window.GV_STORY = {
           "c6_fragment": "promessa"
         }
       ],
-      "stage": "ÁREA DE CONVIVÊNCIA",
+      "stage": "BIBLIOTECA",
       "time": "S10 · Seg · 09:00",
-      "place": "single",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas"
     },
     "c6_promise_otavio_r1": {
       "id": "c6_promise_otavio_r1",
       "title": "O que ficou combinado",
-      "text": "Otávio: — As da festa, sim. As da quinta são outra história.",
+      "text": "Otávio: — Eu tenho uma câmera cheia de foto que eu não lembro de ter tirado. Vamos com calma antes de você se culpar.\n\nEnquanto a pasta abre, Zoe chega e puxa uma cadeira.",
       "people": [
         "otavio"
       ],
@@ -97389,14 +97452,14 @@ window.GV_STORY = {
       ],
       "stage": "ÁREA DE CONVIVÊNCIA",
       "time": "S10 · Seg · 09:00",
-      "place": "single",
+      "place": "arcade",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas"
     },
     "c6_promise_otavio_r2": {
       "id": "c6_promise_otavio_r2",
       "title": "O que ficou combinado",
-      "text": "Otávio: — Boa. Senão eu vou misturar o que sei com o que tô tentando entender.",
+      "text": "Otávio: — Vamos. Primeiro as da festa. Depois eu quero te mostrar o que ficou na câmera na quinta.\n\nEnquanto a pasta abre, Zoe chega e puxa uma cadeira.",
       "people": [
         "otavio"
       ],
@@ -97408,22 +97471,22 @@ window.GV_STORY = {
       ],
       "stage": "ÁREA DE CONVIVÊNCIA",
       "time": "S10 · Seg · 09:00",
-      "place": "single",
+      "place": "arcade",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas"
     },
     "c6_promise_otavio": {
       "id": "c6_promise_otavio",
       "title": "O que ficou combinado",
-      "text": "Otávio abre uma pasta de fotos.\n\nOtávio: — Eu tinha prometido organizar isso depois da festa. Tem uma pasta criada na quinta. Eu não lembro de ter criado.",
+      "text": "Otávio apoia o computador nos joelhos. Na pasta das fotos do fim da Semana das Famílias, só tem uma foto do Dante tentando esconder um pão na manga.\n\nOtávio: — Eu prometi que essa ia ser a primeira. Não era pra ser a única.\n\nEle mostra uma troca de mensagens de quinta à noite.\n\nVOCÊ: — Levo o cartão depois da reunião. Aí a gente termina de separar as fotos.\n\nVocê abre o bolso pequeno da mochila. O cartão continua no plástico.",
       "people": [
         "otavio"
       ],
       "choices": [
         {
-          "label": "Tem alguma foto que você reconhece?",
+          "label": "Foi mal. Eu fiquei com ele esse tempo todo.",
           "to": "c6_promise_otavio_r1",
-          "speech": "Tem alguma foto que você reconhece?",
+          "speech": "Foi mal. Eu fiquei com ele esse tempo todo.",
           "effects": {
             "bonds": {
               "otavio": 1
@@ -97433,9 +97496,9 @@ window.GV_STORY = {
           "c6_fragment": "promessa"
         },
         {
-          "label": "Vamos deixar as fotos da festa separadas.",
+          "label": "Vamos abrir o cartão juntos?",
           "to": "c6_promise_otavio_r2",
-          "speech": "Vamos deixar as fotos da festa separadas.",
+          "speech": "Vamos abrir o cartão juntos?",
           "effects": {
             "bonds": {
               "otavio": 1
@@ -97447,14 +97510,14 @@ window.GV_STORY = {
       ],
       "stage": "ÁREA DE CONVIVÊNCIA",
       "time": "S10 · Seg · 09:00",
-      "place": "single",
+      "place": "arcade",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas"
     },
     "c6_promise_matteo_r1": {
       "id": "c6_promise_matteo_r1",
       "title": "O que ficou combinado",
-      "text": "Matteo: — Vou fazer isso. Sem tentar convencer ela da minha versão.",
+      "text": "Matteo: — Negócio fechado. Vou fazer lasanha. Três formas, só pra você aprender.\n\nUma mensagem de Otávio interrompe a conversa. É uma foto de Matteo, bem na sala de convivência.",
       "people": [
         "matteo"
       ],
@@ -97464,16 +97527,16 @@ window.GV_STORY = {
           "to": "c6_photo"
         }
       ],
-      "stage": "ÁREA DE CONVIVÊNCIA",
+      "stage": "CORREDOR",
       "time": "S10 · Seg · 09:00",
-      "place": "single",
+      "place": "arcade",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas"
     },
     "c6_promise_matteo_r2": {
       "id": "c6_promise_matteo_r2",
       "title": "O que ficou combinado",
-      "text": "Matteo: — É. Eu preciso ouvir o que ela tem pra dizer.",
+      "text": "Matteo: — Apareceu nos achados e perdidos da convivência. O estranho é que eu jurava que nem tinha passado lá.\n\nUma mensagem de Otávio interrompe a conversa. É uma foto de Matteo, bem na sala de convivência.",
       "people": [
         "matteo"
       ],
@@ -97483,24 +97546,24 @@ window.GV_STORY = {
           "to": "c6_photo"
         }
       ],
-      "stage": "ÁREA DE CONVIVÊNCIA",
+      "stage": "CORREDOR",
       "time": "S10 · Seg · 09:00",
-      "place": "single",
+      "place": "arcade",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas"
     },
     "c6_promise_matteo": {
       "id": "c6_promise_matteo",
       "title": "O que ficou combinado",
-      "text": "Matteo olha a conversa com Zoe.\n\nMatteo: — Eu tinha combinado de falar com ela sem trazer meu pai pra conversa. A gente conversou depois da festa. Na quinta tem outra mensagem sobre o mesmo assunto, mas não lembro de ter mandado.",
+      "text": "Matteo te chama no corredor. Na tela do telefone, uma conversa de quinta à noite.\n\nMatteo: — Eu falei com a Zoe no domingo, como eu tinha prometido. Foi bom. A gente fez planos, inclusive.\n\nVOCÊ: — Jantar na sexta, né? Como foi?\n\nMatteo: — Faltou alguém levar a chave da cozinha.\n\nVocê lê sua última mensagem.\n\nVOCÊ: — Tô com a chave. Te dou quando a gente sair da biblioteca.\n\nMatteo: — Antes que você pergunte, eu também esqueci de pedir. A gente acabou dividindo um sanduíche.",
       "people": [
         "matteo"
       ],
       "choices": [
         {
-          "label": "Pergunta pra Zoe o que ela lembra.",
+          "label": "Putz, Matteo. Sou eu que vou lavar a louça no próximo.",
           "to": "c6_promise_matteo_r1",
-          "speech": "Pergunta pra Zoe o que ela lembra.",
+          "speech": "Putz, Matteo. Sou eu que vou lavar a louça no próximo.",
           "effects": {
             "bonds": {
               "matteo": 1
@@ -97510,9 +97573,9 @@ window.GV_STORY = {
           "c6_fragment": "promessa"
         },
         {
-          "label": "Você não precisa resolver essa conversa sozinho.",
+          "label": "E a chave? Não tá na minha mochila.",
           "to": "c6_promise_matteo_r2",
-          "speech": "Você não precisa resolver essa conversa sozinho.",
+          "speech": "E a chave? Não tá na minha mochila.",
           "effects": {
             "bonds": {
               "matteo": 1
@@ -97522,16 +97585,16 @@ window.GV_STORY = {
           "c6_fragment": "promessa"
         }
       ],
-      "stage": "ÁREA DE CONVIVÊNCIA",
+      "stage": "CORREDOR",
       "time": "S10 · Seg · 09:00",
-      "place": "single",
+      "place": "arcade",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas"
     },
     "c6_promise_zoe_r1": {
       "id": "c6_promise_zoe_r1",
       "title": "O que ficou combinado",
-      "text": "Zoe: — Perguntaram se eu sabia onde ela estava. Eu não sei.",
+      "text": "Zoe: — Vamos. E faz duas? Eu quero colar uma do meu lado da janela.\n\nNa galeria, Zoe esbarra numa miniatura em que reconhece o casaco de Matteo. Ela liga para Otávio.",
       "people": [
         "zoe"
       ],
@@ -97543,14 +97606,14 @@ window.GV_STORY = {
       ],
       "stage": "ÁREA DE CONVIVÊNCIA",
       "time": "S10 · Seg · 09:00",
-      "place": "single",
+      "place": "arcade",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas"
     },
     "c6_promise_zoe_r2": {
       "id": "c6_promise_zoe_r2",
       "title": "O que ficou combinado",
-      "text": "Zoe: — É o mínimo que eu devo a eles.",
+      "text": "Zoe: — Quero. É a primeira vez que ela me pede uma coisa que eu sei que dá pra fazer.\n\nNa galeria, Zoe esbarra numa miniatura em que reconhece o casaco de Matteo. Ela liga para Otávio.",
       "people": [
         "zoe"
       ],
@@ -97562,22 +97625,22 @@ window.GV_STORY = {
       ],
       "stage": "ÁREA DE CONVIVÊNCIA",
       "time": "S10 · Seg · 09:00",
-      "place": "single",
+      "place": "arcade",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas"
     },
     "c6_promise_zoe": {
       "id": "c6_promise_zoe",
       "title": "O que ficou combinado",
-      "text": "Zoe mostra a lista de tarefas no telefone.\n\nZoe: — Eu tinha prometido organizar as fotos e falar com a família da Bea. Tem uma mensagem que mandei na quinta dizendo que ia dar notícias. Não lembro o que eu ia contar.",
+      "text": "Zoe abre a conversa com a família de Beatriz.\n\nZoe: — Mandei as fotos que eu tinha separado depois da festa. A mãe dela pediu outra cópia da que a Bea tá pulando na piscina.\n\nVOCÊ: — Essa eu tenho.\n\nZoe: — Eu sei. Lê o que você me mandou na quinta.\n\nVOCÊ: — Passo na copiadora depois da reunião. Amanhã cedo eu te entrego.\n\nZoe: — Sexta de manhã, eu com a mãe dela no telefone, e eu não conseguia lembrar pra quem eu tinha pedido a foto.",
       "people": [
         "zoe"
       ],
       "choices": [
         {
-          "label": "A família respondeu alguma coisa?",
+          "label": "Me desculpa. Eu posso imprimir com você no almoço.",
           "to": "c6_promise_zoe_r1",
-          "speech": "A família respondeu alguma coisa?",
+          "speech": "Me desculpa. Eu posso imprimir com você no almoço.",
           "effects": {
             "bonds": {
               "zoe": 1
@@ -97587,9 +97650,9 @@ window.GV_STORY = {
           "c6_fragment": "promessa"
         },
         {
-          "label": "Vamos separar o que sabemos do que ainda é dúvida.",
+          "label": "Você quer ligar pra ela comigo quando a gente tiver a foto?",
           "to": "c6_promise_zoe_r2",
-          "speech": "Vamos separar o que sabemos do que ainda é dúvida.",
+          "speech": "Você quer ligar pra ela comigo quando a gente tiver a foto?",
           "effects": {
             "bonds": {
               "zoe": 1
@@ -97601,14 +97664,14 @@ window.GV_STORY = {
       ],
       "stage": "ÁREA DE CONVIVÊNCIA",
       "time": "S10 · Seg · 09:00",
-      "place": "single",
+      "place": "arcade",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas"
     },
     "c6_promise_none": {
       "id": "c6_promise_none",
       "title": "Uma mensagem antiga",
-      "text": "O grupo tinha combinado de se reunir na sexta. As mensagens mostram que ninguém confirmou o horário na quinta à noite. Não há uma promessa pessoal registrada para comparar, mas o compromisso coletivo está ali.",
+      "text": "No grupo, há uma conversa de quinta à noite.\n\nLuka: — Fechou. Sexta, antes da primeira aula, a gente leva a cópia pra Eleanor.\n\nVOCÊ: — Eu pego a folha na saída. Podem deixar.\n\nNa sexta, vocês passaram a manhã perguntando uns aos outros o que tinha acontecido. Ninguém procurou Eleanor.\n\nVOCÊ: — Fui eu que fiquei de pegar. Onde é que eu ia buscar essa folha?",
       "people": [
         "clara",
         "luka",
@@ -97632,7 +97695,7 @@ window.GV_STORY = {
     "c6_photo": {
       "id": "c6_photo",
       "title": "Uma imagem que não encaixa",
-      "text": "Otávio abre a pasta de registros recentes. Zoe para diante de uma foto tirada na quinta à noite: Matteo aparece junto à janela da convivência. A imagem é de 19:24.\n\nMatteo: — Eu achei que tava no quarto a essa hora.\n\nZoe: — A foto não é da festa. Olha o cartaz da reunião na parede.\n\nOtávio: — Eu lembro de buscar a câmera, não lembro de tirar essa foto.\n\nLuka: — Então pelo menos uma das nossas lembranças tá errada.\n\nClara: — Ou não tá completa. Não é a mesma coisa.",
+      "text": "Otávio abre a pasta de registros recentes. Zoe para diante de uma foto tirada na quinta à noite: Matteo aparece junto à janela da convivência. A imagem é de 19:24.\n\nMatteo: — Eu achei que tava no quarto a essa hora.\n\nZoe: — É a sala de convivência. Olha o cartaz da reunião no canto da foto.\n\nOtávio: — Eu lembro de buscar a câmera, não lembro de tirar essa foto.\n\nLuka: — Então pelo menos uma das nossas lembranças tá errada.\n\nClara: — Ou não tá completa. Não é a mesma coisa.",
       "people": [
         "clara",
         "luka",
@@ -97656,7 +97719,7 @@ window.GV_STORY = {
     "c6_photo_choice_r1": {
       "id": "c6_photo_choice_r1",
       "title": "O que a foto prova?",
-      "text": "Matteo: — Certo. Obrigado por separar as coisas.\n\nZoe: — Vou anotar só o que dá pra confirmar.",
+      "text": "Matteo: — Aí como é que eu vou saber o que mais tá errado?\n\nZoe: — Amor, olha pra mim. Eu também não lembro de ir pra lá.\n\nEla volta a foto até o tamanho original.\n\nZoe: — Tem uma coisa esquisita nesse vidro. Vou passar na sala pra ver de perto.",
       "people": [
         "clara",
         "luka",
@@ -97680,7 +97743,7 @@ window.GV_STORY = {
     "c6_photo_choice_r2": {
       "id": "c6_photo_choice_r2",
       "title": "O que a foto prova?",
-      "text": "Luka: — Faz sentido. Tem coisa que parece óbvia até aparecer outro detalhe.",
+      "text": "Luka: — No grupo, ninguém escreveu que ia pra convivência.\n\nZoe: — Vou até lá depois da aula de amanhã. Tem uma coisa no canto dessa foto que eu não consigo identificar.\n\nMatteo: — Me avisa se achar alguma coisa, tá?",
       "people": [
         "clara",
         "luka",
@@ -97704,7 +97767,7 @@ window.GV_STORY = {
     "c6_photo_choice": {
       "id": "c6_photo_choice",
       "title": "O que a foto prova?",
-      "text": "Zoe amplia o cartaz.\n\nZoe: — A data tá aqui. A gente sabe que o Matteo esteve na convivência.\n\nMatteo: — Não quer dizer que eu menti.\n\nOtávio: — Ninguém tá dizendo isso.",
+      "text": "Zoe amplia o cartaz.\n\nZoe: — Esse é o cartaz que eu fiz na quinta. Eu mesma tirei ele na sexta cedo.\n\nMatteo: — Não quer dizer que eu menti.\n\nOtávio: — Ninguém tá dizendo isso.",
       "people": [
         "clara",
         "luka",
@@ -97715,9 +97778,9 @@ window.GV_STORY = {
       ],
       "choices": [
         {
-          "label": "A fotografia prova onde você estava, não o que você pensava.",
+          "label": "Eu acredito em você, Matteo. E se alguém quiser que você lembre errado?",
           "to": "c6_photo_choice_r1",
-          "speech": "A fotografia prova onde você estava, não o que você pensava.",
+          "speech": "Eu acredito em você, Matteo. E se alguém quiser que você lembre errado?",
           "effects": {
             "bonds": {
               "matteo": 1,
@@ -97910,7 +97973,13 @@ window.GV_STORY = {
       "choices": [
         {
           "label": "Continuar",
-          "to": "c6_free3"
+          "to": "c6_convivencia132",
+          "c6_before132": true
+        },
+        {
+          "label": "Continuar",
+          "to": "c6_free3",
+          "c6_before132": false
         }
       ],
       "stage": "PÁTIO CENTRAL",
@@ -97922,7 +97991,7 @@ window.GV_STORY = {
     "c6_second_gap": {
       "id": "c6_second_gap",
       "title": "Um registro repetido",
-      "text": "Você, Zoe e Luka conferem o anexo. A descrição é curta: “avaliação de continuidade”. Zoe lê de novo.\n\nZoe: — Não é uma prova que ele fez antes de sair. O registro fala de acompanhamento depois da transferência.\n\nLuka: — Então o Nicolas continuava no programa. E a gente nem sabe se ele podia sair.\n\nVOCÊ: — A universidade anunciou que ele tinha ido embora. Por que continuaria avaliando os poderes dele?\n\nZoe: — É isso. Quero saber se a mesma coisa aconteceu com a Bea.\n\nMaya chega à mesa com o casaco sobre o braço.\n\nMaya: — Vocês já vão sair? Preciso falar com vocês.\n\nLuka: — Espera, a gente encontrou uma coisa importante.",
+      "text": "Na biblioteca, você, Zoe e Luka conferem o anexo. No alto da folha se lê “avaliação de continuidade”. Embaixo, há uma coluna de nomes e um campo de presença.\n\nZoe: — Na mostra, o nome do Nicolas só aparecia na lista de convidados. Aqui tem um visto do lado dele. Quem é que põe um visto se a pessoa já foi embora?\n\nLuka: — Alguém da equipe? O próprio Nicolas? Não dá pra ler a assinatura, tá cortada.\n\nVOCÊ: — E se isso for uma lista de chamada? O que acontece se um desses alunos falta?\n\nZoe: — A Bea faltou em todas as aulas dela depois do aviso. E se continuou indo nessas aqui?\n\nMaya chega à mesa com o casaco sobre o braço.\n\nMaya: — Vocês já vão sair? Preciso falar com vocês.\n\nLuka: — Espera, a gente encontrou uma coisa importante.",
       "people": [
         "zoe",
         "luka",
@@ -98806,7 +98875,7 @@ window.GV_STORY = {
     "c6_maya_arrival": {
       "id": "c6_maya_arrival",
       "title": "Uma cadeira vazia",
-      "text": "Clara chama Maya para a sala. Ela chega alguns minutos depois. As luvas estão nas mãos, e o casaco permanece fechado.\n\nClara: — Senta. A gente quer conversar.\n\nMaya: — Sobre a quinta?\n\nLuka: — Sobre a quinta e ontem. Você tava lá nas duas vezes. O que aconteceu depois que a gente saiu da biblioteca?\n\nMaya demora a responder.\n\nMaya: — Vocês não deviam ter procurado aquele registro.\n\nZoe: — Como assim?\n\nMatteo: — Quem falou isso pra você?\n\nMaya: — O Caldwell disse que vocês podiam se prejudicar.",
+      "text": "Clara chama Maya para a sala. Ela chega alguns minutos depois. As luvas estão nas mãos, e o casaco permanece fechado.\n\nClara: — Senta. A gente quer conversar.\n\nMaya: — Sobre a quinta?\n\nLuka: — Sobre quinta passada e sobre terça. Você tava lá nas duas vezes. O que aconteceu depois que a gente saiu da biblioteca?\n\nMaya demora a responder.\n\nMaya: — Vocês não deviam ter procurado aquele registro.\n\nZoe: — Como assim?\n\nMatteo: — Quem falou isso pra você?\n\nMaya: — O Caldwell disse que vocês podiam se prejudicar.",
       "people": [
         "clara",
         "luka",
@@ -98902,7 +98971,7 @@ window.GV_STORY = {
     "c6_maya_react_r3": {
       "id": "c6_maya_react_r3",
       "title": "A primeira ruptura",
-      "text": "Otávio: — Tá. A gente pode parar um instante.\n\nClara: — Eu não consigo ficar quieta, Otávio. Ela ficou olhando pra nossa cara durante dias.\n\nLuka: — Eu também não consigo. Mas quero ouvir o resto antes de sair.",
+      "text": "Otávio abre a porta. No corredor, você se apoia no bebedouro até as mãos pararem de tremer. Por um instante, dá pra ouvir uma turma inteira rindo do outro lado da parede.\n\nOtávio: — Quer que eu fique aqui com você?\n\nVOCÊ: — Fica um pouquinho.\n\nEle fica. Quando você volta à sala, Clara ainda está de pé, esperando uma resposta.",
       "people": [
         "clara",
         "luka",
@@ -98926,7 +98995,7 @@ window.GV_STORY = {
     "c6_maya_react": {
       "id": "c6_maya_react",
       "title": "A primeira ruptura",
-      "text": "Luka empurra a cadeira para trás. Maya tenta falar, mas Clara a interrompe.\n\nClara: — Você ouviu cada um de nós contar coisa pessoal. Você sabia o quanto eu confiava em você.\n\nMaya: — Eu não queria que vocês se machucassem.\n\nClara: — E eu não queria que você mexesse na minha cabeça! Em que momento você perguntou?\n\nZoe: — Eu não consigo nem saber se o que eu lembro de procurar a Bea foi tudo que aconteceu.\n\nOtávio: — Maya, eu preciso saber se tem outras coisas que a gente não lembra.\n\nMaya: — Dessas duas vezes eu tenho certeza. Não quero inventar uma resposta sobre o que não sei.\n\nVocê olha para a pasta e para Maya. A amizade que sustentava aquelas reuniões já não parece a mesma.",
+      "text": "Luka empurra a cadeira para trás. Maya tenta falar, mas Clara a interrompe.\n\nClara: — Você ouviu cada um de nós contar coisa pessoal. Você sabia o quanto eu confiava em você.\n\nMaya: — Eu não queria que vocês se machucassem.\n\nClara: — E eu não queria que você mexesse na minha cabeça! Em que momento você perguntou?\n\nZoe: — Eu não consigo nem saber se o que eu lembro de procurar a Bea foi tudo que aconteceu.\n\nOtávio: — Maya, eu preciso saber se tem outras coisas que a gente não lembra.\n\nMaya: — Essas foram as duas vezes que eu apaguei a reunião. Mas eu já tinha passado do limite antes.\n\nMaya puxa a cadeira que costumava guardar pra você. Você continua de pé.",
       "people": [
         "clara",
         "luka",
@@ -99005,7 +99074,7 @@ window.GV_STORY = {
     "c6_clara_gate": {
       "id": "c6_clara_gate",
       "title": "A Semana das Famílias",
-      "text": "Clara olha para Maya por um instante. Luka parece lembrar de outra conversa.",
+      "text": "Clara olha para Maya por um instante. Luka abre a boca, mas espera que ela fale primeiro.",
       "people": [
         "clara",
         "luka",
@@ -99237,7 +99306,7 @@ window.GV_STORY = {
     "c6_clara_after_hidden": {
       "id": "c6_clara_after_hidden",
       "title": "O silêncio também machuca",
-      "text": "Clara afasta a cadeira.\n\nClara: — Eu passei duas semanas achando que tinha conseguido lidar com aquilo. E vocês deixaram eu achar isso.\n\nMaya: — Clara, eu não queria...\n\nClara: — Não fala que não queria me machucar. Eu quero ouvir por que ninguém achou que eu merecia saber.\n\nClara: — Eu fico lembrando de como voltei pra sala naquele dia e pensando: o que caralho era meu e o que você decidiu por mim?\n\nMaya: — Eu não tenho como justificar isso.\n\nClara: — Então para de tentar. Eu quero que você me escute.",
+      "text": "Clara afasta a cadeira.\n\nClara: — Eu passei esse tempo todo achando que tinha conseguido lidar com aquilo. E vocês deixaram eu achar isso.\n\nMaya: — Clara, eu não queria...\n\nClara: — Não fala que não queria me machucar. Eu quero ouvir por que ninguém achou que eu merecia saber.\n\nEla passa a mão no rosto. Quando tenta falar de novo, a voz falha.\n\nClara: — Quando eu parei de chorar… puta que pariu. Eu saí de lá achando que ia encontrar a minha mãe. Eu tinha acabado de me despedir dela, Maya!\n\nMaya: — Eu não tenho como justificar isso.\n\nClara: — Então para de tentar. Eu quero que você me escute.",
       "people": [
         "clara",
         "luka",
@@ -99286,9 +99355,9 @@ window.GV_STORY = {
           "important": true
         },
         {
-          "label": "Eu não sabia como falar, mas isso não justifica ter ficado quieto.",
+          "label": "Eu tive medo de falar. E fiz você passar por isso sem saber de nada.",
           "to": "c6_clara_after_hidden_r3",
-          "speech": "Eu não sabia como falar, mas isso não justifica ter ficado quieto.",
+          "speech": "Eu tive medo de falar. E fiz você passar por isso sem saber de nada.",
           "effects": {
             "bonds": {
               "clara": -3
@@ -99309,7 +99378,16 @@ window.GV_STORY = {
       "time": "S10 · Qui · 10:00",
       "place": "library",
       "chapterId": "cap6",
-      "chapterTitle": "Capítulo VI — Horas perdidas"
+      "chapterTitle": "Capítulo VI — Horas perdidas",
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c6_date132",
+            "value": "clara"
+          },
+          "text": "Clara: — Eu fiquei lembrando da gente lá na sala de música, {NOME}. Sem mais ninguém. Você teve tanta chance de me contar…"
+        }
+      ]
     },
     "c6_clara_after_known_r1": {
       "id": "c6_clara_after_known_r1",
@@ -99362,7 +99440,7 @@ window.GV_STORY = {
     "c6_clara_after_known": {
       "id": "c6_clara_after_known",
       "title": "O limite que voltou",
-      "text": "Clara olha para a mesa.\n\nClara: — Eu não tô surpresa porque ela tem esse poder. Tô surpresa porque ela me viu falando do que fez e decidiu repetir.\n\nMaya: — Eu não queria repetir aquilo.\n\nClara: — Mas repetiu.\n\nClara: — Eu fico lembrando de como voltei pra sala naquele dia e pensando: o que caralho era meu e o que você decidiu por mim?\n\nMaya: — Eu não tenho como justificar isso.\n\nClara: — Então para de tentar. Eu quero que você me escute.",
+      "text": "Clara olha para a mesa.\n\nClara: — Eu não tô surpresa porque ela tem esse poder. Tô surpresa porque ela me viu falando do que fez e decidiu repetir.\n\nMaya: — Eu não queria repetir aquilo.\n\nClara: — Mas repetiu.\n\nClara empurra a própria cadeira pra longe da mesa.\n\nClara: — Eu te falei na cara o que aquilo fez comigo. Você me ouviu, porra. Como é que olhou pra mim na quinta e fez de novo?\n\nMaya: — Eu não tenho como justificar isso.\n\nClara: — Então para de tentar. Eu quero que você me escute.",
       "people": [
         "clara",
         "luka",
@@ -99404,7 +99482,16 @@ window.GV_STORY = {
       "time": "S10 · Qui · 10:00",
       "place": "library",
       "chapterId": "cap6",
-      "chapterTitle": "Capítulo VI — Horas perdidas"
+      "chapterTitle": "Capítulo VI — Horas perdidas",
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c6_date132",
+            "value": "clara"
+          },
+          "text": "Clara olha pra você.\n\nClara: — Ainda bem que você me contou. Eu pude perguntar por mim. Mesmo que ela não tenha ouvido uma palavra."
+        }
+      ]
     },
     "c6_clara_break": {
       "id": "c6_clara_break",
@@ -99438,7 +99525,7 @@ window.GV_STORY = {
     "c6_consent": {
       "id": "c6_consent",
       "title": "Uma decisão coletiva",
-      "text": "Maya explica que a mutação sobrenatural pode recuperar parte do que foi perdido, mas que ela não sabe se todas as lembranças voltarão. Clara exige que ninguém seja obrigado a participar.\n\nLuka: — Eu quero recuperar o que perdi.\n\nZoe: — Eu também. Mas quero que pare se alguém pedir.\n\nOtávio: — Isso tem que valer pra todo mundo.\n\nMatteo: — E se alguém não quiser, a gente não discute.\n\nClara: — Eu quero lembrar. Não significa que eu confio em você, Maya.",
+      "text": "Maya: — Se eu tentar desfazer o que fiz, talvez voltem pedaços. Eu nunca tentei com tanta gente.\n\nClara: — Então ninguém vai encostar em ninguém agora. A gente sai, pensa e volta às cinco. Quem quiser.\n\nLuka: — Eu quero recuperar o que perdi.\n\nZoe: — Eu também. Mas quero que pare se alguém pedir.\n\nOtávio: — Isso tem que valer pra todo mundo.\n\nMatteo: — E se alguém não quiser, a gente não discute.\n\nClara: — Eu quero lembrar. Não significa que eu confio em você, Maya.",
       "people": [
         "clara",
         "luka",
@@ -99480,7 +99567,7 @@ window.GV_STORY = {
     "c6_echo_entry": {
       "id": "c6_echo_entry",
       "title": "Ecos do passado",
-      "text": "Maya retira as luvas apenas após os amigos decidirem participar. Uma manifestação sobrenatural inesperada se espalha pelo ambiente; as paredes da biblioteca desaparecem, substituídas por um corredor impossível feito de lugares familiares.\n\nOtávio: — Isso não é a biblioteca.\n\nMaya: — Eu não esperava que acontecesse assim.\n\nClara: — Então a gente procura a saída. Juntos.\n\nSete portas aparecem ao longo do corredor.",
+      "text": "Às cinco, vocês afastam as mesas. Maya espera cada pessoa confirmar antes de tirar as luvas.\n\nO barulho da copiadora volta. As estantes se alongam até tocar o teto. Onde ficava a janela, há um corredor com o piso da sua antiga casa.\n\nOtávio: — Isso não é a biblioteca.\n\nMaya: — Eu não esperava que acontecesse assim.\n\nClara: — Então a gente procura a saída. Juntos.\n\nSete portas aparecem ao longo do corredor.",
       "people": [
         "clara",
         "luka",
@@ -99504,7 +99591,7 @@ window.GV_STORY = {
     "c6_echo_observer": {
       "id": "c6_echo_observer",
       "title": "Do lado de fora",
-      "text": "Os seis amigos decidem participar. Você espera do lado de fora da sala. Quando retornam, Otávio e Zoe contam que presenciaram lembranças uns dos outros, mas não tratam todas as imagens como fatos.\n\nOtávio: — Vi parte do meu acompanhamento e lembrei da conversa com a Sloane.\n\nZoe: — Eu lembrei da Bea e da nossa pergunta sobre o F-01.\n\nClara: — Eu lembro do que a Maya fez na visita. Não quero contar o resto agora.\n\nLuka: — Tem uma coisa que eu preciso resolver com o Otávio. Depois.\n\nMatteo: — A Clara já sabe por que eu desisti daquela apresentação. Não vou usar isso como desculpa.\n\nMaya: — Eu falei sobre minha infância. Não muda o que fiz com vocês.\n\nZoe: — A gente também lembrou da reunião. O registro confirmava a presença do Nicolas depois da transferência.",
+      "text": "Às cinco, os seis amigos entram na sala. Você espera no corredor. Quando retornam, Otávio e Zoe contam que presenciaram lembranças uns dos outros, mas não tratam todas as imagens como fatos.\n\nOtávio: — Vi parte do meu acompanhamento e lembrei da conversa com a Sloane.\n\nZoe: — Eu lembrei da Bea e da nossa pergunta sobre o F-01.\n\nClara: — Eu lembro do que a Maya fez na visita. Não quero contar o resto agora.\n\nLuka: — Tem uma coisa que eu preciso resolver com o Otávio. Depois.\n\nMatteo: — A Clara já sabe por que eu desisti daquela apresentação. Não vou usar isso como desculpa.\n\nMaya: — Eu falei sobre minha infância. Não muda o que fiz com vocês.\n\nZoe: — A gente também lembrou da reunião. Alguém marcou a presença do Nicolas depois da transferência. Agora precisamos achar essa folha fora daqui.",
       "people": [
         "clara",
         "luka",
@@ -100454,7 +100541,7 @@ window.GV_STORY = {
     "c6_echo_matteo1_r2": {
       "id": "c6_echo_matteo1_r2",
       "title": "A escolha de outra pessoa",
-      "text": "Matteo: — Tem. Eu devia ter contado sem precisar de tudo isso.",
+      "text": "Matteo: — Que eu mudei de ideia tarde demais. Quando saí da reunião, a primeira coisa que eu fiz foi correr de volta pro auditório.",
       "people": [
         "clara",
         "luka",
@@ -100478,7 +100565,7 @@ window.GV_STORY = {
     "c6_echo_matteo1": {
       "id": "c6_echo_matteo1",
       "title": "A escolha de outra pessoa",
-      "text": "Uma sala de ensaio surge. Há um convite dobrado sobre o piano. Matteo reconhece o dia.\n\nMatteo: — Foi quando eu desisti da apresentação. Meu pai dizia que aquilo ia atrapalhar as avaliações.\n\nClara: — Você nunca me disse que ele tava envolvido daquele jeito.",
+      "text": "Uma sala de ensaio surge. Há um convite dobrado sobre o piano. Matteo reconhece o dia.\n\nMatteo: — Foi quando eu desisti da apresentação. Meu pai dizia que aquilo ia atrapalhar as avaliações.\n\nClara: — Eu lembro do que você me contou no mural. Só que eu não sabia que você ainda tava com o convite na mão quando ele pediu.",
       "people": [
         "clara",
         "luka",
@@ -100500,9 +100587,9 @@ window.GV_STORY = {
           }
         },
         {
-          "label": "Clara tem o direito de ouvir isso de você, não só da lembrança.",
+          "label": "Matteo, o que você não conseguiu dizer pra Clara lá no mural?",
           "to": "c6_echo_matteo1_r2",
-          "speech": "Clara tem o direito de ouvir isso de você, não só da lembrança.",
+          "speech": "Matteo, o que você não conseguiu dizer pra Clara lá no mural?",
           "effects": {
             "bonds": {
               "matteo": 1
@@ -100568,7 +100655,7 @@ window.GV_STORY = {
     "c6_echo_matteo2": {
       "id": "c6_echo_matteo2",
       "title": "A escolha de outra pessoa",
-      "text": "A imagem do ensaio desaparece. Clara olha para o convite.\n\nClara: — Eu achava que você tinha simplesmente cansado de mim.\n\nMatteo: — Eu devia ter explicado. Não muda o que eu fiz.\n\nZoe: — Também não muda o que seu pai fez com você.",
+      "text": "A imagem do ensaio desaparece. Clara olha para o convite.\n\nClara: — O pior foi sair de lá e, por um segundo, achar que tinha te visto no corredor.\n\nMatteo: — Era eu. Eu fui lá no fim e fiquei do lado de fora. Quando acenderam as luzes, eu fui embora.\n\nZoe: — Também não muda o que seu pai fez com você.",
       "people": [
         "clara",
         "luka",
@@ -101462,7 +101549,7 @@ window.GV_STORY = {
     "c6_echo_exit": {
       "id": "c6_echo_exit",
       "title": "O último fragmento",
-      "text": "As portas desaparecem. No lugar delas, surge uma lembrança da quinta-feira. Os amigos discutem o extrato do F-01. Uma anotação reproduz a descrição de uma avaliação posterior à transferência de Nicolas, com confirmação de presença.\n\nZoe: — Era isso que a gente tava tentando entender.\n\nLuka: — A presença dele foi confirmada. Ele ainda estava vivo depois do anúncio.\n\nOtávio: — A lembrança não diz onde ele tá agora.\n\nMaya: — Eu lembro de ter ouvido vocês falando disso. Eu não queria que continuassem.\n\nClara: — A gente vai continuar.",
+      "text": "As portas desaparecem. No lugar delas, surge uma lembrança da quinta-feira. Os amigos discutem o extrato do F-01. Uma anotação reproduz a descrição de uma avaliação posterior à transferência de Nicolas, com confirmação de presença.\n\nZoe: — Era isso que a gente tava tentando entender.\n\nLuka: — Eu lembro desse quadradinho marcado. Alguém confirmou a presença do Nicolas. Quem?\n\nOtávio: — A lembrança não diz onde ele tá agora.\n\nMaya: — Eu lembro de ter ouvido vocês falando disso. Eu não queria que continuassem.\n\nClara: — A gente vai continuar.",
       "people": [
         "clara",
         "luka",
@@ -101512,7 +101599,7 @@ window.GV_STORY = {
             "key": "c6_echo_consent",
             "value": false
           },
-          "text": "VOCÊ: — Obrigado por me contarem. Quero conferir as informações antes de tirar conclusões."
+          "text": "VOCÊ: — Valeu por me contarem. Vou conferir isso no papel. Até lá, só tenho o relato de vocês."
         }
       ]
     },
@@ -103319,7 +103406,7 @@ window.GV_STORY = {
     "c6_final_meet": {
       "id": "c6_final_meet",
       "title": "O próximo nome",
-      "text": "Zoe, Matteo e Otávio se encontram para conferir o extrato. Luka manda uma cópia pelo grupo. Clara envia uma mensagem dizendo que vai continuar ajudando por conta própria. Maya não participa da reunião.\n\nZoe: — A presença do Nicolas foi registrada depois da transferência. Isso não diz onde ele tá, mas muda o que a gente pode perguntar.\n\nMatteo: — E o F-01 não era só uma atividade de treinamento. O registro fala em continuidade de avaliação.\n\nOtávio: — Ainda não sabemos o objetivo. Nem o que aconteceu com a Bea.\n\nVOCÊ: — Então a próxima pergunta é onde está o Nicolas.\n\nZoe: — E quando a gente conseguir responder, talvez esteja mais perto da Bea também.",
+      "text": "No sábado, a mesa é a de sempre. Quando você chega, Otávio está tirando três cadeiras do caminho. Deixa uma delas perto da porta por alguns segundos antes de levar também.\n\nZoe: — O Luka mandou a cópia. A Clara pediu pra eu passar o que a gente descobrir por mensagem.\n\nMatteo: — E a Maya?\n\nNinguém responde. O telefone de Zoe toca. A foto de Beatriz aparece na tela.\n\nVOCÊ: — É ela?\n\nZoe: — É a mãe dela. Eu salvei os dois números com a mesma foto.\n\nZoe recusa a ligação. A mão continua parada em cima da tela.\n\nZoe: — Eu não sei mais o que falar pra essa mulher.",
       "people": [
         "zoe",
         "matteo",
@@ -103335,7 +103422,23 @@ window.GV_STORY = {
       "time": "S10 · Sáb · 10:00",
       "place": "library",
       "chapterId": "cap6",
-      "chapterTitle": "Capítulo VI — Horas perdidas"
+      "chapterTitle": "Capítulo VI — Horas perdidas",
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c6_late_stance131",
+            "value": "ajuda"
+          },
+          "text": "VOCÊ: — Me dá as cópias. Eu separo pra você. Se quiser ligar pra ela agora, a gente espera."
+        },
+        {
+          "equals": {
+            "key": "c6_late_stance131",
+            "value": "distancia"
+          },
+          "text": "VOCÊ: — A gente combinou de falar só do documento. Se você preferir, a gente termina de ler primeiro."
+        }
+      ]
     },
     "c6_post": {
       "id": "c6_post",
@@ -104228,7 +104331,7 @@ window.GV_STORY = {
     "c6_clara_pressure_known": {
       "id": "c6_clara_pressure_known",
       "title": "Quem sabia?",
-      "text": "Maya: — Eu e {NOME} sabíamos. Você ficou sabendo naquele dia também.\n\nClara: — E eu achei que tinha deixado claro que você não podia fazer isso de novo.\n\nZoe: — Ela deixou. Isso era suficiente.\n\nMaya: — Era.",
+      "text": "Maya: — Eu e {NOME} sabíamos. Você ficou sabendo naquele dia também.\n\nClara: — E eu achei que tinha deixado claro que você não podia fazer isso de novo.\n\nZoe: — Maya, ela precisou mesmo te falar isso uma segunda vez?\n\nMaya: — Não. Eu ouvi na primeira.",
       "people": [
         "clara",
         "luka",
@@ -104300,7 +104403,7 @@ window.GV_STORY = {
     "c6_clara_pressure_secret": {
       "id": "c6_clara_pressure_secret",
       "title": "Quem sabia?",
-      "text": "Maya: — {NOME} viu o que aconteceu. Eu expliquei que queria ajudar e a gente não contou pros outros.\n\nClara: — Vocês tiveram duas semanas pra me procurar.\n\nLuka: — Eu não sabia. Se eu soubesse...\n\nClara: — Não quero ouvir o que você teria feito. Quero ouvir o que vão fazer agora.",
+      "text": "Maya: — {NOME} viu o que aconteceu. Eu expliquei que queria ajudar e a gente não contou pros outros.\n\nClara: — Quantas vezes a gente se viu desde aquele dia? Não dava pra me puxar num canto uma vez?\n\nLuka: — Eu não sabia. Se eu soubesse...\n\nClara: — Não quero ouvir o que você teria feito. Quero ouvir o que vão fazer agora.",
       "people": [
         "clara",
         "luka",
@@ -104396,7 +104499,7 @@ window.GV_STORY = {
     "c6_clara_pressure_response": {
       "id": "c6_clara_pressure_response",
       "title": "Sem uma resposta fácil",
-      "text": "Clara encosta na cadeira.\n\nClara: — Eu queria voltar pra terça-feira daquela semana e perguntar de novo pra mim mesma como eu tava. Não posso fazer isso. E não tem como vocês me devolverem aquele dia.\n\nMaya: — Eu sei que não.\n\nMatteo: — Acho que a gente precisa parar de tentar encontrar uma frase que resolva isso.\n\nZoe: — Finalmente.",
+      "text": "Clara encosta na cadeira.\n\nClara: — Meu pai não apareceu. Eu tinha todo o direito de chorar, de ligar pra ele, de mandar ele à merda. Aquela decisão era minha.\n\nMaya: — Eu sei que não.\n\nMatteo: — Acho que a gente precisa parar de tentar encontrar uma frase que resolva isso.\n\nZoe: — Finalmente.",
       "people": [
         "clara",
         "luka",
@@ -104611,6 +104714,26 @@ window.GV_STORY = {
       ],
       "choices": [
         {
+          "label": "Ler a mensagem de Clara",
+          "to": "c6_depois_clara",
+          "c6_partner": "clara"
+        },
+        {
+          "label": "Ler a mensagem de Luka",
+          "to": "c6_depois_luka",
+          "c6_partner": "luka"
+        },
+        {
+          "label": "Ler a mensagem de Maya",
+          "to": "c6_depois_maya",
+          "c6_partner": "maya"
+        },
+        {
+          "label": "Ler a mensagem de Otávio",
+          "to": "c6_depois_otavio",
+          "c6_partner": "otavio"
+        },
+        {
           "label": "Continuar",
           "to": "c6_late131"
         }
@@ -104624,7 +104747,7 @@ window.GV_STORY = {
     "c6_final_record_r1": {
       "id": "c6_final_record_r1",
       "title": "O que podemos confirmar",
-      "text": "Zoe: — Eu vou guardar a pergunta e procurar a Eleanor. Quero a resposta no documento.",
+      "text": "Zoe: — Eu vou pedir um horário pra Eleanor. Dessa vez, eu mesma seguro a ponta da folha na hora de copiar.",
       "people": [
         "zoe",
         "matteo",
@@ -104645,7 +104768,7 @@ window.GV_STORY = {
     "c6_final_record_r2": {
       "id": "c6_final_record_r2",
       "title": "O que podemos confirmar",
-      "text": "Matteo: — Concordo. A próxima etapa é entender de onde veio essa confirmação.",
+      "text": "Matteo: — Deixa comigo. Vou passar na secretaria assim que abrir. Traz o anexo?\n\nVOCÊ: — Levo. Vamos juntos.",
       "people": [
         "zoe",
         "matteo",
@@ -104666,7 +104789,7 @@ window.GV_STORY = {
     "c6_final_record_r3": {
       "id": "c6_final_record_r3",
       "title": "O que podemos confirmar",
-      "text": "Otávio: — Boa. Se tiver o mesmo nome, não significa que seja igual, mas é uma pergunta que precisa de resposta.",
+      "text": "Otávio: — O pessoal da mostra guardou uns formulários. Eu pego um em branco e te aviso.\n\nVOCÊ: — Tá. Não coloca meu nome em nada, por favor.",
       "people": [
         "zoe",
         "matteo",
@@ -104687,7 +104810,7 @@ window.GV_STORY = {
     "c6_final_record": {
       "id": "c6_final_record",
       "title": "O que podemos confirmar",
-      "text": "Zoe abre o extrato original mais uma vez.\n\nZoe: — Eu fiquei pensando no que vimos nas lembranças. Não quero levar isso como prova pra família da Bea.\n\nMatteo: — A data existe no documento. A confirmação de presença precisa ser verificada de novo.\n\nOtávio: — E tem uma descrição que a gente não tinha reparado: algumas avaliações mediam se a mutação continuava estável ou se deixava de se manifestar.\n\nZoe: — Isso não parece uma disciplina normal.\n\nVOCÊ: — Então o F-01 não é só sobre classificação.\n\nMatteo: — Não. Mas ainda não sabemos por quê.",
+      "text": "Você endireita a folha. Na linha de Nicolas, logo depois do visto de presença, há duas colunas em letras miúdas.\n\nVOCÊ: — “Manifestação estável.” Aqui embaixo tem outra opção. “Deixou de se manifestar.”\n\nMatteo: — O poder dele parou de funcionar?\n\nZoe: — Não dá pra saber qual das duas marcaram. A cópia tá cortada bem no meio.\n\nOtávio: — Só que ali, do outro lado, tem um espaço pra preencher quanto tempo levou pra voltar.\n\nO celular de Zoe acende. Desta vez, ela escreve pra mãe de Beatriz que vai ligar depois do almoço.\n\nZoe: — Tá. A gente ainda tem umas duas horas. Por onde começa?",
       "people": [
         "zoe",
         "matteo",
@@ -104709,9 +104832,9 @@ window.GV_STORY = {
           "important": true
         },
         {
-          "label": "Precisamos descobrir quem confirmou a presença do Nicolas.",
+          "label": "Quero descobrir quem marcou a presença do Nicolas. Alguém deve ter visto ele.",
           "to": "c6_final_record_r2",
-          "speech": "Precisamos descobrir quem confirmou a presença do Nicolas.",
+          "speech": "Quero descobrir quem marcou a presença do Nicolas. Alguém deve ter visto ele.",
           "effects": {
             "bonds": {
               "matteo": 1
@@ -104759,7 +104882,7 @@ window.GV_STORY = {
       ],
       "title": "Um intervalo só nosso",
       "id": "c6_early131",
-      "text": "A exposição termina antes da última aula. Os amigos se espalham pelo campus. Luka manda no grupo o horário da reunião: seis e vinte, na biblioteca. Ainda sobra um intervalo.\n\nZoe: — Se alguém achar meu estojo, me avisa. Deixei em algum lugar entre a aula e o pátio.\n\nClara: — Se tiver meu nome escrito, é meu. Se tiver o seu, vou negociar.\n\nZoe: — Muito engraçada.\n\nVocê guarda o celular. Dá para passar um tempo com alguém antes da reunião.",
+      "text": "A exposição termina antes da última aula. Os amigos se espalham pelo campus. Luka manda no grupo o horário da reunião: seis e vinte, na biblioteca. Ainda sobra um intervalo.\n\nZoe: — Se alguém achar meu estojo, me avisa. Deixei em algum lugar entre a aula e o pátio.\n\nClara: — Se tiver meu nome escrito, é meu. Se tiver o seu, vou negociar.\n\nZoe: — Muito engraçada.\n\nVocê guarda o celular. Ainda dá pra passar um tempo com alguém antes da aula.",
       "choices": [
         {
           "label": "Conversar com Clara",
@@ -104786,15 +104909,63 @@ window.GV_STORY = {
           "to": "c6_early131_zoe_1"
         },
         {
-          "label": "Ir à próxima aula",
+          "label": "[Interesse] Encontrar Clara a sós depois da aula",
+          "to": "c6_tarde_clara",
+          "c6_partner": "clara",
+          "c6_early_reward131": "clara",
+          "effects": {
+            "flags": {
+              "c6_early_partner_clara": true,
+              "c6_date132": "clara"
+            }
+          }
+        },
+        {
+          "label": "[Interesse] Encontrar Luka a sós depois da aula",
+          "to": "c6_tarde_luka",
+          "c6_partner": "luka",
+          "c6_early_reward131": "luka",
+          "effects": {
+            "flags": {
+              "c6_early_partner_luka": true,
+              "c6_date132": "luka"
+            }
+          }
+        },
+        {
+          "label": "[Interesse] Encontrar Maya a sós depois da aula",
+          "to": "c6_tarde_maya",
+          "c6_partner": "maya",
+          "c6_early_reward131": "maya",
+          "effects": {
+            "flags": {
+              "c6_early_partner_maya": true,
+              "c6_date132": "maya"
+            }
+          }
+        },
+        {
+          "label": "[Interesse] Encontrar Otávio a sós depois da aula",
+          "to": "c6_tarde_otavio",
+          "c6_partner": "otavio",
+          "c6_early_reward131": "otavio",
+          "effects": {
+            "flags": {
+              "c6_early_partner_otavio": true,
+              "c6_date132": "otavio"
+            }
+          }
+        },
+        {
+          "label": "Ir direto à reunião depois da aula",
           "to": "c6_night_meet"
         }
       ]
     },
     "c6_early131_clara_1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "SALA DE MÚSICA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -104827,9 +104998,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_clara_1_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "SALA DE MÚSICA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -104846,9 +105017,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_clara_1_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "SALA DE MÚSICA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -104865,9 +105036,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_clara_2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "SALA DE MÚSICA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -104900,9 +105071,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_clara_2_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "SALA DE MÚSICA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -104919,9 +105090,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_clara_2_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "SALA DE MÚSICA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -104938,9 +105109,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_clara_3": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "SALA DE MÚSICA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -104973,9 +105144,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_clara_3_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "SALA DE MÚSICA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -104992,9 +105163,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_clara_3_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "SALA DE MÚSICA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105011,9 +105182,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_clara_4": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "SALA DE MÚSICA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105046,9 +105217,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_clara_4_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "SALA DE MÚSICA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105065,9 +105236,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_clara_4_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "SALA DE MÚSICA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105084,9 +105255,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_clara_5": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "SALA DE MÚSICA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105119,9 +105290,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_clara_5_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "SALA DE MÚSICA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105138,9 +105309,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_clara_5_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "SALA DE MÚSICA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105148,7 +105319,7 @@ window.GV_STORY = {
       ],
       "title": "Um intervalo · Clara",
       "id": "c6_early131_clara_5_r2",
-      "text": "Clara: — Vou cobrar aquela ajuda com a seleção.",
+      "text": "Clara: — Valeu. Só espero que as caixas de som sobrevivam até lá.",
       "choices": [
         {
           "label": "Continuar",
@@ -105157,9 +105328,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_clara_end": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "SALA DE MÚSICA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105167,22 +105338,62 @@ window.GV_STORY = {
       ],
       "title": "Até mais tarde",
       "id": "c6_early131_clara_end",
-      "text": "Clara fecha o estojo e segue para a sala de música. Antes de entrar, lembra que ainda precisa reservar o dormitório para a noite de discos.",
+      "text": "Clara fecha o estojo e segue para a sala de música. Antes de entrar, manda uma mensagem perguntando quem tem uma caixa de som emprestada.",
       "choices": [
         {
-          "label": "Combinar outro intervalo",
-          "to": "c6_night_meet",
-          "c6_partner": "clara",
-          "c6_early_reward131": "clara",
+          "label": "[Interesse] Encontrar Otávio a sós depois da aula",
+          "to": "c6_tarde_otavio",
+          "c6_partner": "otavio",
+          "c6_early_reward131": "otavio",
           "effects": {
             "flags": {
-              "c6_early_companion": "clara",
-              "c6_early_partner_clara": true
+              "c6_early_partner_otavio": true,
+              "c6_date132": "otavio",
+              "c6_early_companion": "clara"
             }
           }
         },
         {
-          "label": "Continuar",
+          "label": "[Interesse] Encontrar Maya a sós depois da aula",
+          "to": "c6_tarde_maya",
+          "c6_partner": "maya",
+          "c6_early_reward131": "maya",
+          "effects": {
+            "flags": {
+              "c6_early_partner_maya": true,
+              "c6_date132": "maya",
+              "c6_early_companion": "clara"
+            }
+          }
+        },
+        {
+          "label": "[Interesse] Encontrar Luka a sós depois da aula",
+          "to": "c6_tarde_luka",
+          "c6_partner": "luka",
+          "c6_early_reward131": "luka",
+          "effects": {
+            "flags": {
+              "c6_early_partner_luka": true,
+              "c6_date132": "luka",
+              "c6_early_companion": "clara"
+            }
+          }
+        },
+        {
+          "label": "[Interesse] Encontrar Clara a sós depois da aula",
+          "to": "c6_tarde_clara",
+          "c6_partner": "clara",
+          "c6_early_reward131": "clara",
+          "effects": {
+            "flags": {
+              "c6_early_partner_clara": true,
+              "c6_date132": "clara",
+              "c6_early_companion": "clara"
+            }
+          }
+        },
+        {
+          "label": "Ir à aula e depois à reunião",
           "to": "c6_night_meet",
           "effects": {
             "flags": {
@@ -105193,9 +105404,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_luka_1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "QUADRA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "arena",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105228,9 +105439,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_luka_1_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "QUADRA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "arena",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105247,9 +105458,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_luka_1_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "QUADRA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "arena",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105257,7 +105468,7 @@ window.GV_STORY = {
       ],
       "title": "Um intervalo · Luka",
       "id": "c6_early131_luka_1_r2",
-      "text": "Luka: — Aí sim. Melhores de três.",
+      "text": "Luka: — Aí sim. Melhor de três.",
       "choices": [
         {
           "label": "Continuar",
@@ -105266,9 +105477,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_luka_2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "QUADRA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "arena",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105301,9 +105512,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_luka_2_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "QUADRA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "arena",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105320,9 +105531,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_luka_2_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "QUADRA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "arena",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105339,9 +105550,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_luka_3": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "QUADRA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "arena",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105374,9 +105585,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_luka_3_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "QUADRA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "arena",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105393,9 +105604,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_luka_3_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "QUADRA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "arena",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105412,9 +105623,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_luka_4": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "QUADRA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "arena",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105447,9 +105658,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_luka_4_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "QUADRA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "arena",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105466,9 +105677,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_luka_4_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "QUADRA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "arena",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105485,9 +105696,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_luka_5": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "QUADRA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "arena",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105508,9 +105719,9 @@ window.GV_STORY = {
           }
         },
         {
-          "label": "Primeiro precisamos terminar aquele enigma.",
+          "label": "E aquele livro de enigmas? Vai trazer também?",
           "to": "c6_early131_luka_5_r2",
-          "speech": "Primeiro precisamos terminar aquele enigma.",
+          "speech": "E aquele livro de enigmas? Vai trazer também?",
           "effects": {
             "bonds": {
               "luka": 0
@@ -105520,9 +105731,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_luka_5_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "QUADRA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "arena",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105539,9 +105750,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_luka_5_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "QUADRA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "arena",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105549,7 +105760,7 @@ window.GV_STORY = {
       ],
       "title": "Um intervalo · Luka",
       "id": "c6_early131_luka_5_r2",
-      "text": "Luka: — Tá vendo? Sabia que você ia viciar.",
+      "text": "Luka: — Vou. Mas eu escolho qual a gente resolve primeiro.",
       "choices": [
         {
           "label": "Continuar",
@@ -105558,9 +105769,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_luka_end": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "QUADRA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "arena",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105571,19 +105782,59 @@ window.GV_STORY = {
       "text": "Luka guarda o livro de enigmas e vai até a quadra. O alarme da próxima aula toca no celular.",
       "choices": [
         {
-          "label": "Combinar outro intervalo",
-          "to": "c6_night_meet",
-          "c6_partner": "luka",
-          "c6_early_reward131": "luka",
+          "label": "[Interesse] Encontrar Otávio a sós depois da aula",
+          "to": "c6_tarde_otavio",
+          "c6_partner": "otavio",
+          "c6_early_reward131": "otavio",
           "effects": {
             "flags": {
-              "c6_early_companion": "luka",
-              "c6_early_partner_luka": true
+              "c6_early_partner_otavio": true,
+              "c6_date132": "otavio",
+              "c6_early_companion": "luka"
             }
           }
         },
         {
-          "label": "Continuar",
+          "label": "[Interesse] Encontrar Maya a sós depois da aula",
+          "to": "c6_tarde_maya",
+          "c6_partner": "maya",
+          "c6_early_reward131": "maya",
+          "effects": {
+            "flags": {
+              "c6_early_partner_maya": true,
+              "c6_date132": "maya",
+              "c6_early_companion": "luka"
+            }
+          }
+        },
+        {
+          "label": "[Interesse] Encontrar Luka a sós depois da aula",
+          "to": "c6_tarde_luka",
+          "c6_partner": "luka",
+          "c6_early_reward131": "luka",
+          "effects": {
+            "flags": {
+              "c6_early_partner_luka": true,
+              "c6_date132": "luka",
+              "c6_early_companion": "luka"
+            }
+          }
+        },
+        {
+          "label": "[Interesse] Encontrar Clara a sós depois da aula",
+          "to": "c6_tarde_clara",
+          "c6_partner": "clara",
+          "c6_early_reward131": "clara",
+          "effects": {
+            "flags": {
+              "c6_early_partner_clara": true,
+              "c6_date132": "clara",
+              "c6_early_companion": "luka"
+            }
+          }
+        },
+        {
+          "label": "Ir à aula e depois à reunião",
           "to": "c6_night_meet",
           "effects": {
             "flags": {
@@ -105594,9 +105845,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_maya_1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "BIBLIOTECA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105629,9 +105880,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_maya_1_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "BIBLIOTECA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105648,9 +105899,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_maya_1_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "BIBLIOTECA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105667,9 +105918,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_maya_2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "BIBLIOTECA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105702,9 +105953,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_maya_2_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "BIBLIOTECA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105721,9 +105972,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_maya_2_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "BIBLIOTECA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105740,9 +105991,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_maya_3": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "BIBLIOTECA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105775,9 +106026,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_maya_3_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "BIBLIOTECA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105794,9 +106045,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_maya_3_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "BIBLIOTECA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105813,9 +106064,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_maya_4": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "BIBLIOTECA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105848,9 +106099,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_maya_4_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "BIBLIOTECA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105867,9 +106118,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_maya_4_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "BIBLIOTECA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105886,9 +106137,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_maya_5": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "BIBLIOTECA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105909,9 +106160,9 @@ window.GV_STORY = {
           }
         },
         {
-          "label": "Vamos chegar na biblioteca antes do Luka reclamar.",
+          "label": "Aposto que o Luka já reservou a mesa da biblioteca.",
           "to": "c6_early131_maya_5_r2",
-          "speech": "Vamos chegar na biblioteca antes do Luka reclamar.",
+          "speech": "Aposto que o Luka já reservou a mesa da biblioteca.",
           "effects": {
             "bonds": {
               "maya": 0
@@ -105921,9 +106172,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_maya_5_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "BIBLIOTECA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105940,9 +106191,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_maya_5_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "BIBLIOTECA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105950,7 +106201,7 @@ window.GV_STORY = {
       ],
       "title": "Um intervalo · Maya",
       "id": "c6_early131_maya_5_r2",
-      "text": "Maya: — Ele já deve estar contando as cadeiras.",
+      "text": "Maya: — A essa altura ele já deve ter contado até as cadeiras.",
       "choices": [
         {
           "label": "Continuar",
@@ -105959,9 +106210,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_maya_end": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "BIBLIOTECA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "library",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -105969,22 +106220,62 @@ window.GV_STORY = {
       ],
       "title": "Até mais tarde",
       "id": "c6_early131_maya_end",
-      "text": "Maya coloca o caderno na mochila e volta para a biblioteca. O sinal da última aula toca no corredor.",
+      "text": "Maya coloca o caderno na mochila e sai com você da biblioteca. O sinal da última aula toca no corredor.",
       "choices": [
         {
-          "label": "Combinar outro intervalo",
-          "to": "c6_night_meet",
-          "c6_partner": "maya",
-          "c6_early_reward131": "maya",
+          "label": "[Interesse] Encontrar Otávio a sós depois da aula",
+          "to": "c6_tarde_otavio",
+          "c6_partner": "otavio",
+          "c6_early_reward131": "otavio",
           "effects": {
             "flags": {
-              "c6_early_companion": "maya",
-              "c6_early_partner_maya": true
+              "c6_early_partner_otavio": true,
+              "c6_date132": "otavio",
+              "c6_early_companion": "maya"
             }
           }
         },
         {
-          "label": "Continuar",
+          "label": "[Interesse] Encontrar Maya a sós depois da aula",
+          "to": "c6_tarde_maya",
+          "c6_partner": "maya",
+          "c6_early_reward131": "maya",
+          "effects": {
+            "flags": {
+              "c6_early_partner_maya": true,
+              "c6_date132": "maya",
+              "c6_early_companion": "maya"
+            }
+          }
+        },
+        {
+          "label": "[Interesse] Encontrar Luka a sós depois da aula",
+          "to": "c6_tarde_luka",
+          "c6_partner": "luka",
+          "c6_early_reward131": "luka",
+          "effects": {
+            "flags": {
+              "c6_early_partner_luka": true,
+              "c6_date132": "luka",
+              "c6_early_companion": "maya"
+            }
+          }
+        },
+        {
+          "label": "[Interesse] Encontrar Clara a sós depois da aula",
+          "to": "c6_tarde_clara",
+          "c6_partner": "clara",
+          "c6_early_reward131": "clara",
+          "effects": {
+            "flags": {
+              "c6_early_partner_clara": true,
+              "c6_date132": "clara",
+              "c6_early_companion": "maya"
+            }
+          }
+        },
+        {
+          "label": "Ir à aula e depois à reunião",
           "to": "c6_night_meet",
           "effects": {
             "flags": {
@@ -105995,9 +106286,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_otavio_1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "ESCADARIA DO AUDITÓRIO",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106030,9 +106321,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_otavio_1_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "ESCADARIA DO AUDITÓRIO",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106049,9 +106340,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_otavio_1_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "ESCADARIA DO AUDITÓRIO",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106068,9 +106359,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_otavio_2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "ESCADARIA DO AUDITÓRIO",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106103,9 +106394,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_otavio_2_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "ESCADARIA DO AUDITÓRIO",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106122,9 +106413,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_otavio_2_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "ESCADARIA DO AUDITÓRIO",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106141,9 +106432,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_otavio_3": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "ESCADARIA DO AUDITÓRIO",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106176,9 +106467,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_otavio_3_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "ESCADARIA DO AUDITÓRIO",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106195,9 +106486,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_otavio_3_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "ESCADARIA DO AUDITÓRIO",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106214,9 +106505,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_otavio_4": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "ESCADARIA DO AUDITÓRIO",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106249,9 +106540,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_otavio_4_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "ESCADARIA DO AUDITÓRIO",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106268,9 +106559,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_otavio_4_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "ESCADARIA DO AUDITÓRIO",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106287,9 +106578,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_otavio_5": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "ESCADARIA DO AUDITÓRIO",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106322,9 +106613,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_otavio_5_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "ESCADARIA DO AUDITÓRIO",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106341,9 +106632,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_otavio_5_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "ESCADARIA DO AUDITÓRIO",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106360,9 +106651,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_otavio_end": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "ESCADARIA DO AUDITÓRIO",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "stairs",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106373,19 +106664,59 @@ window.GV_STORY = {
       "text": "Otávio guarda a câmera e leva a caixa até a sala de edição. Ainda falta uma aula antes da reunião.",
       "choices": [
         {
-          "label": "Combinar outro intervalo",
-          "to": "c6_night_meet",
+          "label": "[Interesse] Encontrar Otávio a sós depois da aula",
+          "to": "c6_tarde_otavio",
           "c6_partner": "otavio",
           "c6_early_reward131": "otavio",
           "effects": {
             "flags": {
-              "c6_early_companion": "otavio",
-              "c6_early_partner_otavio": true
+              "c6_early_partner_otavio": true,
+              "c6_date132": "otavio",
+              "c6_early_companion": "otavio"
             }
           }
         },
         {
-          "label": "Continuar",
+          "label": "[Interesse] Encontrar Maya a sós depois da aula",
+          "to": "c6_tarde_maya",
+          "c6_partner": "maya",
+          "c6_early_reward131": "maya",
+          "effects": {
+            "flags": {
+              "c6_early_partner_maya": true,
+              "c6_date132": "maya",
+              "c6_early_companion": "otavio"
+            }
+          }
+        },
+        {
+          "label": "[Interesse] Encontrar Luka a sós depois da aula",
+          "to": "c6_tarde_luka",
+          "c6_partner": "luka",
+          "c6_early_reward131": "luka",
+          "effects": {
+            "flags": {
+              "c6_early_partner_luka": true,
+              "c6_date132": "luka",
+              "c6_early_companion": "otavio"
+            }
+          }
+        },
+        {
+          "label": "[Interesse] Encontrar Clara a sós depois da aula",
+          "to": "c6_tarde_clara",
+          "c6_partner": "clara",
+          "c6_early_reward131": "clara",
+          "effects": {
+            "flags": {
+              "c6_early_partner_clara": true,
+              "c6_date132": "clara",
+              "c6_early_companion": "otavio"
+            }
+          }
+        },
+        {
+          "label": "Ir à aula e depois à reunião",
           "to": "c6_night_meet",
           "effects": {
             "flags": {
@@ -106396,9 +106727,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_matteo_1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "CANTINA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "food",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106431,9 +106762,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_matteo_1_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "CANTINA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "food",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106450,9 +106781,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_matteo_1_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "CANTINA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "food",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106469,9 +106800,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_matteo_2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "CANTINA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "food",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106504,9 +106835,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_matteo_2_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "CANTINA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "food",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106523,9 +106854,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_matteo_2_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "CANTINA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "food",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106542,9 +106873,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_matteo_3": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "CANTINA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "food",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106577,9 +106908,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_matteo_3_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "CANTINA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "food",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106596,9 +106927,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_matteo_3_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "CANTINA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "food",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106615,9 +106946,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_matteo_4": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "CANTINA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "food",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106650,9 +106981,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_matteo_4_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "CANTINA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "food",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106669,9 +107000,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_matteo_4_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "CANTINA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "food",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106688,9 +107019,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_matteo_5": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "CANTINA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "food",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106723,9 +107054,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_matteo_5_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "CANTINA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "food",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106742,9 +107073,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_matteo_5_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "CANTINA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "food",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106761,9 +107092,9 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_matteo_end": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "CANTINA",
       "time": "S9 · Qui · 15:30",
-      "place": "patio",
+      "place": "food",
       "chapterId": "cap6",
       "chapterTitle": "Capítulo VI — Horas perdidas",
       "people": [
@@ -106774,7 +107105,59 @@ window.GV_STORY = {
       "text": "Matteo leva a bandeja ao balcão. A cantina começa a esvaziar para a última aula.",
       "choices": [
         {
-          "label": "Continuar",
+          "label": "[Interesse] Encontrar Otávio a sós depois da aula",
+          "to": "c6_tarde_otavio",
+          "c6_partner": "otavio",
+          "c6_early_reward131": "otavio",
+          "effects": {
+            "flags": {
+              "c6_early_partner_otavio": true,
+              "c6_date132": "otavio",
+              "c6_early_companion": "matteo"
+            }
+          }
+        },
+        {
+          "label": "[Interesse] Encontrar Maya a sós depois da aula",
+          "to": "c6_tarde_maya",
+          "c6_partner": "maya",
+          "c6_early_reward131": "maya",
+          "effects": {
+            "flags": {
+              "c6_early_partner_maya": true,
+              "c6_date132": "maya",
+              "c6_early_companion": "matteo"
+            }
+          }
+        },
+        {
+          "label": "[Interesse] Encontrar Luka a sós depois da aula",
+          "to": "c6_tarde_luka",
+          "c6_partner": "luka",
+          "c6_early_reward131": "luka",
+          "effects": {
+            "flags": {
+              "c6_early_partner_luka": true,
+              "c6_date132": "luka",
+              "c6_early_companion": "matteo"
+            }
+          }
+        },
+        {
+          "label": "[Interesse] Encontrar Clara a sós depois da aula",
+          "to": "c6_tarde_clara",
+          "c6_partner": "clara",
+          "c6_early_reward131": "clara",
+          "effects": {
+            "flags": {
+              "c6_early_partner_clara": true,
+              "c6_date132": "clara",
+              "c6_early_companion": "matteo"
+            }
+          }
+        },
+        {
+          "label": "Ir à aula e depois à reunião",
           "to": "c6_night_meet",
           "effects": {
             "flags": {
@@ -106785,7 +107168,7 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_zoe_1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "JARDIM",
       "time": "S9 · Qui · 15:30",
       "place": "patio",
       "chapterId": "cap6",
@@ -106820,7 +107203,7 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_zoe_1_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "JARDIM",
       "time": "S9 · Qui · 15:30",
       "place": "patio",
       "chapterId": "cap6",
@@ -106839,7 +107222,7 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_zoe_1_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "JARDIM",
       "time": "S9 · Qui · 15:30",
       "place": "patio",
       "chapterId": "cap6",
@@ -106858,7 +107241,7 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_zoe_2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "JARDIM",
       "time": "S9 · Qui · 15:30",
       "place": "patio",
       "chapterId": "cap6",
@@ -106893,7 +107276,7 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_zoe_2_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "JARDIM",
       "time": "S9 · Qui · 15:30",
       "place": "patio",
       "chapterId": "cap6",
@@ -106912,7 +107295,7 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_zoe_2_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "JARDIM",
       "time": "S9 · Qui · 15:30",
       "place": "patio",
       "chapterId": "cap6",
@@ -106931,7 +107314,7 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_zoe_3": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "JARDIM",
       "time": "S9 · Qui · 15:30",
       "place": "patio",
       "chapterId": "cap6",
@@ -106966,7 +107349,7 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_zoe_3_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "JARDIM",
       "time": "S9 · Qui · 15:30",
       "place": "patio",
       "chapterId": "cap6",
@@ -106985,7 +107368,7 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_zoe_3_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "JARDIM",
       "time": "S9 · Qui · 15:30",
       "place": "patio",
       "chapterId": "cap6",
@@ -107004,7 +107387,7 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_zoe_4": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "JARDIM",
       "time": "S9 · Qui · 15:30",
       "place": "patio",
       "chapterId": "cap6",
@@ -107039,7 +107422,7 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_zoe_4_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "JARDIM",
       "time": "S9 · Qui · 15:30",
       "place": "patio",
       "chapterId": "cap6",
@@ -107058,7 +107441,7 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_zoe_4_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "JARDIM",
       "time": "S9 · Qui · 15:30",
       "place": "patio",
       "chapterId": "cap6",
@@ -107077,7 +107460,7 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_zoe_5": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "JARDIM",
       "time": "S9 · Qui · 15:30",
       "place": "patio",
       "chapterId": "cap6",
@@ -107112,7 +107495,7 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_zoe_5_r1": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "JARDIM",
       "time": "S9 · Qui · 15:30",
       "place": "patio",
       "chapterId": "cap6",
@@ -107131,7 +107514,7 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_zoe_5_r2": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "JARDIM",
       "time": "S9 · Qui · 15:30",
       "place": "patio",
       "chapterId": "cap6",
@@ -107150,7 +107533,7 @@ window.GV_STORY = {
       ]
     },
     "c6_early131_zoe_end": {
-      "stage": "PÁTIO CENTRAL",
+      "stage": "JARDIM",
       "time": "S9 · Qui · 15:30",
       "place": "patio",
       "chapterId": "cap6",
@@ -107163,7 +107546,59 @@ window.GV_STORY = {
       "text": "Zoe protege as fotos dentro da pasta e segue para a sala de aula.",
       "choices": [
         {
-          "label": "Continuar",
+          "label": "[Interesse] Encontrar Otávio a sós depois da aula",
+          "to": "c6_tarde_otavio",
+          "c6_partner": "otavio",
+          "c6_early_reward131": "otavio",
+          "effects": {
+            "flags": {
+              "c6_early_partner_otavio": true,
+              "c6_date132": "otavio",
+              "c6_early_companion": "zoe"
+            }
+          }
+        },
+        {
+          "label": "[Interesse] Encontrar Maya a sós depois da aula",
+          "to": "c6_tarde_maya",
+          "c6_partner": "maya",
+          "c6_early_reward131": "maya",
+          "effects": {
+            "flags": {
+              "c6_early_partner_maya": true,
+              "c6_date132": "maya",
+              "c6_early_companion": "zoe"
+            }
+          }
+        },
+        {
+          "label": "[Interesse] Encontrar Luka a sós depois da aula",
+          "to": "c6_tarde_luka",
+          "c6_partner": "luka",
+          "c6_early_reward131": "luka",
+          "effects": {
+            "flags": {
+              "c6_early_partner_luka": true,
+              "c6_date132": "luka",
+              "c6_early_companion": "zoe"
+            }
+          }
+        },
+        {
+          "label": "[Interesse] Encontrar Clara a sós depois da aula",
+          "to": "c6_tarde_clara",
+          "c6_partner": "clara",
+          "c6_early_reward131": "clara",
+          "effects": {
+            "flags": {
+              "c6_early_partner_clara": true,
+              "c6_date132": "clara",
+              "c6_early_companion": "zoe"
+            }
+          }
+        },
+        {
+          "label": "Ir à aula e depois à reunião",
           "to": "c6_night_meet",
           "effects": {
             "flags": {
@@ -107277,7 +107712,7 @@ window.GV_STORY = {
       ],
       "title": "O que isso significa?",
       "id": "c6_f01_explain131a",
-      "text": "Eleanor: — O boletim registra uma atividade do F-01, não uma transferência. A data é do dia em que o aluno foi avaliado.\n\nVOCÊ: — Então, quando a universidade disse que Nicolas tinha saído, ainda estava avaliando ele?\n\nEleanor: — É isso que este documento indica. Não posso afirmar onde ele estava.\n\nZoe: — Se ainda faziam avaliações com ele, a transferência pode ter sido só uma desculpa.\n\nMatteo: — Ou uma mudança de programa que nunca explicaram. As duas coisas são graves.\n\nLuka: — A pergunta agora é o que o F-01 faz com os alunos depois que eles somem do ranking.\n\nOtávio: — E se a Bea passou por isso também.\n\nElias: — Vocês precisam do registro dela pra saber. Não confundam uma hipótese com uma prova.",
+      "text": "Eleanor recolhe a pasta. Antes de sair, deixa na mesa uma cópia da parte pública do boletim.\n\nVOCÊ: — Então o Nicolas saiu do ranking, mas continuou fazendo as avaliações do F-01.\n\nMatteo: — Tá. Mas ele pode ter feito isso em outra universidade, certo?\n\nElias: — Pode. Pra saber se ele voltou aqui, vocês precisam de uma lista de presença. Pede pra ver os anexos da mostra.\n\nZoe: — E se tiver uma lista dessas com o nome da Bea?\n\nElias: — Me avisa. Eu vou com você procurar.",
       "choices": [
         {
           "label": "Continuar",
@@ -107298,10 +107733,10 @@ window.GV_STORY = {
       ],
       "title": "O que sabemos de verdade",
       "id": "c6_f01_explain131b",
-      "text": "Zoe: — Vamos separar as coisas. O F-01 continuou avaliando Nicolas depois de ele desaparecer do ranking. Isso está no papel.\n\nVOCÊ: — A Maya confirmou que Caldwell queria que a gente parasse de procurar. Isso explica por que nossas lembranças foram afetadas, mas não explica o que fizeram com o Nicolas.\n\nMatteo: — E a gente ainda não tem prova de que a Bea foi levada pro mesmo lugar. Só uma razão muito forte pra investigar.\n\nOtávio: — Então a próxima etapa é encontrar o Nicolas ou alguém que tenha visto ele depois da transferência.\n\nZoe: — Exato. Eu não quero ligar pra mãe da Bea e dar uma esperança que não consigo sustentar.",
+      "text": "Zoe: — Se eu falar que o Nicolas continuou no programa depois da transferência, ela vai perguntar se foi o que aconteceu com a Bea.\n\nMatteo: — E a gente ainda não sabe.\n\nVOCÊ: — O que a gente pode contar é que achou um jeito de procurar. Pedir os anexos da turma dela, como o Elias ensinou.\n\nOtávio põe o boletim ao lado do extrato.\n\nOtávio: — A Maya disse que o Caldwell queria que a gente parasse de procurar. Olha pra essas duas folhas. Qual delas vocês acham que ele não queria que a gente visse?\n\nZoe: — Essa aqui. A primeira tem uma nota. A outra tem… espera. Isso é um tempo?",
       "choices": [
         {
-          "label": "Guardar a descoberta",
+          "label": "Ler a linha com Zoe",
           "to": "c6_final_record",
           "c6_chain": [
             "f01",
@@ -107327,7 +107762,7 @@ window.GV_STORY = {
       ],
       "title": "Duas vezes",
       "id": "c6_maya_scope131",
-      "text": "Matteo: — Espera. Você tá dizendo que a gente encontrou alguma coisa e você apagou aquilo porque não queria que a gente continuasse?\n\nMaya: — Caldwell disse que vocês estavam se colocando em perigo. Eu acreditei que estava protegendo vocês.\n\nZoe: — Protegendo de quê? A Beatriz desapareceu! Eu passei dias achando que tinha esquecido alguma coisa que podia ajudar ela!\n\nMaya: — Eu não sei onde ela tá, Zoe. Juro que não sei.\n\nZoe: — Então por que você achou que podia decidir que eu não ia procurar?\n\nLuka: — Eu fui atrás do Caio. Eu praticamente acusei um cara que não tinha feito nada. Você ficou do meu lado ouvindo isso!\n\nMaya: — Eu devia ter contado. Eu sei.\n\nClara: — Não, caralho, não vem com esse “eu devia”. Você me viu perguntar se eu tava ficando maluca!",
+      "text": "Matteo: — Espera. Você tá dizendo que a gente encontrou alguma coisa e você apagou aquilo porque não queria que a gente continuasse?\n\nMaya: — Caldwell disse que vocês estavam se colocando em perigo. Eu acreditei que estava protegendo vocês.\n\nZoe: — Protegendo de quê? A Beatriz desapareceu! Eu passei dias achando que tinha esquecido alguma coisa que podia ajudar ela!\n\nMaya: — Eu não sei onde ela tá, Zoe. Juro que não sei.\n\nZoe: — Então por que você achou que podia decidir que eu não ia procurar?\n\nLuka: — Você conhecia o Caio. Quando eu falei o nome dele, você disse que dava pra perguntar. Porra, Maya, você me deixou ir atrás de um cara que não tinha nada a ver com isso!\n\nMaya: — Eu devia ter contado. Eu sei.\n\nClara: — Não, caralho, não vem com esse “eu devia”. Você me viu perguntar se eu tava ficando maluca!",
       "choices": [
         {
           "label": "Continuar",
@@ -107351,11 +107786,11 @@ window.GV_STORY = {
       ],
       "title": "Quem decidiu?",
       "id": "c6_maya_scope131b",
-      "text": "Otávio: — Quando você disse que talvez a gente estivesse cansado, você já sabia o motivo?\n\nMaya: — Sabia.\n\nOtávio fica parado, com as mãos apoiadas na mesa.\n\nOtávio: — Eu confiei em você quando disse aquilo.\n\nMatteo: — Caldwell te mandou fazer isso ou você decidiu sozinha?\n\nMaya: — Ele me falou que precisava impedir que vocês continuassem. Eu tomei a decisão de usar meu poder.\n\nClara: — Então não joga tudo nas costas dele. Foi você que fez.\n\nMatteo: — Eu não tô defendendo o que ela fez. Mas a direção sabia que a gente tava investigando!\n\nLuka: — Cara, para. Eu preciso entender se ainda dá pra confiar em alguém nessa sala.",
+      "text": "Otávio: — Na sexta de manhã, você falou que a gente devia estar cansado. Já sabia o que tinha acontecido?\n\nMaya: — Sabia.\n\nEle solta a borda da mesa e vai até a janela.\n\nMatteo: — Caldwell te mandou fazer a gente esquecer?\n\nMaya: — Ele perguntou se eu queria ver o nome de um de vocês sumir do ranking também.\n\nZoe: — Ele falou da Bea?\n\nMaya: — Eu perguntei se era uma ameaça. Ele falou “você sabe o que fazer se eles insistirem”. Eu podia ter vindo contar pra vocês. Em vez disso, na quinta, eu tirei a luva.\n\nLuka: — E na terça? Ele tava lá também?\n\nMaya: — Não. Nem precisei falar com ele.",
       "choices": [
         {
           "label": "Continuar",
-          "to": "c6_maya_react"
+          "to": "c6_tuesday132"
         }
       ]
     },
@@ -107999,7 +108434,7 @@ window.GV_STORY = {
       ],
       "title": "A escolha de outra pessoa",
       "id": "c6_echo_matteo131_3",
-      "text": "O piano dá lugar a uma sala onde Augusto conversa com o filho. O convite continua na mão de Matteo.\n\nAugusto: — Você não pode deixar uma reunião da Vought passar.\n\nMatteo da lembrança: — Eu combinei de me apresentar com a Clara. Ela tá esperando.\n\nAugusto: — Ela vai entender. Você tem uma oportunidade.\n\nMatteo olha para a porta.\n\nMatteo: — Eu tinha medo de dizer não. E também tinha medo de contar pra Clara que tinha aceitado.\n\nClara: — Eu fiquei lá sozinha achando que tinha feito alguma coisa errada.",
+      "text": "O som do piano vem agora de outra sala. Augusto conversa com o filho perto de uma porta. O convite continua na mão de Matteo.\n\nAugusto: — Você não pode deixar uma reunião da Vought passar.\n\nMatteo da lembrança: — Eu combinei de me apresentar com a Clara. Ela tá esperando.\n\nAugusto: — Ela vai entender. Você tem uma oportunidade.\n\nMatteo olha para a porta.\n\nMatteo: — Eu tinha medo de dizer não. E também tinha medo de contar pra Clara que tinha aceitado.\n\nClara: — E eu lá, inventando uma desculpa pra você. Disse pra professora que seu ônibus tinha quebrado.",
       "choices": [
         {
           "label": "Você devia ter conseguido escolher por si mesmo.",
@@ -108779,7 +109214,7 @@ window.GV_STORY = {
       ],
       "title": "A noite que desapareceu",
       "id": "c6_echo_night131",
-      "text": "A biblioteca da lembrança surge de novo. O papel do F-01 está no centro da mesa. Os amigos ouvem a própria discussão, depois as vozes desaparecem. A imagem corta para o refeitório, como uma página arrancada de um livro.\n\nLuka: — Foi isso que eu perdi. A conversa inteira, não só o caminho pra casa.\n\nZoe: — Eu tava perguntando pela Bea.\n\nMaya: — Eu lembro de vocês discutindo. Foi quando eu decidi impedir que continuassem.\n\nVOCÊ: — Então você sabia por que a gente tava procurando respostas e mesmo assim tirou essa lembrança da gente.\n\nMaya: — Sim. Eu não vou fingir que foi um acidente.\n\nClara: — Quando a gente sair daqui, eu quero que você fique longe de mim por um tempo.\n\nMaya: — Tá.\n\nO corredor se desfaz.",
+      "text": "A biblioteca da lembrança surge de novo. O papel do F-01 está no centro da mesa. Os amigos ouvem a própria discussão, depois as vozes desaparecem. Surge o reflexo de Matteo no vidro da convivência. Você se vê junto à copiadora. A tampa desce sobre a folha, e uma luva preta cai no chão.\n\nLuka: — Foi isso que eu perdi. A conversa inteira, não só o caminho pra casa.\n\nZoe: — A copiadora. Ainda dá pra ver a folha lá dentro. Eu tava perguntando pela Bea.\n\nMaya: — Eu ouvi você perguntar se era assim que escolhiam quem ia sumir. Aí eu pensei no que o Caldwell tinha falado.\n\nVOCÊ: — Então você sabia por que a gente tava procurando respostas e mesmo assim tirou essa lembrança da gente.\n\nMaya: — Sim. Eu não vou fingir que foi um acidente.\n\nClara: — Quando a gente sair daqui, eu quero que você fique longe de mim por um tempo.\n\nMaya: — Tá.\n\nO corredor se desfaz.",
       "choices": [
         {
           "label": "Encerrar a experiência",
@@ -108792,6 +109227,1669 @@ window.GV_STORY = {
           ]
         }
       ]
+    },
+    "c6_clubes_terca": {
+      "id": "c6_clubes_terca",
+      "title": "Período livre",
+      "text": "Na terça à tarde, o pátio está cheio de mesas dos clubes. Ainda dá tempo de passar por duas atividades antes da próxima aula.",
+      "people": [],
+      "choices": [
+        {
+          "label": "Uma tarde de improviso · Clara e Otávio",
+          "to": "c6_act_improv_1",
+          "c6_pick": "free3",
+          "once": "c6_act_improv_1"
+        },
+        {
+          "label": "Além das páginas · Maya e Valerie",
+          "to": "c6_act_pages_1",
+          "c6_pick": "free3",
+          "once": "c6_act_pages_1"
+        },
+        {
+          "label": "Entre amigos e adversários · Luka e Dante",
+          "to": "c6_act_dante_1",
+          "c6_pick": "free3",
+          "once": "c6_act_dante_1"
+        },
+        {
+          "label": "Longe dos holofotes · Zoe e Sienna",
+          "to": "c6_act_sienna_1",
+          "c6_pick": "free3",
+          "once": "c6_act_sienna_1"
+        },
+        {
+          "label": "Treinamento complementar · Prof. Hart",
+          "to": "c6_train_gate3",
+          "c6_pick": "free3",
+          "once": "c6_train_gate3"
+        },
+        {
+          "label": "Descansar",
+          "to": "c6_rest3",
+          "c6_pick": "free3",
+          "once": "c6_rest3",
+          "cost": {
+            "vitalidade": 6,
+            "estresse": -5
+          }
+        },
+        {
+          "label": "Encerrar período livre",
+          "to": "c6_free2"
+        }
+      ],
+      "stage": "PÁTIO CENTRAL",
+      "time": "S9 · Ter · 14:00",
+      "place": "patio",
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas",
+      "c6_hub": "free3"
+    },
+    "c6_convivencia132": {
+      "id": "c6_convivencia132",
+      "title": "A janela da foto",
+      "text": "Na terça, antes de voltar à biblioteca, você encontra Zoe em pé na sala de convivência. Ela segura a foto de Matteo na altura dos olhos e dá dois passos para a esquerda.\n\nZoe: — Aí. Fica aí um segundo.\n\nVOCÊ: — Onde o Matteo tava?\n\nZoe: — Isso. Me diz o que você vê no vidro da janela.",
+      "people": [
+        "zoe"
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "place": "arcade",
+      "time": "S10 · Ter · 16:10",
+      "choices": [
+        {
+          "label": "A porta da biblioteca. E a mesa aqui atrás.",
+          "to": "c6_vidro132",
+          "speech": "A porta da biblioteca. E a mesa aqui atrás."
+        },
+        {
+          "label": "O cartaz da reunião tá ao contrário. É um reflexo?",
+          "to": "c6_cartaz132",
+          "speech": "O cartaz da reunião tá ao contrário. É um reflexo?"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_vidro132": {
+      "id": "c6_vidro132",
+      "title": "O lado de dentro",
+      "text": "Zoe: — Olha bem pro canto da mesa. A pasta azul, aberta. A que a gente procurou a sexta inteira.\n\nVOCÊ: — Então a gente trouxe os papéis pra cá.\n\nZoe: — Trouxe. Olha onde eu achei o anexo.\n\nEla levanta a tampa da copiadora ao lado da janela. Ainda tem uma folha presa no canto do vidro.\n\nVOCÊ: — Por isso o Luka não achava na pasta.\n\nZoe: — Vou chamar ele. Me ajuda a levar isso de volta?\n\nVOCÊ: — Claro. E, Zoe… guarda a foto inteira. Vai que tem mais alguém ali no reflexo.",
+      "people": [
+        "zoe"
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "place": "arcade",
+      "time": "S10 · Ter · 16:15",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_second_gap"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_cartaz132": {
+      "id": "c6_cartaz132",
+      "title": "O lado de dentro",
+      "text": "Zoe: — É. E aquela mancha azul embaixo das letras é a nossa pasta, aberta aqui na mesa. Eu só percebi quando virei a foto.\n\nVOCÊ: — Então a gente trouxe os papéis pra cá.\n\nZoe: — Trouxe. Olha onde eu achei o anexo.\n\nEla levanta a tampa da copiadora ao lado da janela. Ainda tem uma folha presa no canto do vidro.\n\nVOCÊ: — Por isso o Luka não achava na pasta.\n\nZoe: — Vou chamar ele. Me ajuda a levar isso de volta?\n\nVOCÊ: — Claro. E, Zoe… guarda a foto inteira. Vai que tem mais alguém ali no reflexo.",
+      "people": [
+        "zoe"
+      ],
+      "stage": "ÁREA DE CONVIVÊNCIA",
+      "place": "arcade",
+      "time": "S10 · Ter · 16:15",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_second_gap"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_claraa": {
+      "id": "c6_tarde_claraa",
+      "title": "O lado B",
+      "text": "Clara: — Olha o respeito pelo meu equipamento profissional.\n\nEla gira o fio em volta do dedo até o chiado parar.\n\nVOCÊ: — Profissional pra caramba.\n\nClara: — Shh. Agora vai.",
+      "people": [
+        "clara"
+      ],
+      "stage": "SALA DE MÚSICA",
+      "place": "stairs",
+      "time": "S9 · Qui · 17:49",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_clara2"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_clarab": {
+      "id": "c6_tarde_clarab",
+      "title": "O lado B",
+      "text": "Clara: — Os dois. Principalmente a segunda parte.\n\nEla te entrega o celular desbloqueado e fica com a ponta do fio.\n\nVOCÊ: — Tá em boas mãos.\n\nClara: — Aí que mora o perigo.",
+      "people": [
+        "clara"
+      ],
+      "stage": "SALA DE MÚSICA",
+      "place": "stairs",
+      "time": "S9 · Qui · 17:49",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_clara2"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_clara": {
+      "id": "c6_tarde_clara",
+      "title": "O lado B",
+      "text": "Quando a aula termina, chega um áudio de três segundos. Duas batidas de baqueta, um chiado e a voz da Clara.\n\nClara: — Vem cá. Rápido, antes que eu me arrependa.\n\nNa sala de música, ela tira a mochila da cadeira ao lado. Tem um fone em cada mão.\n\nVOCÊ: — Eu subi dois lances de escada correndo. Tá tudo bem?\n\nClara: — Tá. É que eu gravei uma coisa. E, se eu escutar mais uma vez sem mostrar pra ninguém, eu vou apagar.",
+      "people": [
+        "clara"
+      ],
+      "stage": "SALA DE MÚSICA",
+      "place": "stairs",
+      "time": "S9 · Qui · 17:48",
+      "choices": [
+        {
+          "label": "Se é pra ouvir, me dá esse lado que funciona.",
+          "to": "c6_tarde_claraa",
+          "speech": "Se é pra ouvir, me dá esse lado que funciona."
+        },
+        {
+          "label": "Você quer que eu ouça ou que eu esconda o botão de apagar?",
+          "to": "c6_tarde_clarab",
+          "speech": "Você quer que eu ouça ou que eu esconda o botão de apagar?"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_clara2a": {
+      "id": "c6_tarde_clara2a",
+      "title": "O lado B",
+      "text": "Clara: — Ah, vai se ferrar.\n\nEla volta a faixa. Na segunda nota, antes mesmo da risada, um canto da boca dela já subiu.\n\nVOCÊ: — Peguei.\n\nClara: — Foi a guitarra. Um acorde muito engraçado.",
+      "people": [
+        "clara"
+      ],
+      "stage": "SALA DE MÚSICA",
+      "place": "stairs",
+      "time": "S9 · Qui · 17:54",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_clara3"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_clara2b": {
+      "id": "c6_tarde_clara2b",
+      "title": "O lado B",
+      "text": "Clara: — Se afinar, estraga.\n\nVOCÊ: — Isso foi a coisa mais bonita e mais ofensiva que já me disseram.\n\nClara: — Eu tenho uma reputação a manter.",
+      "people": [
+        "clara"
+      ],
+      "stage": "SALA DE MÚSICA",
+      "place": "stairs",
+      "time": "S9 · Qui · 17:54",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_clara3"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_clara2": {
+      "id": "c6_tarde_clara2",
+      "title": "O lado B",
+      "text": "O violão começa baixinho. No fundo, alguém erra a letra de uma música e dá uma risada que você reconhece na hora.\n\nVOCÊ: — Pera. Essa risada é minha?\n\nClara: — Você entrou na sala bem na hora em que eu tava gravando. Eu cortei na primeira versão.\n\nVOCÊ: — E por que voltou?\n\nClara: — Porque ficava esperando você rir. Toda vez que chegava nessa parte.",
+      "people": [
+        "clara"
+      ],
+      "stage": "SALA DE MÚSICA",
+      "place": "stairs",
+      "time": "S9 · Qui · 17:52",
+      "choices": [
+        {
+          "label": "Põe de novo. Agora eu quero ver a sua cara quando eu rio.",
+          "to": "c6_tarde_clara2a",
+          "speech": "Põe de novo. Agora eu quero ver a sua cara quando eu rio."
+        },
+        {
+          "label": "Eu posso tentar cantar direito na próxima.",
+          "to": "c6_tarde_clara2b",
+          "speech": "Eu posso tentar cantar direito na próxima."
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_clara3a": {
+      "id": "c6_tarde_clara3a",
+      "title": "O lado B",
+      "text": "Clara: — Mas a gente se viu ontem.\n\nVOCÊ: — E daí? Ontem eu senti.\n\nEla levanta os olhos, um pouco surpresa.\n\nClara: — Eu também. Por isso terminei essa porcaria às duas da manhã.",
+      "people": [
+        "clara"
+      ],
+      "stage": "SALA DE MÚSICA",
+      "place": "stairs",
+      "time": "S9 · Qui · 18:01",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_clara4"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_clara3b": {
+      "id": "c6_tarde_clara3b",
+      "title": "O lado B",
+      "text": "Clara: — Claro. Peraí.\n\nEla corta o trecho, apaga o original e puxa o violão pro colo. No espaço que sobrou, bate duas vezes na madeira.\n\nVOCÊ: — Essa parte sou eu?\n\nClara: — É. Bem no tempo, pela primeira vez na vida.",
+      "people": [
+        "clara"
+      ],
+      "stage": "SALA DE MÚSICA",
+      "place": "stairs",
+      "time": "S9 · Qui · 18:01",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_clara4"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_clara3": {
+      "id": "c6_tarde_clara3",
+      "title": "O lado B",
+      "text": "A faixa acaba. Clara esfrega com o polegar uma lasquinha do esmalte preto.\n\nClara: — Posso guardar? É só pra mim. Se eu tocar isso na frente de alguém, tiro sua voz.",
+      "people": [
+        "clara"
+      ],
+      "stage": "SALA DE MÚSICA",
+      "place": "stairs",
+      "time": "S9 · Qui · 17:57",
+      "choices": [
+        {
+          "label": "Pode. Quero uma cópia pra ouvir quando eu sentir saudade.",
+          "to": "c6_tarde_clara3a",
+          "speech": "Pode. Quero uma cópia pra ouvir quando eu sentir saudade."
+        },
+        {
+          "label": "Prefiro que tire minha voz. Mas toca ao vivo pra mim?",
+          "to": "c6_tarde_clara3b",
+          "speech": "Prefiro que tire minha voz. Mas toca ao vivo pra mim?"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_clara4": {
+      "id": "c6_tarde_clara4",
+      "title": "O lado B",
+      "text": "Clara deixa o celular de lado. Vocês estão tão perto que o fio do fone se enroscou no brinco dela.\n\nVOCÊ: — Espera. Deixa eu soltar.\n\nEla fica quieta enquanto você desenrola o fio. Quando você afasta a mão, ela segura seus dedos.\n\nClara: — Posso te beijar ou você ainda tá de plantão aí na manutenção?",
+      "people": [
+        "clara"
+      ],
+      "stage": "SALA DE MÚSICA",
+      "place": "stairs",
+      "time": "S9 · Qui · 18:05",
+      "choices": [
+        {
+          "label": "Pode. Já consertei tudo o que eu queria.",
+          "to": "c6_tarde_clara_beijo",
+          "effects": {
+            "flags": {
+              "c6_kiss132": "clara"
+            }
+          },
+          "important": true,
+          "decisionTitle": "Um momento a dois com Clara",
+          "speech": "Pode. Já consertei tudo o que eu queria."
+        },
+        {
+          "label": "Agora eu só quero ficar aqui ouvindo você tocar. Pode ser?",
+          "to": "c6_tarde_clara_junto",
+          "effects": {
+            "flags": {
+              "c6_quiet132": "clara"
+            }
+          },
+          "important": true,
+          "decisionTitle": "Um momento a dois com Clara",
+          "speech": "Agora eu só quero ficar aqui ouvindo você tocar. Pode ser?"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_clara_beijo": {
+      "id": "c6_tarde_clara_beijo",
+      "title": "O lado B",
+      "text": "Clara sorri e te beija. É um beijo curto, interrompido pelo fone que cai no colo dela. Dessa vez, a risada é dos dois.\n\nClara: — Não fala nada.\n\nVOCÊ: — Eu só ia perguntar se dá pra repetir.\n\nClara: — Ah. Isso dá.\n\nVocê se inclina de novo. Clara te puxa pela mão e o segundo beijo dura um pouco mais. Quando a música volta a tocar no fone caído, nenhum dos dois se mexe pra pegar.",
+      "people": [
+        "clara"
+      ],
+      "stage": "SALA DE MÚSICA",
+      "place": "stairs",
+      "time": "S9 · Qui · 18:06",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_clara_fim"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_clara_junto": {
+      "id": "c6_tarde_clara_junto",
+      "title": "O lado B",
+      "text": "Clara: — Pode. Escolhe uma.\n\nVOCÊ: — Aquela que você largou no meio na semana passada.\n\nClara: — Você lembra?\n\nVOCÊ: — Tô esperando o final até hoje.\n\nEla afina uma corda e toca até o fim. Na última nota, olha pra você antes de soltar o acorde.",
+      "people": [
+        "clara"
+      ],
+      "stage": "SALA DE MÚSICA",
+      "place": "stairs",
+      "time": "S9 · Qui · 18:06",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_clara_fim"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_clara_fim": {
+      "id": "c6_tarde_clara_fim",
+      "title": "O lado B",
+      "text": "Do corredor, alguém pede a chave. Clara rasga a ponta de uma folha pautada, desenha duas notas e te entrega o papel.\n\nClara: — Seu ingresso. Primeira fila.\n\nVOCÊ: — Pra quando?\n\nClara: — Assim que eu aprender a tocar a segunda música. Anda, senão o Luka vem buscar a gente.",
+      "people": [
+        "clara"
+      ],
+      "stage": "SALA DE MÚSICA",
+      "place": "stairs",
+      "time": "S9 · Qui · 18:12",
+      "choices": [
+        {
+          "label": "Seguir para a biblioteca",
+          "to": "c6_night_meet"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_lukaa": {
+      "id": "c6_tarde_lukaa",
+      "title": "Tempo técnico",
+      "text": "Luka: — Claro que não.\n\nVOCÊ: — Luka.\n\nLuka: — Foi uma pergunta de trinta segundos pro cara da cantina.",
+      "people": [
+        "luka"
+      ],
+      "stage": "ARQUIBANCADA",
+      "place": "arena",
+      "time": "S9 · Qui · 17:49",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_luka2"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_lukab": {
+      "id": "c6_tarde_lukab",
+      "title": "Tempo técnico",
+      "text": "Luka: — Fechado. Mas olha que eu corro.\n\nVOCÊ: — E eu sei onde você mora.\n\nEle ri tão forte que precisa afastar a caixinha da boca.",
+      "people": [
+        "luka"
+      ],
+      "stage": "ARQUIBANCADA",
+      "place": "arena",
+      "time": "S9 · Qui · 17:49",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_luka2"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_luka": {
+      "id": "c6_tarde_luka",
+      "title": "Tempo técnico",
+      "text": "A última bola bate no piso da quadra. Quando o time vai embora, Luka aparece com duas caixinhas de suco.\n\nLuka: — Posso sentar?\n\nVOCÊ: — Desde quando você pergunta?\n\nLuka: — Desde que eu derrubei uva na sua mochila. Trouxe maçã. Mancha menos.\n\nEle sobe dois degraus de uma vez e senta ao seu lado. Lá embaixo, o zelador começa a desenroscar a rede.",
+      "people": [
+        "luka"
+      ],
+      "stage": "ARQUIBANCADA",
+      "place": "arena",
+      "time": "S9 · Qui · 17:48",
+      "choices": [
+        {
+          "label": "Me diz que você não pesquisou qual suco mancha menos.",
+          "to": "c6_tarde_lukaa",
+          "speech": "Me diz que você não pesquisou qual suco mancha menos."
+        },
+        {
+          "label": "Da próxima vez, eu escolho e você carrega a mochila.",
+          "to": "c6_tarde_lukab",
+          "speech": "Da próxima vez, eu escolho e você carrega a mochila."
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_luka2a": {
+      "id": "c6_tarde_luka2a",
+      "title": "Tempo técnico",
+      "text": "Luka: — Que eu tava com saudade. É meio idiota, eu tinha acabado de te ver.\n\nVOCÊ: — Eu teria respondido.\n\nLuka: — Com “também” ou com “vai dormir, Luka”?\n\nVOCÊ: — As duas. Nessa ordem.",
+      "people": [
+        "luka"
+      ],
+      "stage": "ARQUIBANCADA",
+      "place": "arena",
+      "time": "S9 · Qui · 17:54",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_luka3"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_luka2b": {
+      "id": "c6_tarde_luka2b",
+      "title": "Tempo técnico",
+      "text": "Luka: — Sério? A gente podia ter acabado aquele filme.\n\nVOCÊ: — Aquele em que você tapou os olhos com a almofada?\n\nLuka: — Eu ia dizer que tava com saudade de você. Agora tô repensando.\n\nVOCÊ: — Tava com saudade?\n\nLuka: — …Tava.",
+      "people": [
+        "luka"
+      ],
+      "stage": "ARQUIBANCADA",
+      "place": "arena",
+      "time": "S9 · Qui · 17:54",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_luka3"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_luka2": {
+      "id": "c6_tarde_luka2",
+      "title": "Tempo técnico",
+      "text": "Luka estica as pernas sobre o banco da frente. Por um tempo, vocês assistem ao zelador tentar desenroscar a rede.\n\nLuka: — Eu quase te mandei uma mensagem ontem de madrugada.\n\nVOCÊ: — Quase?\n\nLuka: — Escrevi “tá dormindo?”. Aí pensei que, se você estivesse dormindo, eu ia ter minha resposta do pior jeito possível.",
+      "people": [
+        "luka"
+      ],
+      "stage": "ARQUIBANCADA",
+      "place": "arena",
+      "time": "S9 · Qui · 17:52",
+      "choices": [
+        {
+          "label": "Qual era a segunda mensagem?",
+          "to": "c6_tarde_luka2a",
+          "speech": "Qual era a segunda mensagem?"
+        },
+        {
+          "label": "Eu tava acordando toda hora. Ia gostar de ter companhia.",
+          "to": "c6_tarde_luka2b",
+          "speech": "Eu tava acordando toda hora. Ia gostar de ter companhia."
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_luka3a": {
+      "id": "c6_tarde_luka3a",
+      "title": "Tempo técnico",
+      "text": "Luka: — Te pedir pra ficar mais cinco minutos. Mesmo que a gente chegue depois do resto do pessoal.\n\nVOCÊ: — A gente tem quase vinte.\n\nLuka: — Viu? Eu podia ter perguntado faz tempo.",
+      "people": [
+        "luka"
+      ],
+      "stage": "ARQUIBANCADA",
+      "place": "arena",
+      "time": "S9 · Qui · 18:01",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_luka4"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_luka3b": {
+      "id": "c6_tarde_luka3b",
+      "title": "Tempo técnico",
+      "text": "Você desenha um quadrado ao lado do dele.\n\nLuka: — Qual é o seu?\n\nVOCÊ: — Te contar que eu tô gostando de você num nível que tá começando a me dar um medinho.\n\nEle perde a tampa da caneta entre os bancos.\n\nLuka: — Caramba. Eu achei que era só comigo.",
+      "people": [
+        "luka"
+      ],
+      "stage": "ARQUIBANCADA",
+      "place": "arena",
+      "time": "S9 · Qui · 18:01",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_luka4"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_luka3": {
+      "id": "c6_tarde_luka3",
+      "title": "Tempo técnico",
+      "text": "Ele vira a caixinha de lado. Na parte de baixo, tem um quadradinho de caneta azul.\n\nLuka: — Tô tentando uma coisa. Quando eu tenho vontade de fazer alguma coisa e começo a pensar em tudo que pode dar errado, eu faço um desses.\n\nVOCÊ: — E depois?\n\nLuka: — Depois eu tento fazer a coisa mesmo assim.",
+      "people": [
+        "luka"
+      ],
+      "stage": "ARQUIBANCADA",
+      "place": "arena",
+      "time": "S9 · Qui · 17:57",
+      "choices": [
+        {
+          "label": "E o que tá faltando pra marcar esse aí?",
+          "to": "c6_tarde_luka3a",
+          "speech": "E o que tá faltando pra marcar esse aí?"
+        },
+        {
+          "label": "Me empresta a caneta. Vou precisar de um também.",
+          "to": "c6_tarde_luka3b",
+          "speech": "Me empresta a caneta. Vou precisar de um também."
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_luka4": {
+      "id": "c6_tarde_luka4",
+      "title": "Tempo técnico",
+      "text": "Você estende a mão. Ele encaixa a dele na sua, o polegar roçando no seu. O joelho de Luka para de balançar.\n\nLuka: — Eu queria te beijar desde que você pegou o suco.\n\nVOCÊ: — E por que não falou?\n\nLuka: — Eu tô falando agora. Posso?",
+      "people": [
+        "luka"
+      ],
+      "stage": "ARQUIBANCADA",
+      "place": "arena",
+      "time": "S9 · Qui · 18:05",
+      "choices": [
+        {
+          "label": "Pode. E esquece o relógio um pouquinho.",
+          "to": "c6_tarde_luka_beijo",
+          "effects": {
+            "flags": {
+              "c6_kiss132": "luka"
+            }
+          },
+          "important": true,
+          "decisionTitle": "Um momento a dois com Luka",
+          "speech": "Pode. E esquece o relógio um pouquinho."
+        },
+        {
+          "label": "Vamos ficar assim de mão dada mais um pouquinho?",
+          "to": "c6_tarde_luka_junto",
+          "effects": {
+            "flags": {
+              "c6_quiet132": "luka"
+            }
+          },
+          "important": true,
+          "decisionTitle": "Um momento a dois com Luka",
+          "speech": "Vamos ficar assim de mão dada mais um pouquinho?"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_luka_beijo": {
+      "id": "c6_tarde_luka_beijo",
+      "title": "Tempo técnico",
+      "text": "Luka se aproxima devagar. Vocês esbarram o nariz, ele solta um “foi mal” baixinho e você o beija antes que ele invente outra desculpa.\n\nQuando vocês se afastam, ele continua de olhos fechados.\n\nVOCÊ: — Luka?\n\nLuka: — Pera. Eu gostei muito dessa parte.\n\nVocê encosta a testa na dele. Dessa vez, é ele quem te dá outro beijo.",
+      "people": [
+        "luka"
+      ],
+      "stage": "ARQUIBANCADA",
+      "place": "arena",
+      "time": "S9 · Qui · 18:06",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_luka_fim"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_luka_junto": {
+      "id": "c6_tarde_luka_junto",
+      "title": "Tempo técnico",
+      "text": "Luka: — Vamos.\n\nEle se ajeita no degrau. O polegar vai e volta sobre os seus dedos.\n\nVOCÊ: — Tá tudo bem?\n\nLuka: — Tá. Eu só tô tentando descobrir como é que vou pegar a minha mochila sem te soltar.\n\nVOCÊ: — Deixa que eu pego.",
+      "people": [
+        "luka"
+      ],
+      "stage": "ARQUIBANCADA",
+      "place": "arena",
+      "time": "S9 · Qui · 18:06",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_luka_fim"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_luka_fim": {
+      "id": "c6_tarde_luka_fim",
+      "title": "Tempo técnico",
+      "text": "A rede enfim se solta com um estalo. O zelador apaga a primeira fileira de luzes.\n\nLuka: — Pronto. Acho que é a nossa deixa.\n\nVOCÊ: — E o quadradinho?\n\nEle desenha um visto no fundo da caixa. Depois faz outro, bem pequeno, no canto da sua folha de aula.\n\nLuka: — Esse é pra próxima vez que eu quiser te mandar mensagem.",
+      "people": [
+        "luka"
+      ],
+      "stage": "ARQUIBANCADA",
+      "place": "arena",
+      "time": "S9 · Qui · 18:12",
+      "choices": [
+        {
+          "label": "Seguir para a biblioteca",
+          "to": "c6_night_meet"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_mayaa": {
+      "id": "c6_tarde_mayaa",
+      "title": "Uma página dobrada",
+      "text": "Maya: — Vai ter que fingir melhor. Você tá sorrindo.\n\nVOCÊ: — É que você desenhou uma estrelinha do lado.\n\nMaya: — Um asterisco. Tem diferença.",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDIM DA BIBLIOTECA",
+      "place": "library",
+      "time": "S9 · Qui · 17:49",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_maya2"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_mayab": {
+      "id": "c6_tarde_mayab",
+      "title": "Uma página dobrada",
+      "text": "Você oferece o papel fechado. Maya pega a folha por uma ponta e imediatamente devolve.\n\nMaya: — Era pra eu ter coragem de te entregar até o fim da semana.\n\nVOCÊ: — Chegou antes.\n\nMaya: — Tecnicamente foi um acidente.",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDIM DA BIBLIOTECA",
+      "place": "library",
+      "time": "S9 · Qui · 17:49",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_maya2"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_maya": {
+      "id": "c6_tarde_maya",
+      "title": "Uma página dobrada",
+      "text": "Depois da aula, Maya abre a porta que dá pro jardim. Há uma manta estendida no banco de pedra e dois livros em cima dela.\n\nMaya: — Antes que você pergunte, a manta é porque o banco tá gelado.\n\nVOCÊ: — Eu ia perguntar se posso sentar.\n\nMaya: — Ah. Pode. Eu guardei esse lugar pra você.\n\nEla tira os livros e, de um deles, cai uma folha dobrada em quatro. Seu nome está escrito do lado de fora.",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDIM DA BIBLIOTECA",
+      "place": "library",
+      "time": "S9 · Qui · 17:48",
+      "choices": [
+        {
+          "label": "Vou fingir que não vi meu nome ali.",
+          "to": "c6_tarde_mayaa",
+          "speech": "Vou fingir que não vi meu nome ali."
+        },
+        {
+          "label": "É sua? Caiu aqui.",
+          "to": "c6_tarde_mayab",
+          "speech": "É sua? Caiu aqui."
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_maya2a": {
+      "id": "c6_tarde_maya2a",
+      "title": "Uma página dobrada",
+      "text": "Maya: — Eu devia ter começado por essa parte.\n\nVOCÊ: — Eu gosto mais das duas juntas.\n\nMaya: — Agora toda quinta você vai olhar pra trás achando que eu tô num arbusto.\n\nVOCÊ: — Vou olhar porque eu também espero esse horário.",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDIM DA BIBLIOTECA",
+      "place": "library",
+      "time": "S9 · Qui · 17:54",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_maya3"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_maya2b": {
+      "id": "c6_tarde_maya2b",
+      "title": "Uma página dobrada",
+      "text": "Maya apoia a folha no joelho e respira fundo.\n\nMaya: — Porque é a hora que eu mais espero a semana inteira.\n\nEla ergue os olhos do papel.\n\nMaya: — Pronto. A parte que eu nunca consigo falar quando você chega.\n\nVOCÊ: — E eu dando a volta pelo jardim toda quinta pra esbarrar em você.",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDIM DA BIBLIOTECA",
+      "place": "library",
+      "time": "S9 · Qui · 17:54",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_maya3"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_maya2": {
+      "id": "c6_tarde_maya2",
+      "title": "Uma página dobrada",
+      "text": "Maya: — É pra você, vai. Pode ler. Só a primeira linha.\n\nO papel tem o seu nome e uma frase riscada três vezes. Embaixo, com a letra bem miúda, dá pra ler “Eu sei a que horas você sai da aula de quinta”.\n\nVOCÊ: — Maya, isso aqui parece uma ameaça.\n\nEla esconde o rosto no livro.\n\nMaya: — Eu sei! Lê o resto, por favor.",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDIM DA BIBLIOTECA",
+      "place": "library",
+      "time": "S9 · Qui · 17:52",
+      "choices": [
+        {
+          "label": "“Porque é a hora que eu mais espero a semana inteira.”",
+          "to": "c6_tarde_maya2a",
+          "speech": "“Porque é a hora que eu mais espero a semana inteira.”"
+        },
+        {
+          "label": "Lê pra mim? Eu queria ouvir do seu jeito.",
+          "to": "c6_tarde_maya2b",
+          "speech": "Lê pra mim? Eu queria ouvir do seu jeito."
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_maya3a": {
+      "id": "c6_tarde_maya3a",
+      "title": "Uma página dobrada",
+      "text": "Maya: — Tá. Só me avisa quando faltar cinco minutos.\n\nVOCÊ: — Por quê?\n\nMaya: — Porque eu vou tentar te convencer a ficar mais cinco.",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDIM DA BIBLIOTECA",
+      "place": "library",
+      "time": "S9 · Qui · 18:01",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_maya4"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_maya3b": {
+      "id": "c6_tarde_maya3b",
+      "title": "Uma página dobrada",
+      "text": "Maya: — Pode.\n\nVOCÊ: — Quando você tá lendo e começa a sorrir sozinha, eu morro de vontade de saber se um dia você vai sorrir assim por minha causa.\n\nMaya: — Olha pra mim agora.\n\nVocê olha. Ela nem tenta esconder o sorriso.",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDIM DA BIBLIOTECA",
+      "place": "library",
+      "time": "S9 · Qui · 18:01",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_maya4"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_maya3": {
+      "id": "c6_tarde_maya3",
+      "title": "Uma página dobrada",
+      "text": "Maya ri, mas não desvia o olhar. Aos poucos, os dedos de luva preta chegam perto dos seus no banco.\n\nMaya: — Às vezes eu fico ensaiando tanto o que vou dizer que, quando eu vejo, você já foi embora.",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDIM DA BIBLIOTECA",
+      "place": "library",
+      "time": "S9 · Qui · 17:57",
+      "choices": [
+        {
+          "label": "Então fica comigo até a gente ter mesmo que ir.",
+          "to": "c6_tarde_maya3a",
+          "speech": "Então fica comigo até a gente ter mesmo que ir."
+        },
+        {
+          "label": "Posso contar uma coisa que eu também ensaio?",
+          "to": "c6_tarde_maya3b",
+          "speech": "Posso contar uma coisa que eu também ensaio?"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_maya4": {
+      "id": "c6_tarde_maya4",
+      "title": "Uma página dobrada",
+      "text": "Maya entrelaça os dedos nos seus. Com a mão livre, levanta uma ponta do lenço fino que usa no pescoço.\n\nMaya: — Eu quero te beijar. Com o lenço no meio. Assim eu fico tranquila.\n\nEla espera, o tecido ainda abaixo do queixo.\n\nMaya: — Você quer?",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDIM DA BIBLIOTECA",
+      "place": "library",
+      "time": "S9 · Qui · 18:05",
+      "choices": [
+        {
+          "label": "Quero. Do jeito que você falou.",
+          "to": "c6_tarde_maya_beijo",
+          "effects": {
+            "flags": {
+              "c6_kiss132": "maya"
+            }
+          },
+          "important": true,
+          "decisionTitle": "Um momento a dois com Maya",
+          "speech": "Quero. Do jeito que você falou."
+        },
+        {
+          "label": "Hoje eu queria só ficar aqui com você e ler o resto.",
+          "to": "c6_tarde_maya_junto",
+          "effects": {
+            "flags": {
+              "c6_quiet132": "maya"
+            }
+          },
+          "important": true,
+          "decisionTitle": "Um momento a dois com Maya",
+          "speech": "Hoje eu queria só ficar aqui com você e ler o resto."
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_maya_beijo": {
+      "id": "c6_tarde_maya_beijo",
+      "title": "Uma página dobrada",
+      "text": "Ela ajeita a seda sobre os lábios e se inclina. Vocês se beijam através do lenço, de olhos fechados. A mão enluvada aperta a sua de leve.\n\nQuando vocês se afastam, Maya deixa o tecido cair. Está sorrindo.\n\nVOCÊ: — Isso também tava escrito?\n\nMaya: — Nem a pau. Imagina se a Valerie pegasse meu caderno.\n\nVOCÊ: — E agora?\n\nMaya: — Agora eu vou ter que esconder muito bem esse caderno.",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDIM DA BIBLIOTECA",
+      "place": "library",
+      "time": "S9 · Qui · 18:06",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_maya_fim"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_maya_junto": {
+      "id": "c6_tarde_maya_junto",
+      "title": "Uma página dobrada",
+      "text": "Maya: — Tá bom. Tem uma segunda parte, mas já aviso que só piora.\n\nVOCÊ: — Pior que a ameaça?\n\nMaya: — Tem uma rima com quinta-feira.\n\nVOCÊ: — Meu Deus.\n\nVocês tentam chegar ao fim da estrofe três vezes. Na quarta, ela ri tanto que precisa apoiar o livro no banco.",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDIM DA BIBLIOTECA",
+      "place": "library",
+      "time": "S9 · Qui · 18:06",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_maya_fim"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_maya_fim": {
+      "id": "c6_tarde_maya_fim",
+      "title": "Uma página dobrada",
+      "text": "A primeira luz do jardim se acende. Maya dobra o bilhete e coloca na sua mão.\n\nMaya: — Fica com ele.\n\nVOCÊ: — Até com a primeira linha?\n\nMaya: — Principalmente com ela. Eu quero ver se você lembra o caminho do jardim semana que vem.\n\nVocês recolhem a manta. Antes de entrar, ela olha de novo para o celular. A tela se apaga sem que ela responda.",
+      "people": [
+        "maya"
+      ],
+      "stage": "JARDIM DA BIBLIOTECA",
+      "place": "library",
+      "time": "S9 · Qui · 18:12",
+      "choices": [
+        {
+          "label": "Seguir para a biblioteca",
+          "to": "c6_night_meet"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_otavioa": {
+      "id": "c6_tarde_otavioa",
+      "title": "O minuto que sobrou",
+      "text": "Otávio: — O título era fácil. “Derrota em três atos”.\n\nVOCÊ: — Três?\n\nOtávio: — Você perdeu o começo. Foi feio.",
+      "people": [
+        "otavio"
+      ],
+      "stage": "TERRAÇO DO AUDITÓRIO",
+      "place": "stairs",
+      "time": "S9 · Qui · 17:49",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_otavio2"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_otaviob": {
+      "id": "c6_tarde_otaviob",
+      "title": "O minuto que sobrou",
+      "text": "Ele senta perto de você, com a mochila no colo.\n\nOtávio: — Melhor assim mesmo.\n\nVOCÊ: — Tá abraçando essa mochila por quê?\n\nOtávio: — Ah. É. Boa pergunta.\n\nEle coloca a mochila no chão.",
+      "people": [
+        "otavio"
+      ],
+      "stage": "TERRAÇO DO AUDITÓRIO",
+      "place": "stairs",
+      "time": "S9 · Qui · 17:49",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_otavio2"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_otavio": {
+      "id": "c6_tarde_otavio",
+      "title": "O minuto que sobrou",
+      "text": "Quando você chega ao terraço, Otávio tá brigando com uma cadeira dobrável. Ele desiste, deixa a cadeira de lado e aponta pra o degrau largo junto à porta.\n\nOtávio: — Plano B. Aqui pode ser?\n\nVOCÊ: — Você me chamou pra ver o pôr do sol ou pra montar um acampamento?\n\nOtávio: — Eu queria que você ficasse confortável. Agora eu só quero que ninguém tenha visto isso.",
+      "people": [
+        "otavio"
+      ],
+      "stage": "TERRAÇO DO AUDITÓRIO",
+      "place": "stairs",
+      "time": "S9 · Qui · 17:48",
+      "choices": [
+        {
+          "label": "Pena que ninguém tava filmando. Dava um curta.",
+          "to": "c6_tarde_otavioa",
+          "speech": "Pena que ninguém tava filmando. Dava um curta."
+        },
+        {
+          "label": "Vem, senta aqui. Eu gostei do plano B.",
+          "to": "c6_tarde_otaviob",
+          "speech": "Vem, senta aqui. Eu gostei do plano B."
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_otavio2a": {
+      "id": "c6_tarde_otavio2a",
+      "title": "O minuto que sobrou",
+      "text": "Otávio: — Não. Você voltou com dois pães de queijo.\n\nVOCÊ: — E você comeu os dois.\n\nOtávio: — Aquilo ali eu tirei da edição. Pra preservar minha imagem.",
+      "people": [
+        "otavio"
+      ],
+      "stage": "TERRAÇO DO AUDITÓRIO",
+      "place": "stairs",
+      "time": "S9 · Qui · 17:54",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_otavio3"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_otavio2b": {
+      "id": "c6_tarde_otavio2b",
+      "title": "O minuto que sobrou",
+      "text": "Otávio: — Porque eu tava há umas seis horas mexendo naquele vídeo. Nem tinha percebido que era de tarde.\n\nEle volta o filme até o instante em que você chama por ele.\n\nOtávio: — Olha a velocidade que eu viro a câmera quando ouço você.",
+      "people": [
+        "otavio"
+      ],
+      "stage": "TERRAÇO DO AUDITÓRIO",
+      "place": "stairs",
+      "time": "S9 · Qui · 17:54",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_otavio3"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_otavio2": {
+      "id": "c6_tarde_otavio2",
+      "title": "O minuto que sobrou",
+      "text": "O vento traz um pedaço do ensaio da banda do andar de baixo. Otávio reconhece a música e acompanha a bateria com os dedos.\n\nOtávio: — Eu trouxe um negócio pra você.\n\nNa tela da câmera, o gramado, a cantina abrindo, dois tênis balançando num banco. Lá no fundo, dá pra ouvir sua voz perguntando se ele já almoçou. O vídeo termina.",
+      "people": [
+        "otavio"
+      ],
+      "stage": "TERRAÇO DO AUDITÓRIO",
+      "place": "stairs",
+      "time": "S9 · Qui · 17:52",
+      "choices": [
+        {
+          "label": "E aí? Você já tinha almoçado?",
+          "to": "c6_tarde_otavio2a",
+          "speech": "E aí? Você já tinha almoçado?"
+        },
+        {
+          "label": "Por que você guardou justo esse pedaço?",
+          "to": "c6_tarde_otavio2b",
+          "speech": "Por que você guardou justo esse pedaço?"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_otavio3a": {
+      "id": "c6_tarde_otavio3a",
+      "title": "O minuto que sobrou",
+      "text": "Otávio: — E no outro?\n\nVOCÊ: — Tava tentando descobrir se você ia perceber.\n\nOtávio: — Percebi. É que se eu olhasse de volta, eu ia esquecer o que eu queria falar.",
+      "people": [
+        "otavio"
+      ],
+      "stage": "TERRAÇO DO AUDITÓRIO",
+      "place": "stairs",
+      "time": "S9 · Qui · 18:01",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_otavio4"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_otavio3b": {
+      "id": "c6_tarde_otavio3b",
+      "title": "O minuto que sobrou",
+      "text": "Otávio: — Você viria?\n\nVOCÊ: — Eu vim por sua causa, Otávio.\n\nEle baixa os olhos por um segundo. Quando volta a olhar, tá com as orelhas vermelhas.\n\nOtávio: — Tá. Eu precisava ouvir isso.",
+      "people": [
+        "otavio"
+      ],
+      "stage": "TERRAÇO DO AUDITÓRIO",
+      "place": "stairs",
+      "time": "S9 · Qui · 18:01",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_otavio4"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_otavio3": {
+      "id": "c6_tarde_otavio3",
+      "title": "O minuto que sobrou",
+      "text": "Otávio: — Passei a semana querendo te chamar pra sair. Aí eu inventei que tinha um vídeo pra mostrar.\n\nVOCÊ: — O vídeo tem onze segundos.\n\nOtávio: — Eu sei. Entendi o problema logo que dei play.",
+      "people": [
+        "otavio"
+      ],
+      "stage": "TERRAÇO DO AUDITÓRIO",
+      "place": "stairs",
+      "time": "S9 · Qui · 17:57",
+      "choices": [
+        {
+          "label": "Pelo menos uns dez desses segundos eu passei olhando pra você.",
+          "to": "c6_tarde_otavio3a",
+          "speech": "Pelo menos uns dez desses segundos eu passei olhando pra você."
+        },
+        {
+          "label": "Na próxima, me chama mesmo que não tenha nada pra mostrar.",
+          "to": "c6_tarde_otavio3b",
+          "speech": "Na próxima, me chama mesmo que não tenha nada pra mostrar."
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_otavio4": {
+      "id": "c6_tarde_otavio4",
+      "title": "O minuto que sobrou",
+      "text": "Ele desliga a câmera, fecha a tampa da lente e enfia a alça na mochila. A mão dele fica aberta entre vocês.\n\nVOCÊ: — Ainda tá pensando no que queria falar?\n\nOtávio: — Tô tentando decidir se eu pergunto ou se vou ficar até amanhã me xingando por não ter perguntado.\n\nVOCÊ: — Pergunta.\n\nOtávio: — Posso te dar um beijo?",
+      "people": [
+        "otavio"
+      ],
+      "stage": "TERRAÇO DO AUDITÓRIO",
+      "place": "stairs",
+      "time": "S9 · Qui · 18:05",
+      "choices": [
+        {
+          "label": "Pode. Eu tava quase perguntando primeiro.",
+          "to": "c6_tarde_otavio_beijo",
+          "effects": {
+            "flags": {
+              "c6_kiss132": "otavio"
+            }
+          },
+          "important": true,
+          "decisionTitle": "Um momento a dois com Otávio",
+          "speech": "Pode. Eu tava quase perguntando primeiro."
+        },
+        {
+          "label": "Hoje eu prefiro ficar aqui do seu lado e ouvir a música.",
+          "to": "c6_tarde_otavio_junto",
+          "effects": {
+            "flags": {
+              "c6_quiet132": "otavio"
+            }
+          },
+          "important": true,
+          "decisionTitle": "Um momento a dois com Otávio",
+          "speech": "Hoje eu prefiro ficar aqui do seu lado e ouvir a música."
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_otavio_beijo": {
+      "id": "c6_tarde_otavio_beijo",
+      "title": "O minuto que sobrou",
+      "text": "Você pega na mão dele. Otávio chega mais perto, espera você encurtar o resto da distância e te beija. A banda lá embaixo erra a entrada do refrão. Vocês se afastam rindo.\n\nOtávio: — Pior que eu gosto dessa música.\n\nVOCÊ: — Então vamos tentar acertar no próximo refrão.\n\nEle acompanha a batida no dorso da sua mão. No três, vocês se beijam outra vez.",
+      "people": [
+        "otavio"
+      ],
+      "stage": "TERRAÇO DO AUDITÓRIO",
+      "place": "stairs",
+      "time": "S9 · Qui · 18:06",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_otavio_fim"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_otavio_junto": {
+      "id": "c6_tarde_otavio_junto",
+      "title": "O minuto que sobrou",
+      "text": "Otávio: — Claro. Eu gosto dessa parte.\n\nA banda erra a entrada do refrão. Ele fecha os olhos.\n\nVOCÊ: — Justo essa?\n\nOtávio: — A versão original era bem melhor, eu juro.\n\nVocês ficam até a banda acertar e aplaudem de cima. Alguém agradece pela janela.",
+      "people": [
+        "otavio"
+      ],
+      "stage": "TERRAÇO DO AUDITÓRIO",
+      "place": "stairs",
+      "time": "S9 · Qui · 18:06",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_tarde_otavio_fim"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tarde_otavio_fim": {
+      "id": "c6_tarde_otavio_fim",
+      "title": "O minuto que sobrou",
+      "text": "Otávio arranca uma tira de fita da mochila e escreve nela com a caneta que usa pra marcar os cartões. Na capa do seu caderno, ele cola “11 segundos”.\n\nVOCÊ: — O que é isso?\n\nOtávio: — Lembrete. Da próxima vez, eu só vou te chamar pra sair.\n\nVOCÊ: — Tá. Mas a cadeira fica.\n\nOtávio: — A cadeira eu nunca mais quero ver na vida.",
+      "people": [
+        "otavio"
+      ],
+      "stage": "TERRAÇO DO AUDITÓRIO",
+      "place": "stairs",
+      "time": "S9 · Qui · 18:12",
+      "choices": [
+        {
+          "label": "Seguir para a biblioteca",
+          "to": "c6_night_meet"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_tuesday132": {
+      "id": "c6_tuesday132",
+      "title": "A segunda vez",
+      "text": "Zoe: — Eu lembro de você pedindo pra falar com a gente. E depois eu tava com um copo de suco na mão.\n\nMaya: — Na terça foi só com vocês três. O Luka, você e…\n\nEla olha pra você.\n\nVOCÊ: — Fala meu nome.\n\nMaya: — {NOME}.\n\nVOCÊ: — E o resto do pessoal?\n\nMaya: — Na quinta, na convivência, eu fiz com todo mundo. Na terça vocês três acharam a folha de novo. Quando eu vi o que vocês tavam lendo, entrei em pânico.",
+      "people": [
+        "clara",
+        "luka",
+        "maya",
+        "otavio",
+        "matteo",
+        "zoe"
+      ],
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "time": "S10 · Qui · 10:00",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_maya_react"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas",
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c6_date132",
+            "value": "clara"
+          },
+          "text": "Clara tira um dos fones da mochila e fica enrolando o fio no dedo.\n\nClara: — Eu lembro de cada minuto daquela tarde com você. Eu tava feliz pra caralho. Como é que eu perdi a noite inteira?\n\nVOCÊ: — Eu ainda tenho o ingresso, Clara. Aquela parte eu lembro também."
+        },
+        {
+          "equals": {
+            "key": "c6_date132",
+            "value": "luka"
+          },
+          "text": "Luka: — Eu fiz até um quadradinho no seu caderno.\n\nVOCÊ: — Tá lá ainda.\n\nLuka: — Mas eu não lembro de voltar pra casa. E ela me deixou arrancar página por página achando que eu tinha esquecido de anotar."
+        },
+        {
+          "equals": {
+            "key": "c6_date132",
+            "value": "otavio"
+          },
+          "text": "Otávio: — Os onze segundos. Você lembra?\n\nVOCÊ: — Lembro. E lembro que a gente veio junto pra cá.\n\nEle solta o ar de uma vez.\n\nOtávio: — Eu tava morrendo de medo de perguntar."
+        },
+        {
+          "equals": {
+            "key": "c6_date132",
+            "value": "maya"
+          },
+          "text": "VOCÊ: — Quando a gente tava no jardim, você já tinha falado com ele?\n\nMaya: — Já. A parte do bilhete… eu quis dizer cada palavra.\n\nVOCÊ: — Eu guardei aquele papel, Maya. Eu fiquei com saudade de uma pessoa que tava do meu lado mentindo pra mim.\n\nEla começa a estender a mão e para no meio do caminho."
+        },
+        {
+          "equals": {
+            "key": "c5_confidant",
+            "value": "maya"
+          },
+          "text": "VOCÊ: — E o conto? Eu não apareci pra buscar o envelope porque você fez eu esquecer. Você sabia disso na segunda.\n\nMaya: — Sabia. E na hora eu fiquei aliviada que você não lembrava. É horrível falar isso em voz alta."
+        }
+      ]
+    },
+    "c6_depois_clara0": {
+      "id": "c6_depois_clara0",
+      "title": "Uma resposta de cada vez",
+      "text": "Por quase um minuto, o aviso “gravando” aparece e desaparece. A mensagem chega com oito segundos.\n\nClara: — Eu tô com raiva pra caralho e queria sua companhia. Não sei o que fazer com as duas coisas.\n\nVocê escuta uma segunda vez antes de responder.\n\nVOCÊ: — Eu posso ficar na linha enquanto você termina o cartaz. Você não precisa escolher o que sentir.\n\nO telefone toca. No fundo, Kieran pergunta quem ficou com a tesoura.",
+      "people": [
+        "clara"
+      ],
+      "stage": "MENSAGENS",
+      "place": "patio",
+      "time": "S10 · Sex · 14:15",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_late131"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_depois_clara1": {
+      "id": "c6_depois_clara1",
+      "title": "Uma resposta de cada vez",
+      "text": "Clara: — Eu vou ficar aqui até acabar o cartaz. Depois eu te mando uma foto.\n\nVOCÊ: — Vou esperar. E, Clara… eu gosto de você.\n\nClara: — Eu também gosto de você. É por isso que essa merda dói tanto.",
+      "people": [
+        "clara"
+      ],
+      "stage": "MENSAGENS",
+      "place": "patio",
+      "time": "S10 · Sex · 14:15",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_late131"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_depois_clara": {
+      "id": "c6_depois_clara",
+      "title": "Do outro lado da tela",
+      "text": "Na saída da aula, uma foto chega pelo celular. É um cartaz preso com fita amarela. No canto, em letras pequenas, “procura-se alguém que saiba arrumar uma caixa de som”.\n\nClara: — O Kieran que escreveu isso. A gente tinha uma caixa quando eu cheguei. Agora a gente tem duas metades.\n\nVOCÊ: — Quer ajuda?\n\nClara: — Pra caixa, não. Tô tentando te escrever desde cedo e não sabia como começar.",
+      "people": [
+        "clara"
+      ],
+      "stage": "MENSAGENS",
+      "place": "patio",
+      "time": "S10 · Sex · 14:12",
+      "choices": [
+        {
+          "label": "Eu posso ouvir um áudio, se for mais fácil. Não vou interromper.",
+          "to": "c6_depois_clara0",
+          "effects": {
+            "flags": {
+              "c6_contato132": "clara",
+              "c6_limite132": "ligacao"
+            }
+          },
+          "important": true,
+          "decisionTitle": "Depois da discussão com Clara",
+          "speech": "Eu posso ouvir um áudio, se for mais fácil. Não vou interromper."
+        },
+        {
+          "label": "Eu quero te ouvir. Se preferir espaço, eu espero você me chamar.",
+          "to": "c6_depois_clara1",
+          "effects": {
+            "flags": {
+              "c6_contato132": "clara",
+              "c6_limite132": "espaco"
+            }
+          },
+          "important": true,
+          "decisionTitle": "Depois da discussão com Clara",
+          "speech": "Eu quero te ouvir. Se preferir espaço, eu espero você me chamar."
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas",
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c6_clara_late",
+            "value": true
+          },
+          "text": "Clara: — Eu ainda tô tentando entender como você conseguiu guardar aquilo. Não dá pra fingir que passou."
+        },
+        {
+          "equals": {
+            "key": "c6_clara_late",
+            "value": false
+          },
+          "text": "Clara: — Tô feliz que você me contou lá atrás. Mesmo assim, toda vez que fecho os olhos, eu tô de volta naquela sala."
+        }
+      ]
+    },
+    "c6_depois_luka0": {
+      "id": "c6_depois_luka0",
+      "title": "Uma resposta de cada vez",
+      "text": "Luka: — Atrás do pavilhão. Cuidado que do lado esquerdo tem uma poça.\n\nQuando você chega, ele tira a mochila do único pedaço seco.\n\nLuka: — Ela era a primeira pessoa pra quem eu contava tudo.\n\nVOCÊ: — Eu sei.\n\nLuka: — Eu queria poder sentir falta dela sem passar pano pra merda que ela fez.\n\nVOCÊ: — Pode. Senti falta dela no almoço também.\n\nEle vira a mão, com a palma pra cima. Você segura.",
+      "people": [
+        "luka"
+      ],
+      "stage": "MENSAGENS",
+      "place": "patio",
+      "time": "S10 · Sex · 14:15",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_late131"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_depois_luka1": {
+      "id": "c6_depois_luka1",
+      "title": "Uma resposta de cada vez",
+      "text": "Ele atende antes do segundo toque.\n\nLuka: — Eu abri a conversa dela quatro vezes. Nem sei o que eu ia escrever.\n\nVOCÊ: — Eu fiquei olhando a cadeira vazia no almoço.\n\nLuka: — Você também?\n\nVOCÊ: — Também.\n\nA voz dele sai um pouco mais firme quando pergunta se você já comeu.",
+      "people": [
+        "luka"
+      ],
+      "stage": "MENSAGENS",
+      "place": "patio",
+      "time": "S10 · Sex · 14:15",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_late131"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_depois_luka": {
+      "id": "c6_depois_luka",
+      "title": "Do outro lado da tela",
+      "text": "Luka manda uma foto de um banco vazio. A segunda mensagem chega antes de a imagem carregar inteira.\n\nLuka: — Tá livre?\n\nVOCÊ: — Eu ou o banco?\n\nLuka: — Os dois, espero.\n\nLuka: — Eu acabei de falar com a Maya. Minha primeira ideia foi contar pra ela como foi falar com a Maya. Olha que ridículo.",
+      "people": [
+        "luka"
+      ],
+      "stage": "MENSAGENS",
+      "place": "patio",
+      "time": "S10 · Sex · 14:12",
+      "choices": [
+        {
+          "label": "Quer companhia? Se você me der uma pista melhor que esse banco, eu te acho.",
+          "to": "c6_depois_luka0",
+          "effects": {
+            "flags": {
+              "c6_contato132": "luka",
+              "c6_limite132": "banco"
+            }
+          },
+          "important": true,
+          "decisionTitle": "Depois da discussão com Luka",
+          "speech": "Quer companhia? Se você me der uma pista melhor que esse banco, eu te acho."
+        },
+        {
+          "label": "Posso te ligar? Achei que só eu tava com essa saudade esquisita.",
+          "to": "c6_depois_luka1",
+          "effects": {
+            "flags": {
+              "c6_contato132": "luka",
+              "c6_limite132": "ligacao"
+            }
+          },
+          "important": true,
+          "decisionTitle": "Depois da discussão com Luka",
+          "speech": "Posso te ligar? Achei que só eu tava com essa saudade esquisita."
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_depois_maya0": {
+      "id": "c6_depois_maya0",
+      "title": "Uma resposta de cada vez",
+      "text": "Maya: — Eu quase perguntei qual das duas coisas pesa mais.\n\nVOCÊ: — Não sei, Maya. Eu nem sei se amanhã vou sentir a mesma coisa.\n\nMaya: — Tá. Não precisa me tranquilizar. Vou terminar a lista.\n\nChega mais uma mensagem.\n\nMaya: — Na terça, antes de eu tocar em você, você me perguntou se eu precisava de ajuda. Eu devia ter dito que sim.",
+      "people": [
+        "maya"
+      ],
+      "stage": "MENSAGENS",
+      "place": "patio",
+      "time": "S10 · Sex · 14:15",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_late131"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_depois_maya1": {
+      "id": "c6_depois_maya1",
+      "title": "Uma resposta de cada vez",
+      "text": "Maya: — Eu respeito. Vou perguntar se ele pode receber.\n\nVOCÊ: — E pergunta antes de mandar qualquer coisa que tenha meu nome. Eu quero decidir o que vai pro grupo.\n\nMaya: — Tá. Vou separar o que é seu.\n\nA tela escurece. Pela primeira vez em dias, nenhuma mensagem vem logo atrás.",
+      "people": [
+        "maya"
+      ],
+      "stage": "MENSAGENS",
+      "place": "patio",
+      "time": "S10 · Sex · 14:15",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_late131"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_depois_maya": {
+      "id": "c6_depois_maya",
+      "title": "Do outro lado da tela",
+      "text": "A notificação chega enquanto você desce as escadas. É uma foto de uma página escrita à mão, com duas colunas. “O que eu fiz” e “O que eu ouvi do Caldwell”.\n\nMaya: — Não precisa me responder. Eu prometi que ia contar e eu sei como fica quando tento falar perto de vocês.\n\nMaya: — Se você preferir, eu mando as próximas pro Matteo.",
+      "people": [
+        "maya"
+      ],
+      "stage": "MENSAGENS",
+      "place": "patio",
+      "time": "S10 · Sex · 14:12",
+      "choices": [
+        {
+          "label": "Pode mandar por aqui. Eu ainda gosto de você e ainda tô com raiva.",
+          "to": "c6_depois_maya0",
+          "effects": {
+            "flags": {
+              "c6_contato132": "maya",
+              "c6_limite132": "direto"
+            }
+          },
+          "important": true,
+          "decisionTitle": "Depois da discussão com Maya",
+          "speech": "Pode mandar por aqui. Eu ainda gosto de você e ainda tô com raiva."
+        },
+        {
+          "label": "Manda pro Matteo. Preciso de espaço e quero que você respeite isso.",
+          "to": "c6_depois_maya1",
+          "effects": {
+            "flags": {
+              "c6_contato132": "maya",
+              "c6_limite132": "intermediario"
+            }
+          },
+          "important": true,
+          "decisionTitle": "Depois da discussão com Maya",
+          "speech": "Manda pro Matteo. Preciso de espaço e quero que você respeite isso."
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas",
+      "dynamic": [
+        {
+          "equals": {
+            "key": "c6_date132",
+            "value": "maya"
+          },
+          "text": "Maya: — Pensei no jardim a manhã inteira. Queria ter te contado tudo lá."
+        }
+      ]
+    },
+    "c6_depois_otavio0": {
+      "id": "c6_depois_otavio0",
+      "title": "Uma resposta de cada vez",
+      "text": "O áudio começa com o barulho de uma folha sendo desamassada.\n\nOtávio: — “Quero receber uma cópia dos registros dos meus atendimentos depois da alta.” Assim?\n\nVOCÊ: — Assim. Você escreveu o que queria.\n\nOtávio: — Obrigado por ficar mesmo depois da briga com o Luka.\n\nVOCÊ: — Eu quero entender o que aconteceu. E quero que você consiga perguntar sem pedir desculpa por isso.",
+      "people": [
+        "otavio"
+      ],
+      "stage": "MENSAGENS",
+      "place": "patio",
+      "time": "S10 · Sex · 14:15",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_late131"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_depois_otavio1": {
+      "id": "c6_depois_otavio1",
+      "title": "Uma resposta de cada vez",
+      "text": "Ele liga. Por um tempo, só dá pra ouvir o teclado.\n\nOtávio: — Tá ouvindo o barulho?\n\nVOCÊ: — Tô. Parece que tem um pica-pau no seu quarto.\n\nOtávio: — É a tecla de apagar. Tô cortando os pedidos de desculpa.\n\nVOCÊ: — Sobrou alguma coisa?\n\nOtávio: — Duas linhas. E, por algum milagre, tudo que eu queria dizer.",
+      "people": [
+        "otavio"
+      ],
+      "stage": "MENSAGENS",
+      "place": "patio",
+      "time": "S10 · Sex · 14:15",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c6_late131"
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
+    },
+    "c6_depois_otavio": {
+      "id": "c6_depois_otavio",
+      "title": "Do outro lado da tela",
+      "text": "Otávio manda uma foto borrada de um envelope. Logo depois, apaga.\n\nOtávio: — Desculpa. Ia pedir uma opinião e percebi que dava pra ler meu endereço inteiro.\n\nVOCÊ: — Sobre o pedido pra Sloane?\n\nOtávio: — É. Eu escrevi “desculpa o incômodo” três vezes. Parece que eu tô pedindo um favor.",
+      "people": [
+        "otavio"
+      ],
+      "stage": "MENSAGENS",
+      "place": "patio",
+      "time": "S10 · Sex · 14:12",
+      "choices": [
+        {
+          "label": "Lê pra mim. Da primeira linha, sem pular as partes que te dão vergonha.",
+          "to": "c6_depois_otavio0",
+          "effects": {
+            "flags": {
+              "c6_contato132": "otavio",
+              "c6_limite132": "leitura"
+            }
+          },
+          "important": true,
+          "decisionTitle": "Depois da discussão com Otávio",
+          "speech": "Lê pra mim. Da primeira linha, sem pular as partes que te dão vergonha."
+        },
+        {
+          "label": "Posso ficar na chamada enquanto você termina. Você escolhe o que quer me mostrar.",
+          "to": "c6_depois_otavio1",
+          "effects": {
+            "flags": {
+              "c6_contato132": "otavio",
+              "c6_limite132": "ligacao"
+            }
+          },
+          "important": true,
+          "decisionTitle": "Depois da discussão com Otávio",
+          "speech": "Posso ficar na chamada enquanto você termina. Você escolhe o que quer me mostrar."
+        }
+      ],
+      "chapterId": "cap6",
+      "chapterTitle": "Capítulo VI — Horas perdidas"
     }
   },
   "peerEvents119": {
@@ -110579,5 +112677,869 @@ window.GV_STORY = {
         "Dante contou que Nicolas gostava do observatório."
       ]
     ]
+  },
+  "preview7": {
+    "c7_start": {
+      "id": "c7_start",
+      "title": "A página que falta",
+      "text": "A mulher na porta repete o nome. Nicolas fecha a revista com o indicador preso entre as páginas.\n\nNicolas: — Sabe me dizer que dia é hoje?\n\nEla consulta o relógio.\n\nVoz: — Ainda é sábado. Por pouco. Acabou de ler?\n\nNicolas: — Faltou uma página.\n\nA mulher abre a revista na foto da nebulosa. Confere o número no canto e vira a folha.\n\nVoz: — Trinta e oito, trinta e nove. Tá tudo aqui.\n\nNicolas: — A do clube. Antes vinha uma folha solta, com as perguntas da semana.",
+      "people": [],
+      "stage": "LOCAL DESCONHECIDO",
+      "place": "single",
+      "time": "S10 · Sáb · 23:46",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_papel"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_papel": {
+      "id": "c7_papel",
+      "title": "O plantão",
+      "text": "Ela tira do carrinho uma pilha de papéis dobrados.\n\nVoz: — Aqui. Eu ia jogar fora. Eles ainda fazem isso?\n\nNicolas: — Toda segunda, se não mudaram.\n\nA mulher deixa um lápis curto em cima da mesa e recolhe a revista. No corredor, as rodinhas do carrinho batem duas vezes na soleira.\n\nNo alto da página, uma lua torta, desenhada à mão. Embaixo, um espaço em branco para a pergunta.\n\nNicolas dá uma risada que quase vira tosse. Puxa o papel pra perto e começa a escrever com a mão em concha, escondendo a frase.\n\nNicolas: — Porra, Dante. Tu ainda desenha mal pra cacete.",
+      "people": [],
+      "stage": "LOCAL DESCONHECIDO",
+      "place": "single",
+      "time": "S10 · Sáb · 23:46",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_domingo"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_domingo": {
+      "id": "c7_domingo",
+      "title": "Café pra sete",
+      "text": "O despertador toca e, por hábito, você abre a conversa do grupo. O último assunto é de ontem. Zoe perguntou quem queria café. Seis pessoas viram. Ninguém respondeu.\n\nSeu celular vibra. Dessa vez é uma chamada.\n\nLuka: — Antes de você falar qualquer coisa, eu sei que é domingo.\n\nVOCÊ: — Bom dia pra você também.\n\nLuka: — Eu pedi sete cafés pelo aplicativo. O atendente até escreveu o nome de cada um no copo.\n\nVOCÊ: — Você chamou todo mundo? Depois daquilo tudo?\n\nLuka: — Eu apertei “repetir pedido”.",
+      "people": [
+        "luka"
+      ],
+      "stage": "ALOJAMENTO",
+      "place": "single",
+      "time": "S10 · Dom · 09:18",
+      "choices": [
+        {
+          "label": "Onde você tá? Eu te ajudo a entregar.",
+          "to": "c7_copos",
+          "speech": "Onde você tá? Eu te ajudo a entregar."
+        },
+        {
+          "label": "Não chama todo mundo, tá? Guarda um pra mim que eu tô descendo.",
+          "to": "c7_banco",
+          "speech": "Não chama todo mundo, tá? Guarda um pra mim que eu tô descendo."
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_copos": {
+      "id": "c7_copos",
+      "title": "Duas viagens",
+      "text": "Luka tá equilibrando as bandejas nos braços. Na primeira curva, você salva o de Zoe com a ponta dos dedos.\n\nLuka: — Eu ia dar duas viagens, só que aí eu lembrei que posso correr.\n\nVOCÊ: — E esqueceu que o café também pode.\n\nEle olha a mancha na camiseta. Por um segundo, vocês riem como se fosse uma manhã qualquer.\n\nLuka: — A Clara pediu pra deixar o dela na música. O da Maya… eu não sei.\n\nVOCÊ: — Pergunta pra ela. É só um café.\n\nLuka: — É que eu não sei mais o que é “só” alguma coisa com ela.",
+      "people": [
+        "luka"
+      ],
+      "stage": "CANTINA",
+      "place": "food",
+      "time": "S10 · Dom · 09:30",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_contato"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_banco": {
+      "id": "c7_banco",
+      "title": "Na mesa de sempre",
+      "text": "Luka tá no banco de fora com os sete copos em fila. No de Matteo, alguém desenhou um coração em volta do nome.\n\nVOCÊ: — A Zoe sabe que tem concorrência?\n\nLuka: — O do coração é o dela. O Matteo pede assim pro cara não esquecer a canela. É sempre uma novela pra descobrir de quem é o quê.\n\nVocê pega o seu. O de Maya continua com o sachê de açúcar preso na tampa.\n\nLuka: — A gente sabe até o que cada um toma. Aí eu vou escrever um “oi” e parece que nunca falei com ela na vida.",
+      "people": [
+        "luka"
+      ],
+      "stage": "CANTINA",
+      "place": "food",
+      "time": "S10 · Dom · 09:30",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_contato"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_contato": {
+      "id": "c7_contato",
+      "title": "Um de cada vez",
+      "text": "Luka digita, desiste, grava um áudio.\n\nLuka: — Maya, sobrou um café. Quer que eu deixe na portaria?\n\nA resposta chega enquanto ele ainda está olhando a tela.\n\nMaya: — Quero. Obrigada, Lu.\n\nEle escuta de novo. Na segunda vez, para antes do apelido.",
+      "people": [
+        "luka",
+        "maya"
+      ],
+      "stage": "CANTINA",
+      "place": "food",
+      "time": "S10 · Dom · 09:30",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_clara"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome",
+      "variants": [
+        {
+          "case": "maya_space",
+          "text": "Você vê o nome dela acender na tela dele. Desde que você pediu que os recados passassem pelo Matteo, seu celular ficou em silêncio."
+        },
+        {
+          "case": "maya_close",
+          "text": "A última mensagem dela continua no seu telefone. Você lembra da vontade de responder e do alívio que sentiu por não ter respondido na hora."
+        },
+        {
+          "case": "luka_date",
+          "text": "Ele rabisca um quadradinho no papel da bandeja. Você empurra a caneta de volta pra ele.\n\nVOCÊ: — Pode marcar esse.\n\nLuka: — Esse aqui vale por uns dez."
+        },
+        {
+          "case": "default",
+          "text": "VOCÊ: — Deu certo.\n\nLuka: — É. Eu sei. Só não esperava que ela ainda me chamasse assim."
+        }
+      ]
+    },
+    "c7_clara": {
+      "id": "c7_clara",
+      "title": "Por baixo da porta",
+      "text": "Luka fica na cantina pra distribuir os outros pedidos. Você leva o de Clara até a sala de música. Uma folha dobrada desliza pela fresta antes de você bater.\n\nClara: — Kieran, esse aqui vai pro lixo.\n\nVOCÊ: — Clara?\n\nClara: — Pera. Eu achei que era o Kieran.\n\nEla abre a porta com um pedaço de fita amarela preso no pulso. Você entrega o café.\n\nClara: — A gente tá juntando os cartazes dos clubes. Olha o verso desse.",
+      "people": [
+        "clara"
+      ],
+      "stage": "SALA DE MÚSICA",
+      "place": "stairs",
+      "time": "S10 · Dom · 09:42",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_papel_clara"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome",
+      "variants": [
+        {
+          "case": "late",
+          "text": "Você tenta devolver o papel. Ela demora a pegar.\n\nClara: — Só pra gente se entender… te mostrar uma pista é uma coisa. Eu ainda tô puta por você não ter me contado o que a Maya fez.\n\nVOCÊ: — Eu sei. Vou te ouvir primeiro dessa vez."
+        },
+        {
+          "case": "known",
+          "text": "Clara: — Ainda bem que foi você que veio. Eu ia mandar no grupo e aí lembrei que tem gente lá que eu não quero ouvindo minha voz.\n\nVOCÊ: — Quer que eu mostre sem falar de onde veio?\n\nClara: — Quero. Obrigada."
+        }
+      ]
+    },
+    "c7_papel_clara": {
+      "id": "c7_papel_clara",
+      "title": "O desenho no verso",
+      "text": "No verso do anúncio de uma aula de canto, há um convite antigo do observatório. “Plantão do Céu. Segunda, às sete da noite. Perguntas ao vivo.” No topo, uma lua com três crateras e um queixo enorme.\n\nClara: — Eu ia jogar fora, juro. Aí eu vi embaixo quem fazia o programa antes do Dante.\n\nDuas assinaturas minúsculas dividem o rodapé. Dante Mercer e Nicolas Avelar.\n\nVOCÊ: — De quando é isso?\n\nClara: — Da época em que a impressora ainda tinha tinta azul. Faz tempo.",
+      "people": [
+        "clara"
+      ],
+      "stage": "SALA DE MÚSICA",
+      "place": "stairs",
+      "time": "S10 · Dom · 09:42",
+      "choices": [
+        {
+          "label": "Você quer ir comigo falar com o Dante?",
+          "to": "c7_limite",
+          "speech": "Você quer ir comigo falar com o Dante?"
+        },
+        {
+          "label": "Se eu tirar uma foto, posso mostrar só o rodapé?",
+          "to": "c7_favor",
+          "speech": "Se eu tirar uma foto, posso mostrar só o rodapé?"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_limite": {
+      "id": "c7_limite",
+      "title": "Na porta",
+      "text": "Clara: — Quero saber o que ele vai dizer. Não quero ficar numa sala com seis pessoas tentando decidir por mim o que eu aguento ouvir.\n\nVOCÊ: — Então eu pergunto. Depois te conto, se você quiser.\n\nClara: — Quero. E me conta até se ele te mandar à merda.\n\nVOCÊ: — Aí eu mando o áudio inteiro.\n\nEla ri dentro do copo.",
+      "people": [
+        "clara"
+      ],
+      "stage": "SALA DE MÚSICA",
+      "place": "stairs",
+      "time": "S10 · Dom · 09:42",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_domingo_fim"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_favor": {
+      "id": "c7_favor",
+      "title": "Só o rodapé",
+      "text": "Clara: — Pode. Mas corta meu pé da foto.\n\nVOCÊ: — Que pé?\n\nVocê abaixa o celular. Uma meia com uma fileira de patinhos aparece no canto.\n\nClara: — Se o Luka descobrir que eu usei o presente dele, eu tô ferrada.\n\nVOCÊ: — Seu segredo tá seguro.\n\nPor um segundo o sorriso dela falha. Você abaixa o telefone.\n\nVOCÊ: — Foi mal. Péssima escolha de palavras.\n\nClara: — Foi. Corta a meia mesmo assim.",
+      "people": [
+        "clara"
+      ],
+      "stage": "SALA DE MÚSICA",
+      "place": "stairs",
+      "time": "S10 · Dom · 09:42",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_domingo_fim"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_domingo_fim": {
+      "id": "c7_domingo_fim",
+      "title": "O que ficou combinado",
+      "text": "Na saída, você manda uma mensagem pro Dante. Ele responde no fim da tarde.\n\nDante: — Tô no treino até amanhã depois do almoço. Me encontra na torre às quatro. Traz o papel ou a foto, o que você tiver.",
+      "people": [],
+      "stage": "PÁTIO CENTRAL",
+      "place": "patio",
+      "time": "S10 · Dom · 17:05",
+      "choices": [
+        {
+          "label": "Na manhã seguinte",
+          "to": "c7_extrato",
+          "route": "extrato"
+        },
+        {
+          "label": "Na manhã seguinte",
+          "to": "c7_presenca",
+          "route": "presenca"
+        },
+        {
+          "label": "Na manhã seguinte",
+          "to": "c7_avaliacao",
+          "route": "avaliacao"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome",
+      "variants": [
+        {
+          "case": "extrato",
+          "text": "Zoe: — Consegui um horário com a Eleanor de manhã. Quer vir comigo buscar o extrato inteiro?\n\nVOCÊ: — Vou. Se a cópia tá cortada, quero ver o que ficou de fora."
+        },
+        {
+          "case": "presenca",
+          "text": "Matteo: — A secretaria abre às nove. Eu vou perguntar quem pôs aquele visto do lado do nome do Nicolas.\n\nVOCÊ: — Te encontro na porta. Levo a folha."
+        },
+        {
+          "case": "avaliacao",
+          "text": "Otávio: — Achei a ficha em branco da avaliação que o Caldwell te ofereceu. Ainda quer comparar?\n\nVOCÊ: — Quero. Vou levar o extrato amanhã de manhã."
+        }
+      ]
+    },
+    "c7_extrato": {
+      "id": "c7_extrato",
+      "title": "A margem que faltava",
+      "text": "Eleanor desenrola uma folha larga no balcão. Zoe prende uma ponta com o estojo. Você põe a cópia de quinta por cima.\n\nZoe: — Meu Deus. Faltou uma coluna inteira. E o que eu achei que era uma assinatura é um carimbo.\n\nEleanor: — A copiadora da convivência corta tudo que passa da margem. Reclamo disso desde que vocês entraram.\n\nVOCÊ: — Aqui. “Escuta, torre norte.” O que isso tem a ver com avaliar uma mutação?\n\nEleanor: — Boa pergunta. Fui eu que emprestei o primeiro gravador pro clube de astronomia. Ninguém me pediu equipamento pra prova nenhuma.",
+      "people": [
+        "zoe"
+      ],
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "time": "S11 · Seg · 09:05",
+      "choices": [
+        {
+          "label": "Posso ver onde mais aparece a palavra “escuta”?",
+          "to": "c7_margem",
+          "speech": "Posso ver onde mais aparece a palavra “escuta”?"
+        },
+        {
+          "label": "Zoe, quer procurar o nome da Bea comigo?",
+          "to": "c7_nome_bea",
+          "speech": "Zoe, quer procurar o nome da Bea comigo?"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_margem": {
+      "id": "c7_margem",
+      "title": "Uma única linha",
+      "text": "Vocês percorrem a coluna com a régua de Eleanor. Todas as outras linhas estão em branco.\n\nZoe: — Só o Nicolas. Será que ele precisava ouvir alguma coisa pra usar o poder?\n\nVOCÊ: — Ou alguém precisava ouvir ele.\n\nVocê fotografa a margem com a permissão de Eleanor. No canto há o desenho de um pequeno fone.",
+      "people": [
+        "zoe"
+      ],
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "time": "S11 · Seg · 09:05",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_torre"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_nome_bea": {
+      "id": "c7_nome_bea",
+      "title": "O espaço em branco",
+      "text": "Zoe assente. A lista termina em Avelar. Ela vira a folha e olha o verso vazio.\n\nZoe: — Eu passei a semana achando que ia desabar se achasse o nome dela. Aí não achei e olha só.\n\nEla seca o rosto na manga. Você segura a ponta da folha até ela terminar.\n\nVOCÊ: — Vamos levar só o que tem a ver com o Nicolas. A gente continua procurando a Bea.\n\nZoe: — Tira uma foto da margem. Eu vou ficar mais um pouco com a Eleanor.",
+      "people": [
+        "zoe"
+      ],
+      "stage": "BIBLIOTECA",
+      "place": "library",
+      "time": "S11 · Seg · 09:05",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_torre"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_presenca": {
+      "id": "c7_presenca",
+      "title": "Quem estava lá",
+      "text": "Matteo deixa a folha sobre o balcão. Audrey confere o visto no canto, põe os óculos e confere de novo.\n\nAudrey: — De onde vocês tiraram isso?\n\nVOCÊ: — Da parte pública da mostra. Dá pra saber quem confirmou que o Nicolas estava aqui?\n\nAudrey: — Aqui? Não. Esse carimbo é de quem recebeu a chamada.\n\nMatteo: — Que chamada?\n\nAudrey aponta o desenho que vocês tomaram por uma assinatura. Duas curvas, unidas por um arco. Um fone de ouvido.",
+      "people": [
+        "matteo"
+      ],
+      "stage": "SECRETARIA",
+      "place": "office",
+      "time": "S11 · Seg · 09:05",
+      "choices": [
+        {
+          "label": "Se foi por chamada, ele podia estar fora do campus?",
+          "to": "c7_carimbo",
+          "speech": "Se foi por chamada, ele podia estar fora do campus?"
+        },
+        {
+          "label": "O nome de quem atendeu fica onde?",
+          "to": "c7_atendeu",
+          "speech": "O nome de quem atendeu fica onde?"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_carimbo": {
+      "id": "c7_carimbo",
+      "title": "Do outro lado da linha",
+      "text": "Audrey: — Podia. A universidade aceitava presença à distância em algumas atividades.\n\nMatteo: — A gente passou dias tentando provar que ele atravessou uma porta.\n\nVOCÊ: — E o que dá pra provar é que alguém atendeu.\n\nAudrey: — Na torre norte. O nome de quem estava de plantão fica no livro do observatório.",
+      "people": [
+        "matteo"
+      ],
+      "stage": "SECRETARIA",
+      "place": "office",
+      "time": "S11 · Seg · 09:05",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_torre"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_atendeu": {
+      "id": "c7_atendeu",
+      "title": "Uma escala antiga",
+      "text": "Audrey: — No livro de plantões da torre norte. Se ainda existir. Os alunos ficavam encarregados de guardar.\n\nMatteo: — Os alunos do observatório?\n\nAudrey: — Isso. Teve um que me mandou três requerimentos porque queria trocar o desenho do carimbo por um planeta.\n\nVOCÊ: — Acho que eu sei com quem perguntar.",
+      "people": [
+        "matteo"
+      ],
+      "stage": "SECRETARIA",
+      "place": "office",
+      "time": "S11 · Seg · 09:05",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_torre"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_avaliacao": {
+      "id": "c7_avaliacao",
+      "title": "O minuto em branco",
+      "text": "Otávio abre a ficha que Caldwell distribuiu e coloca o extrato de Nicolas ao lado. Em ambos, a mesma sequência de três quadrinhos.\n\nOtávio: — Lê o primeiro pra mim.\n\nVOCÊ: — “Manifestação espontânea.” A pessoa usa o poder.\n\nOtávio: — Terceiro?\n\nVOCÊ: — “Tempo até o retorno.” Ué. Retorno de quê?\n\nEle aproxima a lupa da tela. Na ficha nova, o segundo quadrinho está vazio. Na de Nicolas, alguém escreveu “escuta, torre norte”. Ao lado, o que parecia uma assinatura na cópia é parte de um carimbo.",
+      "people": [
+        "otavio"
+      ],
+      "stage": "SALA DE EDIÇÃO",
+      "place": "stairs",
+      "time": "S11 · Seg · 09:05",
+      "choices": [
+        {
+          "label": "Se estão medindo a volta do poder, o que fez ele parar?",
+          "to": "c7_corte",
+          "speech": "Se estão medindo a volta do poder, o que fez ele parar?"
+        },
+        {
+          "label": "O que que eles ouviam na torre?",
+          "to": "c7_som",
+          "speech": "O que que eles ouviam na torre?"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome",
+      "variants": [
+        {
+          "case": "refused",
+          "text": "Otávio: — Eu sei que você recusou. Por isso eu trouxe a ficha vazia. Não precisei dar seu nome pra ninguém."
+        },
+        {
+          "case": "default",
+          "text": "Otávio: — Eu passei a manhã olhando esse espaço em branco. A Hart nunca pediu pra ninguém preencher uma coisa dessas."
+        }
+      ]
+    },
+    "c7_corte": {
+      "id": "c7_corte",
+      "title": "Uma hipótese",
+      "text": "Otávio: — Pode ser exaustão. Eu já fiquei um tempo sem conseguir absorver nada depois de um treino.\n\nVOCÊ: — Ou tem alguma coisa nessa segunda etapa que eles preferem não escrever na ficha.\n\nEle abre um arquivo de áudio da mostra.\n\nOtávio: — Tem um caminho pra descobrir. O observatório gravava os plantões lá de cima.",
+      "people": [
+        "otavio"
+      ],
+      "stage": "SALA DE EDIÇÃO",
+      "place": "stairs",
+      "time": "S11 · Seg · 09:05",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_torre"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_som": {
+      "id": "c7_som",
+      "title": "Arquivo de som",
+      "text": "Otávio: — Eu editei umas chamadas do clube de astronomia. Eles gravavam perguntas ao vivo. Às vezes o microfone ficava aberto.\n\nVOCÊ: — E guardavam essas conversas?\n\nOtávio: — A parte que ia pro ar, sim. Pergunta pro Dante o que eles faziam com o resto.\n\nEle escreve o nome do gravador no verso da ficha e te entrega.",
+      "people": [
+        "otavio"
+      ],
+      "stage": "SALA DE EDIÇÃO",
+      "place": "stairs",
+      "time": "S11 · Seg · 09:05",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_torre"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_torre": {
+      "id": "c7_torre",
+      "title": "A lua de queixo",
+      "text": "Dante tá de cócoras embaixo da mesa, tentando alcançar um lápis com uma régua. Quando você bate na porta, ele acerta a cabeça.\n\nDante: — Ai, caralho. Entra.\n\nVocê mostra o rodapé do convite. O lápis cai de novo.\n\nDante: — Foi o Nico que botou o queixo na lua. Disse que parecia comigo.\n\nVOCÊ: — Parece um pouco.\n\nDante: — Eu sei. É a pior parte.",
+      "people": [
+        "dante"
+      ],
+      "stage": "OBSERVATÓRIO · TORRE NORTE",
+      "place": "tower",
+      "time": "S11 · Seg · 16:00",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_pergunta"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome",
+      "variants": [
+        {
+          "case": "oldDante",
+          "text": "Você reconhece o livro de constelações que ele te mostrou da outra vez. Na capa, a mesma lua.\n\nVOCÊ: — Você me disse que ele gostava daqui. Eu não sabia que vocês faziam um programa juntos."
+        },
+        {
+          "case": "default",
+          "text": "Na lombada de um livro de constelações, você reconhece a mesma lua.\n\nVOCÊ: — Você e o Nicolas apresentavam o plantão juntos?"
+        }
+      ]
+    },
+    "c7_pergunta": {
+      "id": "c7_pergunta",
+      "title": "Um ouvinte antigo",
+      "text": "Dante: — Eu falava, ele separava as perguntas. No começo a gente tinha três ouvintes. Dois eram da minha família.\n\nVOCÊ: — E o terceiro?\n\nDante: — O seu Jorge, da manutenção. Ligava pra avisar que a gente tinha deixado a janela aberta.\n\nEle coloca dois fones na mesa e começa a desenrolar os cabos.\n\nDante: — Tá. O que você veio me perguntar de verdade?",
+      "people": [
+        "dante"
+      ],
+      "stage": "OBSERVATÓRIO · TORRE NORTE",
+      "place": "tower",
+      "time": "S11 · Seg · 16:00",
+      "choices": [
+        {
+          "label": "O extrato do Nicolas fala em escuta na torre. Você reconhece essa coluna?",
+          "to": "c7_livro",
+          "route": "extrato",
+          "speech": "O extrato do Nicolas fala em escuta na torre. Você reconhece essa coluna?"
+        },
+        {
+          "label": "A Audrey disse que vocês guardavam a escala. Quem recebeu a chamada do Nicolas?",
+          "to": "c7_livro",
+          "route": "presenca",
+          "speech": "A Audrey disse que vocês guardavam a escala. Quem recebeu a chamada do Nicolas?"
+        },
+        {
+          "label": "Por que uma avaliação dos poderes do Nicolas tem o nome do seu plantão no meio?",
+          "to": "c7_livro",
+          "route": "avaliacao",
+          "speech": "Por que uma avaliação dos poderes do Nicolas tem o nome do seu plantão no meio?"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_livro": {
+      "id": "c7_livro",
+      "title": "Um recibo de voz",
+      "text": "Dante puxa um caderno de capa cinza. Perto do fim, passa o dedo por uma sequência de marcas iguais à do extrato.\n\nDante: — Isso aqui é o carimbo do plantão. A coordenação pediu uma chamada de acompanhamento. Foi depois da transferência do Nico. Fui eu que atendi.\n\nVOCÊ: — Você falou com ele?\n\nDante: — Eu falei. Do outro lado, silêncio. Daí uma mulher pediu que eu confirmasse a presença na atividade e desligou.\n\nVOCÊ: — E você confirmou?\n\nDante: — Eu nem fazia ideia de onde aquela ficha ia parar. Achei que ele tava doente e que ia perder a bolsa se levasse falta.",
+      "people": [
+        "dante"
+      ],
+      "stage": "OBSERVATÓRIO · TORRE NORTE",
+      "place": "tower",
+      "time": "S11 · Seg · 16:00",
+      "choices": [
+        {
+          "label": "Como você sabia que era ele, se ele não falou nada?",
+          "to": "c7_culpa",
+          "speech": "Como você sabia que era ele, se ele não falou nada?"
+        },
+        {
+          "label": "Dante, a gente tá procurando ele há semanas. Por que você guardou isso?",
+          "to": "c7_por_que",
+          "speech": "Dante, a gente tá procurando ele há semanas. Por que você guardou isso?"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_culpa": {
+      "id": "c7_culpa",
+      "title": "O outro fone",
+      "text": "Dante: — Naquela hora, eu não sabia. Ela falou o nome dele e eu acreditei. Até hoje eu tenho vergonha disso.\n\nVOCÊ: — E depois?\n\nEle separa uma folha da pilha de perguntas.\n\nDante: — Depois não veio mais nada. Até hoje.",
+      "people": [
+        "dante"
+      ],
+      "stage": "OBSERVATÓRIO · TORRE NORTE",
+      "place": "tower",
+      "time": "S11 · Seg · 16:00",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_folha"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_por_que": {
+      "id": "c7_por_que",
+      "title": "Uma falta",
+      "text": "Dante: — Porque ela falou o nome dele, eu dei presença e passei meses achando que tinha ajudado um amigo. Agora olha onde a porra do meu carimbo foi parar.\n\nVOCÊ: — Eu preciso saber se você ouviu a voz dele.\n\nDante: — Não ouvi. E essa manhã chegou uma pergunta que eu achei que nunca mais ia ver.",
+      "people": [
+        "dante"
+      ],
+      "stage": "OBSERVATÓRIO · TORRE NORTE",
+      "place": "tower",
+      "time": "S11 · Seg · 16:00",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_folha"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_folha": {
+      "id": "c7_folha",
+      "title": "A pergunta de hoje",
+      "text": "O papel é novo. A lua tem queixo, três crateras e, dessa vez, um par de orelhas desenhado a lápis.\n\nVOCÊ: — “Dá pra ver a Terra daqui?” Que pergunta é essa?\n\nDante: — A primeira que eu li no ar. O Nico escreveu pra eu não passar a noite falando sozinho. Eu respondi “só se você olhar pra baixo”.\n\nEle vira o papel. Atrás, uma frase espremida no rodapé.\n\nVOCÊ: — “Por favor, atende antes de abrir o microfone.”\n\nDante: — Voltou hoje no carrinho das revistas. As salas de estudo têm um interfone ligado à nossa mesa. As de acompanhamento também. A gente atende daqui antes de pôr a pessoa no ar.",
+      "people": [
+        "dante"
+      ],
+      "stage": "OBSERVATÓRIO · TORRE NORTE",
+      "place": "tower",
+      "time": "S11 · Seg · 16:00",
+      "choices": [
+        {
+          "label": "Eu fico com você. A gente atende juntos e deixa o microfone fechado.",
+          "to": "c7_esperar",
+          "speech": "Eu fico com você. A gente atende juntos e deixa o microfone fechado."
+        },
+        {
+          "label": "Quero avisar a Zoe que a gente tem uma pista. Sem falar que é ele.",
+          "to": "c7_avisar",
+          "speech": "Quero avisar a Zoe que a gente tem uma pista. Sem falar que é ele."
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_esperar": {
+      "id": "c7_esperar",
+      "title": "Mais uma cadeira",
+      "text": "Dante: — Você não tem aula?\n\nVOCÊ: — Daqui a vinte minutos. Dá tempo de voltar antes das sete.\n\nDante: — Tá. Eu arranjo outra cadeira.\n\nEle puxa uma debaixo da bancada. Tem um pedaço de fita no encosto, com quatro letras quase apagadas.\n\nDante: — Eu sei. É meio idiota deixar o nome dele aí.\n\nVOCÊ: — Eu ia pedir pra você deixar.",
+      "people": [
+        "dante"
+      ],
+      "stage": "OBSERVATÓRIO · TORRE NORTE",
+      "place": "tower",
+      "time": "S11 · Seg · 16:00",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_noite"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_avisar": {
+      "id": "c7_avisar",
+      "title": "Uma pessoa de cada vez",
+      "text": "Dante: — A Zoe que dividia quarto com a Beatriz?\n\nVOCÊ: — Ela mesma.\n\nVocê escreve que vai acompanhar o plantão, que pode ter encontrado quem marcou a presença. Zoe responde na hora.\n\nZoe: — Se alguém falar da Bea, por favor, me liga. Mesmo se for tarde.\n\nVOCÊ: — Eu ligo. Prometo.\n\nAntes de sair pra aula, você combina com Dante de voltar quinze minutos mais cedo.",
+      "people": [
+        "dante"
+      ],
+      "stage": "OBSERVATÓRIO · TORRE NORTE",
+      "place": "tower",
+      "time": "S11 · Seg · 16:00",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_noite"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_noite": {
+      "id": "c7_noite",
+      "title": "Quatro minutos",
+      "text": "Às quinze pras sete, você volta. O segundo fone te espera numa cadeira com o nome NICO escrito em fita adesiva.\n\nÀs seis e cinquenta e seis, o interfone toca.\n\nDante: — Plantão do Céu. Boa noite.\n\nVoz: — Dante? A janela.\n\nEle solta o ar pelo nariz.\n\nDante: — Valeu, seu Jorge. Já vou fechar.\n\nVocê precisa tirar o fone pra rir. Dante vai até a janela e, no instante em que a fecha, a luz do interfone acende de novo.",
+      "people": [
+        "dante"
+      ],
+      "stage": "OBSERVATÓRIO · TORRE NORTE",
+      "place": "tower",
+      "time": "S11 · Seg · 18:45",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_voz"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_voz": {
+      "id": "c7_voz",
+      "title": "Sem ir ao ar",
+      "text": "Dante atende de pé.\n\nDante: — Plantão do Céu.\n\nVoz: — Dá pra ver a Terra daí?\n\nA mão dele procura a borda da mesa.\n\nDante: — Só se você olhar pra baixo.\n\nVoz: — Não, seu animal. Você falou “abre a janela e olha pra baixo”. Eu caí da cadeira de rir.\n\nDante olha pra janela que acabou de fechar.\n\nDante: — Nico?\n\nNicolas: — Oi, cara.",
+      "people": [
+        "dante"
+      ],
+      "stage": "OBSERVATÓRIO · TORRE NORTE",
+      "place": "tower",
+      "time": "S11 · Seg · 18:56",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_ouvir"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_ouvir": {
+      "id": "c7_ouvir",
+      "title": "A voz do sexto nome",
+      "text": "Dante: — Eu liguei pra sua casa. Sua mãe me ligou de volta, eu não sabia o que falar pra ela…\n\nNicolas: — A minha mãe ligou?\n\nDante: — Quase todo dia, Nico.\n\nPor alguns segundos só se ouve a respiração de quem está do outro lado.\n\nNicolas: — Quem mais tá aí?\n\nDante: — Uma pessoa que tá me ajudando a entender uma coisa que eu fiz.\n\nVOCÊ: — Oi, Nicolas. Meu nome é {NOME}. Posso te fazer uma pergunta?\n\nNicolas: — Repete seu nome.\n\nVOCÊ: — {NOME}.\n\nAlguma coisa de metal bate do outro lado da linha.\n\nNicolas: — Pode. Mas tem que ser rápido.",
+      "people": [
+        "dante"
+      ],
+      "stage": "OBSERVATÓRIO · TORRE NORTE",
+      "place": "tower",
+      "time": "S11 · Seg · 18:58",
+      "choices": [
+        {
+          "label": "Você sabe onde tá? Tem alguma coisa que dê pra ver daí?",
+          "to": "c7_lugar",
+          "speech": "Você sabe onde tá? Tem alguma coisa que dê pra ver daí?"
+        },
+        {
+          "label": "Uma amiga nossa sumiu. Você conhece a Beatriz Rocha?",
+          "to": "c7_bea",
+          "speech": "Uma amiga nossa sumiu. Você conhece a Beatriz Rocha?"
+        },
+        {
+          "label": "Por que precisavam da sua presença numa ligação com o Dante?",
+          "to": "c7_teste",
+          "speech": "Por que precisavam da sua presença numa ligação com o Dante?"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_lugar": {
+      "id": "c7_lugar",
+      "title": "Uma pista pelo ouvido",
+      "text": "Nicolas: — Daqui eu só vejo a luz do corredor. Mas eu sei quando acaba o treino de vocês.\n\nVOCÊ: — Como?\n\nNicolas: — O alarme do placar do pavilhão toca duas vezes. A segunda é mais curta. Quando a torcida pula, a água no copo treme.\n\nDante cobre o próprio microfone.\n\nDante: — Mais de um prédio fica perto da quadra. Eu conheço o cara que cuida daquele placar.",
+      "people": [
+        "dante"
+      ],
+      "stage": "OBSERVATÓRIO · TORRE NORTE",
+      "place": "tower",
+      "time": "S11 · Seg · 18:58",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_retorno"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_bea": {
+      "id": "c7_bea",
+      "title": "Um nome por inteiro",
+      "text": "Nicolas: — Repete o sobrenome.\n\nVOCÊ: — Rocha. Ela gosta de nadar. A Zoe… a amiga dela tá procurando por ela desde que a escola disse que ela pediu transferência.\n\nNicolas: — Eu também “pedi”. Fiquei sabendo quando me trouxeram o papel pra assinar.\n\nVOCÊ: — Você chegou a ver a Bea?\n\nNicolas: — Não. Tem uma lista de chamadas aqui. Eu posso procurar o nome dela, se você quiser.\n\nVOCÊ: — Quero. Se der pra fazer sem te colocar em risco.",
+      "people": [
+        "dante"
+      ],
+      "stage": "OBSERVATÓRIO · TORRE NORTE",
+      "place": "tower",
+      "time": "S11 · Seg · 18:58",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_retorno"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_teste": {
+      "id": "c7_teste",
+      "title": "O que a ficha media",
+      "text": "Nicolas: — Eles pediram pra eu escolher uma voz conhecida. Falei que queria ouvir minha mãe. Não deixaram.\n\nDante: — Você me ouviu naquela vez?\n\nNicolas: — Ouvi o programa inteiro no alto-falante. Só me deram o interfone no final. Você errou a distância da Lua e eu fiquei te corrigindo com o microfone fechado.\n\nDante aperta os olhos com a mão.\n\nVOCÊ: — E o que aconteceu quando você ouviu a voz dele?",
+      "people": [
+        "dante"
+      ],
+      "stage": "OBSERVATÓRIO · TORRE NORTE",
+      "place": "tower",
+      "time": "S11 · Seg · 18:58",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_retorno"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_retorno": {
+      "id": "c7_retorno",
+      "title": "O cronômetro",
+      "text": "Nicolas: — Tinha um relógio em cima da mesa. No dia em que o Dante falou comigo, meu poder voltou em onze minutos. Na véspera, sem ouvir ninguém, tinha levado quase uma hora.\n\nVOCÊ: — Era isso que eles mediam? Quanto tempo você ficava sem conseguir usar o poder?\n\nNicolas: — Era uma das coisas.\n\nDante: — Nico, eu não sabia. Eu juro que eu não sabia.\n\nNicolas: — Eu sei. Por isso eu pedi pra falar com você.\n\nUma porta se abre do outro lado. A voz de Nicolas baixa.\n\nNicolas: — {NOME}, aquele convite que o Caldwell entrega… você chegou a receber?",
+      "people": [
+        "dante"
+      ],
+      "stage": "OBSERVATÓRIO · TORRE NORTE",
+      "place": "tower",
+      "time": "S11 · Seg · 18:58",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_ficha"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome"
+    },
+    "c7_ficha": {
+      "id": "c7_ficha",
+      "title": "Antes de desligar",
+      "text": "Dante se inclina sobre a mesa para ouvir melhor.",
+      "people": [
+        "dante"
+      ],
+      "stage": "OBSERVATÓRIO · TORRE NORTE",
+      "place": "tower",
+      "time": "S11 · Seg · 18:58",
+      "choices": [
+        {
+          "label": "Continuar",
+          "to": "c7_pausa"
+        }
+      ],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome",
+      "variants": [
+        {
+          "case": "refused",
+          "text": "VOCÊ: — Recebi. Eu disse que não ia participar.\n\nNicolas: — Você disse isso na frente de mais alguém?\n\nVOCÊ: — Por quê?"
+        },
+        {
+          "case": "interested",
+          "text": "VOCÊ: — Eu disse que tinha interesse. Pedi pra explicar antes de aceitar.\n\nNicolas: — Foi assim que eu respondi também.\n\nVOCÊ: — Nicolas, por que você perguntou meu nome duas vezes?"
+        },
+        {
+          "case": "default",
+          "text": "VOCÊ: — Recebi. Eu fiz umas perguntas. Até agora ninguém me explicou direito o que é aquela avaliação.\n\nNicolas: — Você não assinou nada, então?\n\nVOCÊ: — Não. Por quê?"
+        }
+      ],
+      "textAfterDynamic": "Nicolas: — Porque seu nome tá na ficha que deixaram aqui hoje.\n\nO clique vem antes da próxima palavra. Você ainda tá com o fone no ouvido quando a luz vermelha se apaga."
+    },
+    "c7_pausa": {
+      "id": "c7_pausa",
+      "title": "A pergunta que ficou",
+      "text": "O relógio vira. São sete em ponto. Do outro lado do vidro, um aluno aponta pro aviso de transmissão. Dante balança a cabeça e desliga a mesa.\n\nDante: — O que eu falo pra mãe dele?\n\nVocê tira os fones. No caderno, a folha de presença do plantão continua em branco.\n\nVOCÊ: — Que você ouviu a voz do filho dela. Se quiser, eu fico aqui enquanto você liga.\n\nDante puxa a cadeira pra perto da sua.\n\nDante: — Fica.",
+      "people": [
+        "dante"
+      ],
+      "stage": "OBSERVATÓRIO · TORRE NORTE",
+      "place": "tower",
+      "time": "S11 · Seg · 19:00",
+      "choices": [],
+      "chapterId": "cap7",
+      "chapterTitle": "Capítulo VII — O sexto nome",
+      "variants": [
+        {
+          "case": "c7_lugar",
+          "text": "Dante puxa o telefone. Antes de discar, escreve na margem do caderno “Jorge, placar, dois toques”."
+        },
+        {
+          "case": "c7_bea",
+          "text": "Na palma da sua mão, a caneta deixou um risco azul. Você escreve “Beatriz Rocha” na sua folha. Dessa vez, pelo menos, alguém do outro lado vai procurar por ela."
+        },
+        {
+          "case": "c7_teste",
+          "text": "Ao tirar os fones, você percebe o cronômetro de gravação parado no zero. Pela primeira vez, a única medida daquela ligação é o tempo que Dante leva pra conseguir discar."
+        }
+      ]
+    }
   }
 };

@@ -1,3 +1,16 @@
+# Diretrizes da V1.3.2
+
+A revisão atualiza o tratamento de romance do capítulo VI. As referências a resumos afetivos nas versões anteriores ficam como histórico.
+
+- O compromisso firmado na gala abre a possibilidade de um encontro. Pontos de afinidade e interesse sozinhos nunca estabelecem reciprocidade.
+- Dar voz aos dois personagens. Um convite, um gesto, uma resposta e o que os dois fazem depois precisam formar uma cena completa. O beijo pode ser aceito ou recusado sem mudar a recompensa do encontro.
+- Respeitar a persuasão tátil de Maya, as luvas, o limite estabelecido no jardim e as consequências do uso da mutação nas duas reuniões.
+- O protagonista e os colegas só podem agir com base no que presenciaram, no que ouviram ou no que leram. O jogador viu os pós-créditos. O grupo ainda precisa encontrar a própria prova.
+- Uma lembrança recuperada, um relato e um documento têm pesos distintos. Conferir os três históricos de investigação no fim do VI e manter as opções de observar de fora ou participar dos Ecos.
+- Uma amizade ferida pode coexistir com carinho. Nenhuma resposta do protagonista resolve automaticamente as divergências entre os colegas.
+
+---
+
 # Bíblia de qualidade — Temporada I
 
 ## Escrita e continuidade
